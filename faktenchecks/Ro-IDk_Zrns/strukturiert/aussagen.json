@@ -11,7 +11,7 @@
     "totalLegacyPoints": 0,
     "unmigratedLegacyPoints": 0,
     "researchNote": "[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln.",
-    "coverageNote": "Erweiterter Teilbestand: 35 Prüfgegenstände an ausgewählten Gesprächsstellen bis etwa 3:41. Die Auswertung erfasst ausgewählte Aussagen, keine lückenlose Erhebung der ganzen Folge; Zeitfenster stammen aus der Audiofassung."
+    "coverageNote": "Erweiterter Teilbestand: 41 Prüfgegenstände an ausgewählten Gesprächsstellen bis etwa 3:44. Die Auswertung erfasst ausgewählte Aussagen, keine lückenlose Erhebung der ganzen Folge; Zeitfenster stammen aus der Audiofassung."
   },
   "legacyPoints": [],
   "sources": [
@@ -470,6 +470,62 @@
       "details": "PDF-Seite 7; Abschnitt „Formulierungen vom 11.10.23“.",
       "accessedOn": "2026-11-28",
       "accessBasis": "Der Auszug auf PDF-Seite 7 enthält denselben Text über militärische Ziele wie das Itidal-Bild."
+    },
+    {
+      "id": "S058",
+      "title": "§ 10 Staatsangehörigkeitsgesetz: Anspruchseinbürgerung",
+      "url": "https://www.gesetze-im-internet.de/stag/__10.html",
+      "details": "Absatz 1 Satz 1, Nummern 3, 6 und 7 sowie Absätze 2 bis 6.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Geltenden Gesetzeswortlaut samt Ausnahmen geprüft."
+    },
+    {
+      "id": "S059",
+      "title": "§ 9 Staatsangehörigkeitsgesetz: Ehe oder Lebenspartnerschaft",
+      "url": "https://www.gesetze-im-internet.de/stag/__9.html",
+      "details": "Gesonderte Regel für Ehegatten und Lebenspartner deutscher Staatsangehöriger.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Gesetzeswortlaut geprüft."
+    },
+    {
+      "id": "S060",
+      "title": "Bundesregierung: Migrationsbericht 2024",
+      "url": "https://dserver.bundestag.de/btd/21/043/2104300.pdf",
+      "details": "Bundestagsdrucksache 21/4300, Abschnitt zur Einbürgerung, Druckseite 220.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Inkrafttreten des Änderungsgesetzes und Wegfall der allgemeinen Verkürzung geprüft."
+    },
+    {
+      "id": "S061",
+      "title": "Reichsgesetzblatt I 1933, S. 480: Widerruf von Einbürgerungen",
+      "url": "https://www.dfs.ny.gov/system/files/documents/2020/08/law-seizure-assets-enemies-people-07141933.pdf#page=2",
+      "details": "Gesetz vom 14. Juli 1933; Originalscan, zweite PDF-Seite.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Historische Originalnorm zu Widerruf und Aberkennung geprüft."
+    },
+    {
+      "id": "S062",
+      "title": "Bundesarchiv: Akten der Reichskanzlei, Kabinettssitzung 14. Juli 1933",
+      "url": "https://aktenreichskanzlei.bundesarchiv.de/resources/pdf/arh01d193.pdf",
+      "details": "Band I, Nr. 193, Tagesordnungspunkt 2 und Erläuterungen.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Archivierte Regierungsakten und ihre redaktionelle Einordnung geprüft."
+    },
+    {
+      "id": "S063",
+      "title": "Bundestag: Schriftliche Frage Nr. 2 von Gottfried Curio (AfD)",
+      "url": "https://dserver.bundestag.de/btd/20/019/2001918.pdf",
+      "details": "BT-Drs. 20/1918, Druckseite 2, Antwort der Staatsministerin beim Bundeskanzler vom 19. Mai 2022.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Frage und Antwort im Original gelesen; Behauptungen des Fragestellers nicht als Nachweise verwendet."
+    },
+    {
+      "id": "S064",
+      "title": "Initiative Kein Abschlussbericht: Hamza-Kurtović-Preis",
+      "url": "https://kein-abschlussbericht.org/aktionen/",
+      "details": "Veranstaltungsankündigung nennt die Schirmherrschaft von Olaf Scholz.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Öffentliche Mitteilung aus dem Umfeld der Veranstaltung gelesen."
     }
   ],
   "speakers": [
@@ -2830,6 +2886,337 @@
         "assessedOn": "2026-11-28"
       },
       "shortReason": "Der Auszug bezieht sich auf die Berichterstattung der kommenden Tage und den aktuellen Konflikt, nicht auf jeden Beitrag."
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0036",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 10,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "1933 schuf die NS-Regierung eine gesetzliche Grundlage, um frühere Einbürgerungen zu widerrufen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das Gesetz vom 14. Juli 1933 erlaubte in § 1 den Widerruf von Einbürgerungen aus der Zeit vom 9. November 1918 bis 30. Januar 1933, wenn sie dem Regime nicht erwünscht erschienen. § 2 regelte getrennt die Aberkennung bei bestimmten Reichsangehörigen im Ausland. Der historische Befund prüft keine Gleichsetzung mit heutigen politischen Forderungen.",
+      "assessmentBasis": "[Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erstprüfung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Identität, Videolaufzeit, Originalkapitel; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Automatische Textfundstelle aus der offiziellen Audiofassung."
+        },
+        {
+          "sourceId": "S061",
+          "note": "§§ 1 und 2 im Original."
+        },
+        {
+          "sourceId": "S062",
+          "note": "Behandlung des Entwurfs in der Kabinettssitzung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0039",
+          "startSeconds": 13212,
+          "endSeconds": 13235,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Sprecherwechsel an dieser Stelle in der automatischen Textfassung nicht sicher.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Automatische Textfassung im Zusammenhang.",
+          "note": "Sinngemäße Paraphrase, kein wörtliches Zitat.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0037",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 10,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Für die reguläre Einbürgerung müsse man mehrere Jahre durchgehend gearbeitet haben.",
+      "status": "Abgeschlossen",
+      "verdict": "Widerlegt",
+      "reason": "§ 10 StAG verlangt grundsätzlich fünf Jahre rechtmäßigen gewöhnlichen Aufenthalt, nicht fünf Jahre durchgehende Erwerbsarbeit. Den Lebensunterhalt sichern zu können ist eine getrennte Voraussetzung mit Ausnahmen. Vollzeitarbeit in mindestens 20 der letzten 24 Monate ist in einer dieser Ausnahmen relevant, nicht eine allgemeine Pflicht. Die seit 2024 mögliche Verkürzung auf drei Jahre bei besonderen Integrationsleistungen entfiel am 30. Oktober 2025; besondere Regeln wie § 9 bleiben davon zu unterscheiden.",
+      "assessmentBasis": "[Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erstprüfung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Identität, Videolaufzeit, Originalkapitel; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Automatische Textfundstelle aus der offiziellen Audiofassung."
+        },
+        {
+          "sourceId": "S058",
+          "note": "Abs. 1 und Nr. 3 trennen Aufenthaltsdauer und Lebensunterhalt."
+        },
+        {
+          "sourceId": "S060",
+          "note": "Zeitpunkt des Wegfalls der beschleunigten Regel."
+        },
+        {
+          "sourceId": "S059",
+          "note": "Gesonderter Weg für Angehörige deutscher Staatsangehöriger."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0040",
+          "startSeconds": 13338,
+          "endSeconds": 13347,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Sprecherwechsel an dieser Stelle in der automatischen Textfassung nicht sicher.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Automatische Textfassung im Zusammenhang.",
+          "note": "Sinngemäße Paraphrase, kein wörtliches Zitat.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Fünf Jahre rechtmäßiger Aufenthalt sind die Regel. Fünf Jahre durchgehende Erwerbsarbeit verlangt das Gesetz nicht."
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0038",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 10,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Für eine reguläre Einbürgerung werden Sprachkenntnisse und Kenntnisse über Deutschland verlangt.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "§ 10 Abs. 1 Nr. 6 und 7 verlangt die beiden Kenntnisse grundsätzlich. B1 ist der allgemeine Sprachmaßstab. Der Einbürgerungstest ist der übliche Nachweis der staatsbürgerlichen Kenntnisse, aber nicht der einzig mögliche. Das Gesetz sieht bei beiden Anforderungen Ausnahmen vor; die beiläufige Formulierung im Gespräch, man müsse die Tests machen, darf nicht als ausnahmslose Regel gelesen werden.",
+      "assessmentBasis": "[Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erstprüfung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Identität, Videolaufzeit, Originalkapitel; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Automatische Textfundstelle aus der offiziellen Audiofassung."
+        },
+        {
+          "sourceId": "S058",
+          "note": "Abs. 1 Nr. 6 und 7 sowie Abs. 4 bis 6."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0041",
+          "startSeconds": 13346,
+          "endSeconds": 13349,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Sprecherwechsel an dieser Stelle in der automatischen Textfassung nicht sicher.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Automatische Textfassung im Zusammenhang.",
+          "note": "Sinngemäße Paraphrase, kein wörtliches Zitat.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0039",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 10,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Ein AfD-Abgeordneter fragte die Bundesregierung nach ihrer Kenntnis von Tarek Baés Rolle beim Hamza-Kurtović-Preis.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Gottfried Curio stellte genau dazu eine schriftliche Abgeordnetenfrage. Die Antwort vom 19. Mai 2022 besagt, dass der Bundesregierung keine Erkenntnisse zur Rolle Baés bei der Organisation der Jury vorlagen. Es handelt sich nicht um eine Kleine Anfrage der Fraktion. Die Drucksache belegt die Frage, nicht die in ihr wiedergegebenen Vorwürfe oder den Umfang von Baés Mitwirkung.",
+      "assessmentBasis": "[Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erstprüfung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Identität, Videolaufzeit, Originalkapitel; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Automatische Textfundstelle aus der offiziellen Audiofassung."
+        },
+        {
+          "sourceId": "S063",
+          "note": "Frage Nr. 2 und Antwort im Original."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0042",
+          "startSeconds": 13398,
+          "endSeconds": 13443,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Originalbeschreibung und Frage-Antwort-Zusammenhang",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Automatische Textfassung im Zusammenhang.",
+          "note": "Sinngemäße Paraphrase, kein wörtliches Zitat.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0040",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 10,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die AfD sei die einzige Partei, aus deren Reihen eine parlamentarische Frage über Tarek Baé gestellt wurde.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Eine einschlägige Frage des AfD-Abgeordneten Gottfried Curio ist belegt. Die Drucksache deckt jedoch nicht sämtliche Fragen anderer Parteien und Wahlperioden ab und beweist keine Ausschließlichkeit.",
+      "assessmentBasis": "[Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erstprüfung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Identität, Videolaufzeit, Originalkapitel; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Automatische Textfundstelle aus der offiziellen Audiofassung."
+        },
+        {
+          "sourceId": "S063",
+          "note": "Beleg für eine einzelne Anfrage, nicht für eine vollständige Trefferliste."
+        }
+      ],
+      "openQuestions": [
+        "Alle parlamentarischen Drucksachen und Namensvarianten für den gemeinten Zeitraum prüfen; die Existenz einer anderen einschlägigen Frage ist nicht nachgewiesen."
+      ],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0043",
+          "startSeconds": 13398,
+          "endSeconds": 13403,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Originalbeschreibung und Frage-Antwort-Zusammenhang",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Automatische Textfassung im Zusammenhang.",
+          "note": "Sinngemäße Paraphrase, kein wörtliches Zitat.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0041",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 10,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Bundeskanzler Olaf Scholz war Schirmherr des Hamza-Kurtović-Preises.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Veranstaltungsankündigung nennt Olaf Scholz persönlich als Schirmherrn. Die parlamentarische Korrespondenz bestätigt den Bezug zur Schirmherrschaft des Bundeskanzlers und zur Verleihung am 29. März 2022. Die Schirmherrschaft ist kein Beleg dafür, dass die Bundesregierung die Preisträger auswählte.",
+      "assessmentBasis": "[Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erstprüfung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Identität, Videolaufzeit, Originalkapitel; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Automatische Textfundstelle aus der offiziellen Audiofassung."
+        },
+        {
+          "sourceId": "S064",
+          "note": "Nennung von Olaf Scholz als Schirmherr."
+        },
+        {
+          "sourceId": "S063",
+          "note": "Ministerielle Antwort mit Kontext zur nicht bekannten Rolle Baés."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0044",
+          "startSeconds": 13427,
+          "endSeconds": 13436,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Originalbeschreibung und Frage-Antwort-Zusammenhang",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Automatische Textfassung im Zusammenhang.",
+          "note": "Sinngemäße Paraphrase, kein wörtliches Zitat.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
     }
   ]
 }
