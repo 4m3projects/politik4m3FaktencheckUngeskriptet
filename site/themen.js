@@ -66,9 +66,9 @@ function claimHref(videoId, claimId) { return `#/video/${esc(videoId)}/aussage/$
 
 /* Gesamt-Faktenampel eines Videos (berechnet nur in site/faktenindex.js über ampelView), damit man vor dem
    Klick sieht, wie das ganze Video abschneidet – nicht nur die eine Aussage. Setzt voraus, dass
-   pageTopic die Videos vorher geladen hat; sonst bleibt die Stelle leer. */
+   pageTopic die Videos vorher geladen hat (Übersichtsdaten genügen); sonst bleibt die Stelle leer. */
 function videoAmpel(videoId) {
-  const v = state.videos.get(videoId);
+  const v = state.videos.get(videoId) || state.overviewVideos?.get(videoId);
   return v ? `<div class="occ-ampel">${ampelView(v, 'compact')}</div>` : '';
 }
 
@@ -211,8 +211,10 @@ async function pageTopic(id) {
   const p = FactKnowledge.topicPage(id, w.bundle);
   if (!p) { setPage(`<div class="wrap"><nav class="crumbs" aria-label="Brotkrumen"><a href="#/">Faktenchecks</a> / <a href="#/themen">Themen</a></nav><p class="notice warn">Dieses Thema gibt es nicht.</p></div>`, 'themen'); return; }
   if (p.topic.id !== id) { location.replace(topicHref(p.topic.id)); return; }
-  /* Videos der Seite laden, damit ihre Faktenampel neben jedem Fundort stehen kann. */
-  await Promise.all(state.index.videos.map(v => loadVideo(v.id).catch(() => null)));
+  /* Videos der Seite laden, damit ihre Faktenampel neben jedem Fundort stehen kann. Die kompakten Übersichtsdaten
+     (app.js loadOverview, daten/uebersicht.json) reichen dafür; ohne sie werden die Videos vollständig geladen. */
+  if (typeof loadOverview === 'function') state.overviewVideos = new Map((await loadOverview()).filter(Boolean).map(v => [v.id, v]));
+  else await Promise.all(state.index.videos.map(v => loadVideo(v.id).catch(() => null)));
   const t = p.topic;
   const s = w.stats.get(t.id) || { public: false, videos: [], claims: 0, reason: '' };
   const crumbs = FactKnowledge.withAncestors(t.id).reverse().map(x => x === t.id ? `<span aria-current="page">${esc(topicName(x))}</span>` : `<a href="${esc(topicHref(x))}">${esc(topicName(x))}</a>`).join(' / ');

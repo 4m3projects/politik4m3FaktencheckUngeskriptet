@@ -20,57 +20,25 @@ const PENDING_VIDEO_ID = fs.readdirSync(path.join(ROOT, 'faktenchecks')).find(id
   const file = path.join(ROOT, 'faktenchecks', id, 'strukturiert', 'aussagen.json');
   return /^[A-Za-z0-9_-]{11}$/.test(id) && fs.existsSync(file) && JSON.parse(fs.readFileSync(file, 'utf8')).claims.some(c => !c.verdict && ['Offen', 'In Bearbeitung'].includes(c.status));
 }) || 'qQAcmDzd9O8';
-const SITE_FILES = ['index.html', 'style.css', 'app.js', 'sync.js', 'video.js', 'relations.js', 'rhetoric.js', 'faktenindex.js', 'pruefstand.js', 'faktenindex-ui.js', 'rangliste.js', 'wissen.js', 'gegendarstellung.js', 'themen.js', 'favicon.svg', 'favicon.ico', 'apple-touch-icon.png'];
 
 function buildSite(withFixtures) {
   const out = fs.mkdtempSync(path.join(os.tmpdir(), 'p4m3-rel-'));
-  for (const f of SITE_FILES) fs.copyFileSync(path.join(__dirname, f), path.join(out, f));
-  fs.mkdirSync(path.join(out, 'daten'));
-  const videos = [];
-  const base = path.join(ROOT, 'faktenchecks');
-  for (const id of fs.readdirSync(base).filter(x => /^[A-Za-z0-9_-]{11}$/.test(x)).sort()) {
-    const dir = path.join(base, id);
-    if (!fs.existsSync(path.join(dir, 'README.md'))) continue;
-    const files = [];
-    const walk = rel => {
-      for (const e of fs.readdirSync(path.join(dir, rel), { withFileTypes: true })) {
-        const r = rel ? rel + '/' + e.name : e.name;
-        if (e.isDirectory()) walk(r); else if (e.name.endsWith('.md')) files.push(r);
-      }
-    };
-    walk('');
-    files.sort();
-    for (const f of files) {
-      fs.mkdirSync(path.dirname(path.join(out, 'daten', id, f)), { recursive: true });
-      fs.copyFileSync(path.join(dir, f), path.join(out, 'daten', id, f));
-    }
-    const structured = fs.existsSync(path.join(dir, 'strukturiert', 'aussagen.json'));
-    if (structured) for (const f of ['aussagen.json', 'statistik.json']) {
-      const p = path.join(dir, 'strukturiert', f);
-      if (fs.existsSync(p)) fs.copyFileSync(p, path.join(out, 'daten', id, 'strukturiert', f));
-    }
-    const metaPath = path.join(dir, 'video.json');
-    const video = fs.existsSync(metaPath) ? JSON.parse(fs.readFileSync(metaPath, 'utf8')) : null;
-    const title = (/^# (.+)$/m.exec(fs.readFileSync(path.join(dir, 'README.md'), 'utf8')) || [])[1] || id;
-    const rhetoric = fs.existsSync(path.join(dir, 'rhetorik.json'));
-    if (rhetoric) fs.copyFileSync(path.join(dir, 'rhetorik.json'), path.join(out, 'daten', id, 'rhetorik.json'));
-    videos.push({ id, title, structured, rhetoric, files, video });
-  }
-  let relations = JSON.parse(fs.readFileSync(path.join(base, 'beziehungen.json'), 'utf8'));
+  const B = require('../scripts/build-site.js');
+  B.build(out, { commit: 'test000', generated: '2026-11-18T00:00:00Z' });
   if (withFixtures) {
+    const ip = path.join(out, 'daten', 'index.json');
+    const index = JSON.parse(fs.readFileSync(ip, 'utf8'));
     for (const [id, v] of Object.entries(F.VIDEOS)) {
       const d = path.join(out, 'daten', id, 'strukturiert');
       fs.mkdirSync(d, { recursive: true });
       fs.writeFileSync(path.join(out, 'daten', id, 'README.md'), `# ${v.meta.title}\n\n- Kanal: ${v.meta.channel}\n\n${F.NOTE}\n`);
       fs.writeFileSync(path.join(d, 'aussagen.json'), JSON.stringify(v.data));
-      videos.push({ id, title: v.meta.title, structured: true, files: ['README.md'], video: v.meta });
+      index.videos.push({ id, title: v.meta.title, structured: true, files: ['README.md'], video: v.meta });
     }
-    relations = F.RELATIONS;
+    fs.writeFileSync(ip, JSON.stringify(index));
+    fs.writeFileSync(path.join(out, 'daten', 'beziehungen.json'), JSON.stringify(F.RELATIONS));
+    B.refresh(out);
   }
-  fs.writeFileSync(path.join(out, 'daten', 'beziehungen.json'), JSON.stringify(relations));
-  fs.writeFileSync(path.join(out, 'daten', 'index.json'), JSON.stringify({ generated: '2026-11-18T00:00:00Z', commit: 'test000', repository: '4m3projects/politik4m3FaktencheckUngeskriptet', videos }));
-  /* Wissensverzeichnis wie im Workflow (node scripts/wissen.js export). */
-  require('node:child_process').execFileSync(process.execPath, [path.join(__dirname, '..', 'scripts', 'wissen.js'), 'export', path.join(out, 'daten', 'wissen.json')]);
   return out;
 }
 
