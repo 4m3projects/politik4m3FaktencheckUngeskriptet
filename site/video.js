@@ -362,21 +362,29 @@ async function pageVideoSync(id, opts = {}) {
   }
 
   /* ---------- Player ---------- */
+  let playerAttempt = null, playerReadyTimer = null;
+  function clearPlayerReadyTimer() {
+    if (playerReadyTimer !== null) clearTimeout(playerReadyTimer);
+    playerReadyTimer = null;
+  }
   function showFallback(message) {
-    ready = false;
     if (controller) { controller.setState('error'); }
+    teardownPlayer();
+    const fallbackTime = pendingSeek;
     frame.innerHTML = `<div class="vc-consent vc-error" role="alert">
       <h2>Video kann hier nicht abgespielt werden</h2>
       <p>${esc(message)}</p>
-      <div class="btn-row">${extUrl ? extLink(extUrl, '<span class="btn">Video auf YouTube öffnen</span>') : ''}
+      <div class="btn-row">${extUrl ? extLink(fallbackTime != null ? videoTimeUrl(extUrl, fallbackTime) : extUrl, '<span class="btn">Video auf YouTube öffnen</span>') : ''}
         <button type="button" class="btn ghost" id="vc-retry">Erneut versuchen</button></div>
       <p class="small">Die Zeitmarken in der Liste öffnen auf Wunsch die jeweilige Stelle direkt auf YouTube („Stelle auf YouTube öffnen“ in den Details).</p>
     </div>`;
     timeEl.textContent = 'Playerfehler';
-    $('vc-retry').addEventListener('click', () => { teardownPlayer(); frame.innerHTML = '<div id="vc-yt"></div>'; startPlayer(); });
+    $('vc-retry').addEventListener('click', startPlayer);
   }
 
   function teardownPlayer() {
+    playerAttempt = null; // Späte Rückrufe nach Fehler, Wiederholung oder Navigation ignorieren.
+    clearPlayerReadyTimer();
     if (controller) { controller.destroy(); controller = null; }
     if (player && typeof player.destroy === 'function') { try { player.destroy(); } catch (e) { /* bereits entfernt */ } }
     player = null; ready = false;
@@ -400,6 +408,13 @@ async function pageVideoSync(id, opts = {}) {
       expectedDuration: d.scope.durationSeconds,
       onUpdate: render
     });
+    const attempt = {};
+    playerAttempt = attempt;
+    const isCurrent = () => !destroyed && playerAttempt === attempt;
+    // Die IFrame-API kann geladen sein, obwohl die eingebettete Instanz nie antwortet.
+    playerReadyTimer = setTimeout(() => {
+      if (isCurrent()) showFallback('Der eingebettete YouTube-Player antwortet nicht.');
+    }, YT_TIMEOUT_MS);
     try {
       player = new YT.Player(host, {
         host: YT_HOST,
@@ -409,7 +424,8 @@ async function pageVideoSync(id, opts = {}) {
         playerVars: { playsinline: 1, rel: 0, enablejsapi: 1, origin: location.origin, start: pendingSeek != null ? Math.floor(pendingSeek) : 0 },
         events: {
           onReady: () => {
-            if (destroyed) return;
+            if (!isCurrent()) return;
+            clearPlayerReadyTimer();
             ready = true;
             $('vc-hold').disabled = false;
             const iframe = player.getIframe && player.getIframe();
@@ -418,8 +434,8 @@ async function pageVideoSync(id, opts = {}) {
             if (pendingSeek != null) { const t = pendingSeek; pendingSeek = null; player.seekTo(t, true); player.playVideo(); controller.markSeek(t); }
             else if (autoplay) player.playVideo();
           },
-          onStateChange: e => { if (controller) controller.setState(FactSync.stateName(e.data)); },
-          onError: e => showFallback(FactSync.errorText(e.data))
+          onStateChange: e => { if (isCurrent()) controller.setState(FactSync.stateName(e.data)); },
+          onError: e => { if (isCurrent()) showFallback(FactSync.errorText(e.data)); }
         }
       });
     } catch (err) {
