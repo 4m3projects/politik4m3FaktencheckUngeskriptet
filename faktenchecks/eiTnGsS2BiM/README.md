@@ -10,6 +10,8 @@
 - Original: [Ben Berndt mit Tarek Baé, Folge #357](https://www.youtube.com/watch?v=Ro-IDk_Zrns). Huch verlinkt genau dieses Video in seiner Uploadbeschreibung.
 - Prüfstand: 29.11.2026 · [Arbeitsvorgang #151](https://github.com/4m3projects/politik4m3FaktencheckUngeskriptet/issues/151)
 
+[Nachprüfung: Einstieg, Nebenbehauptungen, Originalkontext und Fazit](nachpruefung.md)
+
 ## Kurzfassung
 
 Huch spielt Ausschnitte aus dem Gespräch ab und bestreitet Aussagen unter anderem über den 7. Oktober, das Völkerrecht, die Hamas und Antisemitismus. Mehrere seiner konkreten Korrekturen tragen: etwa das Datum der palästinensischen Parlamentswahl und die Existenz völkerrechtlicher Vorschriften zu Terrorismus. Andere Befunde sind zu pauschal: So existieren fachliche Genozid-Einordnungen auch ohne endgültiges Gerichtsurteil. Bei antisemitischer Gewalt geht es um eine andere Grundgesamtheit als bei allen antisemitischen Straftaten. Eine nachweislich falsche Angabe belegt zudem nicht, dass sie absichtlich gemacht wurde.
