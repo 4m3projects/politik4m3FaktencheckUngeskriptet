@@ -171,6 +171,12 @@
       "topics": [
         "recht"
       ]
+    },
+    {
+      "claimId": "Ro-IDk_Zrns-A0052",
+      "topics": [
+        "meinungsfreiheit"
+      ]
     }
   ],
   "history": [
@@ -183,6 +189,11 @@
       "date": "2026-11-29",
       "agent": "Kai",
       "change": "Zusätzliche Geschichts- und Rechtsaussagen fachlich zugeordnet."
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "Kai",
+      "change": "Aussage zum öffentlichen Reden dem Thema Meinungsfreiheit zugeordnet."
     }
   ]
 }
