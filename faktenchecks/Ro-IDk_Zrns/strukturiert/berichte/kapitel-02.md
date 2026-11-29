@@ -1,6 +1,6 @@
 # Kapitel 02: strukturierte Faktenprüfung
 
-Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erweiterter Teilbestand: 44 Prüfgegenstände an ausgewählten Gesprächsstellen. Auch nach erneuter Quellenprüfung zur deutschen Rolle bei den EU-Sanktionen keine lückenlose Erhebung der ganzen Folge; Zeitfenster stammen aus der Audiofassung.
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erweiterter Teilbestand: 50 Prüfgegenstände an ausgewählten Gesprächsstellen. Ergänzungen zu früher jüdischer Emanzipation, zur Vereinbarung von Medina und zum statistischen Sicherheitsvergleich; keine lückenlose Erhebung der ganzen Folge. Zeitfenster stammen aus der Audiofassung.
 
 [Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln.
 
@@ -293,6 +293,105 @@ Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
 
 - [Deutscher Bundestag: Abstimmung zum Antrag gegen Antisemitismus](https://www.bundestag.de/dokumente/textarchiv/2024/kw45-de-juedisches-leben-1027708) · 7. November 2024, Drucksache 20/13627.
   Quellenzugriff am 2026-11-28. Amtliche Abstimmungsdarstellung und Dokumentbezug gelesen. Der angenommene Antrag stellt auf die IHRA-Arbeitsdefinition ab.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## Ro-IDk_Zrns-A0045
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Jüdinnen und Juden hätten erst im Umfeld der Reichsgründung erstmals Bürgerrechte erhalten.
+
+Status: **Abgeschlossen** · Bewertung: **Widerlegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:04:18–00:04:32](https://www.youtube.com/watch?v=Ro-IDk_Zrns&t=258s) · nicht bestaetigt; Kandidat: Tarek Baé · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Originalbeschreibung und Frage-Antwort-Zusammenhang
+
+Grundlage des Aussagebezugs: Automatische Textfassung im Zusammenhang.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Sinngemäße Paraphrase, kein wörtliches Zitat.
+
+Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Der allgemeine Gleichstellungsschritt im Norddeutschen Bund 1869 ist belegt und bereits getrennt erfasst. Auf Gebiete des späteren Reichs bezogen gab es aber schon deutlich früher Bürgerrechte. In § 1 des preußischen Edikts von 1812 wurde einem bestimmten Kreis ansässiger Juden samt Familien die Eigenschaft preußischer Staatsbürger zugesprochen. § 2 knüpfte dies an Bedingungen. Das war keine vollständige konfessionsübergreifende Gleichstellung, widerlegt aber die Darstellung, Bürgerrechte habe es zuvor überhaupt nicht gegeben.
+
+Grundlage der Bewertung: [Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.
+
+Uebernahme: Erstprüfung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen.
+
+### Zugeordnete Quellen
+
+- [YouTube-Original: Ben Berndt im Gespräch mit Tarek Baé](https://www.youtube.com/watch?v=Ro-IDk_Zrns) · 28.11.2026; 3:55:55; Originaltitel und Kapitel.
+  Quellenzugriff am 2026-11-28. Öffentliche Metadaten des offiziellen YouTube-Uploads geprüft. Die automatisch erzeugte deutsche Untertitelspur war ausgewiesen, lieferte im Abruf aber keinen Text. Originalfolge und Kapitel.
+
+- [Offizieller Podcast-Feed: Folge 357](https://feeds.megaphone.fm/UNGESKRIPTETMEDIAGMBH9200557996) · Audioepisode mit Tarek Baé; die konkret abgerufene Ausgabe misst 3:55:54,6; im RSS ist eine abweichende Laufzeit angegeben.
+  Quellenzugriff am 2026-11-28. Bereitgestellte MP3 lokal mit Whisper (base, Deutsch) transkribiert und ausgewählte Textfenster gelesen. Automatische Textgrundlage, keine durchgängige Hör- oder Bildkontrolle. Zeitangaben näherungsweise. Automatische Textfundstelle in der offiziellen Podcastaufnahme.
+
+- [Preußische Gesetz-Sammlung 1812: Emanzipationsedikt vom 11. März](https://m.bigenc.ru/vault/1f75f82f6024e9f11bab4bda51a49093.pdf) · Amtlicher Gesetzesdruck ab S. 17; §§ 1 und 2.
+  Quellenzugriff am 2026-11-29. Faksimile der Anerkennung als preußische Staatsbürger für den im Edikt näher bestimmten Personenkreis und der Bedingungen gelesen. Frühere Rechte für eine näher bestimmte Gruppe; keine vollständige Gleichstellung.
+
+- [Bundesgesetzblatt des Norddeutschen Bundes: Gleichberechtigung vom 3. Juli 1869](https://germanhistorydocs.org/de/reichsgruendung-bismarcks-deutschland-1866-1890/gesetzliche-gleichberechtigung-fuer-juden-3-juli-1869.pdf) · Historischer Gesetzesdruck, Nr. 31, S. 292.
+  Quellenzugriff am 2026-11-29. Faksimile des Gesetzes zur formalen Gleichberechtigung der Konfessionen gelesen. Spätere allgemeine konfessionelle Gleichberechtigung.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## Ro-IDk_Zrns-A0046
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Während der mittelalterlichen Pest wurden Jüdinnen und Juden zu Unrecht für die Seuche verantwortlich gemacht.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:08:06–00:08:23](https://www.youtube.com/watch?v=Ro-IDk_Zrns&t=486s) · nicht bestaetigt; Kandidat: Tarek Baé · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Originalbeschreibung und Frage-Antwort-Zusammenhang
+
+Grundlage des Aussagebezugs: Automatische Textfassung im Zusammenhang.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Sinngemäße Paraphrase, kein wörtliches Zitat.
+
+Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Die Straßburger Chronik beschreibt die damalige Anschuldigung der Brunnenvergiftung und Verfolgung in Straßburg. Sie entstand nach den Ereignissen und nutzte ältere Berichte. Belegt ist die Existenz dieses Vorwurfs und seine Rolle als Rechtfertigung von Verfolgung, nicht die behauptete Brunnenvergiftung. Das Ergebnis bezieht sich nur auf das im Gespräch genannte Pestbeispiel, nicht auf jede weitere historische Krisenursache.
+
+Grundlage der Bewertung: [Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.
+
+Uebernahme: Erstprüfung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen.
+
+### Zugeordnete Quellen
+
+- [YouTube-Original: Ben Berndt im Gespräch mit Tarek Baé](https://www.youtube.com/watch?v=Ro-IDk_Zrns) · 28.11.2026; 3:55:55; Originaltitel und Kapitel.
+  Quellenzugriff am 2026-11-28. Öffentliche Metadaten des offiziellen YouTube-Uploads geprüft. Die automatisch erzeugte deutsche Untertitelspur war ausgewiesen, lieferte im Abruf aber keinen Text. Originalfolge und Kapitel.
+
+- [Offizieller Podcast-Feed: Folge 357](https://feeds.megaphone.fm/UNGESKRIPTETMEDIAGMBH9200557996) · Audioepisode mit Tarek Baé; die konkret abgerufene Ausgabe misst 3:55:54,6; im RSS ist eine abweichende Laufzeit angegeben.
+  Quellenzugriff am 2026-11-28. Bereitgestellte MP3 lokal mit Whisper (base, Deutsch) transkribiert und ausgewählte Textfenster gelesen. Automatische Textgrundlage, keine durchgängige Hör- oder Bildkontrolle. Zeitangaben näherungsweise. Automatische Textfundstelle in der offiziellen Podcastaufnahme.
+
+- [Jakob von Königshofen: Straßburger Chronik, Pestpogrom 1349](https://sourcebooks.fordham.edu/jewish/1348-jewsblackdeath.asp) · Englische Übersetzung des spätmittelalterlichen Chronikauszugs; Abschnitt über Straßburg.
+  Quellenzugriff am 2026-11-29. Edition und Chronikauszug über die damaligen Beschuldigungen und Verfolgung gelesen; keine Übernahme anekdotischer Opferzahlen. Historischer Bericht über die Anschuldigungen und die Verfolgung; kein Beleg für deren Wahrheitsgehalt.
 
 ### Offene Fragen und Unsicherheiten
 

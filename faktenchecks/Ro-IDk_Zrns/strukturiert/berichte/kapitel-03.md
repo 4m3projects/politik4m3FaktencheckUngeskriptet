@@ -1,6 +1,6 @@
 # Kapitel 03: strukturierte Faktenprüfung
 
-Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erweiterter Teilbestand: 44 Prüfgegenstände an ausgewählten Gesprächsstellen. Auch nach erneuter Quellenprüfung zur deutschen Rolle bei den EU-Sanktionen keine lückenlose Erhebung der ganzen Folge; Zeitfenster stammen aus der Audiofassung.
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erweiterter Teilbestand: 50 Prüfgegenstände an ausgewählten Gesprächsstellen. Ergänzungen zu früher jüdischer Emanzipation, zur Vereinbarung von Medina und zum statistischen Sicherheitsvergleich; keine lückenlose Erhebung der ganzen Folge. Zeitfenster stammen aus der Audiofassung.
 
 [Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln.
 
@@ -57,5 +57,158 @@ Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
 ### Offene Fragen und Unsicherheiten
 
 Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## Ro-IDk_Zrns-A0047
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Die überlieferte Vereinbarung von Medina bezog auch jüdische Gruppen ein.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:31:31–00:31:53](https://www.youtube.com/watch?v=Ro-IDk_Zrns&t=1891s) · nicht bestaetigt; Kandidat: Tarek Baé · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Originalbeschreibung und Frage-Antwort-Zusammenhang
+
+Grundlage des Aussagebezugs: Automatische Textfassung im Zusammenhang.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Sinngemäße Paraphrase, kein wörtliches Zitat.
+
+Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Mehrere Klauseln nennen namentlich jüdische Gruppen und beziehen deren Rechte und Pflichten in den Pakt ein. § 28 respektiert die jeweilige Religion. Auslegungen unterscheiden sich darin, ob die Formulierung eine gemeinsame Umma oder eine Gemeinschaft im Bündnis bezeichnet. Die Beteiligung bestimmter jüdischer Gruppen ist davon zu trennen.
+
+Grundlage der Bewertung: [Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.
+
+Uebernahme: Erstprüfung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen.
+
+### Zugeordnete Quellen
+
+- [YouTube-Original: Ben Berndt im Gespräch mit Tarek Baé](https://www.youtube.com/watch?v=Ro-IDk_Zrns) · 28.11.2026; 3:55:55; Originaltitel und Kapitel.
+  Quellenzugriff am 2026-11-28. Öffentliche Metadaten des offiziellen YouTube-Uploads geprüft. Die automatisch erzeugte deutsche Untertitelspur war ausgewiesen, lieferte im Abruf aber keinen Text. Originalfolge und Kapitel.
+
+- [Offizieller Podcast-Feed: Folge 357](https://feeds.megaphone.fm/UNGESKRIPTETMEDIAGMBH9200557996) · Audioepisode mit Tarek Baé; die konkret abgerufene Ausgabe misst 3:55:54,6; im RSS ist eine abweichende Laufzeit angegeben.
+  Quellenzugriff am 2026-11-28. Bereitgestellte MP3 lokal mit Whisper (base, Deutsch) transkribiert und ausgewählte Textfenster gelesen. Automatische Textgrundlage, keine durchgängige Hör- oder Bildkontrolle. Zeitangaben näherungsweise. Automatische Textfundstelle in der offiziellen Podcastaufnahme.
+
+- [Michael Lecker: The Constitution of Medina, kritische Edition](https://www.cambridge.org/core/books/constitution-of-medina/51C6F2117755B21762F87EDF9E629E32/listing) · Edition und Forschungskapitel über die jüdischen Teilnehmer (insbes. § 28–36).
+  Quellenzugriff am 2026-11-29. Darstellung des Autors zu den namentlich erfassten Gruppen und zur in der Forschung umstrittenen Reichweite gelesen. Analyse des Teilnehmerkreises.
+
+- [Michael Lecker: Text, Übersetzung und Varianten zur Verfassung von Medina](https://www.academia.edu/42839772/The_Constitution_of_Medina_Mu%E1%B8%A5ammads_First_Legal_Document_Princeton_The_Darwin_Press_2004_The_whole_book) · Autorenfassung des Buchs, Text und Übersetzung S. 35 f., Deutungen von § 28 S. 137–139.
+  Quellenzugriff am 2026-11-29. Überlieferte Klauseln und unterschiedliche Übersetzungen der Wendung über die Gemeinschaft gelesen. Überlieferte Klauseln und unterschiedliche Auslegungen.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## Ro-IDk_Zrns-A0048
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Die Vereinbarung von Medina habe sämtliche Einwohner zu Mitgliedern derselben Gemeinschaft gemacht.
+
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:31:37–00:31:51](https://www.youtube.com/watch?v=Ro-IDk_Zrns&t=1897s) · nicht bestaetigt; Kandidat: Tarek Baé · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Originalbeschreibung und Frage-Antwort-Zusammenhang
+
+Grundlage des Aussagebezugs: Automatische Textfassung im Zusammenhang.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Sinngemäße Paraphrase, kein wörtliches Zitat.
+
+Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Der Text benennt Gruppen und ihre Stellung; er weist keine lückenlose Mitgliedschaft aller Einwohner aus. Wer genau als jüdische Vertragspartei einbezogen war und wie § 28 zu deuten ist, wird in der Forschung unterschiedlich beurteilt. Lecker kommt ausdrücklich zu einer engeren Teilnehmerbestimmung. Gut dokumentiert ist die Beteiligung bestimmter jüdischer Gruppen, nicht die behauptete Reichweite oder Einigkeit.
+
+Grundlage der Bewertung: [Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.
+
+Uebernahme: Erstprüfung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen.
+
+### Zugeordnete Quellen
+
+- [YouTube-Original: Ben Berndt im Gespräch mit Tarek Baé](https://www.youtube.com/watch?v=Ro-IDk_Zrns) · 28.11.2026; 3:55:55; Originaltitel und Kapitel.
+  Quellenzugriff am 2026-11-28. Öffentliche Metadaten des offiziellen YouTube-Uploads geprüft. Die automatisch erzeugte deutsche Untertitelspur war ausgewiesen, lieferte im Abruf aber keinen Text. Originalfolge und Kapitel.
+
+- [Offizieller Podcast-Feed: Folge 357](https://feeds.megaphone.fm/UNGESKRIPTETMEDIAGMBH9200557996) · Audioepisode mit Tarek Baé; die konkret abgerufene Ausgabe misst 3:55:54,6; im RSS ist eine abweichende Laufzeit angegeben.
+  Quellenzugriff am 2026-11-28. Bereitgestellte MP3 lokal mit Whisper (base, Deutsch) transkribiert und ausgewählte Textfenster gelesen. Automatische Textgrundlage, keine durchgängige Hör- oder Bildkontrolle. Zeitangaben näherungsweise. Automatische Textfundstelle in der offiziellen Podcastaufnahme.
+
+- [Michael Lecker: The Constitution of Medina, kritische Edition](https://www.cambridge.org/core/books/constitution-of-medina/51C6F2117755B21762F87EDF9E629E32/listing) · Edition und Forschungskapitel über die jüdischen Teilnehmer (insbes. § 28–36).
+  Quellenzugriff am 2026-11-29. Darstellung des Autors zu den namentlich erfassten Gruppen und zur in der Forschung umstrittenen Reichweite gelesen. Umstrittener Teilnehmerkreis.
+
+- [Michael Lecker: Text, Übersetzung und Varianten zur Verfassung von Medina](https://www.academia.edu/42839772/The_Constitution_of_Medina_Mu%E1%B8%A5ammads_First_Legal_Document_Princeton_The_Darwin_Press_2004_The_whole_book) · Autorenfassung des Buchs, Text und Übersetzung S. 35 f., Deutungen von § 28 S. 137–139.
+  Quellenzugriff am 2026-11-29. Überlieferte Klauseln und unterschiedliche Übersetzungen der Wendung über die Gemeinschaft gelesen. Forschungskontroverse zu § 28.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## Ro-IDk_Zrns-A0049
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Unter muslimischen Historikern bestehe Einigkeit über die Zugehörigkeit aller Einwohner Medinas zur Umma.
+
+Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:31:37–00:31:42](https://www.youtube.com/watch?v=Ro-IDk_Zrns&t=1897s) · nicht bestaetigt; Kandidat: Tarek Baé · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Originalbeschreibung und Frage-Antwort-Zusammenhang
+
+Grundlage des Aussagebezugs: Automatische Textfassung im Zusammenhang.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Sinngemäße Paraphrase, kein wörtliches Zitat.
+
+Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Die Literatur legt unterschiedliche Lesarten des Teilnehmerkreises und der einschlägigen Begriffe dar. Daraus lässt sich keine verlässliche allgemeine Aussage über die Ansichten einer nicht näher bestimmten Gruppe von Historikern ableiten.
+
+Grundlage der Bewertung: [Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.
+
+Uebernahme: Erstprüfung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen.
+
+### Zugeordnete Quellen
+
+- [YouTube-Original: Ben Berndt im Gespräch mit Tarek Baé](https://www.youtube.com/watch?v=Ro-IDk_Zrns) · 28.11.2026; 3:55:55; Originaltitel und Kapitel.
+  Quellenzugriff am 2026-11-28. Öffentliche Metadaten des offiziellen YouTube-Uploads geprüft. Die automatisch erzeugte deutsche Untertitelspur war ausgewiesen, lieferte im Abruf aber keinen Text. Originalfolge und Kapitel.
+
+- [Offizieller Podcast-Feed: Folge 357](https://feeds.megaphone.fm/UNGESKRIPTETMEDIAGMBH9200557996) · Audioepisode mit Tarek Baé; die konkret abgerufene Ausgabe misst 3:55:54,6; im RSS ist eine abweichende Laufzeit angegeben.
+  Quellenzugriff am 2026-11-28. Bereitgestellte MP3 lokal mit Whisper (base, Deutsch) transkribiert und ausgewählte Textfenster gelesen. Automatische Textgrundlage, keine durchgängige Hör- oder Bildkontrolle. Zeitangaben näherungsweise. Automatische Textfundstelle in der offiziellen Podcastaufnahme.
+
+- [Michael Lecker: The Constitution of Medina, kritische Edition](https://www.cambridge.org/core/books/constitution-of-medina/51C6F2117755B21762F87EDF9E629E32/listing) · Edition und Forschungskapitel über die jüdischen Teilnehmer (insbes. § 28–36).
+  Quellenzugriff am 2026-11-29. Darstellung des Autors zu den namentlich erfassten Gruppen und zur in der Forschung umstrittenen Reichweite gelesen. Unterschiedliche Bestimmungen des Teilnehmerkreises.
+
+- [Michael Lecker: Text, Übersetzung und Varianten zur Verfassung von Medina](https://www.academia.edu/42839772/The_Constitution_of_Medina_Mu%E1%B8%A5ammads_First_Legal_Document_Princeton_The_Darwin_Press_2004_The_whole_book) · Autorenfassung des Buchs, Text und Übersetzung S. 35 f., Deutungen von § 28 S. 137–139.
+  Quellenzugriff am 2026-11-29. Überlieferte Klauseln und unterschiedliche Übersetzungen der Wendung über die Gemeinschaft gelesen. Auseinandersetzung mit verschiedenen Lesarten.
+
+### Offene Fragen und Unsicherheiten
+
+- Wen meint die Aussage als Historiker und auf welche konkrete Forschungsliteratur stützt sie sich?
 
 [Uebersicht und Statistik](../README.md) · [Migrationsvergleich](../migration.md)

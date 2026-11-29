@@ -134,6 +134,43 @@
         "recht",
         "meinungsfreiheit"
       ]
+    },
+    {
+      "claimId": "Ro-IDk_Zrns-A0045",
+      "topics": [
+        "geschichte",
+        "recht"
+      ]
+    },
+    {
+      "claimId": "Ro-IDk_Zrns-A0046",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "Ro-IDk_Zrns-A0047",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "Ro-IDk_Zrns-A0048",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "Ro-IDk_Zrns-A0049",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "Ro-IDk_Zrns-A0050",
+      "topics": [
+        "recht"
+      ]
     }
   ],
   "history": [
@@ -141,6 +178,11 @@
       "date": "2026-11-29",
       "agent": "Kai",
       "change": "Themen zu ausgewählten, im Teilbestand erfassten Aussagen angelegt."
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "Kai",
+      "change": "Zusätzliche Geschichts- und Rechtsaussagen fachlich zugeordnet."
     }
   ]
 }
