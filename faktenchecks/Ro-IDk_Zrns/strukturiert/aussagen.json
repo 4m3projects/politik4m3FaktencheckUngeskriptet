@@ -11,7 +11,7 @@
     "totalLegacyPoints": 0,
     "unmigratedLegacyPoints": 0,
     "researchNote": "[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln.",
-    "coverageNote": "Erweiterter Teilbestand: 44 Prüfgegenstände an ausgewählten Gesprächsstellen. Auch nach erneuter Quellenprüfung zur deutschen Rolle bei den EU-Sanktionen keine lückenlose Erhebung der ganzen Folge; Zeitfenster stammen aus der Audiofassung."
+    "coverageNote": "Erweiterter Teilbestand: 50 Prüfgegenstände an ausgewählten Gesprächsstellen. Ergänzungen zu früher jüdischer Emanzipation, zur Vereinbarung von Medina und zum statistischen Sicherheitsvergleich; keine lückenlose Erhebung der ganzen Folge. Zeitfenster stammen aus der Audiofassung."
   },
   "legacyPoints": [],
   "sources": [
@@ -614,6 +614,62 @@
       "details": "Befragung vom 11. bis 16. September 2025, 1.003 Erwachsene.",
       "accessedOn": "2026-11-29",
       "accessBasis": "Originalmeldung unterscheidet 80 Prozent für einen Lieferstopp und 57 Prozent für einen gerechtfertigten Völkermordvorwurf."
+    },
+    {
+      "id": "S076",
+      "title": "Preußische Gesetz-Sammlung 1812: Emanzipationsedikt vom 11. März",
+      "url": "https://m.bigenc.ru/vault/1f75f82f6024e9f11bab4bda51a49093.pdf",
+      "details": "Amtlicher Gesetzesdruck ab S. 17; §§ 1 und 2.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Faksimile der Anerkennung als preußische Staatsbürger für den im Edikt näher bestimmten Personenkreis und der Bedingungen gelesen."
+    },
+    {
+      "id": "S077",
+      "title": "Bundesgesetzblatt des Norddeutschen Bundes: Gleichberechtigung vom 3. Juli 1869",
+      "url": "https://germanhistorydocs.org/de/reichsgruendung-bismarcks-deutschland-1866-1890/gesetzliche-gleichberechtigung-fuer-juden-3-juli-1869.pdf",
+      "details": "Historischer Gesetzesdruck, Nr. 31, S. 292.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Faksimile des Gesetzes zur formalen Gleichberechtigung der Konfessionen gelesen."
+    },
+    {
+      "id": "S078",
+      "title": "Jakob von Königshofen: Straßburger Chronik, Pestpogrom 1349",
+      "url": "https://sourcebooks.fordham.edu/jewish/1348-jewsblackdeath.asp",
+      "details": "Englische Übersetzung des spätmittelalterlichen Chronikauszugs; Abschnitt über Straßburg.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Edition und Chronikauszug über die damaligen Beschuldigungen und Verfolgung gelesen; keine Übernahme anekdotischer Opferzahlen."
+    },
+    {
+      "id": "S079",
+      "title": "Michael Lecker: The Constitution of Medina, kritische Edition",
+      "url": "https://www.cambridge.org/core/books/constitution-of-medina/51C6F2117755B21762F87EDF9E629E32/listing",
+      "details": "Edition und Forschungskapitel über die jüdischen Teilnehmer (insbes. § 28–36).",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Darstellung des Autors zu den namentlich erfassten Gruppen und zur in der Forschung umstrittenen Reichweite gelesen."
+    },
+    {
+      "id": "S080",
+      "title": "Michael Lecker: Text, Übersetzung und Varianten zur Verfassung von Medina",
+      "url": "https://www.academia.edu/42839772/The_Constitution_of_Medina_Mu%E1%B8%A5ammads_First_Legal_Document_Princeton_The_Darwin_Press_2004_The_whole_book",
+      "details": "Autorenfassung des Buchs, Text und Übersetzung S. 35 f., Deutungen von § 28 S. 137–139.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Überlieferte Klauseln und unterschiedliche Übersetzungen der Wendung über die Gemeinschaft gelesen."
+    },
+    {
+      "id": "S081",
+      "title": "BKA: Polizeiliche Kriminalstatistik 2025, Bundesgrundtabelle T01",
+      "url": "https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/PolizeilicheKriminalstatistik/2025/Bund/Faelle/BU-F-02-T01-Fallentw_xls.xlsx?__blob=publicationFile&v=3",
+      "details": "Bundesfallzahlen, Deliktschlüssel 435*00 und 436*00.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Originaldatei heruntergeladen und die beiden Zeilen für 2025 und 2024 ausgelesen."
+    },
+    {
+      "id": "S082",
+      "title": "Kriminologisches Forschungsinstitut Niedersachsen: Wohnungseinbruch, Tat und Folgen",
+      "url": "https://www.kriminalpraevention.de/files/DFK/einbruchschutz/2014_kfn_fb124.pdf",
+      "details": "Forschungsbericht 124, 2014, S. 31–32 und 37–38; Untersuchung in fünf Städten.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Berechnung des Tatzeitpunkts, Abbildung 7 und Tabelle 7 zur Anwesenheit gelesen."
     }
   ],
   "speakers": [
@@ -3541,6 +3597,388 @@
         "assessedBy": "Kai",
         "assessedOn": "2026-11-29"
       }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0045",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Jüdinnen und Juden hätten erst im Umfeld der Reichsgründung erstmals Bürgerrechte erhalten.",
+      "status": "Abgeschlossen",
+      "verdict": "Widerlegt",
+      "reason": "Der allgemeine Gleichstellungsschritt im Norddeutschen Bund 1869 ist belegt und bereits getrennt erfasst. Auf Gebiete des späteren Reichs bezogen gab es aber schon deutlich früher Bürgerrechte. In § 1 des preußischen Edikts von 1812 wurde einem bestimmten Kreis ansässiger Juden samt Familien die Eigenschaft preußischer Staatsbürger zugesprochen. § 2 knüpfte dies an Bedingungen. Das war keine vollständige konfessionsübergreifende Gleichstellung, widerlegt aber die Darstellung, Bürgerrechte habe es zuvor überhaupt nicht gegeben.",
+      "assessmentBasis": "[Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erstprüfung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfolge und Kapitel."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Automatische Textfundstelle in der offiziellen Podcastaufnahme."
+        },
+        {
+          "sourceId": "S076",
+          "note": "Frühere Rechte für eine näher bestimmte Gruppe; keine vollständige Gleichstellung."
+        },
+        {
+          "sourceId": "S077",
+          "note": "Spätere allgemeine konfessionelle Gleichberechtigung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0049",
+          "startSeconds": 258,
+          "endSeconds": 272,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Originalbeschreibung und Frage-Antwort-Zusammenhang",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Automatische Textfassung im Zusammenhang.",
+          "note": "Sinngemäße Paraphrase, kein wörtliches Zitat.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Sprecherzuordnung anhand des Frage-Antwort-Verlaufs plausibel; keine akustische Identitätskontrolle.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      },
+      "shortReason": "Schon 1812 erkannte Preußen einem näher bestimmten Kreis jüdischer Einwohner das Staatsbürgerrecht zu; die allgemeine Gleichstellung folgte später."
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0046",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Während der mittelalterlichen Pest wurden Jüdinnen und Juden zu Unrecht für die Seuche verantwortlich gemacht.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Straßburger Chronik beschreibt die damalige Anschuldigung der Brunnenvergiftung und Verfolgung in Straßburg. Sie entstand nach den Ereignissen und nutzte ältere Berichte. Belegt ist die Existenz dieses Vorwurfs und seine Rolle als Rechtfertigung von Verfolgung, nicht die behauptete Brunnenvergiftung. Das Ergebnis bezieht sich nur auf das im Gespräch genannte Pestbeispiel, nicht auf jede weitere historische Krisenursache.",
+      "assessmentBasis": "[Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erstprüfung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfolge und Kapitel."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Automatische Textfundstelle in der offiziellen Podcastaufnahme."
+        },
+        {
+          "sourceId": "S078",
+          "note": "Historischer Bericht über die Anschuldigungen und die Verfolgung; kein Beleg für deren Wahrheitsgehalt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0050",
+          "startSeconds": 486,
+          "endSeconds": 503,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Originalbeschreibung und Frage-Antwort-Zusammenhang",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Automatische Textfassung im Zusammenhang.",
+          "note": "Sinngemäße Paraphrase, kein wörtliches Zitat.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Sprecherzuordnung anhand des Frage-Antwort-Verlaufs plausibel; keine akustische Identitätskontrolle.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0047",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die überlieferte Vereinbarung von Medina bezog auch jüdische Gruppen ein.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Mehrere Klauseln nennen namentlich jüdische Gruppen und beziehen deren Rechte und Pflichten in den Pakt ein. § 28 respektiert die jeweilige Religion. Auslegungen unterscheiden sich darin, ob die Formulierung eine gemeinsame Umma oder eine Gemeinschaft im Bündnis bezeichnet. Die Beteiligung bestimmter jüdischer Gruppen ist davon zu trennen.",
+      "assessmentBasis": "[Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erstprüfung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfolge und Kapitel."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Automatische Textfundstelle in der offiziellen Podcastaufnahme."
+        },
+        {
+          "sourceId": "S079",
+          "note": "Analyse des Teilnehmerkreises."
+        },
+        {
+          "sourceId": "S080",
+          "note": "Überlieferte Klauseln und unterschiedliche Auslegungen."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0051",
+          "startSeconds": 1891,
+          "endSeconds": 1913,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Originalbeschreibung und Frage-Antwort-Zusammenhang",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Automatische Textfassung im Zusammenhang.",
+          "note": "Sinngemäße Paraphrase, kein wörtliches Zitat.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Sprecherzuordnung anhand des Frage-Antwort-Verlaufs plausibel; keine akustische Identitätskontrolle.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0048",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Vereinbarung von Medina habe sämtliche Einwohner zu Mitgliedern derselben Gemeinschaft gemacht.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Der Text benennt Gruppen und ihre Stellung; er weist keine lückenlose Mitgliedschaft aller Einwohner aus. Wer genau als jüdische Vertragspartei einbezogen war und wie § 28 zu deuten ist, wird in der Forschung unterschiedlich beurteilt. Lecker kommt ausdrücklich zu einer engeren Teilnehmerbestimmung. Gut dokumentiert ist die Beteiligung bestimmter jüdischer Gruppen, nicht die behauptete Reichweite oder Einigkeit.",
+      "assessmentBasis": "[Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erstprüfung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfolge und Kapitel."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Automatische Textfundstelle in der offiziellen Podcastaufnahme."
+        },
+        {
+          "sourceId": "S079",
+          "note": "Umstrittener Teilnehmerkreis."
+        },
+        {
+          "sourceId": "S080",
+          "note": "Forschungskontroverse zu § 28."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0052",
+          "startSeconds": 1897,
+          "endSeconds": 1911,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Originalbeschreibung und Frage-Antwort-Zusammenhang",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Automatische Textfassung im Zusammenhang.",
+          "note": "Sinngemäße Paraphrase, kein wörtliches Zitat.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Sprecherzuordnung anhand des Frage-Antwort-Verlaufs plausibel; keine akustische Identitätskontrolle.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      },
+      "shortReason": "Die Vereinbarung nennt bestimmte jüdische Gruppen. Ob und wie weit sie zur selben Gemeinschaft gehörten, ist umstritten."
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0049",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Unter muslimischen Historikern bestehe Einigkeit über die Zugehörigkeit aller Einwohner Medinas zur Umma.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Die Literatur legt unterschiedliche Lesarten des Teilnehmerkreises und der einschlägigen Begriffe dar. Daraus lässt sich keine verlässliche allgemeine Aussage über die Ansichten einer nicht näher bestimmten Gruppe von Historikern ableiten.",
+      "assessmentBasis": "[Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erstprüfung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfolge und Kapitel."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Automatische Textfundstelle in der offiziellen Podcastaufnahme."
+        },
+        {
+          "sourceId": "S079",
+          "note": "Unterschiedliche Bestimmungen des Teilnehmerkreises."
+        },
+        {
+          "sourceId": "S080",
+          "note": "Auseinandersetzung mit verschiedenen Lesarten."
+        }
+      ],
+      "openQuestions": [
+        "Wen meint die Aussage als Historiker und auf welche konkrete Forschungsliteratur stützt sie sich?"
+      ],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0053",
+          "startSeconds": 1897,
+          "endSeconds": 1902,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Originalbeschreibung und Frage-Antwort-Zusammenhang",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Automatische Textfassung im Zusammenhang.",
+          "note": "Sinngemäße Paraphrase, kein wörtliches Zitat.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Sprecherzuordnung anhand des Frage-Antwort-Verlaufs plausibel; keine akustische Identitätskontrolle.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0050",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die meisten Wohnungseinbrüche fänden laut Statistik am Tag statt.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die Polizeiliche Kriminalstatistik zählt für 2025 bundesweit 31.332 Tageswohnungseinbrüche unter 82.920 erfassten Einbruchsdelikten einschließlich Versuchen (37,8 Prozent). Die Kategorie umfasst Tatzeiten von 6 bis 21 Uhr. Der Rest darf nicht einfach mit sicher nachgewiesenen Nachtfällen gleichgesetzt werden. Eine ältere Fünf-Städte-Studie kommt mit einer anderen Zeitzuordnung auf 81 Prozent. Ohne Bezugsjahr, Datenbasis und Definition ist die Aussage daher zu pauschal. Die Studie sagte ferner, dass in 20,1 Prozent der untersuchten Fälle jemand anwesend war; daraus folgt kein gemeinsamer Anteil für Einbrüche am Tag bei Abwesenheit.",
+      "assessmentBasis": "[Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erstprüfung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfolge und Kapitel."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Automatische Textfundstelle in der offiziellen Podcastaufnahme."
+        },
+        {
+          "sourceId": "S081",
+          "note": "Aktuelle bundesweite PKS-Zählweise; 31.332 von 82.920."
+        },
+        {
+          "sourceId": "S082",
+          "note": "Ältere Fünf-Städte-Stichprobe mit abweichender Zeitbestimmung; Anwesenheit getrennt ausgewertet."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0054",
+          "startSeconds": 3380,
+          "endSeconds": 3390,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Bei einem Gesprächswechsel ohne geprüfte Ton- oder Bildzuordnung nicht hinreichend zu bestimmen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Automatische Textfassung im Zusammenhang.",
+          "note": "Sinngemäße Paraphrase, kein wörtliches Zitat.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "In der Bundes-PKS 2025 waren 37,8 % als Tageswohnungseinbruch erfasst. Eine ältere Fünf-Städte-Studie ermittelte mit anderer Methode 81 %."
     }
   ]
 }

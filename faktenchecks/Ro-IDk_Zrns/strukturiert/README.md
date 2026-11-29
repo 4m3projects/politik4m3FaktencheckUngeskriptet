@@ -2,7 +2,7 @@
 
 Automatisch aus aussagen.json erzeugt. Nicht separat bearbeiten.
 
-**Abdeckung: Teilbestand.** Erweiterter Teilbestand: 44 Prüfgegenstände an ausgewählten Gesprächsstellen. Auch nach erneuter Quellenprüfung zur deutschen Rolle bei den EU-Sanktionen keine lückenlose Erhebung der ganzen Folge; Zeitfenster stammen aus der Audiofassung.
+**Abdeckung: Teilbestand.** Erweiterter Teilbestand: 50 Prüfgegenstände an ausgewählten Gesprächsstellen. Ergänzungen zu früher jüdischer Emanzipation, zur Vereinbarung von Medina und zum statistischen Sicherheitsvergleich; keine lückenlose Erhebung der ganzen Folge. Zeitfenster stammen aus der Audiofassung.
 
 Stand: 2026-11-29 · Video: Ro-IDk_Zrns
 
@@ -12,12 +12,12 @@ Stand: 2026-11-29 · Video: Ro-IDk_Zrns
 
 - Ausgewaehlte bisherige Pruefpunkte: 0 von 0
 - Uebrige bisherige Pruefpunkte bleiben unveraendert: 0
-- Eigenstaendige Aussagen mit mindestens einer eigenen Behauptung: 43
-- Abgeschlossen: 31
-- Offen (noch nicht geprueft): 12
+- Eigenstaendige Aussagen mit mindestens einer eigenen Behauptung: 49
+- Abgeschlossen: 36
+- Offen (noch nicht geprueft): 13
 - In Bearbeitung: 0
 - Nicht ueberpruefbar (abschliessend ohne Urteil): 0
-- Erfasste Behauptungsvorkommen: 46
+- Erfasste Behauptungsvorkommen: 52
 - Zusaetzliche eigene Aussagevorkommen nach dem ersten je Aussage: 3
 - Davon bestaetigte Wiederholungen derselben Person: 0
 - Rueckfragen/Fremdbezuege/Zurueckweisungen: 2
@@ -30,16 +30,16 @@ Zusaetzliche Vorkommen umfassen auch ausdrueckliche Zustimmung anderer Personen.
 
 ## Bewertungen und Prozentnenner
 
-Nenner der folgenden Tatsachenprozente: 31 abgeschlossene eigenstaendige Tatsachenpruefungen.
+Nenner der folgenden Tatsachenprozente: 36 abgeschlossene eigenstaendige Tatsachenpruefungen.
 
 Einmalig gezaehlte abgeschlossene Tatsachenbehauptungen mit mindestens einem eigenen Behauptungs-, Zustimmungs- oder Selbstkorrekturvorkommen (Bezug bestaetigt oder plausibel). Sprecheridentitaet unabhaengig davon; Unsicherheit separat ausgewiesen. Meinungen, Prognosen, offene/laufende, nicht ueberpruefbare und nur erwaehnte Aussagen ausgeschlossen; abgeschlossen nicht ausreichend belegbar eingeschlossen.
 
 | Bewertung | Abgeschlossene Aussagen | Anteil am Tatsachen-Nenner |
 | --- | ---: | ---: |
-| Belegt | 18 | 58.1 % |
+| Belegt | 20 | 55.6 % |
 | Teilweise belegt | 0 | 0.0 % |
-| Irreführend / Kontext fehlt | 5 | 16.1 % |
-| Widerlegt | 8 | 25.8 % |
+| Irreführend / Kontext fehlt | 7 | 19.4 % |
+| Widerlegt | 9 | 25.0 % |
 | Nicht ausreichend belegbar | 0 | 0.0 % |
 | Meinung / Prognose | 0 | nicht anwendbar |
 
@@ -52,13 +52,13 @@ Keine Endbewertung fuer offene, laufende und nicht ueberpruefbare Aussagen. Bei 
 
 Nur eigenstaendige Tatsachen mit bestaetigter Personenzuordnung und bestaetigtem eigenem Aussagebezug. Je Person und Aussage hoechstens einmal. Gemeinsame Zustimmung kann mehreren Personen zugerechnet werden; Personensummen sind nicht additiv. Keine Glaubwuerdigkeitsnote.
 
-Regulaer einer Person zugeordnete Tatsachen: 0 von 43. Ohne verlaessliche Personenzuordnung: 43.
+Regulaer einer Person zugeordnete Tatsachen: 0 von 49. Ohne verlaessliche Personenzuordnung: 49.
 
-Tatsachen mit unsicherer Sprecherzuordnung: 43; mit unsicherem eigenem Aussagebezug: 43. Diese Mengen koennen sich ueberschneiden.
+Tatsachen mit unsicherer Sprecherzuordnung: 49; mit unsicherem eigenem Aussagebezug: 49. Diese Mengen koennen sich ueberschneiden.
 
 - Bestätigt: Sprecherzuordnung 0, Aussagebezug 0 Vorkommen.
-- Plausibel: Sprecherzuordnung 45, Aussagebezug 48 Vorkommen.
-- Ungeklärt: Sprecherzuordnung 3, Aussagebezug 0 Vorkommen.
+- Plausibel: Sprecherzuordnung 50, Aussagebezug 54 Vorkommen.
+- Ungeklärt: Sprecherzuordnung 4, Aussagebezug 0 Vorkommen.
 
 | Person | Zugeordnete Tatsachen | Abgeschlossen | Offen | In Bearbeitung | Nicht ueberpruefbar | Prozentnenner |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -72,6 +72,7 @@ Null zugeordnete Tatsachen bedeutet keine bestaetigte Zurechnung in dieser Auswa
 - [Kapitel 1](berichte/kapitel-01.md)
 - [Kapitel 2](berichte/kapitel-02.md)
 - [Kapitel 3](berichte/kapitel-03.md)
+- [Kapitel 4](berichte/kapitel-04.md)
 - [Kapitel 5](berichte/kapitel-05.md)
 - [Kapitel 6](berichte/kapitel-06.md)
 - [Kapitel 7](berichte/kapitel-07.md)
