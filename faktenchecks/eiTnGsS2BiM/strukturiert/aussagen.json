@@ -1,0 +1,2185 @@
+{
+  "schemaVersion": 2,
+  "scope": {
+    "kind": "Teilbestand",
+    "videoId": "eiTnGsS2BiM",
+    "videoUrl": "https://www.youtube.com/watch?v=eiTnGsS2BiM",
+    "durationSeconds": 1688,
+    "asOf": "2026-11-29",
+    "baselineCommit": null,
+    "selectedLegacyIds": [],
+    "totalLegacyPoints": 0,
+    "unmigratedLegacyPoints": 0,
+    "researchNote": "[Kai] Erstbericht und Nachprüfung als einzelne, zeitmarkierte Aussagen aufbereitet. Grundlage: automatische deutsche Untertitel, ausgewählte Stellen des Originalinterviews und die jeweils genannten Sachquellen. Keine Rohtranskripte veröffentlicht.",
+    "coverageNote": "Nur die hier erfassten Aussagen fließen in die Übersicht ein. Weitere Befunde und Recherchegrenzen stehen in den Berichten. Keine vollständige audiovisuelle Sichtung, keine Bilanz über das gesamte Video; offene Aussagen bleiben ohne Urteil."
+  },
+  "legacyPoints": [],
+  "sources": [
+    {
+      "id": "S001",
+      "title": "Tobias Huch: Reaktionsvideo",
+      "url": "https://www.youtube.com/watch?v=eiTnGsS2BiM",
+      "details": "Kanal, Beschreibung, Laufzeit und automatische deutsche Untertitel; keine vollständige Hör- und Sichtprüfung.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Im bezeichneten Umfang für den Reaktionsbericht und die Nachprüfung ausgewertet."
+    },
+    {
+      "id": "S002",
+      "title": "Ben Berndt mit Tarek Baé: Originalinterview",
+      "url": "https://www.youtube.com/watch?v=Ro-IDk_Zrns",
+      "details": "Videolaufzeit und ausgewählte Stellen aus der Podcast-Textfassung des Originals.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Im bezeichneten Umfang für den Reaktionsbericht und die Nachprüfung ausgewertet."
+    },
+    {
+      "id": "S003",
+      "title": "UN-Generalsekretär: Jahrestag des 7. Oktober",
+      "url": "https://www.un.org/unispal/document/secretary-generals-message-marking-three-years-since-the-attacks-of-7-october-2023/",
+      "details": "Gesamtzahlen Getötete und Verschleppte.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Im bezeichneten Umfang für den Reaktionsbericht und die Nachprüfung ausgewertet."
+    },
+    {
+      "id": "S004",
+      "title": "Journalistensolidaritätsnetzwerk: Erklärung zur Strafanzeige",
+      "url": "https://artigercek.com/guncel/gazetecilerden-setaya-suc-duyurusu-99009h",
+      "details": "Die Zählung von 143 direkt Betroffenen ist die Angabe des Netzwerks.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Im bezeichneten Umfang für den Reaktionsbericht und die Nachprüfung ausgewertet."
+    },
+    {
+      "id": "S005",
+      "title": "ZDFheute: Auskunft der Familie",
+      "url": "https://www.zdfheute.de/panorama/elfjaehrige-lina-heider-abitur-afghanistan-100.html",
+      "details": "Familienauskunft und dokumentierter Beitrag.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Im bezeichneten Umfang für den Reaktionsbericht und die Nachprüfung ausgewertet."
+    },
+    {
+      "id": "S006",
+      "title": "Tarek Baé: Eigener Korrekturtext",
+      "url": "https://itidal.de/eile-als-ich-falsche-nachrichten-weiterleitete/",
+      "details": "Selbstauskunft zu zwei früheren Falschmeldungen.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Im bezeichneten Umfang für den Reaktionsbericht und die Nachprüfung ausgewertet."
+    },
+    {
+      "id": "S007",
+      "title": "Ynet: Originalinterview mit Moran Gez",
+      "url": "https://www.ynetnews.com/article/s1hdxem81g",
+      "details": "Fehlende direkte Anzeigen und Hürden beim gerichtlichen Einzelnachweis.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Im bezeichneten Umfang für den Reaktionsbericht und die Nachprüfung ausgewertet."
+    },
+    {
+      "id": "S008",
+      "title": "Tarek Baé: Artikel bei Itidal",
+      "url": "https://itidal.de/israel-verweigert-un-untersuchung-sexueller-gewalt-staatsanwaltschaft-raumt-ein-keine-beweise/",
+      "details": "Artikel und Überschrift; nicht gleich der Instagram-Fassung.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Im bezeichneten Umfang für den Reaktionsbericht und die Nachprüfung ausgewertet."
+    },
+    {
+      "id": "S009",
+      "title": "UN-Mission von Pramila Patten",
+      "url": "https://www.un.org/sexualviolenceinconflict/press-release/israel-west-bank-mission/",
+      "details": "Zusammenfassung zu begründeten Anhaltspunkten an mehreren Orten.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Im bezeichneten Umfang für den Reaktionsbericht und die Nachprüfung ausgewertet."
+    },
+    {
+      "id": "S010",
+      "title": "Human Rights Watch: Untersuchung der Angriffe",
+      "url": "https://www.hrw.org/report/2024/07/17/i-cant-erase-all-blood-my-mind/palestinian-armed-groups-october-7-assault",
+      "details": "Methodik und Befunde zu Angriffen und Geiselnahmen.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Im bezeichneten Umfang für den Reaktionsbericht und die Nachprüfung ausgewertet."
+    },
+    {
+      "id": "S011",
+      "title": "IGH-Gutachten 2024, Zusammenfassung",
+      "url": "https://www.un.org/unispal/document/summary-of-the-icj-order-icj-19jul24/",
+      "details": "Räumlicher und zeitlicher Bezug sowie effektive Kontrolle in Gaza.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Im bezeichneten Umfang für den Reaktionsbericht und die Nachprüfung ausgewertet."
+    },
+    {
+      "id": "S012",
+      "title": "IStGH: Fall Mohammed Deif",
+      "url": "https://www.icc-cpi.int/defendant/deif",
+      "details": "Zeitleiste zum Haftbefehl und zur Einstellung.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Im bezeichneten Umfang für den Reaktionsbericht und die Nachprüfung ausgewertet."
+    },
+    {
+      "id": "S013",
+      "title": "IKRK: Vertragstexte zu Terrorhandlungen",
+      "url": "https://www.icrc.org/en/document/what-does-ihl-say-about-terrorism",
+      "details": "Art. 33 der IV. Genfer Konvention und Zusatzprotokolle.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Im bezeichneten Umfang für den Reaktionsbericht und die Nachprüfung ausgewertet."
+    },
+    {
+      "id": "S014",
+      "title": "Israelische Mitteilung an die UN zum Anschlag in Afula",
+      "url": "https://www.un.org/unispal/document/auto-insert-179341/",
+      "details": "Zeitgenössische Mitteilung zu Anschlag und Verantwortungsübernahme.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Im bezeichneten Umfang für den Reaktionsbericht und die Nachprüfung ausgewertet."
+    },
+    {
+      "id": "S015",
+      "title": "Palästinensischer Legislativrat: Parlamentswahl",
+      "url": "https://pal-plc.org/plc/page.aspx?id=rJZ2wka9763082274arJZ2wk",
+      "details": "Wahltag und Sitzverteilung.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Im bezeichneten Umfang für den Reaktionsbericht und die Nachprüfung ausgewertet."
+    },
+    {
+      "id": "S016",
+      "title": "UNRWA-Jahresbericht 2007",
+      "url": "https://www.un.org/unispal/document/auto-insert-189444/",
+      "details": "Machtübernahme und abweichendes Zählfenster.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Im bezeichneten Umfang für den Reaktionsbericht und die Nachprüfung ausgewertet."
+    },
+    {
+      "id": "S017",
+      "title": "Human Rights Watch: Interne Kämpfe 2007",
+      "url": "https://www.hrw.org/reports/2008/iopt0708/3.htm",
+      "details": "Engere Zählung des Palestinian Centre for Human Rights.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Im bezeichneten Umfang für den Reaktionsbericht und die Nachprüfung ausgewertet."
+    },
+    {
+      "id": "S018",
+      "title": "YouGov Deutschland: Einschätzung des Geschehens in Gaza",
+      "url": "https://yougov.com/de-de/artikel/53032-44-prozent-der-deutschen-wahlberechtigen-sprechen-sich-fur-die-anerkennung-palastinas-als-eigenstandiger-staat-aus",
+      "details": "62 Prozent der deutschen Wahlberechtigten.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Im bezeichneten Umfang für den Reaktionsbericht und die Nachprüfung ausgewertet."
+    },
+    {
+      "id": "S019",
+      "title": "Binzel und Richter: Umfrageergebnisse des GIGA-Projekts",
+      "url": "https://idw-online.de/de/news862923",
+      "details": "59 Prozent der in Deutschland lebenden Befragten.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Im bezeichneten Umfang für den Reaktionsbericht und die Nachprüfung ausgewertet."
+    },
+    {
+      "id": "S020",
+      "title": "Forschungsgruppe Wahlen: Politbarometer August 2025",
+      "url": "https://www.forschungsgruppe.de/Umfragen/Politbarometer/Archiv/Politbarometer_2025/August_2025/",
+      "details": "Frage zum Stopp bestimmter Waffenlieferungen.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Im bezeichneten Umfang für den Reaktionsbericht und die Nachprüfung ausgewertet."
+    },
+    {
+      "id": "S021",
+      "title": "UN-Untersuchungskommission: Bericht vom September 2025",
+      "url": "https://www.un.org/unispal/document/commission-of-inquiry-report-genocide-in-gaza-a-hrc-60-crp-3/",
+      "details": "Fachliche Einordnung durch die Kommission; kein Gerichtsurteil.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Im bezeichneten Umfang für den Reaktionsbericht und die Nachprüfung ausgewertet."
+    },
+    {
+      "id": "S022",
+      "title": "IGH: Verfahrensbeschluss vom Mai 2026",
+      "url": "https://www.un.org/unispal/document/icj-court-order-on-fixing-of-time-limits-reply-and-rejoinder-south-africa-v-israel/",
+      "details": "Fristsetzung, kein Sachurteil.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Im bezeichneten Umfang für den Reaktionsbericht und die Nachprüfung ausgewertet."
+    },
+    {
+      "id": "S023",
+      "title": "Amtliche PMK-Fallzahlen 2025 einschließlich Vorjahr",
+      "url": "https://www.lsvd.de/media/doc/2445/2025pmkfallzahlen.pdf",
+      "details": "Amtliche Tabelle in öffentlich zugänglicher Dokumentkopie.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Im bezeichneten Umfang für den Reaktionsbericht und die Nachprüfung ausgewertet."
+    },
+    {
+      "id": "S024",
+      "title": "Bundestagsdrucksache 20/13435",
+      "url": "https://dserver.bundestag.de/btd/20/134/2013435.pdf",
+      "details": "Antwort 33 zur früheren Zuordnungsregel.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Im bezeichneten Umfang für den Reaktionsbericht und die Nachprüfung ausgewertet."
+    },
+    {
+      "id": "S025",
+      "title": "EU-Grundrechteagentur: Antisemitismus-Erhebung 2018",
+      "url": "https://fra.europa.eu/sites/default/files/fra_uploads/fra-2018-experiences-and-perceptions-of-antisemitism-survey_en.pdf#page=56",
+      "details": "Tabelle 6; Wahrnehmungen beim schwersten Belästigungsvorfall.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Im bezeichneten Umfang für den Reaktionsbericht und die Nachprüfung ausgewertet."
+    },
+    {
+      "id": "S026",
+      "title": "Encyclopaedia Iranica: Conversion IV",
+      "url": "https://www.iranicaonline.org/articles/conversion-iv/",
+      "details": "Zwangsbekehrung in Maschhad 1839.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Im bezeichneten Umfang für den Reaktionsbericht und die Nachprüfung ausgewertet."
+    },
+    {
+      "id": "S027",
+      "title": "US Holocaust Memorial Museum: The Farhud",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-farhud",
+      "details": "Spanne der Todesopfer.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Im bezeichneten Umfang für den Reaktionsbericht und die Nachprüfung ausgewertet."
+    }
+  ],
+  "claims": [
+    {
+      "id": "eiTnGsS2BiM-A0001",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Am 7. Oktober wurden rund 1.200 Menschen getötet.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die UN nennt mehr als 1.200 Getötete; die gerundete Angabe trägt. Die Gesamtzahl umfasst auch nichtjüdische und ausländische Opfer.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S003",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0001",
+          "startSeconds": 35,
+          "endSeconds": 44,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 1,
+        "weightReason": "Eigenständiger Sachbezug innerhalb des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0002",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Am 7. Oktober wurden 251 Menschen verschleppt.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die UN nennt 251 Verschleppte.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S003",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0002",
+          "startSeconds": 40,
+          "endSeconds": 44,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 1,
+        "weightReason": "Eigenständiger Sachbezug innerhalb des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0003",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Das Originalgespräch dauert fast vier Stunden.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Laufzeit liegt bei knapp 3:56 Stunden.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0003",
+          "startSeconds": 44,
+          "endSeconds": 49,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 0.5,
+        "weightReason": "Einordnendes Detail, nicht tragend für das Hauptargument.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0004",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Baé sei im ganzen Gespräch kein einziges Mal korrigiert worden.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Es gibt nachweisbare Rückfragen und Einwände. Ob darunter an irgendeiner Stelle eine konkrete Sachkorrektur ist, wurde nicht über die gesamte Laufzeit abgeglichen.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [
+        "Das Original lückenlos auf konkrete Sachkorrekturen prüfen und sie von bloßen Einwänden unterscheiden."
+      ],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0004",
+          "startSeconds": 44,
+          "endSeconds": 60,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "eiTnGsS2BiM-A0005",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Eine türkische Journalistenorganisation nannte 143 vom SETA-Bericht direkt Betroffene und erstattete Anzeige.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Zahl steht in der Erklärung des Journalistensolidaritätsnetzwerks zur Strafanzeige. Das belegt seine Angabe, nicht eine unabhängige Nachzählung.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S004",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0005",
+          "startSeconds": 211,
+          "endSeconds": 220,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 0.5,
+        "weightReason": "Einordnendes Detail, nicht tragend für das Hauptargument.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0006",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Familie widersprach der von Baé verbreiteten Herkunfts- und Fluchtgeschichte.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "ZDFheute holte die Auskunft der Familie ein. Baé räumte ein, die Geschichte nicht verifiziert zu haben.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S005",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        },
+        {
+          "sourceId": "S006",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0006",
+          "startSeconds": 296,
+          "endSeconds": 305,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 1,
+        "weightReason": "Eigenständiger Sachbezug innerhalb des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0007",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Baé räumte auch die Weitergabe einer falschen Mordmeldung zu einem Hamburger Todesfall ein.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Sein eigener Korrekturtext bestätigt die Weitergabe; Zeitpunkt und Reichweite der damaligen Korrektur sind damit nicht unabhängig belegt.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S006",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0007",
+          "startSeconds": 318,
+          "endSeconds": 328,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 1,
+        "weightReason": "Eigenständiger Sachbezug innerhalb des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0008",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Der konkret erwähnte Instagram-Beitrag schrieb Gez die Aussage zu, es gebe keine Beweise für Vergewaltigungen am 7. Oktober.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Baés Itidal-Artikel trägt eine solche Überschrift. Er ist aber keine Quelle für den genauen Wortlaut der Instagram-Fassung.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        },
+        {
+          "sourceId": "S008",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [
+        "Originalbeitrag oder verifizierbaren visuellen Mitschnitt des eingeblendeten Beitrags abrufen."
+      ],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0008",
+          "startSeconds": 332,
+          "endSeconds": 341,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "eiTnGsS2BiM-A0009",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Gez unterschied das Vorkommen sexueller Gewalt von ihrem gerichtsfesten Nachweis gegen einzelne Täter.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das Interview unterscheidet ausdrücklich begangene Sexualstraftaten, fehlende direkte Anzeigen und Schwierigkeiten bei der individuellen Zuordnung.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S007",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0009",
+          "startSeconds": 341,
+          "endSeconds": 351,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 2,
+        "weightReason": "Tragende Sachbehauptung des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0010",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Gez habe den schwierigen Nachweis damit erklärt, dass die meisten Opfer tot seien.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die Quelle unterscheidet getötete Opfer von Betroffenen, die nicht aussagen wollten. Die Formulierung über eine Mehrheit ist durch das Interview nicht gedeckt.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S007",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0010",
+          "startSeconds": 349,
+          "endSeconds": 354,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Gez nannte getötete Opfer und Betroffene, die nicht aussagen wollten; eine Mehrheit bezifferte sie nicht.",
+      "factIndex": {
+        "weight": 1,
+        "weightReason": "Eigenständiger Sachbezug innerhalb des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0011",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die UN-Mission sah im März 2024 begründete Anhaltspunkte für Vergewaltigungen an mehreren Orten am 7. Oktober.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Mission beschrieb solche Anhaltspunkte an mindestens drei Orten. Das ist kein individueller strafrechtlicher Tatnachweis.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S009",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0011",
+          "startSeconds": 353,
+          "endSeconds": 365,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 1,
+        "weightReason": "Eigenständiger Sachbezug innerhalb des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0012",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Human Rights Watch befragte 144 Menschen zu den Angriffen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Methodik des eigenen Berichts nennt 144 befragte Personen, davon 94 Augenzeugen.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S010",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0012",
+          "startSeconds": 520,
+          "endSeconds": 526,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 1,
+        "weightReason": "Eigenständiger Sachbezug innerhalb des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0013",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Human Rights Watch wertete mehr als 280 Fotos und Videos aus.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das entspricht der im Bericht ausgewiesenen Zahl.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S010",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0013",
+          "startSeconds": 522,
+          "endSeconds": 527,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 1,
+        "weightReason": "Eigenständiger Sachbezug innerhalb des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0014",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Human Rights Watch dokumentierte gezielte Gewalt gegen Zivilisten und Geiselnahmen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Bericht dokumentiert koordinierte Angriffe auf zivile Orte, vorsätzliche Tötungen und Geiselnahmen; er belegt nicht jedes Detail eines Gesamtplans.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S010",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0014",
+          "startSeconds": 527,
+          "endSeconds": 554,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 2,
+        "weightReason": "Tragende Sachbehauptung des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0015",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Für die im IGH-Gutachten behandelten palästinensischen Gebiete ist 1967 der Beginn der dort behandelten Besetzung.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das Gutachten bezieht sich auf das seit dem Krieg von 1967 besetzte Gebiet. Das entscheidet nicht, welche Geografie Baé in der konkreten Passage meinte.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S011",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0015",
+          "startSeconds": 631,
+          "endSeconds": 650,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 1,
+        "weightReason": "Eigenständiger Sachbezug innerhalb des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0016",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Der IStGH erließ einen Haftbefehl gegen Mohammed Deif.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der IStGH dokumentiert den Haftbefehl vom November 2024. Das Verfahren wurde nach Mitteilung seines Todes eingestellt; es gab keinen Schuldspruch.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S012",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0016",
+          "startSeconds": 710,
+          "endSeconds": 724,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 1,
+        "weightReason": "Eigenständiger Sachbezug innerhalb des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0017",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Artikel 33 der IV. Genfer Konvention verbietet Terrorisierung geschützter Personen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Vertragstext führt Maßnahmen der Einschüchterung oder des Terrorismus ausdrücklich auf. Das ist von einer universalen Definition zu unterscheiden.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S013",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0017",
+          "startSeconds": 769,
+          "endSeconds": 789,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 2,
+        "weightReason": "Tragende Sachbehauptung des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0018",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 7,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Hamas verübte schon vor der zweiten Intifada Anschläge.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die israelische Mitteilung an die UN dokumentiert den Anschlag in Afula und die Verantwortungsübernahme 1994; das schließt damalige Sozialarbeit nicht aus.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S014",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0018",
+          "startSeconds": 852,
+          "endSeconds": 885,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 1,
+        "weightReason": "Eigenständiger Sachbezug innerhalb des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0019",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 8,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die palästinensische Parlamentswahl fand am 25. Januar 2006 statt.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das ist der vom Legislativrat dokumentierte Wahltag; Kommunalwahlen sind davon zu unterscheiden.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S015",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0019",
+          "startSeconds": 963,
+          "endSeconds": 970,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 2,
+        "weightReason": "Tragende Sachbehauptung des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0020",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 8,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Hamas-Liste erhielt bei dieser Wahl 74 von 132 Sitzen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Sitzverteilung entspricht der Aufstellung des Legislativrats.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S015",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0020",
+          "startSeconds": 970,
+          "endSeconds": 976,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 1,
+        "weightReason": "Eigenständiger Sachbezug innerhalb des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0021",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 8,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Hamas übernahm im Juni 2007 mit Waffengewalt die Herrschaft im Gazastreifen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Jahresbericht der UNRWA dokumentiert die Machtübernahme nach den Kämpfen im Juni.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S016",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0021",
+          "startSeconds": 979,
+          "endSeconds": 985,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 1,
+        "weightReason": "Eigenständiger Sachbezug innerhalb des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0022",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 8,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die von Huch angeführte Menschenrechtsorganisation zählte 161 Tote im engeren Kampfzeitraum.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Human Rights Watch gibt die Zählung des Palestinian Centre for Human Rights mit 161 wieder. UNRWA nennt für ein anderes Zeitfenster 188.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S017",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        },
+        {
+          "sourceId": "S016",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0022",
+          "startSeconds": 986,
+          "endSeconds": 994,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 1,
+        "weightReason": "Eigenständiger Sachbezug innerhalb des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0023",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 9,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Hamas verfügte nach einer gängigen Schätzung über rund 30.000 Kämpfer.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Im Prüfstand ließ sich die konkrete Schätzung samt Stichtag und Definition nicht eindeutig zuordnen.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [
+        "Ursprüngliche Schätzung und Zeitpunkt identifizieren, bewaffnete Mitglieder und sonstiges Personal trennen."
+      ],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0023",
+          "startSeconds": 1047,
+          "endSeconds": 1051,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "eiTnGsS2BiM-A0024",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 9,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Das Tunnelnetz hatte eine Länge von mehreren hundert Kilometern.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Die Größenordnung hängt von Bezugsjahr, Erhebungsmethode und erfassten Abschnitten ab und wurde hier nicht unabhängig überprüft.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [
+        "Die konkret gemeinte Längenschätzung und deren Messgrundlage ermitteln."
+      ],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0024",
+          "startSeconds": 1057,
+          "endSeconds": 1064,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "eiTnGsS2BiM-A0025",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 10,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "YouGov ermittelte im September 2025 62 Prozent Zustimmung zur Völkermord-Einordnung.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die 62 Prozent beziehen sich auf die deutschen Wahlberechtigten in dieser Befragung.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S018",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0025",
+          "startSeconds": 1105,
+          "endSeconds": 1110,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 1,
+        "weightReason": "Eigenständiger Sachbezug innerhalb des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0026",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 10,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Eine zweite Erhebung kam zur entsprechenden Einschätzung auf 59 Prozent.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Erhebung von Binzel und Richter nennt 59 Prozent unter in Deutschland lebenden Befragten.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S019",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0026",
+          "startSeconds": 1110,
+          "endSeconds": 1114,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 1,
+        "weightReason": "Eigenständiger Sachbezug innerhalb des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0027",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 10,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "83 Prozent befürworteten laut Politbarometer einen Stopp bestimmter Waffenlieferungen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Gefragt wurde nach Waffenlieferungen, deren Waffen in Gaza zum Einsatz kommen könnten, nicht nach der Genozid-Einordnung.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S020",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0027",
+          "startSeconds": 1119,
+          "endSeconds": 1123,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 1,
+        "weightReason": "Eigenständiger Sachbezug innerhalb des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0028",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 10,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Im Genozid-Verfahren vor dem IGH lag zum Zeitpunkt der Prüfung kein Urteil zur Sache vor.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Verfahrensbeschluss setzt Fristen für weitere Schriftsätze; er ist keine Entscheidung über den Genozidvorwurf.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S022",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0028",
+          "startSeconds": 1137,
+          "endSeconds": 1143,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 1,
+        "weightReason": "Eigenständiger Sachbezug innerhalb des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0029",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 10,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Fachleute sähen keine Anhaltspunkte für einen Genozid in Gaza.",
+      "status": "Abgeschlossen",
+      "verdict": "Widerlegt",
+      "reason": "Ein Gegenbeispiel ist der Bericht der unabhängigen UN-Untersuchungskommission vom September 2025, die ausdrücklich zu dieser Einordnung kam. Israel wies sie zurück; das ändert nichts daran, dass die fachliche Einordnung existiert.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S021",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        },
+        {
+          "sourceId": "S022",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0029",
+          "startSeconds": 1142,
+          "endSeconds": 1148,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Eine UN-Untersuchungskommission kam ausdrücklich zu einer Genozid-Einordnung; das ist kein IGH-Urteil.",
+      "factIndex": {
+        "weight": 2,
+        "weightReason": "Tragende Sachbehauptung des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0030",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 11,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Für 2024 wurden bundesweit 6.236 antisemitische Straftaten erfasst.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die amtliche Jahresstatistik weist 6.236 Fälle aus; die Zahl umfasst alle erfassten Delikte.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S023",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0030",
+          "startSeconds": 1224,
+          "endSeconds": 1229,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 1,
+        "weightReason": "Eigenständiger Sachbezug innerhalb des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0031",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 11,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Darunter waren 173 antisemitische Gewaltdelikte.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Gewalt-Tabelle nennt 173 Fälle im Bezugsjahr 2024.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S023",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0031",
+          "startSeconds": 1228,
+          "endSeconds": 1232,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 1,
+        "weightReason": "Eigenständiger Sachbezug innerhalb des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0032",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 11,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Der Anteil rechter Fälle an allen Straftaten beantworte den Einwand zur rechten Mehrheit bei Gewalttaten.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die Bezugsgrößen sind verschieden. Für Gewaltdelikte weist die passende Tabelle 2024 64 von 173 Fälle für PMK-rechts und 81 für PMK-ausländische Ideologie aus. Die Folgerung wird hier geprüft, nicht die korrekte Gesamtzahl.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S023",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0032",
+          "startSeconds": 1231,
+          "endSeconds": 1244,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Für die Frage nach Gewalt zählt die Gewalttabelle, nicht der rechte Anteil an sämtlichen Delikten.",
+      "factIndex": {
+        "weight": 2,
+        "weightReason": "Tragende Sachbehauptung des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0033",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 11,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die frühere Sonderregel zur Zuordnung antisemitischer Fälle ohne entsprechende Anhaltspunkte wurde ab 2024 aufgegeben.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Bundesregierung bestätigt den Wegfall der Regel in Antwort 33. Sie trifft keine Aussage über die tatsächliche Ideologie unbekannter Täter.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S024",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0033",
+          "startSeconds": 1251,
+          "endSeconds": 1285,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 1,
+        "weightReason": "Eigenständiger Sachbezug innerhalb des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0034",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 12,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die FRA-Befragung weist für den schwersten berichteten Belästigungsvorfall 30 Prozent für eine wahrgenommene muslimisch-extremistische Einstellung aus.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das entspricht der gewichteten Zwölf-Länder-Auswertung; Mehrfachnennungen waren möglich. Es handelt sich nicht um eine deutsche Täter- oder Gewaltstatistik.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S025",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0034",
+          "startSeconds": 1400,
+          "endSeconds": 1420,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 1,
+        "weightReason": "Eigenständiger Sachbezug innerhalb des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0035",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 12,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "In Maschhad kam es 1839 zur Zwangsbekehrung von Juden.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Encyclopaedia Iranica dokumentiert das Ereignis. Das historische Beispiel erlaubt keine Verallgemeinerung auf andere Orte und Zeiten.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S026",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0035",
+          "startSeconds": 1482,
+          "endSeconds": 1486,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "factIndex": {
+        "weight": 1,
+        "weightReason": "Eigenständiger Sachbezug innerhalb des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    },
+    {
+      "id": "eiTnGsS2BiM-A0036",
+      "videoId": "eiTnGsS2BiM",
+      "chapter": 12,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Beim Farhud 1941 seien 180 Juden ermordet worden.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Das US Holocaust Memorial Museum gibt eine Spanne von 150 bis 180 an. 180 liegt in der Spanne, ist aber kein gesicherter exakter Wert.",
+      "assessmentBasis": "Eigene Quellenprüfung für Erstbericht und Nachprüfung; eigene Aussage oder überprüfbare Wiedergabe des Moderators, paraphrasiert nach den deutschen automatischen Untertiteln. Keine vollständige Hör- oder Sichtprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Aussage mit Suchzeitmarke aus der Reaktionsprüfung.",
+        "assessmentChange": "[Kai] Strukturierte Erstfassung auf Basis der veröffentlichten Reaktionsberichte."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S027",
+          "note": "Bezug zum abgegrenzten Sachkern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "eiTnGsS2BiM-O0036",
+          "startSeconds": 1485,
+          "endSeconds": 1494,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Kanalidentität und Wechsel zwischen Moderation und Einspielern in den Untertiteln; nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigenständige Aussage des Moderators; bei Wiedergaben wird die behauptete Wiedergabe geprüft, nicht die zitierte Person bewertet.",
+          "note": "Suchbereich, kein schnittgenaues Zitat.",
+          "timeBasis": "Automatische deutsche Untertitel des Reaktionsvideos.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Das US Holocaust Memorial Museum nennt eine Spanne von 150 bis 180 Ermordeten.",
+      "factIndex": {
+        "weight": 1,
+        "weightReason": "Eigenständiger Sachbezug innerhalb des Kapitels.",
+        "weightStatus": "Vorläufig",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29",
+        "assessedBeforeVerdict": false,
+        "reviews": [],
+        "history": []
+      }
+    }
+  ],
+  "speakers": [
+    {
+      "id": "SP01",
+      "name": "Tobias Huch",
+      "videoRole": "Kanalinhaber und Moderator der Reaktion",
+      "identityBasis": "Veröffentlichender YouTube-Kanal und Moderationskontext; einzelne Stimme nicht durchgehend abgeglichen."
+    }
+  ]
+}
