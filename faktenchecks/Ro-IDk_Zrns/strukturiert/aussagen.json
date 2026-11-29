@@ -11,7 +11,7 @@
     "totalLegacyPoints": 0,
     "unmigratedLegacyPoints": 0,
     "researchNote": "[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln.",
-    "coverageNote": "Erweiterter Teilbestand: 52 Prüfgegenstände an ausgewählten Gesprächsstellen, darunter weitere Belege zum Medienkapitel. Keine lückenlose Erhebung der ganzen Folge; Zeitfenster stammen aus der Audiofassung."
+    "coverageNote": "Erweiterter Teilbestand: 56 Prüfgegenstände an ausgewählten Gesprächsstellen. Neu aufgeschlüsselt sind frühe Warnzeichen und das rückblickend berichtete Freilassungsangebot. Keine lückenlose Erhebung der ganzen Folge; Zeitfenster stammen aus der Audiofassung."
   },
   "legacyPoints": [],
   "sources": [
@@ -702,6 +702,38 @@
       "details": "Offizielle Seite des Parkbetreibers zu Ort und Praxis der öffentlichen Reden.",
       "accessedOn": "2026-11-29",
       "accessBasis": "Beschreibung des Ortes, des freien Zugangs und der rechtlichen Grenzen gelesen."
+    },
+    {
+      "id": "S087",
+      "title": "Zman Yisrael: Interview mit Haim Rubinstein, 24. April 2024",
+      "url": "https://www.zman.co.il/481871/",
+      "details": "Hebräisches Originalinterview des ehemaligen Sprechers des Angehörigenforums.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Publikation und Datierung mit der englischen Fassung desselben Interviews abgeglichen."
+    },
+    {
+      "id": "S088",
+      "title": "Times of Israel: Englische Fassung des Rubinstein-Interviews",
+      "url": "https://www.timesofisrael.com/no-doubt-netanyahu-preventing-hostage-deal-charges-ex-spokesman-of-families-forum/",
+      "details": "Englischsprachige Fassung vom 26. April 2024; keine zweite unabhängige Quelle.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Passage zum Zeitpunkt, zur Bedingung, zur Gruppe der Geiseln und zum berichteten Umgang Israels gelesen."
+    },
+    {
+      "id": "S089",
+      "title": "Katar: Bekanntgabe der Feuerpause und Geiselfreilassungen im November 2023",
+      "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/1445/05/09/official-spokesperson-for-ministry-of-foreign-affairs-humanitarian-pause-in-gaza-starts-on-friday-morning",
+      "details": "Offizieller Bericht über die im November vereinbarte Feuerpause.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Zeitgenössische Mitteilung des Vermittlers; sie betrifft eine andere Vereinbarung als den behaupteten Oktobervorschlag."
+    },
+    {
+      "id": "S090",
+      "title": "Israelische Streitkräfte: Zusammenfassung der Nachprüfung zum 7. Oktober",
+      "url": "https://www.idf.il/315803/",
+      "details": "Bewertung der internen Untersuchungen durch das Expertenteam unter Sami Turgeman.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Hebräische Zusammenfassung der Streitkräfte zu den in der Nacht angefallenen Informationen und ihrer Fehleinschätzung gelesen."
     }
   ],
   "speakers": [
@@ -4124,6 +4156,263 @@
         }
       ],
       "relations": []
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0053",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Der im Gespräch angeführte Sprecherbericht stütze einen Vorschlag der Hamas vom 8. Oktober, alle Geiseln freizulassen.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Der naheliegende Bezug ist das Interview mit Haim Rubinstein. Darin nennt er den 9. oder 10. Oktober 2023 und ausdrücklich die zivilen Geiseln, die Hamas hielt. Er sagt, die Familien hätten erst nachträglich davon erfahren. Die deutsche Audiotranskription nennt den 8. Oktober und formuliert die betroffene Gruppe nicht so eng. Die Abweichung betrifft, was diese Quelle berichtet, nicht den Nachweis, dass der Vorschlag tatsächlich übermittelt wurde.",
+      "assessmentBasis": "[Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erstprüfung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfolge und Kapitel."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Automatische Textfundstelle in der offiziellen Podcastaufnahme."
+        },
+        {
+          "sourceId": "S087",
+          "note": "Hebräische Erstveröffentlichung des Interviews."
+        },
+        {
+          "sourceId": "S088",
+          "note": "Datierung und Beschränkung auf zivile Geiseln in der englischen Fassung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0057",
+          "startSeconds": 6323,
+          "endSeconds": 6346,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Originalbeschreibung und Frage-Antwort-Zusammenhang",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Automatische Textfassung im Zusammenhang.",
+          "note": "Sinngemäße Paraphrase, kein wörtliches Zitat.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Sprecherzuordnung anhand des Frage-Antwort-Verlaufs plausibel; keine akustische Identitätskontrolle.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      },
+      "shortReason": "Rubinstein nennt den 9. oder 10. Oktober und spricht nur von zivilen Geiseln in der Gewalt der Hamas."
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0054",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Hamas habe in den ersten Tagen nach dem 7. Oktober angeboten, alle von ihr gehaltenen zivilen Geiseln freizulassen, wenn Israel nicht in den Gazastreifen einmarschiert.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Rubinstein berichtet das rückblickend, ohne seine Informationsquelle oder einen Verhandlungsbeleg offenzulegen. Die englische Fassung ist dieselbe Quelle. Katars Bekanntmachung dokumentiert eine andere Vereinbarung im November. Ob der konkrete frühe Vorschlag so übermittelt wurde, bleibt damit offen.",
+      "assessmentBasis": "[Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erstprüfung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfolge und Kapitel."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Automatische Textfundstelle in der offiziellen Podcastaufnahme."
+        },
+        {
+          "sourceId": "S088",
+          "note": "Rückblickende Aussage, kein unabhängiger Nachweis des Vorschlags."
+        },
+        {
+          "sourceId": "S089",
+          "note": "Davon getrennte, später bestätigte Vereinbarung."
+        }
+      ],
+      "openQuestions": [
+        "Gibt es eine zeitgenössische Dokumentation des konkreten Vorschlags oder eine Bestätigung aus dem Vermittlerkreis?"
+      ],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0058",
+          "startSeconds": 6334,
+          "endSeconds": 6346,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Originalbeschreibung und Frage-Antwort-Zusammenhang",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Automatische Textfassung im Zusammenhang.",
+          "note": "Sinngemäße Paraphrase, kein wörtliches Zitat.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Sprecherzuordnung anhand des Frage-Antwort-Verlaufs plausibel; keine akustische Identitätskontrolle.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0055",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die israelische Regierung habe den berichteten frühen Vorschlag abgelehnt.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Rubinstein behauptet auch die Ablehnung, legt dafür aber in diesem Interview keine Unterlagen oder unabhängige Bestätigung vor. Weder die Existenz des konkreten Angebots noch eine Entscheidung darüber ist durch die Veröffentlichung dieses Berichts allein nachgewiesen.",
+      "assessmentBasis": "[Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erstprüfung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfolge und Kapitel."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Automatische Textfundstelle in der offiziellen Podcastaufnahme."
+        },
+        {
+          "sourceId": "S088",
+          "note": "Aussage über die angebliche Ablehnung; kein Entscheidungsprotokoll."
+        }
+      ],
+      "openQuestions": [
+        "Lässt sich eine Entscheidung zu genau diesem Vorschlag unabhängig belegen?"
+      ],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0059",
+          "startSeconds": 6358,
+          "endSeconds": 6362,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Originalbeschreibung und Frage-Antwort-Zusammenhang",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Automatische Textfassung im Zusammenhang.",
+          "note": "Sinngemäße Paraphrase, kein wörtliches Zitat.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Sprecherzuordnung anhand des Frage-Antwort-Verlaufs plausibel; keine akustische Identitätskontrolle.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0056",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Israelische Sicherheitsstellen verfügten vor dem 7. Oktober über Warnsignale, die nicht richtig ausgewertet wurden.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die nachträgliche Untersuchung der israelischen Streitkräfte bestätigt, dass in der Nacht vor dem Angriff verschiedene Hinweise vorlagen, die bei angemessener Auswertung eine erhebliche Warnung gerechtfertigt hätten. Daraus folgt nicht, dass Datum oder Umfang vorher eindeutig erkannt worden waren oder dass die Regierung eine entsprechende Warnung erhielt.",
+      "assessmentBasis": "[Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erstprüfung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfolge und Kapitel."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Automatische Textfundstelle in der offiziellen Podcastaufnahme."
+        },
+        {
+          "sourceId": "S090",
+          "note": "Interne Nachprüfung unterscheidet vorhandene Informationen von der damals daraus gezogenen Einschätzung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0060",
+          "startSeconds": 5820,
+          "endSeconds": 5836,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Originalbeschreibung und Frage-Antwort-Zusammenhang",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Automatische Textfassung im Zusammenhang.",
+          "note": "Sinngemäße Paraphrase, kein wörtliches Zitat.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Sprecherzuordnung anhand des Frage-Antwort-Verlaufs plausibel; keine akustische Identitätskontrolle.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      }
     }
   ]
 }
