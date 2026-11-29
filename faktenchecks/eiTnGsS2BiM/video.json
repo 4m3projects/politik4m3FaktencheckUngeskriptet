@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "videoId": "eiTnGsS2BiM",
+  "role": "reaction",
+  "reactionType": "faktencheck",
+  "channel": "Tobias Huch",
+  "title": "Islamistische Lügen bei Ben Ungeskriptet",
+  "videoUrl": "https://www.youtube.com/watch?v=eiTnGsS2BiM",
+  "workStatus": "Teilbestand geprüft",
+  "identification": {
+    "basis": "Kanal, Titel, Datum und Laufzeit aus YouTube-Wiedergabeseite und oEmbed. Die Uploadbeschreibung nennt das konkrete Original Ro-IDk_Zrns ausdrücklich.",
+    "certainty": "Belegt",
+    "checkedOn": "2026-11-29"
+  }
+}

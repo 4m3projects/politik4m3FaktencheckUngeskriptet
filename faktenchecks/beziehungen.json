@@ -2082,6 +2082,21 @@
           "note": "Bisher nicht separat erfasste Originalthese 2:02:33–2:02:45 nach eigener Quellenlektüre ergänzt. Beide prüfen den weitergehenden Gesamtplan, nicht bloße öffentliche Wahlkampfunterstützung."
         }
       ]
+    },
+    {
+      "id": "R1305",
+      "reactionVideoId": "eiTnGsS2BiM",
+      "originalVideoId": "Ro-IDk_Zrns",
+      "certainty": "Belegt",
+      "basis": "Die YouTube-Uploadbeschreibung des Kanals Tobias Huch nennt Tarek Baé bei Ben und verlinkt das Original Ro-IDk_Zrns ausdrücklich. Die im Reaktionsvideo wiedergegebenen Textstellen passen zu ausgewählten Stellen der Original-Audiofassung.",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "agent": "Kai",
+          "change": "Zuordnung anhand YouTube-Uploadbeschreibung bestätigt und Erstprüfung veröffentlicht (#151)."
+        }
+      ],
+      "claimLinks": []
     }
   ]
 }
