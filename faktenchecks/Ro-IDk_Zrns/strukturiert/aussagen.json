@@ -11,7 +11,7 @@
     "totalLegacyPoints": 0,
     "unmigratedLegacyPoints": 0,
     "researchNote": "[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln.",
-    "coverageNote": "Erweiterter Teilbestand: 56 Prüfgegenstände an ausgewählten Gesprächsstellen. Neu aufgeschlüsselt sind frühe Warnzeichen und das rückblickend berichtete Freilassungsangebot. Keine lückenlose Erhebung der ganzen Folge; Zeitfenster stammen aus der Audiofassung."
+    "coverageNote": "Erweiterter Teilbestand: 59 Prüfgegenstände an ausgewählten Gesprächsstellen. Neu geprüft sind Bundestagsbeschluss und Vergleichsrechnung zum Sondervermögen sowie eine Zahlenangabe zum täglichen Hilfsbedarf in Gaza. Keine lückenlose Erhebung; Zeitfenster stammen aus der Audiofassung."
   },
   "legacyPoints": [],
   "sources": [
@@ -734,6 +734,70 @@
       "details": "Bewertung der internen Untersuchungen durch das Expertenteam unter Sami Turgeman.",
       "accessedOn": "2026-11-29",
       "accessBasis": "Hebräische Zusammenfassung der Streitkräfte zu den in der Nacht angefallenen Informationen und ihrer Fehleinschätzung gelesen."
+    },
+    {
+      "id": "S091",
+      "title": "Bundestag: namentliche Schlussabstimmung am 18. März 2025",
+      "url": "https://www.bundestag.de/parlament/plenum/abstimmung/abstimmung?id=951",
+      "details": "Offizielles Ergebnis zur Änderung der Artikel 109, 115 und 143h GG.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Datum, Wahlperiode, Gegenstand und Fraktionsstimmen im amtlichen Ergebnis gelesen."
+    },
+    {
+      "id": "S092",
+      "title": "Bundeswahlleiterin: Termine zur Bundestagswahl 2025",
+      "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/termine.html",
+      "details": "Amtliche Chronologie des Wahlverfahrens.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Datum der vorgezogenen Bundestagswahl bestätigt."
+    },
+    {
+      "id": "S093",
+      "title": "Bundestag: Wahl und Vereidigung Friedrich Merz’",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw19-de-kanzlerwahl-vereidigung-1063890",
+      "details": "Offizieller Parlamentsbericht zur Kanzlerwahl vom 6. Mai 2025.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Kanzlerwahl als von der Bundestagswahl getrenntes späteres Ereignis geprüft."
+    },
+    {
+      "id": "S094",
+      "title": "ifo: Investitionsmonitoring und Zweckentfremdungsquote 2025, Tabelle 1",
+      "url": "https://www.ifo.de/DocDL/sd-digital-2026-04-hoeslinger-lay-investitionsmonitoring-bund.pdf#page=8",
+      "details": "Originalberechnung mit mehreren Vergleichsszenarien, Druckseite 7.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Formel, Nenner, 2024er Referenz und alternative Varianten geprüft."
+    },
+    {
+      "id": "S095",
+      "title": "Bundesrechnungshof: Beratung zum Entwurf des Wirtschaftsplans 2027 für das SVIK",
+      "url": "https://bundesrechnungshof.de/berichte/default-ffeb99be1a95116c80e813d25ae879b2",
+      "details": "Bericht vom 16.10.2026, Abschnitt 0.3 (S. 8) und ausführliche Beispiele.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Original-PDF des Rechnungshofs gelesen; enthält die Erwiderung des Bundesfinanzministeriums."
+    },
+    {
+      "id": "S096",
+      "title": "Welternährungsprogramm: Erreichte Personen und Finanzierung der Hilfe in Gaza",
+      "url": "https://www.wfp.org/news/funding-cuts-force-wfp-drastically-reduce-lifesaving-assistance-gaza",
+      "details": "WFP nennt die Zahl der monatlich erreichten Personen.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Eigene Pressemitteilung des WFP zur monatlichen Reichweite gelesen."
+    },
+    {
+      "id": "S097",
+      "title": "UN OCHA: Lagebericht vom 22. Oktober 2026",
+      "url": "https://container.ochaopt.org/content/humanitarian-situation-report-22-october-2026",
+      "details": "Reichweite der Partner im Bereich Ernährungssicherheit.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Abschnitt zur Lebensmittelhilfe und Monatsbezug geprüft."
+    },
+    {
+      "id": "S098",
+      "title": "UN OCHA: Übersicht Gaza vom 28. Oktober 2026",
+      "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_28_October_2026.pdf",
+      "details": "Angaben befragter Haushalte in unterschiedlichen Gebietsgruppen.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Stichprobenumfang und Unterschied zwischen Haupternährungsquelle und täglichem Hilfsbedarf berücksichtigt."
     }
   ],
   "speakers": [
@@ -4389,6 +4453,194 @@
           "id": "Ro-IDk_Zrns-O0060",
           "startSeconds": 5820,
           "endSeconds": 5836,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Originalbeschreibung und Frage-Antwort-Zusammenhang",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Automatische Textfassung im Zusammenhang.",
+          "note": "Sinngemäße Paraphrase, kein wörtliches Zitat.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Sprecherzuordnung anhand des Frage-Antwort-Verlaufs plausibel; keine akustische Identitätskontrolle.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0057",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 10,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Nach der Bundestagswahl beschloss noch der bisherige Bundestag die Grundgesetzänderung, die das Infrastruktur-Sondervermögen ermöglichte.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Bundestagswahl war am 23. Februar 2025. Der 20. Bundestag verabschiedete den Gesetzentwurf am 18. März mit 512 Ja-Stimmen, bevor der neue Bundestag zusammentrat. Das belegt den Parlamentsbeschluss nach der Bundestagswahl, nicht nach der Kanzlerwahl: Friedrich Merz wurde erst am 6. Mai 2025 zum Bundeskanzler gewählt.",
+      "assessmentBasis": "[Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erstprüfung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfolge und Kapitel."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Automatische Textfundstelle in der offiziellen Podcastaufnahme."
+        },
+        {
+          "sourceId": "S091",
+          "note": "Schlussabstimmung im 20. Bundestag, 512 Ja-Stimmen."
+        },
+        {
+          "sourceId": "S092",
+          "note": "Bundestagswahl am 23. Februar."
+        },
+        {
+          "sourceId": "S093",
+          "note": "Separate Kanzlerwahl am 6. Mai."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0061",
+          "startSeconds": 12794,
+          "endSeconds": 12802,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Die automatische Podcast-Textfassung enthält keine verlässliche Kennzeichnung dieses Sprecherwechsels.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Automatische Textfassung im Zusammenhang.",
+          "note": "Sinngemäße Paraphrase, kein wörtliches Zitat.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0058",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 10,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Rund 98 Prozent der Mittel des Sondervermögens würden zweckentfremdet.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Für 2025 berechnet ifo 98,43 Prozent, wenn die Investitionsquote des Kernhaushalts von 2024 unverändert angesetzt wird. Zwei andere BHO-Vergleichswerte ergeben 76,72 oder 86,04 Prozent. Gemessen wird die modellierte Lücke bei zusätzlichen Bundesinvestitionen im Verhältnis zur neuen Kreditaufnahme des Sondervermögens, kein pauschaler Nachweis fehlender oder rechtswidrig verwendeter Mittel. Der Bundesrechnungshof beanstandete separat konkrete Verschiebungen und laufende Ausgaben im Entwurf für 2027; das Finanzministerium widersprach. Daraus lässt sich keine Quote für 2025 ableiten.",
+      "assessmentBasis": "[Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erstprüfung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfolge und Kapitel."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Automatische Textfundstelle in der offiziellen Podcastaufnahme."
+        },
+        {
+          "sourceId": "S094",
+          "note": "Tabelle 1: Bezugsgröße, Vergleichsszenarien und ihre Ergebnisse."
+        },
+        {
+          "sourceId": "S095",
+          "note": "Haushaltsentwurf 2027: eigener, vom BMF bestrittener Befund; nicht die Quelle der Prozentangabe."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0062",
+          "startSeconds": 12810,
+          "endSeconds": 12819,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Die automatische Podcast-Textfassung enthält keine verlässliche Kennzeichnung dieses Sprecherwechsels.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Automatische Textfassung im Zusammenhang.",
+          "note": "Sinngemäße Paraphrase, kein wörtliches Zitat.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "98,43 Prozent ergeben sich für 2025 aus einem ifo-Vergleichsszenario. Andere Ausgangswerte ergeben andere Quoten; es ist kein Nachweis verschwundener Mittel."
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0059",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 7,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Rund 1,7 Millionen Menschen in Gaza seien auf tägliche Hilfslieferungen angewiesen.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Das WFP nennt etwa 1,6 Millionen im Monat erreichte Menschen. OCHA dokumentiert rund 1,3 Millionen im September erreichte Personen der Partner im Bereich Ernährungssicherheit; die regionale Haushaltsbefragung fragt unter anderem nach der wichtigsten Lebensmittelquelle. Das sind andere Bezugsgrößen. Weder eine monatliche Reichweitenzahl noch die Befragung bestätigt oder widerlegt, dass genau rund 1,7 Millionen Menschen Hilfe täglich benötigen.",
+      "assessmentBasis": "[Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erstprüfung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfolge und Kapitel."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Automatische Textfundstelle in der offiziellen Podcastaufnahme."
+        },
+        {
+          "sourceId": "S096",
+          "note": "Zahl der monatlich erreichten Personen, nicht täglicher Hilfsbedarf."
+        },
+        {
+          "sourceId": "S097",
+          "note": "Monatlich erreichte Personen der Partner im Oktober-Lagebericht."
+        },
+        {
+          "sourceId": "S098",
+          "note": "Regionale Befragung nach hauptsächlicher Lebensmittelquelle, kein täglicher Bevölkerungswert."
+        }
+      ],
+      "openQuestions": [
+        "Welche zeitgenössische Quelle benennt einen täglichen Hilfsbedarf dieser Größenordnung und wie wird er erhoben?"
+      ],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0063",
+          "startSeconds": 8073,
+          "endSeconds": 8081,
           "precision": "Ungefähr",
           "speakerId": null,
           "candidateSpeakerId": "SP02",

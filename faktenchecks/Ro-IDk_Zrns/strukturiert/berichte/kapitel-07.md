@@ -1,6 +1,6 @@
 # Kapitel 07: strukturierte Faktenprüfung
 
-Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erweiterter Teilbestand: 56 Prüfgegenstände an ausgewählten Gesprächsstellen. Neu aufgeschlüsselt sind frühe Warnzeichen und das rückblickend berichtete Freilassungsangebot. Keine lückenlose Erhebung der ganzen Folge; Zeitfenster stammen aus der Audiofassung.
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erweiterter Teilbestand: 59 Prüfgegenstände an ausgewählten Gesprächsstellen. Neu geprüft sind Bundestagsbeschluss und Vergleichsrechnung zum Sondervermögen sowie eine Zahlenangabe zum täglichen Hilfsbedarf in Gaza. Keine lückenlose Erhebung; Zeitfenster stammen aus der Audiofassung.
 
 [Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln.
 
@@ -258,5 +258,59 @@ Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
 ### Offene Fragen und Unsicherheiten
 
 Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## Ro-IDk_Zrns-A0059
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Rund 1,7 Millionen Menschen in Gaza seien auf tägliche Hilfslieferungen angewiesen.
+
+Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [02:14:33–02:14:41](https://www.youtube.com/watch?v=Ro-IDk_Zrns&t=8073s) · nicht bestaetigt; Kandidat: Tarek Baé · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Originalbeschreibung und Frage-Antwort-Zusammenhang
+
+Grundlage des Aussagebezugs: Automatische Textfassung im Zusammenhang.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Sinngemäße Paraphrase, kein wörtliches Zitat.
+
+Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Das WFP nennt etwa 1,6 Millionen im Monat erreichte Menschen. OCHA dokumentiert rund 1,3 Millionen im September erreichte Personen der Partner im Bereich Ernährungssicherheit; die regionale Haushaltsbefragung fragt unter anderem nach der wichtigsten Lebensmittelquelle. Das sind andere Bezugsgrößen. Weder eine monatliche Reichweitenzahl noch die Befragung bestätigt oder widerlegt, dass genau rund 1,7 Millionen Menschen Hilfe täglich benötigen.
+
+Grundlage der Bewertung: [Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.
+
+Uebernahme: Erstprüfung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen.
+
+### Zugeordnete Quellen
+
+- [YouTube-Original: Ben Berndt im Gespräch mit Tarek Baé](https://www.youtube.com/watch?v=Ro-IDk_Zrns) · 28.11.2026; 3:55:55; Originaltitel und Kapitel.
+  Quellenzugriff am 2026-11-28. Öffentliche Metadaten des offiziellen YouTube-Uploads geprüft. Die automatisch erzeugte deutsche Untertitelspur war ausgewiesen, lieferte im Abruf aber keinen Text. Originalfolge und Kapitel.
+
+- [Offizieller Podcast-Feed: Folge 357](https://feeds.megaphone.fm/UNGESKRIPTETMEDIAGMBH9200557996) · Audioepisode mit Tarek Baé; die konkret abgerufene Ausgabe misst 3:55:54,6; im RSS ist eine abweichende Laufzeit angegeben.
+  Quellenzugriff am 2026-11-28. Bereitgestellte MP3 lokal mit Whisper (base, Deutsch) transkribiert und ausgewählte Textfenster gelesen. Automatische Textgrundlage, keine durchgängige Hör- oder Bildkontrolle. Zeitangaben näherungsweise. Automatische Textfundstelle in der offiziellen Podcastaufnahme.
+
+- [Welternährungsprogramm: Erreichte Personen und Finanzierung der Hilfe in Gaza](https://www.wfp.org/news/funding-cuts-force-wfp-drastically-reduce-lifesaving-assistance-gaza) · WFP nennt die Zahl der monatlich erreichten Personen.
+  Quellenzugriff am 2026-11-29. Eigene Pressemitteilung des WFP zur monatlichen Reichweite gelesen. Zahl der monatlich erreichten Personen, nicht täglicher Hilfsbedarf.
+
+- [UN OCHA: Lagebericht vom 22. Oktober 2026](https://container.ochaopt.org/content/humanitarian-situation-report-22-october-2026) · Reichweite der Partner im Bereich Ernährungssicherheit.
+  Quellenzugriff am 2026-11-29. Abschnitt zur Lebensmittelhilfe und Monatsbezug geprüft. Monatlich erreichte Personen der Partner im Oktober-Lagebericht.
+
+- [UN OCHA: Übersicht Gaza vom 28. Oktober 2026](https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_28_October_2026.pdf) · Angaben befragter Haushalte in unterschiedlichen Gebietsgruppen.
+  Quellenzugriff am 2026-11-29. Stichprobenumfang und Unterschied zwischen Haupternährungsquelle und täglichem Hilfsbedarf berücksichtigt. Regionale Befragung nach hauptsächlicher Lebensmittelquelle, kein täglicher Bevölkerungswert.
+
+### Offene Fragen und Unsicherheiten
+
+- Welche zeitgenössische Quelle benennt einen täglichen Hilfsbedarf dieser Größenordnung und wie wird er erhoben?
 
 [Uebersicht und Statistik](../README.md) · [Migrationsvergleich](../migration.md)

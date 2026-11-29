@@ -1,41 +1,41 @@
 {
   "schemaVersion": 2,
   "scope": "Teilbestand",
-  "coverageNote": "Erweiterter Teilbestand: 56 Prüfgegenstände an ausgewählten Gesprächsstellen. Neu aufgeschlüsselt sind frühe Warnzeichen und das rückblickend berichtete Freilassungsangebot. Keine lückenlose Erhebung der ganzen Folge; Zeitfenster stammen aus der Audiofassung.",
+  "coverageNote": "Erweiterter Teilbestand: 59 Prüfgegenstände an ausgewählten Gesprächsstellen. Neu geprüft sind Bundestagsbeschluss und Vergleichsrechnung zum Sondervermögen sowie eine Zahlenangabe zum täglichen Hilfsbedarf in Gaza. Keine lückenlose Erhebung; Zeitfenster stammen aus der Audiofassung.",
   "videoId": "Ro-IDk_Zrns",
   "selectedLegacyPoints": 0,
   "totalLegacyPoints": 0,
-  "statementRecords": 56,
-  "uniqueStatements": 55,
+  "statementRecords": 59,
+  "uniqueStatements": 58,
   "referenceOnlyStatements": 1,
   "unresolvedRoleOnlyStatements": 0,
-  "assertionOccurrences": 58,
+  "assertionOccurrences": 61,
   "additionalAssertionOccurrences": 3,
   "sameSpeakerRepeatedAssertionOccurrences": 0,
   "referenceOccurrences": 2,
   "unresolvedRoleOccurrences": 0,
   "statusCounts": {
-    "Offen": 15,
+    "Offen": 16,
     "In Bearbeitung": 0,
     "Nicht überprüfbar": 0,
-    "Abgeschlossen": 40
+    "Abgeschlossen": 42
   },
   "kindCounts": {
-    "Tatsachenbehauptung": 55,
+    "Tatsachenbehauptung": 58,
     "Meinung": 0,
     "Prognose": 0
   },
-  "completedFacts": 40,
-  "openFacts": 15,
+  "completedFacts": 42,
+  "openFacts": 16,
   "inProgressFacts": 0,
   "unverifiableFacts": 0,
-  "percentageDenominator": 40,
+  "percentageDenominator": 42,
   "percentageDenominatorDefinition": "Einmalig gezaehlte abgeschlossene Tatsachenbehauptungen mit mindestens einem eigenen Behauptungs-, Zustimmungs- oder Selbstkorrekturvorkommen (Bezug bestaetigt oder plausibel). Sprecheridentitaet unabhaengig davon; Unsicherheit separat ausgewiesen. Meinungen, Prognosen, offene/laufende, nicht ueberpruefbare und nur erwaehnte Aussagen ausgeschlossen; abgeschlossen nicht ausreichend belegbar eingeschlossen.",
   "categories": [
     {
       "category": "Belegt",
-      "completedCount": 22,
-      "completedFactPercent": 55.0
+      "completedCount": 23,
+      "completedFactPercent": 54.8
     },
     {
       "category": "Teilweise belegt",
@@ -44,13 +44,13 @@
     },
     {
       "category": "Irreführend / Kontext fehlt",
-      "completedCount": 8,
-      "completedFactPercent": 20.0
+      "completedCount": 9,
+      "completedFactPercent": 21.4
     },
     {
       "category": "Widerlegt",
       "completedCount": 10,
-      "completedFactPercent": 25.0
+      "completedFactPercent": 23.8
     },
     {
       "category": "Nicht ausreichend belegbar",
@@ -151,19 +151,19 @@
         ]
       }
     ],
-    "eligibleFacts": 55,
+    "eligibleFacts": 58,
     "reliablyAssignedFacts": 0,
-    "factsWithoutReliablePerson": 55,
-    "factsWithUncertainAttribution": 55,
-    "factsWithUncertainOwnRole": 55,
+    "factsWithoutReliablePerson": 58,
+    "factsWithUncertainAttribution": 58,
+    "factsWithUncertainOwnRole": 58,
     "occurrenceAttributionCounts": {
       "Bestätigt": 0,
-      "Plausibel": 56,
-      "Ungeklärt": 4
+      "Plausibel": 57,
+      "Ungeklärt": 6
     },
     "occurrenceRoleStatusCounts": {
       "Bestätigt": 0,
-      "Plausibel": 60,
+      "Plausibel": 63,
       "Ungeklärt": 0
     }
   }
