@@ -1,6 +1,6 @@
 # Kapitel 06: strukturierte Faktenprüfung
 
-Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erweiterter Teilbestand: 52 Prüfgegenstände an ausgewählten Gesprächsstellen, darunter weitere Belege zum Medienkapitel. Keine lückenlose Erhebung der ganzen Folge; Zeitfenster stammen aus der Audiofassung.
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erweiterter Teilbestand: 56 Prüfgegenstände an ausgewählten Gesprächsstellen. Neu aufgeschlüsselt sind frühe Warnzeichen und das rückblickend berichtete Freilassungsangebot. Keine lückenlose Erhebung der ganzen Folge; Zeitfenster stammen aus der Audiofassung.
 
 [Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln.
 
@@ -347,6 +347,204 @@ Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
 
 - [Israelische Wahlkommission: endgültiges Wahlprotokoll](https://www.gov.il/BlobFolder/generalpage/mandates/he/Memorandum%20-%20Results%20of%20the%2026th%20Knesset%20Elections.pdf) · 4. November 2026, Wahlergebnis vom 27. Oktober.
   Quellenzugriff am 2026-11-28. Amtliches Protokoll als Abgleich der Sitzverteilung. Endgültiges Ergebnis, 4. November; die Aufzeichnung war am 3. November.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## Ro-IDk_Zrns-A0053
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Der im Gespräch angeführte Sprecherbericht stütze einen Vorschlag der Hamas vom 8. Oktober, alle Geiseln freizulassen.
+
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [01:45:23–01:45:46](https://www.youtube.com/watch?v=Ro-IDk_Zrns&t=6323s) · nicht bestaetigt; Kandidat: Tarek Baé · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Originalbeschreibung und Frage-Antwort-Zusammenhang
+
+Grundlage des Aussagebezugs: Automatische Textfassung im Zusammenhang.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Sinngemäße Paraphrase, kein wörtliches Zitat.
+
+Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Der naheliegende Bezug ist das Interview mit Haim Rubinstein. Darin nennt er den 9. oder 10. Oktober 2023 und ausdrücklich die zivilen Geiseln, die Hamas hielt. Er sagt, die Familien hätten erst nachträglich davon erfahren. Die deutsche Audiotranskription nennt den 8. Oktober und formuliert die betroffene Gruppe nicht so eng. Die Abweichung betrifft, was diese Quelle berichtet, nicht den Nachweis, dass der Vorschlag tatsächlich übermittelt wurde.
+
+Grundlage der Bewertung: [Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.
+
+Uebernahme: Erstprüfung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen.
+
+### Zugeordnete Quellen
+
+- [YouTube-Original: Ben Berndt im Gespräch mit Tarek Baé](https://www.youtube.com/watch?v=Ro-IDk_Zrns) · 28.11.2026; 3:55:55; Originaltitel und Kapitel.
+  Quellenzugriff am 2026-11-28. Öffentliche Metadaten des offiziellen YouTube-Uploads geprüft. Die automatisch erzeugte deutsche Untertitelspur war ausgewiesen, lieferte im Abruf aber keinen Text. Originalfolge und Kapitel.
+
+- [Offizieller Podcast-Feed: Folge 357](https://feeds.megaphone.fm/UNGESKRIPTETMEDIAGMBH9200557996) · Audioepisode mit Tarek Baé; die konkret abgerufene Ausgabe misst 3:55:54,6; im RSS ist eine abweichende Laufzeit angegeben.
+  Quellenzugriff am 2026-11-28. Bereitgestellte MP3 lokal mit Whisper (base, Deutsch) transkribiert und ausgewählte Textfenster gelesen. Automatische Textgrundlage, keine durchgängige Hör- oder Bildkontrolle. Zeitangaben näherungsweise. Automatische Textfundstelle in der offiziellen Podcastaufnahme.
+
+- [Zman Yisrael: Interview mit Haim Rubinstein, 24. April 2024](https://www.zman.co.il/481871/) · Hebräisches Originalinterview des ehemaligen Sprechers des Angehörigenforums.
+  Quellenzugriff am 2026-11-29. Publikation und Datierung mit der englischen Fassung desselben Interviews abgeglichen. Hebräische Erstveröffentlichung des Interviews.
+
+- [Times of Israel: Englische Fassung des Rubinstein-Interviews](https://www.timesofisrael.com/no-doubt-netanyahu-preventing-hostage-deal-charges-ex-spokesman-of-families-forum/) · Englischsprachige Fassung vom 26. April 2024; keine zweite unabhängige Quelle.
+  Quellenzugriff am 2026-11-29. Passage zum Zeitpunkt, zur Bedingung, zur Gruppe der Geiseln und zum berichteten Umgang Israels gelesen. Datierung und Beschränkung auf zivile Geiseln in der englischen Fassung.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## Ro-IDk_Zrns-A0054
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Hamas habe in den ersten Tagen nach dem 7. Oktober angeboten, alle von ihr gehaltenen zivilen Geiseln freizulassen, wenn Israel nicht in den Gazastreifen einmarschiert.
+
+Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [01:45:34–01:45:46](https://www.youtube.com/watch?v=Ro-IDk_Zrns&t=6334s) · nicht bestaetigt; Kandidat: Tarek Baé · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Originalbeschreibung und Frage-Antwort-Zusammenhang
+
+Grundlage des Aussagebezugs: Automatische Textfassung im Zusammenhang.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Sinngemäße Paraphrase, kein wörtliches Zitat.
+
+Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Rubinstein berichtet das rückblickend, ohne seine Informationsquelle oder einen Verhandlungsbeleg offenzulegen. Die englische Fassung ist dieselbe Quelle. Katars Bekanntmachung dokumentiert eine andere Vereinbarung im November. Ob der konkrete frühe Vorschlag so übermittelt wurde, bleibt damit offen.
+
+Grundlage der Bewertung: [Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.
+
+Uebernahme: Erstprüfung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen.
+
+### Zugeordnete Quellen
+
+- [YouTube-Original: Ben Berndt im Gespräch mit Tarek Baé](https://www.youtube.com/watch?v=Ro-IDk_Zrns) · 28.11.2026; 3:55:55; Originaltitel und Kapitel.
+  Quellenzugriff am 2026-11-28. Öffentliche Metadaten des offiziellen YouTube-Uploads geprüft. Die automatisch erzeugte deutsche Untertitelspur war ausgewiesen, lieferte im Abruf aber keinen Text. Originalfolge und Kapitel.
+
+- [Offizieller Podcast-Feed: Folge 357](https://feeds.megaphone.fm/UNGESKRIPTETMEDIAGMBH9200557996) · Audioepisode mit Tarek Baé; die konkret abgerufene Ausgabe misst 3:55:54,6; im RSS ist eine abweichende Laufzeit angegeben.
+  Quellenzugriff am 2026-11-28. Bereitgestellte MP3 lokal mit Whisper (base, Deutsch) transkribiert und ausgewählte Textfenster gelesen. Automatische Textgrundlage, keine durchgängige Hör- oder Bildkontrolle. Zeitangaben näherungsweise. Automatische Textfundstelle in der offiziellen Podcastaufnahme.
+
+- [Times of Israel: Englische Fassung des Rubinstein-Interviews](https://www.timesofisrael.com/no-doubt-netanyahu-preventing-hostage-deal-charges-ex-spokesman-of-families-forum/) · Englischsprachige Fassung vom 26. April 2024; keine zweite unabhängige Quelle.
+  Quellenzugriff am 2026-11-29. Passage zum Zeitpunkt, zur Bedingung, zur Gruppe der Geiseln und zum berichteten Umgang Israels gelesen. Rückblickende Aussage, kein unabhängiger Nachweis des Vorschlags.
+
+- [Katar: Bekanntgabe der Feuerpause und Geiselfreilassungen im November 2023](https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/1445/05/09/official-spokesperson-for-ministry-of-foreign-affairs-humanitarian-pause-in-gaza-starts-on-friday-morning) · Offizieller Bericht über die im November vereinbarte Feuerpause.
+  Quellenzugriff am 2026-11-29. Zeitgenössische Mitteilung des Vermittlers; sie betrifft eine andere Vereinbarung als den behaupteten Oktobervorschlag. Davon getrennte, später bestätigte Vereinbarung.
+
+### Offene Fragen und Unsicherheiten
+
+- Gibt es eine zeitgenössische Dokumentation des konkreten Vorschlags oder eine Bestätigung aus dem Vermittlerkreis?
+
+## Ro-IDk_Zrns-A0055
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Die israelische Regierung habe den berichteten frühen Vorschlag abgelehnt.
+
+Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [01:45:58–01:46:02](https://www.youtube.com/watch?v=Ro-IDk_Zrns&t=6358s) · nicht bestaetigt; Kandidat: Tarek Baé · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Originalbeschreibung und Frage-Antwort-Zusammenhang
+
+Grundlage des Aussagebezugs: Automatische Textfassung im Zusammenhang.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Sinngemäße Paraphrase, kein wörtliches Zitat.
+
+Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Rubinstein behauptet auch die Ablehnung, legt dafür aber in diesem Interview keine Unterlagen oder unabhängige Bestätigung vor. Weder die Existenz des konkreten Angebots noch eine Entscheidung darüber ist durch die Veröffentlichung dieses Berichts allein nachgewiesen.
+
+Grundlage der Bewertung: [Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.
+
+Uebernahme: Erstprüfung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen.
+
+### Zugeordnete Quellen
+
+- [YouTube-Original: Ben Berndt im Gespräch mit Tarek Baé](https://www.youtube.com/watch?v=Ro-IDk_Zrns) · 28.11.2026; 3:55:55; Originaltitel und Kapitel.
+  Quellenzugriff am 2026-11-28. Öffentliche Metadaten des offiziellen YouTube-Uploads geprüft. Die automatisch erzeugte deutsche Untertitelspur war ausgewiesen, lieferte im Abruf aber keinen Text. Originalfolge und Kapitel.
+
+- [Offizieller Podcast-Feed: Folge 357](https://feeds.megaphone.fm/UNGESKRIPTETMEDIAGMBH9200557996) · Audioepisode mit Tarek Baé; die konkret abgerufene Ausgabe misst 3:55:54,6; im RSS ist eine abweichende Laufzeit angegeben.
+  Quellenzugriff am 2026-11-28. Bereitgestellte MP3 lokal mit Whisper (base, Deutsch) transkribiert und ausgewählte Textfenster gelesen. Automatische Textgrundlage, keine durchgängige Hör- oder Bildkontrolle. Zeitangaben näherungsweise. Automatische Textfundstelle in der offiziellen Podcastaufnahme.
+
+- [Times of Israel: Englische Fassung des Rubinstein-Interviews](https://www.timesofisrael.com/no-doubt-netanyahu-preventing-hostage-deal-charges-ex-spokesman-of-families-forum/) · Englischsprachige Fassung vom 26. April 2024; keine zweite unabhängige Quelle.
+  Quellenzugriff am 2026-11-29. Passage zum Zeitpunkt, zur Bedingung, zur Gruppe der Geiseln und zum berichteten Umgang Israels gelesen. Aussage über die angebliche Ablehnung; kein Entscheidungsprotokoll.
+
+### Offene Fragen und Unsicherheiten
+
+- Lässt sich eine Entscheidung zu genau diesem Vorschlag unabhängig belegen?
+
+## Ro-IDk_Zrns-A0056
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Israelische Sicherheitsstellen verfügten vor dem 7. Oktober über Warnsignale, die nicht richtig ausgewertet wurden.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [01:37:00–01:37:16](https://www.youtube.com/watch?v=Ro-IDk_Zrns&t=5820s) · nicht bestaetigt; Kandidat: Tarek Baé · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Originalbeschreibung und Frage-Antwort-Zusammenhang
+
+Grundlage des Aussagebezugs: Automatische Textfassung im Zusammenhang.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Sinngemäße Paraphrase, kein wörtliches Zitat.
+
+Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Die nachträgliche Untersuchung der israelischen Streitkräfte bestätigt, dass in der Nacht vor dem Angriff verschiedene Hinweise vorlagen, die bei angemessener Auswertung eine erhebliche Warnung gerechtfertigt hätten. Daraus folgt nicht, dass Datum oder Umfang vorher eindeutig erkannt worden waren oder dass die Regierung eine entsprechende Warnung erhielt.
+
+Grundlage der Bewertung: [Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.
+
+Uebernahme: Erstprüfung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen.
+
+### Zugeordnete Quellen
+
+- [YouTube-Original: Ben Berndt im Gespräch mit Tarek Baé](https://www.youtube.com/watch?v=Ro-IDk_Zrns) · 28.11.2026; 3:55:55; Originaltitel und Kapitel.
+  Quellenzugriff am 2026-11-28. Öffentliche Metadaten des offiziellen YouTube-Uploads geprüft. Die automatisch erzeugte deutsche Untertitelspur war ausgewiesen, lieferte im Abruf aber keinen Text. Originalfolge und Kapitel.
+
+- [Offizieller Podcast-Feed: Folge 357](https://feeds.megaphone.fm/UNGESKRIPTETMEDIAGMBH9200557996) · Audioepisode mit Tarek Baé; die konkret abgerufene Ausgabe misst 3:55:54,6; im RSS ist eine abweichende Laufzeit angegeben.
+  Quellenzugriff am 2026-11-28. Bereitgestellte MP3 lokal mit Whisper (base, Deutsch) transkribiert und ausgewählte Textfenster gelesen. Automatische Textgrundlage, keine durchgängige Hör- oder Bildkontrolle. Zeitangaben näherungsweise. Automatische Textfundstelle in der offiziellen Podcastaufnahme.
+
+- [Israelische Streitkräfte: Zusammenfassung der Nachprüfung zum 7. Oktober](https://www.idf.il/315803/) · Bewertung der internen Untersuchungen durch das Expertenteam unter Sami Turgeman.
+  Quellenzugriff am 2026-11-29. Hebräische Zusammenfassung der Streitkräfte zu den in der Nacht angefallenen Informationen und ihrer Fehleinschätzung gelesen. Interne Nachprüfung unterscheidet vorhandene Informationen von der damals daraus gezogenen Einschätzung.
 
 ### Offene Fragen und Unsicherheiten
 
