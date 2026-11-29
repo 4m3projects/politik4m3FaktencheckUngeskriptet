@@ -145,7 +145,7 @@ async function step(name, fn) {
   await step('Echte Daten: Detailseite zeigt Rolle und Reaktionsabschnitt, Direktlinks funktionieren', async () => {
     assert.match(await open(urlOf(real), '#/video/mlxFA9T88I0'), /Originalinterview/);
     const tabs = await page.$$eval('.tabs a', a => a.map(x => [x.innerText, x.getAttribute('href')]));
-    assert.deepEqual(tabs.find(x => /^Reaktionen/.test(x[0])), ['Reaktionen (1)', '#/video/mlxFA9T88I0/reaktionen'], 'Reiter Reaktionen in der Reiterleiste');
+    assert.deepEqual(tabs.find(x => /^Reaktionen/.test(x[0])), ['Reaktionen 1', '#/video/mlxFA9T88I0/reaktionen'], 'Reiter Reaktionen in der Reiterleiste');
     const t = await open(urlOf(real), '#/video/mlxFA9T88I0/reaktionen');
     assert.match(t, /Reaktionen und weitere Faktenchecks/);
     assert.match(t, /Alfred räumt auf/);
@@ -173,9 +173,46 @@ async function step(name, fn) {
       assert.ok(Math.abs(now - before) <= 2, `${label}: Leiste bei ${now} px statt ${before} px`);
       assert.ok(await page.evaluate(() => window.scrollY) > 0, label + ': nicht nach oben gesprungen');
     }
-    await open(urlOf(real), '#/video/mlxFA9T88I0/reaktionen');
-    assert.equal(await page.evaluate(() => window.scrollY), 0, 'Direktaufruf beginnt oben');
   });
+
+  await step('Reaktionen: Klick auf den Hinweis im Kopf scrollt zum Abschnitt und hebt ihn hervor', async () => {
+    const tabsAtTop = async () => {
+      const [t, bar] = await page.evaluate(() => [document.querySelector('#inhalt .tabs').getBoundingClientRect().top, document.querySelector('.topbar').getBoundingClientRect().height]);
+      return Math.abs(t - bar - 8) <= 3;
+    };
+    const waitTop = () => page.waitForFunction(() => {
+      const t = document.querySelector('#inhalt .tabs')?.getBoundingClientRect().top;
+      const bar = document.querySelector('.topbar').getBoundingClientRect().height;
+      return t != null && Math.abs(t - bar - 8) <= 3;
+    }, null, { timeout: 5000 });
+    for (const w of [1280, 390]) {
+      await page.setViewportSize({ width: w, height: 800 });
+      await open(B, '#/video/' + F.O1);
+      assert.equal(await page.evaluate(() => window.scrollY), 0);
+      const cta = await page.$eval('.role-line a.rel-cta', a => [a.getAttribute('href'), a.innerText]);
+      assert.equal(cta[0], '#/video/' + F.O1 + '/reaktionen');
+      assert.match(cta[1], /2 zugeordnete Reaktionen ansehen/);
+      assert.match(await page.innerText('#inhalt .tabs'), /Reaktionen\s*2/);
+      assert.ok(await page.$('#inhalt .tabs .tab-count.has'), 'Zähler im Reiter hervorgehoben');
+      await page.click('.role-line a.rel-cta');
+      await page.waitForFunction(() => document.querySelector('#reaktionen.flash'));
+      await waitTop();
+      assert.ok(await page.evaluate(() => window.scrollY) > 0, w + 'px: zum Abschnitt gescrollt');
+      assert.equal(await page.evaluate(() => document.activeElement?.id), 'h-reaktionen', 'Fokus auf der Abschnittsüberschrift');
+      /* Erneuter Klick ohne Hashwechsel: wieder hinscrollen. */
+      await page.evaluate(() => window.scrollTo(0, 0));
+      await page.click('.role-line a.rel-cta');
+      await waitTop();
+      assert.ok(await tabsAtTop());
+    }
+    await page.setViewportSize({ width: 1280, height: 900 });
+    await open(B, '#/video/' + F.O1 + '/reaktionen');
+    await waitTop();
+    assert.ok(await page.evaluate(() => window.scrollY) > 0, 'Direktaufruf zeigt den Abschnitt');
+    await open(B, '#/');
+    assert.ok(await page.$('a.card .rel-hint'), 'Startseitenkarte hebt vorhandene Reaktionen hervor');
+  });
+
 
   await step('Berichtswechsel: springt zum Anfang des gewählten Berichts statt nach oben', async () => {
     for (const w of [1280, 390]) {

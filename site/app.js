@@ -706,7 +706,7 @@ function roleLine(v) {
   if (!m) return `<p class="role-line small">${shortBadge(v)}Noch nicht als Original oder Reaktion eingeordnet.</p>`;
   if (m.role === 'original') {
     const n = (state.rel.byOriginal.get(v.id) || []).length;
-    return `<p class="role-line">${shortBadge(v)}<span class="badge kind">Originalinterview</span>${n ? ` <a href="#/video/${esc(v.id)}/reaktionen">${n} zugeordnete Reaktion${n === 1 ? '' : 'en'}</a>` : ''}</p>`;
+    return `<p class="role-line">${shortBadge(v)}<span class="badge kind">Originalinterview</span>${n ? ` <a class="rel-cta" href="#/video/${esc(v.id)}/reaktionen">${n} zugeordnete Reaktion${n === 1 ? '' : 'en'} ansehen <span aria-hidden="true">↓</span></a>` : ''}</p>`;
   }
   const origs = (state.rel.byReaction.get(v.id) || []).map(r => `<a href="#/video/${esc(r.originalVideoId)}">${esc(videoName(r.originalVideoId))}</a>`);
   return `<p class="role-line">${shortBadge(v)}<span class="badge kind">${esc(reactionTypeName(m.reactionType))}</span> von ${channelLink(m.channel)}${origs.length ? ` · bezieht sich auf: ${origs.join(', ')}` : ''}</p>`;
@@ -847,7 +847,7 @@ async function pageHome() {
         <p class="meta">${claims.length} strukturierte Aussagen · ${claims.filter(c => c.status === 'Abgeschlossen').length} abgeschlossen${scope && scope.totalLegacyPoints ? ` · ${scope.totalLegacyPoints - scope.unmigratedLegacyPoints} von ${scope.totalLegacyPoints} Prüfpunkten des Erststands strukturiert` : ''}</p>`
         : '<p class="meta">Noch keine strukturierten Aussagen; Berichte als Text verfügbar.</p>'}
       ${rhetSummary(v, false)}
-      ${v.video?.role === 'original' ? `<p class="meta">${nReact ? `${nReact} zugeordnete Reaktion${nReact === 1 ? '' : 'en'} und weitere Faktenchecks` : 'Noch keine Reaktionen zugeordnet'}</p>` : ''}
+      ${v.video?.role === 'original' ? `<p class="meta${nReact ? ' rel-hint' : ''}">${nReact ? `${nReact} zugeordnete Reaktion${nReact === 1 ? '' : 'en'} und weitere Faktenchecks` : 'Noch keine Reaktionen zugeordnet'}</p>` : ''}
       <span class="more">Zum Faktencheck →</span>
     </a>`;
   };
@@ -1171,6 +1171,11 @@ function videoCrumbs(v) {
   return `<nav class="crumbs" aria-label="Brotkrumen"><a href="#/">Faktenchecks</a> / ${origs.length ? origs.join(' · ') + ' / ' : ''}<span aria-current="page">${esc(v.video?.title || v.title || v.id)}</span></nav>`;
 }
 
+/* Reiter „Reaktionen“ mit Zählerblase; vorhandene Reaktionen hervorgehoben, damit man sie bemerkt. */
+function relTabLabel(n) {
+  return `Reaktionen <span class="tab-count${n ? ' has' : ''}">${n}</span>`;
+}
+
 function videoHeader(v, tab) {
   const scope = v.data?.scope;
   const youtubeUrl = scope?.videoUrl || v.video?.videoUrl;
@@ -1182,7 +1187,7 @@ function videoHeader(v, tab) {
     v.data ? ['aussagen', `#/video/${v.id}`, 'Aussagen'] : null,
     playerPath ? ['video', playerPath, 'Video mit Faktencheck'] : null,
     ['berichte', `#/video/${v.id}/bericht/README.md`, 'Berichte'],
-    v.video?.role === 'original' ? ['reaktionen', `#/video/${v.id}/reaktionen`, `Reaktionen (${(state.rel.byOriginal.get(v.id) || []).length})`] : null,
+    v.video?.role === 'original' ? ['reaktionen', `#/video/${v.id}/reaktionen`, relTabLabel((state.rel.byOriginal.get(v.id) || []).length)] : null,
     v.video?.role === 'reaction' ? ['reaktionen', `#/video/${v.id}/reaktionen`, 'Bezug zum Original'] : null,
   ].filter(Boolean);
   return `${videoCrumbs(v)}
@@ -1406,12 +1411,15 @@ async function pageRelations(id) {
   const v = await loadVideo(id);
   if (!v.video) { location.replace(`#/video/${id}`); return; }
   const html = await relationsSection(v);
+  /* Kommt man von einer Ansicht desselben Videos (gleicher Kopf), bleibt die Position, damit der Sprung zum
+     Abschnitt von dort aus sichtbar weich nach unten gleitet (revealRelations). */
+  const same = main()?.querySelector('[data-share-video]')?.dataset.shareVideo === id;
   setPage(`<div class="wrap">
     ${videoHeader(v, 'reaktionen')}
     ${html}
   </div>`, 'start');
   document.title = (v.video.role === 'original' ? 'Reaktionen: ' : 'Bezug zum Original: ') + v.title + ' – Politik4M3 Faktencheck Ungeskriptet';
-  window.scrollTo(0, 0);
+  if (!same) window.scrollTo(0, 0);
 }
 
 async function pageMethod() {
@@ -1653,10 +1661,50 @@ async function route() {
   /* Fertig gezeichnete Ansicht kennzeichnen (für Browsertests und Hilfsmittel; ohne Wirkung auf die Darstellung). */
   if (hash === location.hash && document.documentElement) document.documentElement.dataset.route = hash;
   if (hash !== location.hash || anchored) return;
+  const rel = isRelationsHash(hash);
   if (jump) keepTabsInView(jump);
   else if (rjump) showReportStart(rjump);
+  else if (rel) revealRelations(!first);
   else if (!first) focusNewPage();
+  if (rel) flashRelations();
 }
+
+/* Reaktionen: Der Videokopf ist lang, der Abschnitt steht darunter. Ohne Sprung merkt man nach dem Klick auf
+   „… zugeordnete Reaktionen“ nicht, dass sich etwas geändert hat. Daher die Reiterleiste unter die Kopfleiste
+   scrollen (weich, außer bei reduzierter Bewegung oder beim ersten Aufruf) und den Abschnitt kurz hervorheben.
+   Ein Reiterklick behält dagegen seine Position (keepTabsInView), der Abschnitt steht dann direkt darunter. */
+function isRelationsHash(hash) { return /^#\/video\/[^/]+\/reaktionen$/.test(hash || ''); }
+function relationsSectionEl() { return main()?.querySelector('#reaktionen, #bezuege'); }
+function revealRelations(smooth) {
+  const sec = relationsSectionEl();
+  if (!sec) return;
+  const t = main().querySelector('.tabs') || sec;
+  const bar = document.querySelector('.topbar');
+  const y = Math.max(0, window.scrollY + t.getBoundingClientRect().top - (bar ? bar.getBoundingClientRect().height : 0) - 8);
+  const calm = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  window.scrollTo({ top: y, behavior: smooth && !calm ? 'smooth' : 'auto' });
+  if (!smooth) return;
+  const h = sec.querySelector('h2');
+  if (h) { if (!h.hasAttribute('tabindex')) h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); }
+}
+function flashRelations() {
+  const sec = relationsSectionEl();
+  if (!sec) return;
+  sec.classList.remove('flash');
+  void sec.offsetWidth; /* Animation neu starten */
+  sec.classList.add('flash');
+  clearTimeout(state.flashTimer);
+  state.flashTimer = setTimeout(() => sec.classList.remove('flash'), 2000);
+}
+/* Erneuter Klick auf einen Reaktionen-Link der schon offenen Ansicht: kein hashchange, also selbst hinscrollen. */
+if (typeof document !== 'undefined') document.addEventListener('click', e => {
+  if (e.defaultPrevented || e.button !== 0 || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  const a = e.target.closest?.('a[href]');
+  if (!a || a.getAttribute('href') !== location.hash || !isRelationsHash(location.hash)) return;
+  e.preventDefault();
+  revealRelations(true);
+  flashRelations();
+});
 
 /* Nach einem Seitenwechsel die Hauptüberschrift fokussieren, damit Screenreader und Tastatur auf der neuen Seite
    beginnen. Nur wenn der Fokus nicht schon sinnvoll im Inhalt liegt (z. B. auf einer gezielt geöffneten Aussage oder
