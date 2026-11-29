@@ -107,64 +107,33 @@ jobs:
             node scripts/wissen.js aenderung --basis FETCH_HEAD
           fi
 
+      - name: Seitenaufbau testen
+        run: node --test site/build-site-test.js
+
       - name: Webseite zusammenstellen
         env:
           OUT: ${{ runner.temp }}/site
         run: |
           set -euo pipefail
-          rm -rf "$OUT"
-          mkdir -p "$OUT/daten"
-          cp site/index.html site/style.css site/app.js site/sync.js site/video.js site/relations.js site/rhetoric.js site/faktenindex.js site/pruefstand.js site/faktenindex-ui.js site/rangliste.js site/wissen.js site/gegendarstellung.js site/themen.js site/favicon.svg site/favicon.ico site/apple-touch-icon.png "$OUT/"
-          # Versionsparameter je Commit: Browser und GitHub-Pages-Cache laden nach jedem Deploy alle Skripte neu
-          # und mischen keine alten und neuen Dateien.
-          ver="${GITHUB_SHA:0:12}"
-          sed -i -E "s#(src|href)=\"(style\.css|app\.js|sync\.js|video\.js|relations\.js|rhetoric\.js|faktenindex\.js|pruefstand\.js|faktenindex-ui\.js|rangliste\.js|wissen\.js|gegendarstellung\.js|themen\.js)\"#\1=\"\2?v=${ver}\"#g" "$OUT/index.html"
-          test "$(grep -c "?v=${ver}" "$OUT/index.html")" -eq 13
-          # Kompaktes Verzeichnis der Wissensdatenbank (Themen, Einträge, Aussagen mit Themen) für die Themenseiten.
-          node scripts/wissen.js export "$OUT/daten/wissen.json"
-          # Verlauf je Video (Seite „Verlauf“), berechnet aus der Git-Historie von faktenchecks/ (fetch-depth: 0).
-          node scripts/verlauf.js export "$OUT/daten/verlauf.json"
-          if [[ -f faktenchecks/beziehungen.json ]]; then jq -c . faktenchecks/beziehungen.json > "$OUT/daten/beziehungen.json"; else echo '{"schemaVersion":1,"relations":[]}' > "$OUT/daten/beziehungen.json"; fi
-          videos='[]'
-          for dir in faktenchecks/*/; do
-            id=$(basename "$dir")
-            [[ "$id" =~ ^[A-Za-z0-9_-]{11}$ ]] || continue
-            [[ -f "$dir/README.md" ]] || continue
-            mkdir -p "$OUT/daten/$id"
-            files=$(cd "$dir" && find . -type f -name '*.md' | sed 's|^\./||' | LC_ALL=C sort)
-            while IFS= read -r f; do
-              [[ -n "$f" ]] || continue
-              mkdir -p "$OUT/daten/$id/$(dirname "$f")"
-              cp "$dir/$f" "$OUT/daten/$id/$f"
-            done <<< "$files"
-            structured=false
-            if [[ -f "$dir/strukturiert/aussagen.json" ]]; then
-              structured=true
-              mkdir -p "$OUT/daten/$id/strukturiert"
-              jq -c . "$dir/strukturiert/aussagen.json" > "$OUT/daten/$id/strukturiert/aussagen.json"
-              if [[ -f "$dir/strukturiert/statistik.json" ]]; then
-                jq -c . "$dir/strukturiert/statistik.json" > "$OUT/daten/$id/strukturiert/statistik.json"
-              fi
-            fi
-            meta=null
-            if [[ -f "$dir/video.json" ]]; then meta=$(jq -c . "$dir/video.json"); fi
-            rhetoric=false
-            if [[ -f "$dir/rhetorik.json" ]]; then
-              rhetoric=true
-              jq -c . "$dir/rhetorik.json" > "$OUT/daten/$id/rhetorik.json"
-            fi
-            title=$(grep -m1 '^# ' "$dir/README.md" | sed 's/^# //')
-            videos=$(jq -c --arg id "$id" --arg title "${title:-$id}" --argjson structured "$structured" --argjson rhetoric "$rhetoric" --argjson meta "$meta" \
-              --argjson files "$(printf '%s\n' "$files" | jq -R . | jq -sc 'map(select(length > 0))')" \
-              '. + [{id: $id, title: $title, structured: $structured, rhetoric: $rhetoric, files: $files, video: $meta}]' <<< "$videos")
-          done
-          jq -n --argjson videos "$videos" \
-            --arg commit "${GITHUB_SHA}" \
-            --arg repository "${GITHUB_REPOSITORY}" \
-            --arg generated "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
-            '{generated: $generated, commit: $commit, repository: $repository, videos: $videos}' > "$OUT/daten/index.json"
-          echo "Videos: $(jq '.videos | length' "$OUT/daten/index.json")"
+          node scripts/build-site.js "$OUT"
           find "$OUT" -type f | sort
+
+      - name: Playwright für die Browsertests bereitstellen (nur im Runner, nichts im Repository)
+        run: |
+          set -euo pipefail
+          npm install --no-save --no-audit --no-fund --prefix "$RUNNER_TEMP/pw" playwright@1.63.0
+          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium
+
+      - name: Browsertests (Startseite, Videoseite, Video-Ansicht, Reaktionen, Rhetorik, Themen, Krall)
+        env:
+          NODE_PATH: ${{ runner.temp }}/pw/node_modules
+        run: |
+          set -euo pipefail
+          for t in portal-browser-test browser-test relations-browser-test rhetoric-browser-test wissen-browser-test krall-browser-test; do
+            echo "::group::$t"
+            node "site/$t.js"
+            echo "::endgroup::"
+          done
 
       - name: Seitenartefakt hochladen
         if: github.event_name != 'pull_request'

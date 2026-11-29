@@ -14,8 +14,9 @@ Die Übersicht „Prüfstand aller Videos“ führt zusätzlich Originale und zu
 
 - `site/index.html`, `site/style.css`, `site/app.js`: statische Seite aus eigenem Code. Keine Fremdbibliotheken, keine externen Schriften, keine Tracker.
 - `site/sync.js`, `site/video.js`: Video-Ansicht mit zeitlich synchronisierten Aussagen (siehe unten). Das Originalvideo wird nur nach ausdrücklichem Klick über den offiziellen YouTube-Player eingebettet.
-- `site/sync-test.js`, `site/browser-test.js`: Tests; werden nicht veröffentlicht.
-- `.github/workflows/pages.yml`: führt `scripts/Test-Publication.ps1` und die Synchronisationstests aus, stellt die Seite zusammen und veröffentlicht sie bei einem Push auf `main` über GitHub Pages. Bei Pull Requests wird nur geprüft und testweise zusammengestellt, nicht veröffentlicht.
+- `*-test.js` und `*-fixtures.js` in `site/`: Tests und Testdaten; werden nicht veröffentlicht.
+- `scripts/build-site.js`: **einzige Stelle, die festlegt, was veröffentlicht wird** (siehe „Seitenaufbau“ unten). Workflow und Browsertests nutzen dieselben Funktionen.
+- `.github/workflows/pages.yml`: führt `scripts/Test-Publication.ps1`, die Daten- und Logiktests, `scripts/build-site.js` und alle Browsertests aus und veröffentlicht die Seite bei einem Push auf `main` über GitHub Pages. Bei Pull Requests wird nur geprüft und testweise zusammengestellt, nicht veröffentlicht.
 
 ## Welche Daten auf die Seite gelangen
 
@@ -42,7 +43,7 @@ In den Repository-Einstellungen unter **Settings → Pages → Build and deploym
 
 ## Lokale Vorschau
 
-Den Schritt „Webseite zusammenstellen“ aus dem Workflow in einer Bash-Umgebung (z. B. Git Bash oder WSL, mit `jq`) mit gesetzter Variable `OUT` ausführen und das Ausgabeverzeichnis über einen beliebigen lokalen Webserver öffnen. Direktes Öffnen der HTML-Datei ohne Server funktioniert wegen der Datenabrufe nicht.
+`node scripts/build-site.js <Zielordner>` ausführen (nur Node.js nötig) und den Zielordner über einen beliebigen lokalen Webserver öffnen, z. B. `python -m http.server` im Zielordner. Direktes Öffnen der HTML-Datei ohne Server funktioniert wegen der Datenabrufe nicht.
 
 ## Video mit Faktencheck (Video-Ansicht)
 
@@ -91,7 +92,7 @@ Ein weiterlaufender Zähler allein wird nie automatisch als Hauptvideozeit akzep
 ### Tests
 
 - `node --test site/sync-test.js` – 22 Tests der Synchronisationslogik, darunter simulierte Werbung (eigene Dauer, Zähler ab 0, Fortsetzung an alter und an anderer Stelle, Vorab-Werbung), unbekannte Dauer, manuelles Anhalten mit gesteuerter Uhr: genaue und ungefähre Zeitmarken, überlappende Aussagen, Wiederholungen, Pause, Seek vor/zurück (auch pausiert), Pufferung, doppelte Geschwindigkeit, Videoende, Fehler, Aufräumen, ungültige Zeitangaben und die echten Projektdaten. Läuft im Workflow.
-- `node site/browser-test.js` – 19 Browserprüfungen (inkl. Werbesimulation, Übernehmen-Knopf, Anhalten/Fortsetzen) mit Playwright/Chromium und einem nachgebildeten YouTube-Player (alle fremden Anfragen werden abgefangen): keine externe Anfrage vor dem Klick, nur `iframe_api` danach, `youtube-nocookie.com` als Host, Synchronisation, Sprung per Klick, Pause/Ende, Layouts, Großansicht mit Fokus und Escape, Fallback bei Fehler 150 und blockiertem Skript, Mobilansicht ohne horizontales Scrollen, bestehende Seiten. Nicht im Workflow, weil der Runner kein Playwright mitbringt.
+- `node site/browser-test.js` – 19 Browserprüfungen (inkl. Werbesimulation, Übernehmen-Knopf, Anhalten/Fortsetzen) mit Playwright/Chromium und einem nachgebildeten YouTube-Player (alle fremden Anfragen werden abgefangen): keine externe Anfrage vor dem Klick, nur `iframe_api` danach, `youtube-nocookie.com` als Host, Synchronisation, Sprung per Klick, Pause/Ende, Layouts, Großansicht mit Fokus und Escape, Fallback bei Fehler 150 und blockiertem Skript, Mobilansicht ohne horizontales Scrollen, bestehende Seiten. Läuft seit 29.11.2026 im Workflow (Playwright wird dort nur im Runner installiert, nichts davon gelangt ins Repository).
 
 ### Bekannte Grenzen
 
@@ -138,3 +139,14 @@ Erstellt von: Claude. Ein Klick auf einen Bericht (Berichtsnavigation oder Link 
 ## YouTube Shorts
 
 Videos mit `"format": "short"` in `video.json` (oder ohne `video.json` mit einer `/shorts/`-Adresse) tragen auf der Startseitenkarte und im Videokopf das Kennzeichen „Short“. In der Video-Ansicht steht der Player im Hochformat 9:16 und ist höchstens so hoch wie das Fenster; nebeneinander bekommt die Aussagenliste den übrigen Platz, untereinander ist der Player schmal und mittig. Die Faktenampel nutzt für Shorts eine eigene Mindestgrundlage (docs/FAKTENINDEX.md). Erfassung und Datenmodell: [SHORTS.md](SHORTS.md).
+
+## Seitenaufbau, Ladezeit und Bedienung (29.11.2026)
+
+Erstellt von: Claude, auf Auftrag von Jens, übernommen von der Hauptseite (dort seit 28.11.2026).
+
+- **Ein Aufbauskript** (`scripts/build-site.js`) statt Bash/jq im Workflow und eigener Nachbauten in jedem Browsertest. Es kopiert alle Seitendateien aus `site/` außer Tests und Testdaten und hängt an jede lokale Skript- und Stildatei in `index.html` automatisch `?v=<Commit>`. Es bricht ab, wenn `index.html` eine fehlende Datei einbindet oder ein Skript in `site/` nirgends eingebunden ist.
+- **Übersichtsdaten** (`daten/uebersicht.json`): Startseite, Methodik-Übersicht, Rangliste und Themenseiten laden eine kompakte Datei statt aller Aussagedateien und Berichte. `site/build-site-test.js` prüft, dass Faktenindex, Ampel, Klassen, Reihenfolge und README-Angaben daraus exakt dieselben sind wie aus den Volldaten; `site/portal-browser-test.js` vergleicht die gezeichneten Seiten mit und ohne Übersichtsdaten.
+- **Details der Aussagekarten erst beim Öffnen**: „Fundstellen, Quellen und Prüfgrundlage“ wird beim ersten Öffnen erzeugt. Die Textsuche durchsucht den Inhalt geschlossener Details weiterhin; Direktlinks auf eine Aussage öffnen und füllen sie sofort.
+- **Fokus nach Seitenwechsel** auf die Hauptüberschrift (ohne Scrollen); `<html>` trägt danach `data-route`, die Browsertests warten darauf.
+- **Handy-Kopfzeile**: Unter 720 px steht die Navigation in einer einzigen, waagerecht wischbaren Zeile. Lange Themenabzeichen und Commit-Kennungen brechen um, statt die Seite zu verbreitern.
+- **Link teilen**: Je Video erzeugt der Aufbau `video/<ID>/index.html` mit Titel, Beschreibung und Open-Graph-Angaben, die ohne Skript zur Videoseite weiterleitet. Als Vorschaubild dient das eigene Seitensymbol, nichts von YouTube.

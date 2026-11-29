@@ -10,7 +10,6 @@ const os = require('node:os');
 const path = require('node:path');
 const http = require('node:http');
 const assert = require('node:assert/strict');
-const { execFileSync } = require('node:child_process');
 const { chromium } = require('playwright');
 
 const ROOT = path.join(__dirname, '..');
@@ -18,24 +17,8 @@ const ROOT = path.join(__dirname, '..');
 /* Seite wie im Workflow zusammenstellen (vereinfachte Nachbildung, nur JSON-Daten). */
 function buildSite() {
   const out = fs.mkdtempSync(path.join(os.tmpdir(), 'p4m3-wissen-'));
-  for (const f of ['index.html', 'style.css', 'app.js', 'sync.js', 'video.js', 'relations.js', 'rhetoric.js', 'faktenindex.js', 'pruefstand.js', 'faktenindex-ui.js', 'rangliste.js', 'wissen.js', 'gegendarstellung.js', 'themen.js', 'favicon.svg', 'favicon.ico', 'apple-touch-icon.png']) fs.copyFileSync(path.join(__dirname, f), path.join(out, f));
-  fs.mkdirSync(path.join(out, 'daten'));
-  const videos = [];
-  const base = path.join(ROOT, 'faktenchecks');
-  for (const id of fs.readdirSync(base).filter(x => /^[A-Za-z0-9_-]{11}$/.test(x))) {
-    const dir = path.join(base, id);
-    const d = path.join(out, 'daten', id, 'strukturiert');
-    fs.mkdirSync(d, { recursive: true });
-    for (const f of ['aussagen.json', 'statistik.json']) if (fs.existsSync(path.join(dir, 'strukturiert', f))) fs.copyFileSync(path.join(dir, 'strukturiert', f), path.join(d, f));
-    fs.copyFileSync(path.join(dir, 'README.md'), path.join(out, 'daten', id, 'README.md'));
-    if (fs.existsSync(path.join(dir, 'rhetorik.json'))) fs.copyFileSync(path.join(dir, 'rhetorik.json'), path.join(out, 'daten', id, 'rhetorik.json'));
-    const title = (/^# (.+)$/m.exec(fs.readFileSync(path.join(dir, 'README.md'), 'utf8')) || [])[1] || id;
-    videos.push({ id, title, structured: fs.existsSync(path.join(dir, 'strukturiert', 'aussagen.json')), rhetoric: fs.existsSync(path.join(dir, 'rhetorik.json')), files: ['README.md'], video: JSON.parse(fs.readFileSync(path.join(dir, 'video.json'), 'utf8')) });
-  }
-  fs.copyFileSync(path.join(base, 'beziehungen.json'), path.join(out, 'daten', 'beziehungen.json'));
-  fs.writeFileSync(path.join(out, 'daten', 'index.json'), JSON.stringify({ generated: new Date().toISOString(), commit: 'test', repository: '4m3projects/politik4m3FaktencheckUngeskriptet', videos }));
+  require('../scripts/build-site.js').build(out, { commit: 'test' });
   const wf = path.join(out, 'daten', 'wissen.json');
-  execFileSync(process.execPath, [path.join(ROOT, 'scripts', 'wissen.js'), 'export', wf]);
   // Nur im Test: ein ausgedachter umgesetzter Korrekturvorgang, um das öffentliche Protokoll zu prüfen.
   const w = JSON.parse(fs.readFileSync(wf, 'utf8'));
   w.corrections = (w.corrections || []).concat({ id: 'UG-C9999', kind: 'Fehlbewertung', date: '2026-11-19', decidedBy: 'Test', basis: 'Testvorgang.', description: 'Testkorrektur für den Browsertest.',
@@ -62,8 +45,16 @@ async function step(name, fn) {
   catch (e) { results.push(['FAIL', name, e.message]); console.log('FAIL ' + name + '\n     ' + e.message.split('\n').join('\n     ')); }
 }
 
+let SITE_DIR = null;
+/* Erstes internes Hauptthema mit geprüften Aussagen (nicht öffentlich, weil zu wenige Videos es behandeln). */
+function internalTopic() {
+  const w = JSON.parse(fs.readFileSync(path.join(SITE_DIR, 'daten', 'wissen.json'), 'utf8'));
+  return (w.topicStats || []).find(t => !t.public && t.claims > 0 && !t.id.includes('/'))?.id;
+}
+
 (async () => {
   const dir = buildSite();
+  SITE_DIR = dir;
   const server = await serve(dir);
   const url = 'http://127.0.0.1:' + server.address().port + '/';
   const browser = await chromium.launch();
@@ -87,8 +78,13 @@ async function step(name, fn) {
     await page.waitForSelector('.topic-card');
     const names = await page.locator('.topic-card h3').allTextContents();
     for (const n of ['Klima', 'Energie', 'Geld', 'Staatsfinanzen']) assert.ok(names.includes(n), n + ' fehlt: ' + names.join(', '));
-    assert.ok(!names.includes('Argentinien'), 'Argentinien ist nur in einem Video ausreichend behandelt');
-    assert.ok((await page.locator('.topic-others').innerText()).includes('Argentinien'));
+    /* Ein internes Hauptthema (aus den gebauten Daten, ändert sich mit neuen Videos) steht getrennt, nicht als Karte. */
+    const internal = internalTopic();
+    assert.ok(internal, 'mindestens ein internes Thema');
+    const internalName = JSON.parse(fs.readFileSync(path.join(SITE_DIR, 'daten', 'wissen.json'), 'utf8')).topics.find(t => t.id === internal).name;
+    assert.ok(!names.includes(internalName), internalName + ' ist intern');
+    assert.ok((await page.locator('.topic-others').innerText()).toLowerCase().includes(internal.toLowerCase()) ||
+      (await page.locator('.topic-others').innerText()).includes(internalName));
     assert.equal(await page.locator('.mainnav a[aria-current="page"]').getAttribute('data-nav'), 'themen');
     await shot('themen');
   });
@@ -147,7 +143,7 @@ async function step(name, fn) {
     assert.equal(await items.locator('.occ-ampel .ampel').count(), await items.count(), 'Video-Ampel je Eintrag');
     for (const it of await items.all()) {
       const vid = (await it.locator('a[href^="#/video/"]').first().getAttribute('href')).split('/')[2];
-      const expect = await page.evaluate(id => { const v = state.videos.get(id); return FactIndex.rate(v.data, v.video).key; }, vid);
+      const expect = await page.evaluate(async id => { const v = await loadVideo(id); return FactIndex.rate(v.data, v.video).key; }, vid);
       assert.match(await it.locator('.occ-ampel .ampel').getAttribute('class'), new RegExp('ampel-' + expect + '\\b'), vid);
     }
     assert.match(await items.first().innerText(), /Diese Aussage:/);
@@ -178,8 +174,8 @@ async function step(name, fn) {
     }
   });
   await step('Internes Thema ist erreichbar und gekennzeichnet', async () => {
-    await page.goto(url + '#/thema/argentinien');
-    await page.waitForSelector('h1');
+    await page.goto(url + '#/thema/' + internalTopic());
+    await page.waitForFunction(h => document.documentElement.dataset.route === h, '#/thema/' + internalTopic());
     assert.match(await page.locator('.video-head').innerText(), /noch keine eigene Kategorie/);
   });
   await step('Videoseite zeigt Themen-Chips', async () => {

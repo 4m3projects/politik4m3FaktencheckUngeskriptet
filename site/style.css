@@ -171,6 +171,20 @@ p { margin: 0 0 1em; }
 .mainnav a { color: var(--text-2); text-decoration: none; padding: 6px 10px; border-radius: 8px; font-size: .95rem; }
 .mainnav a:hover { background: var(--surface-2); color: var(--text); }
 .mainnav a[aria-current="page"] { background: var(--accent-soft); color: var(--accent-ink); }
+/* Schmale Bildschirme: Die Kopfzeile bleibt oben stehen. Die Navigation steht deshalb in einer einzigen, waagerecht
+   wischbaren Zeile statt in zwei Zeilen, damit die Kopfzeile nicht ein Fünftel des Bildschirms belegt. */
+@media (max-width: 719px) {
+  .topbar-inner { min-height: 52px; row-gap: 0; }
+  .mainnav {
+    flex-wrap: nowrap; width: calc(100% + 32px); margin: 0 -16px; padding: 0 28px 6px 16px;
+    overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+    mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
+  }
+  /* Titelbereich darf schrumpfen und umbrechen; sonst verbreitert ein langer Titel die Kopfzeile über den Bildschirm. */
+  .topbar-inner > :not(.mainnav) { min-width: 0; max-width: 100%; }
+  .mainnav::-webkit-scrollbar { display: none; }
+  .mainnav a { flex: none; padding: 6px 9px; font-size: .92rem; }
+}
 
 main { padding: 0 0 64px; min-height: 60vh; }
 main:focus { outline: none; }
@@ -261,6 +275,8 @@ a.card:hover { transform: translateY(-2px); border-color: var(--line-strong); }
 .vc-item[tabindex="-1"]:focus-visible, .result-count[tabindex="-1"]:focus-visible {
   outline: 2px solid var(--accent); outline-offset: 2px;
 }
+/* Nach einem Seitenwechsel bekommt die Hauptüberschrift den Fokus (app.js focusNewPage); sie ist kein Bedienelement. */
+main h1[tabindex="-1"]:focus { outline: none; }
 @media (pointer: coarse) { .legend-filter { min-height: 44px; } }
 
 
@@ -402,7 +418,7 @@ a.card:hover { transform: translateY(-2px); border-color: var(--line-strong); }
 .prose ul, .prose ol { padding-left: 1.3em; margin: 0 0 1em; }
 .prose li { margin: .2em 0; }
 .prose a { overflow-wrap: anywhere; }
-.prose code { font-family: var(--mono); font-size: .9em; background: var(--surface-2); padding: 1px 5px; border-radius: 4px; }
+.prose code { font-family: var(--mono); font-size: .9em; background: var(--surface-2); padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
 .prose pre { background: var(--surface-2); padding: 12px; border-radius: 8px; overflow-x: auto; font-size: .85rem; }
 .prose pre code { background: none; padding: 0; }
 .table-wrap { overflow-x: auto; margin: 0 0 1em; }
@@ -594,6 +610,8 @@ a.person-link:hover { border-color: var(--accent); transform: translateY(-2px); 
 .cmp .sources { padding-left: 18px; overflow-wrap: anywhere; }
 @media (max-width: 700px) { .cmp-grid { grid-template-columns: 1fr; } }
 .btn-note { margin: 8px 0 0; color: var(--text-2); max-width: 70ch; }
+.share-status { margin: 6px 0 0; color: var(--text-2); overflow-wrap: anywhere; }
+.share-status:empty { display: none; }
 
 /* YouTube-Vorschaubilder (nur nach Zustimmung) */
 .thumb-ask { margin: 0 0 16px; }
@@ -687,7 +705,7 @@ a .ampel[data-ampel-key] { cursor: pointer; }
 
 /* ---------- Themen-Wissensdatenbank (themen.js) ---------- */
 .topic-line { margin: 0 0 12px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-.topic-chip { text-decoration: none; }
+.topic-chip { text-decoration: none; white-space: normal; max-width: 100%; }
 .topic-chip:hover { border-color: var(--accent); color: var(--text); }
 .topic-internal { opacity: .8; }
 .topic-others { display: flex; flex-wrap: wrap; gap: 6px; }

@@ -17,45 +17,10 @@ const ROOT = path.join(__dirname, '..');
 const VIDEO = 'mlxFA9T88I0';
 
 /* Seite wie im Workflow zusammenstellen (vereinfachte Nachbildung). */
+/* Seite mit demselben Aufbau wie der Workflow (scripts/build-site.js). */
 function buildSite() {
   const out = fs.mkdtempSync(path.join(os.tmpdir(), 'p4m3-site-'));
-  for (const f of ['index.html', 'style.css', 'app.js', 'sync.js', 'video.js', 'relations.js', 'rhetoric.js', 'faktenindex.js', 'pruefstand.js', 'faktenindex-ui.js', 'rangliste.js', 'wissen.js', 'gegendarstellung.js', 'themen.js', 'favicon.svg', 'favicon.ico', 'apple-touch-icon.png']) fs.copyFileSync(path.join(__dirname, f), path.join(out, f));
-  const videos = [];
-  const base = path.join(ROOT, 'faktenchecks');
-  for (const id of fs.readdirSync(base).filter(x => /^[A-Za-z0-9_-]{11}$/.test(x))) {
-    const dir = path.join(base, id);
-    const files = [];
-    const walk = rel => {
-      for (const e of fs.readdirSync(path.join(dir, rel), { withFileTypes: true })) {
-        const r = rel ? rel + '/' + e.name : e.name;
-        if (e.isDirectory()) walk(r);
-        else if (e.name.endsWith('.md')) files.push(r);
-      }
-    };
-    walk('');
-    files.sort();
-    for (const f of files) {
-      fs.mkdirSync(path.dirname(path.join(out, 'daten', id, f)), { recursive: true });
-      fs.copyFileSync(path.join(dir, f), path.join(out, 'daten', id, f));
-    }
-    const structured = fs.existsSync(path.join(dir, 'strukturiert', 'aussagen.json'));
-    if (structured) for (const f of ['aussagen.json', 'statistik.json']) {
-      const p = path.join(dir, 'strukturiert', f);
-      if (fs.existsSync(p)) fs.copyFileSync(p, path.join(out, 'daten', id, 'strukturiert', f));
-    }
-    const title = (/^# (.+)$/m.exec(fs.readFileSync(path.join(dir, 'README.md'), 'utf8')) || [])[1] || id;
-    const metaPath = path.join(dir, 'video.json');
-    const rhetPath = path.join(dir, 'rhetorik.json');
-    const rhetoric = fs.existsSync(rhetPath);
-    if (rhetoric) { fs.mkdirSync(path.join(out, 'daten', id), { recursive: true }); fs.copyFileSync(rhetPath, path.join(out, 'daten', id, 'rhetorik.json')); }
-    videos.push({ id, title, structured, rhetoric, files, video: fs.existsSync(metaPath) ? JSON.parse(fs.readFileSync(metaPath, 'utf8')) : null });
-  }
-  fs.copyFileSync(path.join(base, 'beziehungen.json'), path.join(out, 'daten', 'beziehungen.json'));
-  fs.writeFileSync(path.join(out, 'daten', 'index.json'), JSON.stringify({ generated: new Date().toISOString(), commit: 'test', repository: '4m3projects/politik4m3Facktencheck', videos }));
-  /* Wissensverzeichnis wie im Workflow (node scripts/wissen.js export). */
-  require('node:child_process').execFileSync(process.execPath, [path.join(__dirname, '..', 'scripts', 'wissen.js'), 'export', path.join(out, 'daten', 'wissen.json')]);
-  /* Verlauf wie im Workflow (node scripts/verlauf.js export). */
-  require('node:child_process').execFileSync(process.execPath, [path.join(__dirname, '..', 'scripts', 'verlauf.js'), 'export', path.join(out, 'daten', 'verlauf.json')]);
+  require('../scripts/build-site.js').build(out, { commit: 'test' });
   return out;
 }
 
@@ -151,14 +116,26 @@ async function assertVerdictJump(page, dropdown, selector, key) {
     await page.goto(base + '#/');
     await page.waitForSelector('#pruefstand tbody tr');
     const row = id => page.locator('#pruefstand tbody tr').filter({ has: page.locator(`a[href="#/video/${id}"]`) });
-    assert.match(await row('OQnvClWgN-g').textContent(), /mindestens 68/);
-    assert.match(await row('QxMuH1bjMwo').textContent(), /Analyse läuft noch/);
-    assert.match(await row('QxMuH1bjMwo').textContent(), /mindestens 67/);
-    assert.match(await row('Xw2tAp6UouE').textContent(), /Originalfundstellen und Quellen/);
+    /* Erwartung aus den gebauten Daten: jede Hürde aus FactProgress.audit steht in der Zeile ihres Videos. */
+    const FactProgress = require('./pruefstand.js');
+    const FactIndex = require('./faktenindex.js');
+    const index = JSON.parse(fs.readFileSync(path.join(dir, 'daten', 'index.json'), 'utf8'));
+    let most = null, checked = 0;
+    for (const v of index.videos) {
+      const data = v.structured ? JSON.parse(fs.readFileSync(path.join(dir, 'daten', v.id, 'strukturiert', 'aussagen.json'), 'utf8')) : null;
+      const text = await row(v.id).textContent();
+      for (const b of FactProgress.audit(data, v.video).blockers) { assert.ok(text.includes(b.text), v.id + ': ' + b.text); checked++; }
+      if (data) {
+        const pending = data.claims.filter(c => (!c.verdict && ['Offen', 'In Bearbeitung'].includes(c.status)) || FactIndex.classify(c) === 'zuordnung_offen').length;
+        if (pending) assert.ok(text.includes(`${pending} offene Prüfaufgaben`), v.id + ': ' + pending + ' offen');
+        if (!most || pending > most.pending) most = { id: v.id, pending };
+      }
+    }
+    assert.ok(checked > 0, 'mindestens eine Ampel-Hürde geprüft');
     await page.setViewportSize({ width: 390, height: 844 });
-    await page.goto(base + '#/video/QxMuH1bjMwo/pruefaufgaben');
+    await page.goto(base + `#/video/${most.id}/pruefaufgaben`);
     await page.waitForSelector('#pruefaufgaben');
-    assert.match(await page.locator('#pruefaufgaben').textContent(), /18 weitere/);
+    if (most.pending) assert.match(await page.locator('#pruefaufgaben').textContent(), new RegExp(most.pending + ' offene Prüfaufgaben'));
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
     if (shots) await page.screenshot({ path: path.join(shots, 'ampel-pruefaufgaben-mobil.png'), fullPage: true });
     await page.setViewportSize({ width: 1360, height: 860 });

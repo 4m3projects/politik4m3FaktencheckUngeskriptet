@@ -13,44 +13,18 @@ const assert = require('node:assert/strict');
 const { chromium } = require('playwright');
 
 const ROOT = path.join(__dirname, '..');
-const SITE_FILES = ['index.html', 'style.css', 'app.js', 'sync.js', 'video.js', 'relations.js', 'rhetoric.js', 'faktenindex.js', 'pruefstand.js', 'faktenindex-ui.js', 'rangliste.js', 'wissen.js', 'gegendarstellung.js', 'themen.js', 'favicon.svg', 'favicon.ico', 'apple-touch-icon.png'];
 
 function buildSite(withRhetoric) {
   const out = fs.mkdtempSync(path.join(os.tmpdir(), 'p4m3-rhet-'));
-  for (const f of SITE_FILES) fs.copyFileSync(path.join(__dirname, f), path.join(out, f));
-  const base = path.join(ROOT, 'faktenchecks');
-  const videos = [];
-  for (const id of fs.readdirSync(base).filter(x => /^[A-Za-z0-9_-]{11}$/.test(x)).sort()) {
-    const dir = path.join(base, id);
-    if (!fs.existsSync(path.join(dir, 'README.md'))) continue;
-    const files = [];
-    const walk = rel => {
-      for (const e of fs.readdirSync(path.join(dir, rel), { withFileTypes: true })) {
-        const r = rel ? rel + '/' + e.name : e.name;
-        if (e.isDirectory()) walk(r); else if (e.name.endsWith('.md')) files.push(r);
-      }
-    };
-    walk('');
-    for (const f of files) {
-      fs.mkdirSync(path.dirname(path.join(out, 'daten', id, f)), { recursive: true });
-      fs.copyFileSync(path.join(dir, f), path.join(out, 'daten', id, f));
-    }
-    const structured = fs.existsSync(path.join(dir, 'strukturiert', 'aussagen.json'));
-    if (structured) for (const f of ['aussagen.json', 'statistik.json']) {
-      const p = path.join(dir, 'strukturiert', f);
-      if (fs.existsSync(p)) fs.copyFileSync(p, path.join(out, 'daten', id, 'strukturiert', f));
-    }
-    const rp = path.join(dir, 'rhetorik.json');
-    const rhetoric = withRhetoric && fs.existsSync(rp);
-    if (rhetoric) fs.copyFileSync(rp, path.join(out, 'daten', id, 'rhetorik.json'));
-    const mp = path.join(dir, 'video.json');
-    const title = (/^# (.+)$/m.exec(fs.readFileSync(path.join(dir, 'README.md'), 'utf8')) || [])[1] || id;
-    videos.push({ id, title, structured, rhetoric, files: files.sort(), video: fs.existsSync(mp) ? JSON.parse(fs.readFileSync(mp, 'utf8')) : null });
+  const B = require('../scripts/build-site.js');
+  B.build(out, { commit: 'test000', generated: '2026-11-18T00:00:00Z' });
+  if (!withRhetoric) {
+    const ip = path.join(out, 'daten', 'index.json');
+    const index = JSON.parse(fs.readFileSync(ip, 'utf8'));
+    for (const v of index.videos) { fs.rmSync(path.join(out, 'daten', v.id, 'rhetorik.json'), { force: true }); v.rhetoric = false; }
+    fs.writeFileSync(ip, JSON.stringify(index));
+    B.refresh(out);
   }
-  fs.copyFileSync(path.join(base, 'beziehungen.json'), path.join(out, 'daten', 'beziehungen.json'));
-  fs.writeFileSync(path.join(out, 'daten', 'index.json'), JSON.stringify({ generated: '2026-11-18T00:00:00Z', commit: 'test000', repository: '4m3projects/politik4m3FaktencheckUngeskriptet', videos }));
-  /* Wissensverzeichnis wie im Workflow (node scripts/wissen.js export). */
-  require('node:child_process').execFileSync(process.execPath, [path.join(__dirname, '..', 'scripts', 'wissen.js'), 'export', path.join(out, 'daten', 'wissen.json')]);
   return out;
 }
 
