@@ -129,7 +129,7 @@ jobs:
           NODE_PATH: ${{ runner.temp }}/pw/node_modules
         run: |
           set -euo pipefail
-          for t in portal-browser-test browser-test relations-browser-test rhetoric-browser-test wissen-browser-test krall-browser-test; do
+          for t in portal-browser-test browser-test player-readiness-browser-test relations-browser-test rhetoric-browser-test wissen-browser-test krall-browser-test; do
             echo "::group::$t"
             node "site/$t.js"
             echo "::endgroup::"
