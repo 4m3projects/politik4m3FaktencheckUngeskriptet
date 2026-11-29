@@ -5,13 +5,13 @@
     "videoId": "Ro-IDk_Zrns",
     "videoUrl": "https://www.youtube.com/watch?v=Ro-IDk_Zrns",
     "durationSeconds": 14155,
-    "asOf": "2026-11-28",
+    "asOf": "2026-11-29",
     "baselineCommit": null,
     "selectedLegacyIds": [],
     "totalLegacyPoints": 0,
     "unmigratedLegacyPoints": 0,
     "researchNote": "[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln.",
-    "coverageNote": "Erweiterter Teilbestand: 41 Prüfgegenstände an ausgewählten Gesprächsstellen bis etwa 3:44. Die Auswertung erfasst ausgewählte Aussagen, keine lückenlose Erhebung der ganzen Folge; Zeitfenster stammen aus der Audiofassung."
+    "coverageNote": "Erweiterter Teilbestand: 44 Prüfgegenstände an ausgewählten Gesprächsstellen. Auch nach erneuter Quellenprüfung zur deutschen Rolle bei den EU-Sanktionen keine lückenlose Erhebung der ganzen Folge; Zeitfenster stammen aus der Audiofassung."
   },
   "legacyPoints": [],
   "sources": [
@@ -526,6 +526,94 @@
       "details": "Veranstaltungsankündigung nennt die Schirmherrschaft von Olaf Scholz.",
       "accessedOn": "2026-11-28",
       "accessBasis": "Öffentliche Mitteilung aus dem Umfeld der Veranstaltung gelesen."
+    },
+    {
+      "id": "S065",
+      "title": "Regierungspressekonferenz: Auswärtiges Amt, 12. September 2025",
+      "url": "https://www.auswaertiges-amt.de/de/newsroom/regierungspressekonferenz-2734758",
+      "details": "Fragen zu den beiden Ministern und den niederländischen Einreiseverboten.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Originaltranskript und anschließende Nachfragen gelesen."
+    },
+    {
+      "id": "S066",
+      "title": "Europäischer Auswärtiger Dienst: Äußerungen von Kaja Kallas, 15. Juni 2026",
+      "url": "https://www.eeas.europa.eu/eeas/foreign-affairs-council-press-remarks-high-representative-kaja-kallas-upon-arrival-10_en",
+      "details": "Antwort zu Ben-Gvir vor der Sitzung des Außenministerrats.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Originalantwort über die Konsultationen und die fehlende Einstimmigkeit gelesen."
+    },
+    {
+      "id": "S067",
+      "title": "Regierungspressekonferenz: Auswärtiges Amt, 19. August 2026",
+      "url": "https://www.auswaertiges-amt.de/de/newsroom/regierungspressekonferenz-2798992",
+      "details": "Stellungnahmen im Zusammenhang mit Ben-Gvir.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Frage nach einer deutschen Blockade und ausdrückliches Dementi gelesen."
+    },
+    {
+      "id": "S068",
+      "title": "Deutscher Bundestag: Drucksache 21/8470, Frage 66",
+      "url": "https://dserver.bundestag.de/btd/21/084/2108470.pdf#page=53",
+      "details": "Antwort vom 7. Oktober 2026 zu Maßnahmen gegen Ben-Gvir und Smotrich, S. 45 der Drucksache.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Originalfrage und Antwort der Bundesregierung gelesen."
+    },
+    {
+      "id": "S069",
+      "title": "Rat der Europäischen Union: Annahme und Überprüfung von Sanktionen",
+      "url": "https://www.consilium.europa.eu/en/policies/sanctions-adoption-review-procedure/",
+      "details": "Verfahren für restriktive Maßnahmen im Rahmen der Gemeinsamen Außen- und Sicherheitspolitik.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Offizielle Darstellung zur einstimmigen Beschlussfassung gelesen."
+    },
+    {
+      "id": "S070",
+      "title": "Zusatzprotokoll I zu den Genfer Abkommen: Artikel 51 und 57",
+      "url": "https://ihl-databases.icrc.org/assets/treaties/470-AP-I-EN.pdf",
+      "details": "Schutz der Zivilbevölkerung und Vorsichtsmaßnahmen beim Angriff.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Vertragswortlaut zu erwartbaren zivilen Schäden und konkret erwartetem militärischem Vorteil gelesen."
+    },
+    {
+      "id": "S071",
+      "title": "Internationaler Strafgerichtshof: Elements of Crimes",
+      "url": "https://www.icc-cpi.int/sites/default/files/Publications/Elements-of-Crimes.pdf",
+      "details": "Art. 8 Abs. 2 Buchst. b Ziff. iv: offenkundig unverhältnismäßiger Angriff.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Tatbestandsmerkmale einschließlich Kenntnis und Erwartung gelesen."
+    },
+    {
+      "id": "S072",
+      "title": "Bundesverfassungsgericht: Beschluss vom 11. November 2021, 1 BvR 11/20",
+      "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2021/11/rk20211111_1bvr001120.html",
+      "details": "Unterlassung wegen einer ehrbeeinträchtigenden Bezeichnung und Schutz der Meinungsfreiheit.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Tenor und Gründe zum Verhältnis von Persönlichkeitsrecht und Meinungsfreiheit gelesen; kein Urteil zur konkreten Äußerung im Interview."
+    },
+    {
+      "id": "S073",
+      "title": "Strafgesetzbuch: §§ 185–187",
+      "url": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html",
+      "details": "Beleidigung, üble Nachrede und Verleumdung.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Gesetzestexte im amtlichen Verzeichnis gelesen; die Anwendbarkeit hängt vom Einzelfall ab."
+    },
+    {
+      "id": "S074",
+      "title": "YouGov: Befragung deutscher Wahlberechtigter im September 2025",
+      "url": "https://yougov.com/de-de/artikel/53032-44-prozent-der-deutschen-wahlberechtigen-sprechen-sich-fur-die-anerkennung-palastinas-als-eigenstandiger-staat-aus",
+      "details": "Die einschlägige Frage zur Bezeichnung von Israels Vorgehen in Gaza als Völkermord ergab 62 Prozent Zustimmung, nicht mehr als 80 Prozent.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Frage, Bezugsgruppe und Vergleich mit der britischen Teilgruppe im Ergebnisbericht gelesen."
+    },
+    {
+      "id": "S075",
+      "title": "Plan International: Ergebnisse der beauftragten Forsa-Umfrage",
+      "url": "https://www.plan.de/presse/pressemitteilungen/detail/80-prozent-der-deutschen-fordern-einen-stopp-der-waffenlieferungen-an-israel.html",
+      "details": "Befragung vom 11. bis 16. September 2025, 1.003 Erwachsene.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Originalmeldung unterscheidet 80 Prozent für einen Lieferstopp und 57 Prozent für einen gerechtfertigten Völkermordvorwurf."
     }
   ],
   "speakers": [
@@ -1826,12 +1914,12 @@
       "description": "Deutschland habe die vorgeschlagenen EU-Sanktionen gegen Ben-Gvir und Smotrich blockiert.",
       "status": "Offen",
       "verdict": null,
-      "reason": "Die EU-Kommission unterschied gezielte Sanktionen von der Handelsaussetzung. Die EU-Liste vom Mai 2026 betrifft andere Personen und Organisationen. Außerhalb der EU wurden die beiden Minister 2025 von fünf Staaten mit Maßnahmen belegt. Keines dieser Dokumente zeigt, wie Deutschland im Rat über genau diese Personen agierte.",
+      "reason": "Im September 2025 erklärte die Bundesregierung, sie habe sich den Sanktionsforderungen gegen die beiden Minister bis dahin nicht angeschlossen. Im Juni 2026 sagte Kaja Kallas zu Ben-Gvir, es fehle an Einstimmigkeit, ohne Deutschland zu nennen. Im August bestritt die Bundesregierung in diesem Zusammenhang, Deutschland habe die Sanktionen verhindert. Am 7. Oktober teilte sie auf eine Frage zu beiden Ministern mit, eine Abstimmung über einen konkreten Rechtsakt stehe aktuell nicht auf der Tagesordnung. Die frühere deutsche Nichtunterstützung ist dokumentiert; ob eine deutsche Position den späteren Beschluss entscheidend verhinderte, geht aus diesen Quellen nicht hervor. Nationale Einreiseverbote und der getrennte EU-Handelsvorschlag beantworten diese Frage nicht.",
       "assessmentBasis": "[Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Erstprüfung ohne Altpunkte.",
-        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft."
+        "assessmentChange": "[Kai] 29.11.2026: Öffentliche deutsche Position und Ratsverfahren nachrecherchiert; kein neues Urteil."
       },
       "sourceRefs": [
         {
@@ -1853,10 +1941,30 @@
         {
           "sourceId": "S029",
           "note": "Konkrete nationale Maßnahmen, keine EU-Abstimmung."
+        },
+        {
+          "sourceId": "S065",
+          "note": "Frühere öffentliche Nichtunterstützung; kein Abstimmungsprotokoll."
+        },
+        {
+          "sourceId": "S066",
+          "note": "Keine Einstimmigkeit bei den Konsultationen zu Ben-Gvir."
+        },
+        {
+          "sourceId": "S067",
+          "note": "Deutsches Dementi, keine unabhängige Aufzeichnung der Verhandlungen."
+        },
+        {
+          "sourceId": "S068",
+          "note": "Auskunft zur fehlenden Abstimmung im Oktober."
+        },
+        {
+          "sourceId": "S069",
+          "note": "Verfahrensmaßstab für EU-Sanktionen, nicht für den separaten Handelsvorschlag."
         }
       ],
       "openQuestions": [
-        "Offizielle deutsche Position oder belastbare Ratsunterlagen speziell zu den beiden Ministern und anderen Mitgliedstaaten abgleichen."
+        "Für welche konkrete Initiative und welchen Zeitpunkt war die deutsche Position nachweislich entscheidend? Öffentlich belegte Positionen anderer Mitgliedstaaten oder Ratsunterlagen zum konkreten Rechtsakt fehlen weiterhin."
       ],
       "occurrences": [
         {
@@ -3217,6 +3325,222 @@
         }
       ],
       "relations": []
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0042",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Bei einem Angriff auf ein militärisches Ziel könne die in Kauf genommene höhere Zahl getöteter Zivilisten ein Kriegsverbrechen begründen.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Baé spricht von einem möglichen, nicht automatisch vorliegenden Kriegsverbrechen. Der entscheidende Maßstab ist jedoch kein Verhältnis von Personenzahlen. Nach Art. 51 Abs. 5 Buchst. b und Art. 57 des Zusatzprotokolls I sind die vor dem Angriff zu erwartenden zivilen Schäden gegen den erwarteten konkreten und unmittelbaren militärischen Vorteil abzuwägen. Der einschlägige Tatbestand des Römischen Statuts verlangt zusätzlich ein offenkundiges Übermaß und Kenntnis im Sinne der Tatbestandsmerkmale. Die Prüfung stellt nicht fest, ob ein bestimmter Angriff diese Bedingungen erfüllte.",
+      "assessmentBasis": "[Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erstprüfung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfolge und Kapitel."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Automatische Textfundstelle in der offiziellen Podcastaufnahme."
+        },
+        {
+          "sourceId": "S070",
+          "note": "Abwägung von erwarteten zivilen Schäden und erwartetem militärischem Vorteil."
+        },
+        {
+          "sourceId": "S071",
+          "note": "Zusätzliche Anforderungen des Straftatbestands."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0045",
+          "startSeconds": 5032,
+          "endSeconds": 5042,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Originalbeschreibung und Frage-Antwort-Zusammenhang",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Automatische Textfassung im Zusammenhang.",
+          "note": "Sinngemäße Paraphrase, kein wörtliches Zitat.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Sprecherzuordnung anhand des Frage-Antwort-Verlaufs plausibel; keine akustische Identitätskontrolle.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      },
+      "shortReason": "Entscheidend sind erwartete zivile Schäden im Verhältnis zum konkreten militärischen Vorteil, nicht eine höhere Zahl ziviler Opfer."
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0043",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 10,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Gegen die bloße Bezeichnung als Islamist oder Antisemit könne man rechtlich nicht vorgehen.",
+      "status": "Abgeschlossen",
+      "verdict": "Widerlegt",
+      "reason": "Ob eine Bezeichnung als Berufs- oder sonstiger Titel geschützt ist, entscheidet nicht über den Schutz des Persönlichkeitsrechts. Gegen ehrbeeinträchtigende Äußerungen können grundsätzlich Rechtsmittel in Betracht kommen. Maßgeblich sind Wortlaut, Kontext und die Abwägung mit der Meinungsfreiheit. Das Bundesverfassungsgericht hob im vergleichbaren Fall einer Bezeichnung als Antisemit die konkreten Unterlassungsurteile auf und verwies zurück; es erklärte nicht pauschal jede solche Bezeichnung für zulässig. Die Einordnung betrifft die allgemeine Behauptung fehlender Möglichkeiten, nicht die Bezeichnung einer Person als Islamist.",
+      "assessmentBasis": "[Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erstprüfung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfolge und Kapitel."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Automatische Textfundstelle in der offiziellen Podcastaufnahme."
+        },
+        {
+          "sourceId": "S072",
+          "note": "Beispiel einer konkret vorzunehmenden verfassungsrechtlichen Abwägung bei einem ehrbeeinträchtigenden Etikett."
+        },
+        {
+          "sourceId": "S073",
+          "note": "Gesetzliche Grenzen ehrbeeinträchtigender Äußerungen."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0046",
+          "startSeconds": 13453,
+          "endSeconds": 13461,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Originalbeschreibung und Frage-Antwort-Zusammenhang",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Automatische Textfassung im Zusammenhang.",
+          "note": "Sinngemäße Paraphrase, kein wörtliches Zitat.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.",
+          "timeHistory": []
+        },
+        {
+          "id": "Ro-IDk_Zrns-O0047",
+          "startSeconds": 13555,
+          "endSeconds": 13563,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Originalbeschreibung und Frage-Antwort-Zusammenhang",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Automatische Textfassung im Zusammenhang.",
+          "note": "Sinngemäße Paraphrase, kein wörtliches Zitat.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Sprecherzuordnung anhand des Frage-Antwort-Verlaufs plausibel; keine akustische Identitätskontrolle.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      },
+      "shortReason": "Auch bei einem ungeschützten Begriff kann man gegen eine ehrbeeinträchtigende Zuschreibung vorgehen; Kontext und Meinungsfreiheit entscheiden."
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0044",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 8,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die 80-Prozent-Angabe zu deutschen Umfragen über die Einschätzung des Kriegs in Gaza (genauer Wortlaut und Umfrage offen).",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "An dieser Stelle fallen im Zusammenhang mit Umfragen in Deutschland mehr als 80 Prozent. Die tatsächlich gemeinte Erhebung ist nicht genannt; ein Wort in der automatischen Mitschrift ist unsicher. YouGov ermittelte im September 2025 bei deutschen Wahlberechtigten 62 Prozent, die das Vorgehen als Völkermord bezeichnen würden. In der Forsa-Umfrage für Plan International hielten 57 Prozent den Vorwurf für gerechtfertigt und 80 Prozent wollten einen Lieferstopp. Die 82 Prozent bei YouGov gelten für eine britische Teilgruppe. Die Werte beantworten unterschiedliche Fragen und besagen nichts über die rechtliche Beurteilung des Kriegs. Ein konkreter Zahlenfehler im Interview wird noch nicht gewertet.",
+      "assessmentBasis": "[Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erstprüfung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfolge und Kapitel."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Automatische Textfundstelle in der offiziellen Podcastaufnahme."
+        },
+        {
+          "sourceId": "S074",
+          "note": "62 Prozent unter deutschen Wahlberechtigten; 82 Prozent in einer anderen Länder-Teilgruppe."
+        },
+        {
+          "sourceId": "S075",
+          "note": "Unterschied zwischen der Frage nach dem Vorwurf und der Frage nach Waffenlieferungen."
+        }
+      ],
+      "openQuestions": [
+        "Den genauen Wortlaut in der Videospur kontrollieren und die gemeinte Umfrage mit Frageformulierung, Grundgesamtheit und Erhebungsdatum identifizieren."
+      ],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0048",
+          "startSeconds": 9939,
+          "endSeconds": 9946,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Originalbeschreibung und Frage-Antwort-Zusammenhang",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Automatische Textfassung im Zusammenhang.",
+          "note": "Sinngemäße Paraphrase, kein wörtliches Zitat.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Sprecherzuordnung anhand des Frage-Antwort-Verlaufs plausibel; keine akustische Identitätskontrolle.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      }
     }
   ]
 }

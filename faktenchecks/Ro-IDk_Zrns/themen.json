@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "videoId": "Ro-IDk_Zrns",
+  "basis": "Zuordnung aus den erfassten Aussagen; kein Urteil über die Gesamtfolge.",
+  "topics": [
+    {
+      "topic": "recht",
+      "relevance": "Schwerpunkt",
+      "basis": "Völkerrecht, EU-Beschlussverfahren, Einbürgerung und Persönlichkeitsrecht.",
+      "segments": []
+    },
+    {
+      "topic": "meinungsfreiheit",
+      "relevance": "Erwähnt",
+      "basis": "Aussage zur rechtlichen Überprüfung ehrbeeinträchtigender Zuschreibungen.",
+      "segments": []
+    },
+    {
+      "topic": "geschichte",
+      "relevance": "Behandelt",
+      "basis": "Historischer Antisemitismus, Schulpflicht und Einbürgerungsrecht.",
+      "segments": []
+    }
+  ],
+  "claims": [
+    {
+      "claimId": "Ro-IDk_Zrns-A0005",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "Ro-IDk_Zrns-A0006",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "Ro-IDk_Zrns-A0007",
+      "topics": [
+        "geschichte",
+        "recht"
+      ]
+    },
+    {
+      "claimId": "Ro-IDk_Zrns-A0011",
+      "topics": [
+        "recht"
+      ]
+    },
+    {
+      "claimId": "Ro-IDk_Zrns-A0015",
+      "topics": [
+        "recht"
+      ]
+    },
+    {
+      "claimId": "Ro-IDk_Zrns-A0016",
+      "topics": [
+        "recht"
+      ]
+    },
+    {
+      "claimId": "Ro-IDk_Zrns-A0018",
+      "topics": [
+        "recht"
+      ]
+    },
+    {
+      "claimId": "Ro-IDk_Zrns-A0019",
+      "topics": [
+        "recht"
+      ]
+    },
+    {
+      "claimId": "Ro-IDk_Zrns-A0020",
+      "topics": [
+        "recht"
+      ]
+    },
+    {
+      "claimId": "Ro-IDk_Zrns-A0022",
+      "topics": [
+        "recht"
+      ]
+    },
+    {
+      "claimId": "Ro-IDk_Zrns-A0027",
+      "topics": [
+        "recht"
+      ]
+    },
+    {
+      "claimId": "Ro-IDk_Zrns-A0028",
+      "topics": [
+        "recht"
+      ]
+    },
+    {
+      "claimId": "Ro-IDk_Zrns-A0030",
+      "topics": [
+        "geschichte",
+        "recht"
+      ]
+    },
+    {
+      "claimId": "Ro-IDk_Zrns-A0036",
+      "topics": [
+        "geschichte",
+        "recht"
+      ]
+    },
+    {
+      "claimId": "Ro-IDk_Zrns-A0037",
+      "topics": [
+        "recht"
+      ]
+    },
+    {
+      "claimId": "Ro-IDk_Zrns-A0038",
+      "topics": [
+        "recht"
+      ]
+    },
+    {
+      "claimId": "Ro-IDk_Zrns-A0042",
+      "topics": [
+        "recht"
+      ]
+    },
+    {
+      "claimId": "Ro-IDk_Zrns-A0043",
+      "topics": [
+        "recht",
+        "meinungsfreiheit"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-11-29",
+      "agent": "Kai",
+      "change": "Themen zu ausgewählten, im Teilbestand erfassten Aussagen angelegt."
+    }
+  ]
+}
