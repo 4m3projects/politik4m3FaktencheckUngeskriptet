@@ -1,6 +1,6 @@
 # Kapitel 10: strukturierte Faktenprüfung
 
-Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erweiterter Teilbestand: 41 Prüfgegenstände an ausgewählten Gesprächsstellen bis etwa 3:44. Die Auswertung erfasst ausgewählte Aussagen, keine lückenlose Erhebung der ganzen Folge; Zeitfenster stammen aus der Audiofassung.
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erweiterter Teilbestand: 44 Prüfgegenstände an ausgewählten Gesprächsstellen. Auch nach erneuter Quellenprüfung zur deutschen Rolle bei den EU-Sanktionen keine lückenlose Erhebung der ganzen Folge; Zeitfenster stammen aus der Audiofassung.
 
 [Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln.
 
@@ -360,6 +360,70 @@ Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
 
 - [Bundestag: Schriftliche Frage Nr. 2 von Gottfried Curio (AfD)](https://dserver.bundestag.de/btd/20/019/2001918.pdf) · BT-Drs. 20/1918, Druckseite 2, Antwort der Staatsministerin beim Bundeskanzler vom 19. Mai 2022.
   Quellenzugriff am 2026-11-28. Frage und Antwort im Original gelesen; Behauptungen des Fragestellers nicht als Nachweise verwendet. Ministerielle Antwort mit Kontext zur nicht bekannten Rolle Baés.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## Ro-IDk_Zrns-A0043
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Gegen die bloße Bezeichnung als Islamist oder Antisemit könne man rechtlich nicht vorgehen.
+
+Status: **Abgeschlossen** · Bewertung: **Widerlegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [03:44:13–03:44:21](https://www.youtube.com/watch?v=Ro-IDk_Zrns&t=13453s) · nicht bestaetigt; Kandidat: Tarek Baé · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Originalbeschreibung und Frage-Antwort-Zusammenhang
+
+Grundlage des Aussagebezugs: Automatische Textfassung im Zusammenhang.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Sinngemäße Paraphrase, kein wörtliches Zitat.
+
+Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.
+
+- [03:45:55–03:46:03](https://www.youtube.com/watch?v=Ro-IDk_Zrns&t=13555s) · nicht bestaetigt; Kandidat: Tarek Baé · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Originalbeschreibung und Frage-Antwort-Zusammenhang
+
+Grundlage des Aussagebezugs: Automatische Textfassung im Zusammenhang.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Sinngemäße Paraphrase, kein wörtliches Zitat.
+
+Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Ob eine Bezeichnung als Berufs- oder sonstiger Titel geschützt ist, entscheidet nicht über den Schutz des Persönlichkeitsrechts. Gegen ehrbeeinträchtigende Äußerungen können grundsätzlich Rechtsmittel in Betracht kommen. Maßgeblich sind Wortlaut, Kontext und die Abwägung mit der Meinungsfreiheit. Das Bundesverfassungsgericht hob im vergleichbaren Fall einer Bezeichnung als Antisemit die konkreten Unterlassungsurteile auf und verwies zurück; es erklärte nicht pauschal jede solche Bezeichnung für zulässig. Die Einordnung betrifft die allgemeine Behauptung fehlender Möglichkeiten, nicht die Bezeichnung einer Person als Islamist.
+
+Grundlage der Bewertung: [Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.
+
+Uebernahme: Erstprüfung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen.
+
+### Zugeordnete Quellen
+
+- [YouTube-Original: Ben Berndt im Gespräch mit Tarek Baé](https://www.youtube.com/watch?v=Ro-IDk_Zrns) · 28.11.2026; 3:55:55; Originaltitel und Kapitel.
+  Quellenzugriff am 2026-11-28. Öffentliche Metadaten des offiziellen YouTube-Uploads geprüft. Die automatisch erzeugte deutsche Untertitelspur war ausgewiesen, lieferte im Abruf aber keinen Text. Originalfolge und Kapitel.
+
+- [Offizieller Podcast-Feed: Folge 357](https://feeds.megaphone.fm/UNGESKRIPTETMEDIAGMBH9200557996) · Audioepisode mit Tarek Baé; die konkret abgerufene Ausgabe misst 3:55:54,6; im RSS ist eine abweichende Laufzeit angegeben.
+  Quellenzugriff am 2026-11-28. Bereitgestellte MP3 lokal mit Whisper (base, Deutsch) transkribiert und ausgewählte Textfenster gelesen. Automatische Textgrundlage, keine durchgängige Hör- oder Bildkontrolle. Zeitangaben näherungsweise. Automatische Textfundstelle in der offiziellen Podcastaufnahme.
+
+- [Bundesverfassungsgericht: Beschluss vom 11. November 2021, 1 BvR 11/20](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2021/11/rk20211111_1bvr001120.html) · Unterlassung wegen einer ehrbeeinträchtigenden Bezeichnung und Schutz der Meinungsfreiheit.
+  Quellenzugriff am 2026-11-29. Tenor und Gründe zum Verhältnis von Persönlichkeitsrecht und Meinungsfreiheit gelesen; kein Urteil zur konkreten Äußerung im Interview. Beispiel einer konkret vorzunehmenden verfassungsrechtlichen Abwägung bei einem ehrbeeinträchtigenden Etikett.
+
+- [Strafgesetzbuch: §§ 185–187](https://www.gesetze-im-internet.de/stgb/BJNR001270871.html) · Beleidigung, üble Nachrede und Verleumdung.
+  Quellenzugriff am 2026-11-29. Gesetzestexte im amtlichen Verzeichnis gelesen; die Anwendbarkeit hängt vom Einzelfall ab. Gesetzliche Grenzen ehrbeeinträchtigender Äußerungen.
 
 ### Offene Fragen und Unsicherheiten
 

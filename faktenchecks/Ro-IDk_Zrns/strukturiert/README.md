@@ -2,9 +2,9 @@
 
 Automatisch aus aussagen.json erzeugt. Nicht separat bearbeiten.
 
-**Abdeckung: Teilbestand.** Erweiterter Teilbestand: 41 Prüfgegenstände an ausgewählten Gesprächsstellen bis etwa 3:44. Die Auswertung erfasst ausgewählte Aussagen, keine lückenlose Erhebung der ganzen Folge; Zeitfenster stammen aus der Audiofassung.
+**Abdeckung: Teilbestand.** Erweiterter Teilbestand: 44 Prüfgegenstände an ausgewählten Gesprächsstellen. Auch nach erneuter Quellenprüfung zur deutschen Rolle bei den EU-Sanktionen keine lückenlose Erhebung der ganzen Folge; Zeitfenster stammen aus der Audiofassung.
 
-Stand: 2026-11-28 · Video: Ro-IDk_Zrns
+Stand: 2026-11-29 · Video: Ro-IDk_Zrns
 
 [Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln.
 
@@ -12,13 +12,13 @@ Stand: 2026-11-28 · Video: Ro-IDk_Zrns
 
 - Ausgewaehlte bisherige Pruefpunkte: 0 von 0
 - Uebrige bisherige Pruefpunkte bleiben unveraendert: 0
-- Eigenstaendige Aussagen mit mindestens einer eigenen Behauptung: 40
-- Abgeschlossen: 29
-- Offen (noch nicht geprueft): 11
+- Eigenstaendige Aussagen mit mindestens einer eigenen Behauptung: 43
+- Abgeschlossen: 31
+- Offen (noch nicht geprueft): 12
 - In Bearbeitung: 0
 - Nicht ueberpruefbar (abschliessend ohne Urteil): 0
-- Erfasste Behauptungsvorkommen: 42
-- Zusaetzliche eigene Aussagevorkommen nach dem ersten je Aussage: 2
+- Erfasste Behauptungsvorkommen: 46
+- Zusaetzliche eigene Aussagevorkommen nach dem ersten je Aussage: 3
 - Davon bestaetigte Wiederholungen derselben Person: 0
 - Rueckfragen/Fremdbezuege/Zurueckweisungen: 2
 - Vorkommen mit ungeklaertem eigenem Aussagebezug: 0
@@ -30,16 +30,16 @@ Zusaetzliche Vorkommen umfassen auch ausdrueckliche Zustimmung anderer Personen.
 
 ## Bewertungen und Prozentnenner
 
-Nenner der folgenden Tatsachenprozente: 29 abgeschlossene eigenstaendige Tatsachenpruefungen.
+Nenner der folgenden Tatsachenprozente: 31 abgeschlossene eigenstaendige Tatsachenpruefungen.
 
 Einmalig gezaehlte abgeschlossene Tatsachenbehauptungen mit mindestens einem eigenen Behauptungs-, Zustimmungs- oder Selbstkorrekturvorkommen (Bezug bestaetigt oder plausibel). Sprecheridentitaet unabhaengig davon; Unsicherheit separat ausgewiesen. Meinungen, Prognosen, offene/laufende, nicht ueberpruefbare und nur erwaehnte Aussagen ausgeschlossen; abgeschlossen nicht ausreichend belegbar eingeschlossen.
 
 | Bewertung | Abgeschlossene Aussagen | Anteil am Tatsachen-Nenner |
 | --- | ---: | ---: |
-| Belegt | 18 | 62.1 % |
+| Belegt | 18 | 58.1 % |
 | Teilweise belegt | 0 | 0.0 % |
-| Irreführend / Kontext fehlt | 4 | 13.8 % |
-| Widerlegt | 7 | 24.1 % |
+| Irreführend / Kontext fehlt | 5 | 16.1 % |
+| Widerlegt | 8 | 25.8 % |
 | Nicht ausreichend belegbar | 0 | 0.0 % |
 | Meinung / Prognose | 0 | nicht anwendbar |
 
@@ -52,12 +52,12 @@ Keine Endbewertung fuer offene, laufende und nicht ueberpruefbare Aussagen. Bei 
 
 Nur eigenstaendige Tatsachen mit bestaetigter Personenzuordnung und bestaetigtem eigenem Aussagebezug. Je Person und Aussage hoechstens einmal. Gemeinsame Zustimmung kann mehreren Personen zugerechnet werden; Personensummen sind nicht additiv. Keine Glaubwuerdigkeitsnote.
 
-Regulaer einer Person zugeordnete Tatsachen: 0 von 40. Ohne verlaessliche Personenzuordnung: 40.
+Regulaer einer Person zugeordnete Tatsachen: 0 von 43. Ohne verlaessliche Personenzuordnung: 43.
 
-Tatsachen mit unsicherer Sprecherzuordnung: 40; mit unsicherem eigenem Aussagebezug: 40. Diese Mengen koennen sich ueberschneiden.
+Tatsachen mit unsicherer Sprecherzuordnung: 43; mit unsicherem eigenem Aussagebezug: 43. Diese Mengen koennen sich ueberschneiden.
 
 - Bestätigt: Sprecherzuordnung 0, Aussagebezug 0 Vorkommen.
-- Plausibel: Sprecherzuordnung 41, Aussagebezug 44 Vorkommen.
+- Plausibel: Sprecherzuordnung 45, Aussagebezug 48 Vorkommen.
 - Ungeklärt: Sprecherzuordnung 3, Aussagebezug 0 Vorkommen.
 
 | Person | Zugeordnete Tatsachen | Abgeschlossen | Offen | In Bearbeitung | Nicht ueberpruefbar | Prozentnenner |

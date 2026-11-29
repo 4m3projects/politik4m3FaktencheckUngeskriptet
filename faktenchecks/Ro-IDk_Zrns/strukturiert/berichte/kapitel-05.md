@@ -1,6 +1,6 @@
 # Kapitel 05: strukturierte Faktenprüfung
 
-Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erweiterter Teilbestand: 41 Prüfgegenstände an ausgewählten Gesprächsstellen bis etwa 3:44. Die Auswertung erfasst ausgewählte Aussagen, keine lückenlose Erhebung der ganzen Folge; Zeitfenster stammen aus der Audiofassung.
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erweiterter Teilbestand: 44 Prüfgegenstände an ausgewählten Gesprächsstellen. Auch nach erneuter Quellenprüfung zur deutschen Rolle bei den EU-Sanktionen keine lückenlose Erhebung der ganzen Folge; Zeitfenster stammen aus der Audiofassung.
 
 [Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln.
 
@@ -362,6 +362,57 @@ Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
 
 - [Veröffentlichte Glossarkopie: E-Mail vom 11. Oktober 2023](https://www.nachdenkseiten.de/upload/pdf/231027-Glossar_Berichterstattun-gNahostkonflikt.pdf#page=7) · PDF-Seite 7; Abschnitt „Formulierungen vom 11.10.23“.
   Quellenzugriff am 2026-11-28. Der Auszug auf PDF-Seite 7 enthält denselben Text über militärische Ziele wie das Itidal-Bild. Abschnitt „Aktion und Reaktion“ auf derselben Seite.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## Ro-IDk_Zrns-A0042
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Bei einem Angriff auf ein militärisches Ziel könne die in Kauf genommene höhere Zahl getöteter Zivilisten ein Kriegsverbrechen begründen.
+
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [01:23:52–01:24:02](https://www.youtube.com/watch?v=Ro-IDk_Zrns&t=5032s) · nicht bestaetigt; Kandidat: Tarek Baé · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Originalbeschreibung und Frage-Antwort-Zusammenhang
+
+Grundlage des Aussagebezugs: Automatische Textfassung im Zusammenhang.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Sinngemäße Paraphrase, kein wörtliches Zitat.
+
+Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleiche Gesamtlaufzeit bis auf Rundung; Einzelstelle nicht exakt an der Videospur abgeglichen.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Baé spricht von einem möglichen, nicht automatisch vorliegenden Kriegsverbrechen. Der entscheidende Maßstab ist jedoch kein Verhältnis von Personenzahlen. Nach Art. 51 Abs. 5 Buchst. b und Art. 57 des Zusatzprotokolls I sind die vor dem Angriff zu erwartenden zivilen Schäden gegen den erwarteten konkreten und unmittelbaren militärischen Vorteil abzuwägen. Der einschlägige Tatbestand des Römischen Statuts verlangt zusätzlich ein offenkundiges Übermaß und Kenntnis im Sinne der Tatbestandsmerkmale. Die Prüfung stellt nicht fest, ob ein bestimmter Angriff diese Bedingungen erfüllte.
+
+Grundlage der Bewertung: [Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.
+
+Uebernahme: Erstprüfung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen.
+
+### Zugeordnete Quellen
+
+- [YouTube-Original: Ben Berndt im Gespräch mit Tarek Baé](https://www.youtube.com/watch?v=Ro-IDk_Zrns) · 28.11.2026; 3:55:55; Originaltitel und Kapitel.
+  Quellenzugriff am 2026-11-28. Öffentliche Metadaten des offiziellen YouTube-Uploads geprüft. Die automatisch erzeugte deutsche Untertitelspur war ausgewiesen, lieferte im Abruf aber keinen Text. Originalfolge und Kapitel.
+
+- [Offizieller Podcast-Feed: Folge 357](https://feeds.megaphone.fm/UNGESKRIPTETMEDIAGMBH9200557996) · Audioepisode mit Tarek Baé; die konkret abgerufene Ausgabe misst 3:55:54,6; im RSS ist eine abweichende Laufzeit angegeben.
+  Quellenzugriff am 2026-11-28. Bereitgestellte MP3 lokal mit Whisper (base, Deutsch) transkribiert und ausgewählte Textfenster gelesen. Automatische Textgrundlage, keine durchgängige Hör- oder Bildkontrolle. Zeitangaben näherungsweise. Automatische Textfundstelle in der offiziellen Podcastaufnahme.
+
+- [Zusatzprotokoll I zu den Genfer Abkommen: Artikel 51 und 57](https://ihl-databases.icrc.org/assets/treaties/470-AP-I-EN.pdf) · Schutz der Zivilbevölkerung und Vorsichtsmaßnahmen beim Angriff.
+  Quellenzugriff am 2026-11-29. Vertragswortlaut zu erwartbaren zivilen Schäden und konkret erwartetem militärischem Vorteil gelesen. Abwägung von erwarteten zivilen Schäden und erwartetem militärischem Vorteil.
+
+- [Internationaler Strafgerichtshof: Elements of Crimes](https://www.icc-cpi.int/sites/default/files/Publications/Elements-of-Crimes.pdf) · Art. 8 Abs. 2 Buchst. b Ziff. iv: offenkundig unverhältnismäßiger Angriff.
+  Quellenzugriff am 2026-11-29. Tatbestandsmerkmale einschließlich Kenntnis und Erwartung gelesen. Zusätzliche Anforderungen des Straftatbestands.
 
 ### Offene Fragen und Unsicherheiten
 
