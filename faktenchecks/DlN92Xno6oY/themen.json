@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "videoId": "DlN92Xno6oY",
+  "basis": "[Codex] Ausschließlich aus den 11 erfassten Originalstellen; Teilbestand, keine Ableitung aus Titel oder Thumbnail.",
+  "topics": [
+    {
+      "topic": "geschichte",
+      "relevance": "Behandelt",
+      "basis": "In den zugeordneten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    },
+    {
+      "topic": "philosophie",
+      "relevance": "Erwähnt",
+      "basis": "In den zugeordneten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    },
+    {
+      "topic": "recht",
+      "relevance": "Behandelt",
+      "basis": "In den zugeordneten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    },
+    {
+      "topic": "psychologie",
+      "relevance": "Erwähnt",
+      "basis": "In den zugeordneten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    }
+  ],
+  "claims": [
+    {
+      "claimId": "DlN92Xno6oY-A0001",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "DlN92Xno6oY-A0002",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "DlN92Xno6oY-A0003",
+      "topics": [
+        "geschichte",
+        "philosophie"
+      ]
+    },
+    {
+      "claimId": "DlN92Xno6oY-A0004",
+      "topics": [
+        "geschichte",
+        "recht"
+      ]
+    },
+    {
+      "claimId": "DlN92Xno6oY-A0005",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "DlN92Xno6oY-A0006",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "DlN92Xno6oY-A0007",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "DlN92Xno6oY-A0008",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "DlN92Xno6oY-A0009",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "DlN92Xno6oY-A0010",
+      "topics": [
+        "recht"
+      ]
+    },
+    {
+      "claimId": "DlN92Xno6oY-A0011",
+      "topics": [
+        "psychologie"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-01",
+      "agent": "Codex",
+      "change": "Erste inhaltliche Zuordnung der strukturierten Teilprüfung."
+    }
+  ]
+}

@@ -14,7 +14,7 @@ function report(root) {
     const data = read(path.join(dir, 'strukturiert', 'aussagen.json'));
     const a = audit(data, video);
     return { id: e.name, title: video?.title || e.name, ampel: a.rating.key, reliable: a.rating.reliable,
-      reason: a.rating.reason, blockers: a.blockers, pending: a.pending.map(c => ({ id: c.id, status: c.status,
+      reason: a.rating.reason, progress: a.progress, blockers: a.blockers, pending: a.pending.map(c => ({ id: c.id, status: c.status,
         attribution: c.attribution?.creatorStance || null, nextSteps: c.openQuestions || [] })) };
   });
 }
@@ -24,7 +24,7 @@ if (require.main === module) {
   else {
     console.log(`${rows.length} Videos: ${rows.filter(r => r.reliable).length} farbige Ampeln, ${rows.filter(r => !r.reliable).length} grau.`);
     for (const r of rows) {
-      console.log(`${r.id} · ${r.ampel} · ${r.pending.length} erfasste offene Einzelprüfungen`);
+      console.log(`${r.id} · ${r.ampel} · abgearbeitet ${r.progress.percent == null ? '–' : r.progress.percent + ' %'} (${r.progress.done}/${r.progress.total} erfasste Aussagen) · ${r.pending.length} erfasste offene Einzelprüfungen`);
       for (const b of r.blockers) console.log(`  ${b.text}`);
     }
   }
