@@ -4,10 +4,36 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const os = require('node:os');
 const path = require('node:path');
-const { audit } = require('./pruefstand.js');
+const { audit, assessment } = require('./pruefstand.js');
 const { report } = require('../scripts/ampel-audit.js');
 const FI = require('./faktenindex.js');
 const claims = n => Array.from({ length: n }, (_, i) => ({ id: `A${i}`, kind: 'Tatsachenbehauptung', status: 'Abgeschlossen', verdict: 'Belegt' }));
+
+test('Bearbeitungsstand zählt alle Einordnungen, offene Zitate und Zurechnungen genau einmal', () => {
+  const data = { claims: [
+    ...claims(1),
+    { kind: 'Meinung', status: 'Abgeschlossen', verdict: 'Meinung / Prognose' },
+    { kind: 'Tatsachenbehauptung', status: 'Nicht überprüfbar', verdict: null },
+    { kind: 'Tatsachenbehauptung', status: 'Offen', verdict: null,
+      attribution: { statementBy: 'Zitierte Person', creatorStance: 'Distanziert' } },
+    { kind: 'Tatsachenbehauptung', status: 'Abgeschlossen', verdict: 'Belegt',
+      attribution: { statementBy: 'Zitierte Person', creatorStance: 'Ungeklärt' } },
+    { kind: 'Tatsachenbehauptung', status: 'Offen', verdict: null,
+      attribution: { statementBy: 'Zitierte Person', creatorStance: 'Ungeklärt' } }
+  ] };
+  assert.equal(assessment(data).done, 3);
+  assert.equal(assessment(data).pending, 3);
+  assert.equal(assessment(data).percent, 50);
+  assert.equal(audit(data, {}).pending.length, 3);
+  assert.equal(FI.compute(data.claims).pending, 2, 'Index-Abdeckung bleibt enger als Bearbeitungsstand');
+});
+
+test('Leere Bestände sind nie 100 %, offene Aufgaben werden nicht aufgerundet', () => {
+  assert.equal(assessment(null).percent, null);
+  assert.equal(assessment({ claims: [] }).percent, null);
+  assert.equal(assessment({ claims: [...claims(999), { status: 'In Bearbeitung' }] }).percent, 99);
+  assert.equal(assessment({ claims: claims(10) }).percent, 100);
+});
 
 test('Laufender Prüfstand verdeckt nicht die gleichzeitig zu geringe Erfassungsdichte', () => {
   const data = { scope: { durationSeconds: 12053 }, claims: claims(49) };

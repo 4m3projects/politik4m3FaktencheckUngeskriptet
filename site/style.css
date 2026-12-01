@@ -887,3 +887,10 @@ a[href*="youtube.com/"] .btn::before, a[href*="youtu.be/"] .btn::before { margin
 .fi-attribution-note .fi-attribution-basis { font-size: .84rem; }
 .fi-attribution-pending { border-left-color: var(--v-irrefuehrend); }
 .fi-attribution-pending strong { color: var(--text); }
+
+/* Bearbeitungsstand unabhängig von der Farbe des Faktenurteils. */
+.assessment-progress { margin: 12px 0; }
+.assessment-progress strong { font-size: .92rem; }
+.assessment-progress progress { display: block; width: 100%; max-width: 32rem; height: .65rem; margin: 6px 0; accent-color: var(--accent); }
+.assessment-progress p { margin: 4px 0; }
+.card .assessment-progress .muted, #pruefstand .assessment-progress .muted { display: none; }

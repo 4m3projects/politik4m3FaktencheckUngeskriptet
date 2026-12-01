@@ -5,12 +5,12 @@
     "videoId": "zUnxDR5ttRU",
     "videoUrl": "https://www.youtube.com/watch?v=zUnxDR5ttRU",
     "durationSeconds": 2096,
-    "asOf": "2026-11-18",
+    "asOf": "2026-12-01",
     "baselineCommit": null,
     "selectedLegacyIds": [],
     "totalLegacyPoints": 0,
     "unmigratedLegacyPoints": 0,
-    "researchNote": "Codex: eigenständige Neuerfassung zu Issue #10. Gesamte verfügbare automatische deutsche Textfassung gelesen und relevante Originalpassagen separat verglichen. Geöffnete Primärquellen und ausdrücklich begrenzte Quellenwiedergaben; keine Übernahme der Originalbewertungen. Keine vollständige Audio-/Videosichtung oder unabhängige Zweitprüfung.",
+    "researchNote": "Codex: eigenständige Neuerfassung zu Issue #10. Gesamte verfügbare automatische deutsche Textfassung gelesen und relevante Originalpassagen separat verglichen. Geöffnete Primärquellen und ausdrücklich begrenzte Quellenwiedergaben; keine Übernahme der Originalbewertungen. Keine vollständige Audio-/Videosichtung oder unabhängige Zweitprüfung. [Codex] 01.12.2026: Sieben bisher offene Angaben (A0005/A0006/A0007/A0012/A0015/A0021/A0033) nach erneutem direktem Originaltext- und Beschreibungsabgleich als nicht öffentlich prüfbare interne oder private Vorgänge eingeordnet. Sachlich recherchierbare und noch nicht kontrollierte Fragen bleiben offen. Rückabgleich mit Original-A0134/A0135/A0136/A0140/A0141/A0153/A0184 bestätigt denselben begrenzten Privatbezug, ohne neue Sachbeweise; keine Originalurteile oder Zurechnungen verändert. Zusätzlich A0037 anhand der amtlichen Gerichtsmitteilung als irreführend und A0039 nach zwei Prüfwegen als nicht ausreichend belegbar eingeordnet. Original-A0192/A0193 bleiben nach erneuter Quellenlektüre konsistent; keine Änderung ihrer Urteile.",
     "coverageNote": "Textprüfung über alle elf Themenabschnitte; 43 getrennte Prüfgegenstände einschließlich Fremdbezügen und Meinungen. Beide deutschen Spuren sind identisch und daher keine unabhängigen Quellen. Text beginnt bei 00:00:05,800; textfreie Intervalle 00:05:42,194–00:05:47,894 und 00:34:46,213–00:34:50,414; letzter Eintrag reicht rechnerisch über die Metadatenlaufzeit. Keine Garantie, dass alle Bild-, Ton- oder Nebenaussagen erfasst sind. Alle Personenzuordnungen und Zeiten nur plausibel bzw. ungefähr. Deshalb Teilbestand und keine Gesamtfehlerquote. Wiederholungen sind nicht lückenlos als einzelne Vorkommen vermessen."
   },
   "legacyPoints": [],
@@ -126,6 +126,38 @@
       "details": "Herstellerdokumentation, undatiert; Abrufstand 18.11.2026.",
       "accessedOn": "2026-11-18",
       "accessBasis": "Erklärung zur standardmäßigen Ende-zu-Ende-Verschlüsselung gelesen. Technische Selbstdokumentation, kein Penetrationstest und keine Garantie gegen kompromittierte Endgeräte."
+    },
+    {
+      "id": "S015",
+      "title": "YouTube: erneuter Originaltext- und Beschreibungsabgleich der Hank-Loose-Reaktion",
+      "url": "https://www.youtube.com/watch?v=zUnxDR5ttRU",
+      "details": "Direkter Originalplayer, automatische deutsche Textfassung und ausgeklappte Uploadbeschreibung am 01.12.2026.",
+      "accessedOn": "2026-12-01",
+      "accessBasis": "Fenster 1:50–2:08, 3:10–3:35, 3:49–4:40, 10:21–11:10, 16:12–16:45 und 23:47–24:23 gelesen. Beschreibung mit ausdrücklicher Grenze zu Behördenauskunft und Informantenerklärung gelesen. Keine Hör-/Sichtkontrolle der Einspieler. Zusätzlich Fenster 26:27–28:40 mit Gerichtseinordnung und Kopienvermutung gelesen."
+    },
+    {
+      "id": "S016",
+      "title": "YouTube: erneuter Rückabgleich mit dem Naomi-Seibt-Originalinterview",
+      "url": "https://www.youtube.com/watch?v=mdo14671BPE",
+      "details": "Originalplayer geöffnet, Beschreibung ausgeklappt und direkte automatische deutsche Originaltextfassung erschlossen.",
+      "accessedOn": "2026-12-01",
+      "accessBasis": "Fenster 1:26:07–1:27:17, 1:27:55–1:29:29, 1:37:06–1:37:36 und 2:02:58–2:03:44 gelesen. Keine Bestätigung der privaten Inhalte oder der Personenidentität des anonymen Kontakts; Zuordnungen bleiben plausibel. Zusätzlich Originalfenster 2:05:05–2:06:44 gelesen."
+    },
+    {
+      "id": "S017",
+      "title": "VG Berlin: Stasi-Unterlagen zu Angela Merkel – Pressemitteilung Nr. 19/2026, erneut gelesen",
+      "url": "https://www.berlin.de/gerichte/verwaltungsgericht/presse/pressemitteilungen/2026/pressemitteilung.1656474.php",
+      "details": "Amtliche Mitteilung vom 26.03.2026 zum Urteil VG 1 K 297/23 vom 12.03.2026.",
+      "accessedOn": "2026-12-01",
+      "accessBasis": "Vollständigen Mitteilungstext erneut gelesen: gesetzliche Zugangsvoraussetzungen, personenbezogene Daten, keine Anhaltspunkte für zielgerichtete Begünstigung. Kein Urteilsvolltext oder Rechtskraftstand kontrolliert."
+    },
+    {
+      "id": "S018",
+      "title": "Bundesarchiv: Die Rosenholz-Dateien",
+      "url": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/themenbeitraege/die-rosenholz-dateien/",
+      "details": "Institutionelle Darstellung zu HV-A-Karteien und quellenkritischen Grenzen.",
+      "accessedOn": "2026-12-01",
+      "accessBasis": "Einleitung, Herkunft/Bezeichnung, Nutzung und HV-A-Überlieferung gelesen. Allgemeine Angaben zu Beständen und Archivvernichtung, kein Nachweis konkreter belastender Merkel-Unterlagen."
     }
   ],
   "claims": [
@@ -336,14 +368,14 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "In den von Hank Loose geprüften Quellen sei keine militante Führungsrolle Seibts belegt.",
-      "status": "Offen",
+      "status": "Nicht überprüfbar",
       "verdict": null,
-      "reason": "Die beschränkte Aussage über seinen Rechercheumfang ist keine universelle Behauptung, dass eine solche Rolle unmöglich sei. Seine vollständige Quellenauswahl ist nicht offengelegt.",
-      "assessmentBasis": "Eigene Paraphrase nach vollständiger Lektüre des verfügbaren Reaktionstextes; eigene Quellenprüfung im jeweils genannten Umfang. Keine Hör-/Sichtkontrolle.",
+      "reason": "Nicht überprüfbar – interner Rechercheumfang des Kommentators. Die Aussage ist ausdrücklich auf die von Hank Loose selbst begutachteten Quellen begrenzt. Sie behauptet weder die Nichtexistenz einer militanten Rolle noch ein abschließendes Gesamtergebnis. Welche Unterlagen er vollständig geprüft hat, ist eine interne Rechercheangabe ohne öffentlich reproduzierbares Inventar.",
+      "assessmentBasis": "Eigene Paraphrase nach vollständiger Lektüre des verfügbaren Reaktionstextes; eigene Quellenprüfung im jeweils genannten Umfang. Keine Hör-/Sichtkontrolle. [Codex] 01.12.2026: direkte automatische Originaltextfassung, Reaktionsbeschreibung und einschlägiger Originalkontext erneut gelesen; keine neue Tonprüfung. Statusklärung betrifft den privaten Sachkern, nicht nur den Nachweis, dass er erzählt wurde.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Eigenständige Analyse zu Issue #10; keine Übernahme einer Bewertung aus dem Originalcheck.",
-        "assessmentChange": "Erstbewertung am 18.11.2026 durch Codex; offene Grenzen ausdrücklich erhalten."
+        "assessmentChange": "Erstbewertung am 18.11.2026 durch Codex; offene Grenzen ausdrücklich erhalten. Nachrecherche 2026-12-01 (Codex): vorher Offen ohne Urteil (Die beschränkte Aussage über seinen Rechercheumfang ist keine universelle Behauptung, dass eine solche Rolle unmöglich sei. Seine vollständige Quellenauswahl ist nicht offengelegt.), jetzt Nicht überprüfbar ohne Urteil, weil interner Rechercheumfang des Kommentators. Private Vorgänge und öffentlich recherchierbare Behauptungen getrennt; keine Widerlegung behauptet."
       },
       "sourceRefs": [
         {
@@ -353,10 +385,14 @@
         {
           "sourceId": "S011",
           "note": "Beschreibt Vernetzung, keine militante Kommandofunktion."
+        },
+        {
+          "sourceId": "S015",
+          "note": "Erneuter Reaktions- und Beschreibungsabgleich; keine Primärunterlagen des privaten Vorgangs."
         }
       ],
       "openQuestions": [
-        "Welche vollständige Quellenauswahl meint der Kommentator?"
+        "Ein datiertes vollständiges Quellen- und Prüfprotokoll des Kommentators könnte den begrenzten Rechercheumfang nachvollziehbar machen."
       ],
       "occurrences": [
         {
@@ -385,6 +421,43 @@
         "assessedBy": "Claude",
         "assessedOn": "2026-11-20",
         "assessedBeforeVerdict": true
+      },
+      "research": {
+        "gap": "Derzeit nicht überprüfbar",
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-18",
+            "agent": "Codex",
+            "strategy": "Dokumentierten Erstprüfstand vom 18.11.2026 mit seinen bestehenden Quellenverweisen übernommen. Die damaligen Zugriffsbeschreibungen stehen im Quellenverzeichnis; keine erneute Lektüre dieser Sachquellen am 01.12.2026 behauptet.",
+            "sourceIds": [
+              "S001",
+              "S011"
+            ],
+            "result": "Damals offener Sachkern und Grenzen der Quellenprüfung; Statusklärung am 01.12.2026 nach neuem Originaltextabgleich separat dokumentiert."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Codex",
+            "strategy": "Wissenssuche UG/HP zu Seibt, Überwachung, Auskunft, Informant sowie Musk-/Vance-Kontakten; direkte automatische Textfassung der Reaktion und gegebenenfalls Originalstelle erneut gelesen. Frühere Originalurteile nur als Suchhilfe.",
+            "sourceIds": [
+              "S001",
+              "S015"
+            ],
+            "result": "Die Aussage ist ausdrücklich auf die von Hank Loose selbst begutachteten Quellen begrenzt. Sie behauptet weder die Nichtexistenz einer militanten Rolle noch ein abschließendes Gesamtergebnis. Welche Unterlagen er vollständig geprüft hat, ist eine interne Rechercheangabe ohne öffentlich reproduzierbares Inventar."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Codex",
+            "strategy": "Anderer Prüfweg: ausgeklappte öffentliche Uploadbeschreibung und ihre offengelegten Quellen-/Dokumentengrenzen gegen den abgegrenzten privaten Sachkern kontrolliert.",
+            "sourceIds": [
+              "S015"
+            ],
+            "result": "Die öffentliche Darstellung ersetzt weder persönliche Akten/Schreiben noch identifizierbare Gesprächspartner oder ein vollständiges internes Prüfprotokoll. Kein bloßer Zugangsfehler als Sachurteil verwendet."
+          }
+        ],
+        "missingInformation": "Ein datiertes vollständiges Quellen- und Prüfprotokoll des Kommentators könnte den begrenzten Rechercheumfang nachvollziehbar machen.",
+        "conflicts": null
       }
     },
     {
@@ -403,14 +476,14 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Seibt behauptet eine Überwachung ihrer Telefonate und Messenger-Kommunikation durch deutsche Dienste.",
-      "status": "Offen",
+      "status": "Nicht überprüfbar",
       "verdict": null,
-      "reason": "Die Behauptung ist im Originaltext wiederzufinden. Ob sie zutrifft, bleibt mangels Einzelfallunterlagen offen; eine Wiederholung ist keine Bestätigung.",
-      "assessmentBasis": "Im Reaktionsvideo wiedergegebene Interviewbehauptung; nicht Hank Loose als eigene Tatsachenbehauptung zugerechnet. Vergleich mit Originaltext und getrennte Sachprüfung.",
+      "reason": "Nicht überprüfbar – nicht öffentlicher individueller Überwachungsvorgang. Der Einspieler und der erneute Vergleich mit dem Original bestätigen, dass Seibt den Überwachungsvorwurf erhebt. Die behauptete Überwachung ihrer privaten Kommunikation bleibt ein nicht öffentlicher Einzelfall. Weder ihre Erzählung noch die Wiederholung im Reaktionsvideo belegt den Vorgang; daraus folgt auch keine Widerlegung.",
+      "assessmentBasis": "Im Reaktionsvideo wiedergegebene Interviewbehauptung; nicht Hank Loose als eigene Tatsachenbehauptung zugerechnet. Vergleich mit Originaltext und getrennte Sachprüfung. [Codex] 01.12.2026: direkte automatische Originaltextfassung, Reaktionsbeschreibung und einschlägiger Originalkontext erneut gelesen; keine neue Tonprüfung. Statusklärung betrifft den privaten Sachkern, nicht nur den Nachweis, dass er erzählt wurde.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Eigenständige Analyse zu Issue #10; keine Übernahme einer Bewertung aus dem Originalcheck.",
-        "assessmentChange": "Erstbewertung am 18.11.2026 durch Codex; offene Grenzen ausdrücklich erhalten."
+        "assessmentChange": "Erstbewertung am 18.11.2026 durch Codex; offene Grenzen ausdrücklich erhalten. Nachrecherche 2026-12-01 (Codex): vorher Offen ohne Urteil (Die Behauptung ist im Originaltext wiederzufinden. Ob sie zutrifft, bleibt mangels Einzelfallunterlagen offen; eine Wiederholung ist keine Bestätigung.), jetzt Nicht überprüfbar ohne Urteil, weil nicht öffentlicher individueller Überwachungsvorgang. Private Vorgänge und öffentlich recherchierbare Behauptungen getrennt; keine Widerlegung behauptet."
       },
       "sourceRefs": [
         {
@@ -420,10 +493,18 @@
         {
           "sourceId": "S002",
           "note": "Originalkontext textlich verglichen; keine privaten Einzelfallunterlagen."
+        },
+        {
+          "sourceId": "S015",
+          "note": "Erneuter Reaktions- und Beschreibungsabgleich; keine Primärunterlagen des privaten Vorgangs."
+        },
+        {
+          "sourceId": "S016",
+          "note": "Erneuter Vergleich der konkreten Originalpassage; Bezug zu mdo14671BPE-A0134. Keine Übernahme eines früheren KI-Urteils als Beleg."
         }
       ],
       "openQuestions": [
-        "Welche unabhängig kontrollierbaren Unterlagen oder Originalstellen klären den bezeichneten offenen Punkt?"
+        "Rechtmäßig veröffentlichte fallbezogene Behörden- oder Gerichtsunterlagen beziehungsweise authentifizierte technische Befunde zum konkreten Kommunikationszugriff prüfen."
       ],
       "occurrences": [
         {
@@ -444,7 +525,46 @@
           "timeHistory": []
         }
       ],
-      "relations": []
+      "relations": [],
+      "research": {
+        "gap": "Derzeit nicht überprüfbar",
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-18",
+            "agent": "Codex",
+            "strategy": "Dokumentierten Erstprüfstand vom 18.11.2026 mit seinen bestehenden Quellenverweisen übernommen. Die damaligen Zugriffsbeschreibungen stehen im Quellenverzeichnis; keine erneute Lektüre dieser Sachquellen am 01.12.2026 behauptet.",
+            "sourceIds": [
+              "S001",
+              "S002"
+            ],
+            "result": "Damals offener Sachkern und Grenzen der Quellenprüfung; Statusklärung am 01.12.2026 nach neuem Originaltextabgleich separat dokumentiert."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Codex",
+            "strategy": "Wissenssuche UG/HP zu Seibt, Überwachung, Auskunft, Informant sowie Musk-/Vance-Kontakten; direkte automatische Textfassung der Reaktion und gegebenenfalls Originalstelle erneut gelesen. Frühere Originalurteile nur als Suchhilfe.",
+            "sourceIds": [
+              "S001",
+              "S002",
+              "S015",
+              "S016"
+            ],
+            "result": "Der Einspieler und der erneute Vergleich mit dem Original bestätigen, dass Seibt den Überwachungsvorwurf erhebt. Die behauptete Überwachung ihrer privaten Kommunikation bleibt ein nicht öffentlicher Einzelfall. Weder ihre Erzählung noch die Wiederholung im Reaktionsvideo belegt den Vorgang; daraus folgt auch keine Widerlegung."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Codex",
+            "strategy": "Anderer Prüfweg: ausgeklappte öffentliche Uploadbeschreibung und ihre offengelegten Quellen-/Dokumentengrenzen gegen den abgegrenzten privaten Sachkern kontrolliert.",
+            "sourceIds": [
+              "S015"
+            ],
+            "result": "Die öffentliche Darstellung ersetzt weder persönliche Akten/Schreiben noch identifizierbare Gesprächspartner oder ein vollständiges internes Prüfprotokoll. Kein bloßer Zugangsfehler als Sachurteil verwendet."
+          }
+        ],
+        "missingInformation": "Rechtmäßig veröffentlichte fallbezogene Behörden- oder Gerichtsunterlagen beziehungsweise authentifizierte technische Befunde zum konkreten Kommunikationszugriff prüfen.",
+        "conflicts": null
+      }
     },
     {
       "id": "zUnxDR5ttRU-A0007",
@@ -462,14 +582,14 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Seibt berichtet von einer anwaltlichen Auskunft über seit 2019 gespeicherte Daten beim Verfassungsschutz.",
-      "status": "Offen",
+      "status": "Nicht überprüfbar",
       "verdict": null,
-      "reason": "Der konkrete Auskunftsbrief liegt nicht vor. Der Originaltext stützt die Wiedergabe ihres Berichts, nicht dessen tatsächlichen Inhalt.",
-      "assessmentBasis": "Im Reaktionsvideo wiedergegebene Interviewbehauptung; nicht Hank Loose als eigene Tatsachenbehauptung zugerechnet. Vergleich mit Originaltext und getrennte Sachprüfung.",
+      "reason": "Nicht überprüfbar – nicht öffentlicher Behördenbescheid. Der Vergleich bestätigt Seibts Bericht über eine anwaltliche Anfrage. Der konkret behauptete Inhalt einer persönlichen Auskunft ist ohne den rechtmäßig veröffentlichten Bescheid nicht öffentlich prüfbar. Die Reaktionsbeschreibung stellt ausdrücklich klar, dass dieser dem Kommentator nicht zur eigenständigen Prüfung vorlag. Eine Datenspeicherung würde außerdem noch keine Fernmeldeüberwachung belegen.",
+      "assessmentBasis": "Im Reaktionsvideo wiedergegebene Interviewbehauptung; nicht Hank Loose als eigene Tatsachenbehauptung zugerechnet. Vergleich mit Originaltext und getrennte Sachprüfung. [Codex] 01.12.2026: direkte automatische Originaltextfassung, Reaktionsbeschreibung und einschlägiger Originalkontext erneut gelesen; keine neue Tonprüfung. Statusklärung betrifft den privaten Sachkern, nicht nur den Nachweis, dass er erzählt wurde.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Eigenständige Analyse zu Issue #10; keine Übernahme einer Bewertung aus dem Originalcheck.",
-        "assessmentChange": "Erstbewertung am 18.11.2026 durch Codex; offene Grenzen ausdrücklich erhalten."
+        "assessmentChange": "Erstbewertung am 18.11.2026 durch Codex; offene Grenzen ausdrücklich erhalten. Nachrecherche 2026-12-01 (Codex): vorher Offen ohne Urteil (Der konkrete Auskunftsbrief liegt nicht vor. Der Originaltext stützt die Wiedergabe ihres Berichts, nicht dessen tatsächlichen Inhalt.), jetzt Nicht überprüfbar ohne Urteil, weil nicht öffentlicher Behördenbescheid. Private Vorgänge und öffentlich recherchierbare Behauptungen getrennt; keine Widerlegung behauptet."
       },
       "sourceRefs": [
         {
@@ -479,10 +599,18 @@
         {
           "sourceId": "S002",
           "note": "Originalkontext textlich verglichen; keine privaten Einzelfallunterlagen."
+        },
+        {
+          "sourceId": "S015",
+          "note": "Erneuter Reaktions- und Beschreibungsabgleich; keine Primärunterlagen des privaten Vorgangs."
+        },
+        {
+          "sourceId": "S016",
+          "note": "Erneuter Vergleich der konkreten Originalpassage; Bezug zu mdo14671BPE-A0135. Keine Übernahme eines früheren KI-Urteils als Beleg."
         }
       ],
       "openQuestions": [
-        "Welche unabhängig kontrollierbaren Unterlagen oder Originalstellen klären den bezeichneten offenen Punkt?"
+        "Bei freiwilliger rechtmäßiger Veröffentlichung den authentifizierten Auskunftsbescheid einschließlich Datum, Reichweite und möglicher Ausnahmen lesen."
       ],
       "occurrences": [
         {
@@ -503,7 +631,46 @@
           "timeHistory": []
         }
       ],
-      "relations": []
+      "relations": [],
+      "research": {
+        "gap": "Derzeit nicht überprüfbar",
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-18",
+            "agent": "Codex",
+            "strategy": "Dokumentierten Erstprüfstand vom 18.11.2026 mit seinen bestehenden Quellenverweisen übernommen. Die damaligen Zugriffsbeschreibungen stehen im Quellenverzeichnis; keine erneute Lektüre dieser Sachquellen am 01.12.2026 behauptet.",
+            "sourceIds": [
+              "S001",
+              "S002"
+            ],
+            "result": "Damals offener Sachkern und Grenzen der Quellenprüfung; Statusklärung am 01.12.2026 nach neuem Originaltextabgleich separat dokumentiert."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Codex",
+            "strategy": "Wissenssuche UG/HP zu Seibt, Überwachung, Auskunft, Informant sowie Musk-/Vance-Kontakten; direkte automatische Textfassung der Reaktion und gegebenenfalls Originalstelle erneut gelesen. Frühere Originalurteile nur als Suchhilfe.",
+            "sourceIds": [
+              "S001",
+              "S002",
+              "S015",
+              "S016"
+            ],
+            "result": "Der Vergleich bestätigt Seibts Bericht über eine anwaltliche Anfrage. Der konkret behauptete Inhalt einer persönlichen Auskunft ist ohne den rechtmäßig veröffentlichten Bescheid nicht öffentlich prüfbar. Die Reaktionsbeschreibung stellt ausdrücklich klar, dass dieser dem Kommentator nicht zur eigenständigen Prüfung vorlag. Eine Datenspeicherung würde außerdem noch keine Fernmeldeüberwachung belegen."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Codex",
+            "strategy": "Anderer Prüfweg: ausgeklappte öffentliche Uploadbeschreibung und ihre offengelegten Quellen-/Dokumentengrenzen gegen den abgegrenzten privaten Sachkern kontrolliert.",
+            "sourceIds": [
+              "S015"
+            ],
+            "result": "Die öffentliche Darstellung ersetzt weder persönliche Akten/Schreiben noch identifizierbare Gesprächspartner oder ein vollständiges internes Prüfprotokoll. Kein bloßer Zugangsfehler als Sachurteil verwendet."
+          }
+        ],
+        "missingInformation": "Bei freiwilliger rechtmäßiger Veröffentlichung den authentifizierten Auskunftsbescheid einschließlich Datum, Reichweite und möglicher Ausnahmen lesen.",
+        "conflicts": null
+      }
     },
     {
       "id": "zUnxDR5ttRU-A0008",
@@ -693,7 +860,7 @@
       "description": "20 Minuten habe im November 2025 über eine Welt-am-Sonntag-Recherche zu einem internen BfV-Dokument berichtet; Abhörmaßnahmen seien dadurch nicht bestätigt worden.",
       "status": "Offen",
       "verdict": null,
-      "reason": "Der im Video genannte Medienbericht war hier nicht zuverlässig lesbar. Datum, genaue Formulierung, Reichweite und zugrunde liegendes Dokument bleiben unkontrolliert. Hank Loose kennzeichnet die Abhängigkeit vom Medienbericht selbst. Keine zweite unabhängige Bestätigung aus dieser Kette ableiten.",
+      "reason": "Noch nicht geprüft – Der im Video genannte Medienbericht war hier nicht zuverlässig lesbar. Datum, genaue Formulierung, Reichweite und zugrunde liegendes Dokument bleiben unkontrolliert. Hank Loose kennzeichnet die Abhängigkeit vom Medienbericht selbst. Keine zweite unabhängige Bestätigung aus dieser Kette ableiten.",
       "assessmentBasis": "Eigene Paraphrase nach vollständiger Lektüre des verfügbaren Reaktionstextes; eigene Quellenprüfung im jeweils genannten Umfang. Keine Hör-/Sichtkontrolle.",
       "migration": {
         "changeType": "Neuerfassung",
@@ -758,14 +925,14 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Seibt beruft sich auf einen früheren US-Militärnachrichtendienstmitarbeiter mit Stationierung 2023 und Datenbankzugriff.",
-      "status": "Offen",
+      "status": "Nicht überprüfbar",
       "verdict": null,
-      "reason": "Identität, Stationierung und tatsächlicher Zugriff sind nicht unabhängig bestätigt. Der Originaltext enthält außerdem die Einschränkung, der Mann sei nicht an ihrem Fall beteiligt gewesen.",
-      "assessmentBasis": "Im Reaktionsvideo wiedergegebene Interviewbehauptung; nicht Hank Loose als eigene Tatsachenbehauptung zugerechnet. Vergleich mit Originaltext und getrennte Sachprüfung.",
+      "reason": "Nicht überprüfbar – unbenannter Informant und interne Diensttätigkeit. Die Person bleibt im Original und im Einspieler unbenannt. Frühere Dienststellung, Stationierung und Datenbankzugriff sind interne personenbezogene Vorgänge. Im Original um 1:29:00 schränkt Seibt selbst ein, dass er an ihrem Fall nicht beteiligt gewesen sei. Diese Nacherzählung liefert keine unabhängige Bestätigung der Identität oder Zugriffsrechte.",
+      "assessmentBasis": "Im Reaktionsvideo wiedergegebene Interviewbehauptung; nicht Hank Loose als eigene Tatsachenbehauptung zugerechnet. Vergleich mit Originaltext und getrennte Sachprüfung. [Codex] 01.12.2026: direkte automatische Originaltextfassung, Reaktionsbeschreibung und einschlägiger Originalkontext erneut gelesen; keine neue Tonprüfung. Statusklärung betrifft den privaten Sachkern, nicht nur den Nachweis, dass er erzählt wurde.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Eigenständige Analyse zu Issue #10; keine Übernahme einer Bewertung aus dem Originalcheck.",
-        "assessmentChange": "Erstbewertung am 18.11.2026 durch Codex; offene Grenzen ausdrücklich erhalten."
+        "assessmentChange": "Erstbewertung am 18.11.2026 durch Codex; offene Grenzen ausdrücklich erhalten. Nachrecherche 2026-12-01 (Codex): vorher Offen ohne Urteil (Identität, Stationierung und tatsächlicher Zugriff sind nicht unabhängig bestätigt. Der Originaltext enthält außerdem die Einschränkung, der Mann sei nicht an ihrem Fall beteiligt gewesen.), jetzt Nicht überprüfbar ohne Urteil, weil unbenannter Informant und interne Diensttätigkeit. Private Vorgänge und öffentlich recherchierbare Behauptungen getrennt; keine Widerlegung behauptet."
       },
       "sourceRefs": [
         {
@@ -775,10 +942,18 @@
         {
           "sourceId": "S002",
           "note": "Originalkontext textlich verglichen; keine privaten Einzelfallunterlagen."
+        },
+        {
+          "sourceId": "S015",
+          "note": "Erneuter Reaktions- und Beschreibungsabgleich; keine Primärunterlagen des privaten Vorgangs."
+        },
+        {
+          "sourceId": "S016",
+          "note": "Erneuter Vergleich der konkreten Originalpassage; Bezug zu mdo14671BPE-A0136. Keine Übernahme eines früheren KI-Urteils als Beleg."
         }
       ],
       "openQuestions": [
-        "Welche unabhängig kontrollierbaren Unterlagen oder Originalstellen klären den bezeichneten offenen Punkt?"
+        "Nur bei rechtmäßig offengelegter Identität und überprüfbaren dienstlichen Belegen Stationierung, Zugriffsrechte und zeitlichen Zusammenhang prüfen."
       ],
       "occurrences": [
         {
@@ -799,7 +974,46 @@
           "timeHistory": []
         }
       ],
-      "relations": []
+      "relations": [],
+      "research": {
+        "gap": "Derzeit nicht überprüfbar",
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-18",
+            "agent": "Codex",
+            "strategy": "Dokumentierten Erstprüfstand vom 18.11.2026 mit seinen bestehenden Quellenverweisen übernommen. Die damaligen Zugriffsbeschreibungen stehen im Quellenverzeichnis; keine erneute Lektüre dieser Sachquellen am 01.12.2026 behauptet.",
+            "sourceIds": [
+              "S001",
+              "S002"
+            ],
+            "result": "Damals offener Sachkern und Grenzen der Quellenprüfung; Statusklärung am 01.12.2026 nach neuem Originaltextabgleich separat dokumentiert."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Codex",
+            "strategy": "Wissenssuche UG/HP zu Seibt, Überwachung, Auskunft, Informant sowie Musk-/Vance-Kontakten; direkte automatische Textfassung der Reaktion und gegebenenfalls Originalstelle erneut gelesen. Frühere Originalurteile nur als Suchhilfe.",
+            "sourceIds": [
+              "S001",
+              "S002",
+              "S015",
+              "S016"
+            ],
+            "result": "Die Person bleibt im Original und im Einspieler unbenannt. Frühere Dienststellung, Stationierung und Datenbankzugriff sind interne personenbezogene Vorgänge. Im Original um 1:29:00 schränkt Seibt selbst ein, dass er an ihrem Fall nicht beteiligt gewesen sei. Diese Nacherzählung liefert keine unabhängige Bestätigung der Identität oder Zugriffsrechte."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Codex",
+            "strategy": "Anderer Prüfweg: ausgeklappte öffentliche Uploadbeschreibung und ihre offengelegten Quellen-/Dokumentengrenzen gegen den abgegrenzten privaten Sachkern kontrolliert.",
+            "sourceIds": [
+              "S015"
+            ],
+            "result": "Die öffentliche Darstellung ersetzt weder persönliche Akten/Schreiben noch identifizierbare Gesprächspartner oder ein vollständiges internes Prüfprotokoll. Kein bloßer Zugangsfehler als Sachurteil verwendet."
+          }
+        ],
+        "missingInformation": "Nur bei rechtmäßig offengelegter Identität und überprüfbaren dienstlichen Belegen Stationierung, Zugriffsrechte und zeitlichen Zusammenhang prüfen.",
+        "conflicts": null
+      }
     },
     {
       "id": "zUnxDR5ttRU-A0013",
@@ -908,14 +1122,14 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Seibt sagt, der Informant habe private Gesprächsdetails gekannt und seine Angaben unterschrieben bestätigt.",
-      "status": "Offen",
+      "status": "Nicht überprüfbar",
       "verdict": null,
-      "reason": "Gesprächsdetails, Informationsherkunft und unterzeichnete Erklärung liegen nicht zur unabhängigen Prüfung vor. Die im Original erwähnte fehlende Fallbeteiligung und weitere Zwischenerzählung sind im Ausschnitt gekürzt; der Sachkern bleibt im Text erkennbar.",
-      "assessmentBasis": "Im Reaktionsvideo wiedergegebene Interviewbehauptung; nicht Hank Loose als eigene Tatsachenbehauptung zugerechnet. Vergleich mit Originaltext und getrennte Sachprüfung.",
+      "reason": "Nicht überprüfbar – private Gesprächsinhalte und nicht veröffentlichte Erklärung. Der erneute Vergleich zeigt die Erzählung über privates Detailwissen und ein unterschriebenes Schreiben. Gesprächsinhalte, Informationsweg und Erklärung gehören zu nicht öffentlichen persönlichen Vorgängen. Die Uploadbeschreibung bestätigt ausdrücklich, dass dem Kommentator die Erklärung nicht zur eigenständigen Prüfung vorlag. Ein Bericht über eine Unterschrift beweist keine Überwachung.",
+      "assessmentBasis": "Im Reaktionsvideo wiedergegebene Interviewbehauptung; nicht Hank Loose als eigene Tatsachenbehauptung zugerechnet. Vergleich mit Originaltext und getrennte Sachprüfung. [Codex] 01.12.2026: direkte automatische Originaltextfassung, Reaktionsbeschreibung und einschlägiger Originalkontext erneut gelesen; keine neue Tonprüfung. Statusklärung betrifft den privaten Sachkern, nicht nur den Nachweis, dass er erzählt wurde.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Eigenständige Analyse zu Issue #10; keine Übernahme einer Bewertung aus dem Originalcheck.",
-        "assessmentChange": "Erstbewertung am 18.11.2026 durch Codex; offene Grenzen ausdrücklich erhalten."
+        "assessmentChange": "Erstbewertung am 18.11.2026 durch Codex; offene Grenzen ausdrücklich erhalten. Nachrecherche 2026-12-01 (Codex): vorher Offen ohne Urteil (Gesprächsdetails, Informationsherkunft und unterzeichnete Erklärung liegen nicht zur unabhängigen Prüfung vor. Die im Original erwähnte fehlende Fallbeteiligung und weitere Zwischenerzählung sind im Ausschnitt gekürzt; der Sachkern bleibt im Text erkennbar.), jetzt Nicht überprüfbar ohne Urteil, weil private Gesprächsinhalte und nicht veröffentlichte Erklärung. Private Vorgänge und öffentlich recherchierbare Behauptungen getrennt; keine Widerlegung behauptet."
       },
       "sourceRefs": [
         {
@@ -925,10 +1139,18 @@
         {
           "sourceId": "S002",
           "note": "Originalkontext textlich verglichen; keine privaten Einzelfallunterlagen."
+        },
+        {
+          "sourceId": "S015",
+          "note": "Erneuter Reaktions- und Beschreibungsabgleich; keine Primärunterlagen des privaten Vorgangs."
+        },
+        {
+          "sourceId": "S016",
+          "note": "Erneuter Vergleich der konkreten Originalpassage; Bezug zu mdo14671BPE-A0140. Keine Übernahme eines früheren KI-Urteils als Beleg."
         }
       ],
       "openQuestions": [
-        "Welche unabhängig kontrollierbaren Unterlagen oder Originalstellen klären den bezeichneten offenen Punkt?"
+        "Eine freiwillig und rechtmäßig freigegebene Erklärung auf Authentizität und konkrete Tatsachengrundlage prüfen; alternative Wege der Kenntnis privater Details getrennt untersuchen."
       ],
       "occurrences": [
         {
@@ -949,7 +1171,46 @@
           "timeHistory": []
         }
       ],
-      "relations": []
+      "relations": [],
+      "research": {
+        "gap": "Derzeit nicht überprüfbar",
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-18",
+            "agent": "Codex",
+            "strategy": "Dokumentierten Erstprüfstand vom 18.11.2026 mit seinen bestehenden Quellenverweisen übernommen. Die damaligen Zugriffsbeschreibungen stehen im Quellenverzeichnis; keine erneute Lektüre dieser Sachquellen am 01.12.2026 behauptet.",
+            "sourceIds": [
+              "S001",
+              "S002"
+            ],
+            "result": "Damals offener Sachkern und Grenzen der Quellenprüfung; Statusklärung am 01.12.2026 nach neuem Originaltextabgleich separat dokumentiert."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Codex",
+            "strategy": "Wissenssuche UG/HP zu Seibt, Überwachung, Auskunft, Informant sowie Musk-/Vance-Kontakten; direkte automatische Textfassung der Reaktion und gegebenenfalls Originalstelle erneut gelesen. Frühere Originalurteile nur als Suchhilfe.",
+            "sourceIds": [
+              "S001",
+              "S002",
+              "S015",
+              "S016"
+            ],
+            "result": "Der erneute Vergleich zeigt die Erzählung über privates Detailwissen und ein unterschriebenes Schreiben. Gesprächsinhalte, Informationsweg und Erklärung gehören zu nicht öffentlichen persönlichen Vorgängen. Die Uploadbeschreibung bestätigt ausdrücklich, dass dem Kommentator die Erklärung nicht zur eigenständigen Prüfung vorlag. Ein Bericht über eine Unterschrift beweist keine Überwachung."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Codex",
+            "strategy": "Anderer Prüfweg: ausgeklappte öffentliche Uploadbeschreibung und ihre offengelegten Quellen-/Dokumentengrenzen gegen den abgegrenzten privaten Sachkern kontrolliert.",
+            "sourceIds": [
+              "S015"
+            ],
+            "result": "Die öffentliche Darstellung ersetzt weder persönliche Akten/Schreiben noch identifizierbare Gesprächspartner oder ein vollständiges internes Prüfprotokoll. Kein bloßer Zugangsfehler als Sachurteil verwendet."
+          }
+        ],
+        "missingInformation": "Eine freiwillig und rechtmäßig freigegebene Erklärung auf Authentizität und konkrete Tatsachengrundlage prüfen; alternative Wege der Kenntnis privater Details getrennt untersuchen.",
+        "conflicts": null
+      }
     },
     {
       "id": "zUnxDR5ttRU-A0016",
@@ -1158,7 +1419,7 @@
       "description": "In der besprochenen Interviewpassage werde keine unabhängige Dokumentenprüfung nachvollziehbar gemacht.",
       "status": "In Bearbeitung",
       "verdict": null,
-      "reason": "Im gelesenen Text der Passage wird keine solche Prüfung dokumentiert. Ob Bildtafeln, Schnittmaterial oder eine außerhalb der Aufnahme erfolgte Prüfung existieren, wurde nicht kontrolliert. Hanks Einschränkung auf die sichtbare Gesprächsdarstellung bleibt erhalten.",
+      "reason": "Noch nicht geprüft – Im gelesenen Text der Passage wird keine solche Prüfung dokumentiert. Ob Bildtafeln, Schnittmaterial oder eine außerhalb der Aufnahme erfolgte Prüfung existieren, wurde nicht kontrolliert. Hanks Einschränkung auf die sichtbare Gesprächsdarstellung bleibt erhalten.",
       "assessmentBasis": "Eigene Paraphrase nach vollständiger Lektüre des verfügbaren Reaktionstextes; eigene Quellenprüfung im jeweils genannten Umfang. Keine Hör-/Sichtkontrolle.",
       "migration": {
         "changeType": "Neuerfassung",
@@ -1262,14 +1523,14 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Seibt berichtet von einer privaten Musk-Nachricht, Europa sei gefährlich und sie solle einen Umzug in die USA erwägen.",
-      "status": "Offen",
+      "status": "Nicht überprüfbar",
       "verdict": null,
-      "reason": "Der Originaltext bestätigt die Erzählung. Die Nachricht selbst und ihre Informationsgrundlage sind nicht zugänglich; öffentliche Musk-Interaktionen ersetzen sie nicht.",
-      "assessmentBasis": "Im Reaktionsvideo wiedergegebene Interviewbehauptung; nicht Hank Loose als eigene Tatsachenbehauptung zugerechnet. Vergleich mit Originaltext und getrennte Sachprüfung.",
+      "reason": "Nicht überprüfbar – private Direktnachricht. Original und Reaktion enthalten Seibts Bericht über eine persönliche Musk-Nachricht. Existenz, Wortlaut, Absender und Informationsgrundlage einer privaten Nachricht sind durch diese öffentliche Nacherzählung nicht verifizierbar. Öffentliche Interaktionen oder der spätere Umzug bestätigen den privaten Nachrichtentext nicht.",
+      "assessmentBasis": "Im Reaktionsvideo wiedergegebene Interviewbehauptung; nicht Hank Loose als eigene Tatsachenbehauptung zugerechnet. Vergleich mit Originaltext und getrennte Sachprüfung. [Codex] 01.12.2026: direkte automatische Originaltextfassung, Reaktionsbeschreibung und einschlägiger Originalkontext erneut gelesen; keine neue Tonprüfung. Statusklärung betrifft den privaten Sachkern, nicht nur den Nachweis, dass er erzählt wurde.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Eigenständige Analyse zu Issue #10; keine Übernahme einer Bewertung aus dem Originalcheck.",
-        "assessmentChange": "Erstbewertung am 18.11.2026 durch Codex; offene Grenzen ausdrücklich erhalten."
+        "assessmentChange": "Erstbewertung am 18.11.2026 durch Codex; offene Grenzen ausdrücklich erhalten. Nachrecherche 2026-12-01 (Codex): vorher Offen ohne Urteil (Der Originaltext bestätigt die Erzählung. Die Nachricht selbst und ihre Informationsgrundlage sind nicht zugänglich; öffentliche Musk-Interaktionen ersetzen sie nicht.), jetzt Nicht überprüfbar ohne Urteil, weil private Direktnachricht. Private Vorgänge und öffentlich recherchierbare Behauptungen getrennt; keine Widerlegung behauptet."
       },
       "sourceRefs": [
         {
@@ -1279,10 +1540,18 @@
         {
           "sourceId": "S002",
           "note": "Originalkontext textlich verglichen; keine privaten Einzelfallunterlagen."
+        },
+        {
+          "sourceId": "S015",
+          "note": "Erneuter Reaktions- und Beschreibungsabgleich; keine Primärunterlagen des privaten Vorgangs."
+        },
+        {
+          "sourceId": "S016",
+          "note": "Erneuter Vergleich der konkreten Originalpassage; Bezug zu mdo14671BPE-A0153. Keine Übernahme eines früheren KI-Urteils als Beleg."
         }
       ],
       "openQuestions": [
-        "Welche unabhängig kontrollierbaren Unterlagen oder Originalstellen klären den bezeichneten offenen Punkt?"
+        "Bei freiwilliger Veröffentlichung die authentifizierte Nachricht mit Zeitstempel und Kontext prüfen; die tatsächliche Gefährdung wäre ein weiterer Prüfgegenstand."
       ],
       "occurrences": [
         {
@@ -1303,7 +1572,46 @@
           "timeHistory": []
         }
       ],
-      "relations": []
+      "relations": [],
+      "research": {
+        "gap": "Derzeit nicht überprüfbar",
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-18",
+            "agent": "Codex",
+            "strategy": "Dokumentierten Erstprüfstand vom 18.11.2026 mit seinen bestehenden Quellenverweisen übernommen. Die damaligen Zugriffsbeschreibungen stehen im Quellenverzeichnis; keine erneute Lektüre dieser Sachquellen am 01.12.2026 behauptet.",
+            "sourceIds": [
+              "S001",
+              "S002"
+            ],
+            "result": "Damals offener Sachkern und Grenzen der Quellenprüfung; Statusklärung am 01.12.2026 nach neuem Originaltextabgleich separat dokumentiert."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Codex",
+            "strategy": "Wissenssuche UG/HP zu Seibt, Überwachung, Auskunft, Informant sowie Musk-/Vance-Kontakten; direkte automatische Textfassung der Reaktion und gegebenenfalls Originalstelle erneut gelesen. Frühere Originalurteile nur als Suchhilfe.",
+            "sourceIds": [
+              "S001",
+              "S002",
+              "S015",
+              "S016"
+            ],
+            "result": "Original und Reaktion enthalten Seibts Bericht über eine persönliche Musk-Nachricht. Existenz, Wortlaut, Absender und Informationsgrundlage einer privaten Nachricht sind durch diese öffentliche Nacherzählung nicht verifizierbar. Öffentliche Interaktionen oder der spätere Umzug bestätigen den privaten Nachrichtentext nicht."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Codex",
+            "strategy": "Anderer Prüfweg: ausgeklappte öffentliche Uploadbeschreibung und ihre offengelegten Quellen-/Dokumentengrenzen gegen den abgegrenzten privaten Sachkern kontrolliert.",
+            "sourceIds": [
+              "S015"
+            ],
+            "result": "Die öffentliche Darstellung ersetzt weder persönliche Akten/Schreiben noch identifizierbare Gesprächspartner oder ein vollständiges internes Prüfprotokoll. Kein bloßer Zugangsfehler als Sachurteil verwendet."
+          }
+        ],
+        "missingInformation": "Bei freiwilliger Veröffentlichung die authentifizierte Nachricht mit Zeitstempel und Kontext prüfen; die tatsächliche Gefährdung wäre ein weiterer Prüfgegenstand.",
+        "conflicts": null
+      }
     },
     {
       "id": "zUnxDR5ttRU-A0022",
@@ -1456,7 +1764,7 @@
       "description": "Im Reaktionstext wird Musks Wissen dem von Trump und einem weiteren US-Regierungsmitglied gleichgesetzt; Sprecher und Ursprung sind ungeklärt.",
       "status": "Offen",
       "verdict": null,
-      "reason": "Diese Stelle lässt sich bislang keiner sicheren Fundstelle im verfügbaren Originaltext zuordnen. Es könnte eine eigene oder fremde, ernst gemeinte oder satirische Äußerung sein. Ohne Hör-/Sichtkontrolle weder Seibt noch Ben noch Hank als eigene Überzeugung zurechnen. Auch die tatsächliche Kenntnislage ist nicht belegt.",
+      "reason": "Noch nicht geprüft – Diese Stelle lässt sich bislang keiner sicheren Fundstelle im verfügbaren Originaltext zuordnen. Es könnte eine eigene oder fremde, ernst gemeinte oder satirische Äußerung sein. Ohne Hör-/Sichtkontrolle weder Seibt noch Ben noch Hank als eigene Überzeugung zurechnen. Auch die tatsächliche Kenntnislage ist nicht belegt.",
       "assessmentBasis": "Ungeklärte Passage in der automatischen Reaktionstextfassung; kein sicherer Originalbezug und keine bestätigte eigene Behauptungsrolle.",
       "migration": {
         "changeType": "Neuerfassung",
@@ -1545,7 +1853,7 @@
       "description": "David Lee Roth habe sinngemäß Geld nicht mit Stil und Wissen gleichgesetzt.",
       "status": "Offen",
       "verdict": null,
-      "reason": "Für die beiläufige Zuschreibung wurde keine überprüfbare Erstveröffentlichung gefunden. Suchtreffer zu anderen Äußerungen bestätigen dieses Zitat nicht. Kein Einfluss auf die Geheimdienst- oder Merkel-Prüfung.",
+      "reason": "Noch nicht geprüft – Für die beiläufige Zuschreibung wurde keine überprüfbare Erstveröffentlichung gefunden. Suchtreffer zu anderen Äußerungen bestätigen dieses Zitat nicht. Kein Einfluss auf die Geheimdienst- oder Merkel-Prüfung.",
       "assessmentBasis": "Eigene Paraphrase nach vollständiger Lektüre des verfügbaren Reaktionstextes; eigene Quellenprüfung im jeweils genannten Umfang. Keine Hör-/Sichtkontrolle.",
       "migration": {
         "changeType": "Neuerfassung",
@@ -1952,14 +2260,14 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Seibt berichtet, ein anonymer Vance-naher Kontakt vermute eine Stasi-Tätigkeit Merkels.",
-      "status": "Offen",
+      "status": "Nicht überprüfbar",
       "verdict": null,
-      "reason": "Der Originaltext stützt die Wiedergabe eines anonymen Verdachts. Nähe zu Vance, Wissen des Kontakts und tatsächliche Tätigkeit Merkels werden dadurch nicht unabhängig belegt.",
-      "assessmentBasis": "Im Reaktionsvideo wiedergegebene Interviewbehauptung; nicht Hank Loose als eigene Tatsachenbehauptung zugerechnet. Vergleich mit Originaltext und getrennte Sachprüfung.",
+      "reason": "Nicht überprüfbar – anonymes Privatgespräch. Seibt sagt ausdrücklich, den Namen nicht nennen zu können. Behauptete Nähe zu Vance, biografische Kenntnisse und mitgeteilte Einschätzung dieses Kontakts sind ohne identifizierbaren Gesprächspartner kein öffentlich prüfbarer Vorgang. Ein solcher Fremdverdacht belegt auch keine Stasi-Tätigkeit Merkels. Deren historische Tätigkeit bleibt ein eigener öffentlich recherchierbarer Sachgegenstand.",
+      "assessmentBasis": "Im Reaktionsvideo wiedergegebene Interviewbehauptung; nicht Hank Loose als eigene Tatsachenbehauptung zugerechnet. Vergleich mit Originaltext und getrennte Sachprüfung. [Codex] 01.12.2026: direkte automatische Originaltextfassung, Reaktionsbeschreibung und einschlägiger Originalkontext erneut gelesen; keine neue Tonprüfung. Statusklärung betrifft den privaten Sachkern, nicht nur den Nachweis, dass er erzählt wurde.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Eigenständige Analyse zu Issue #10; keine Übernahme einer Bewertung aus dem Originalcheck.",
-        "assessmentChange": "Erstbewertung am 18.11.2026 durch Codex; offene Grenzen ausdrücklich erhalten."
+        "assessmentChange": "Erstbewertung am 18.11.2026 durch Codex; offene Grenzen ausdrücklich erhalten. Nachrecherche 2026-12-01 (Codex): vorher Offen ohne Urteil (Der Originaltext stützt die Wiedergabe eines anonymen Verdachts. Nähe zu Vance, Wissen des Kontakts und tatsächliche Tätigkeit Merkels werden dadurch nicht unabhängig belegt.), jetzt Nicht überprüfbar ohne Urteil, weil anonymes Privatgespräch. Private Vorgänge und öffentlich recherchierbare Behauptungen getrennt; keine Widerlegung behauptet."
       },
       "sourceRefs": [
         {
@@ -1969,10 +2277,18 @@
         {
           "sourceId": "S002",
           "note": "Originalkontext textlich verglichen; keine privaten Einzelfallunterlagen."
+        },
+        {
+          "sourceId": "S015",
+          "note": "Erneuter Reaktions- und Beschreibungsabgleich; keine Primärunterlagen des privaten Vorgangs."
+        },
+        {
+          "sourceId": "S016",
+          "note": "Erneuter Vergleich der konkreten Originalpassage; Bezug zu mdo14671BPE-A0184. Keine Übernahme eines früheren KI-Urteils als Beleg."
         }
       ],
       "openQuestions": [
-        "Welche unabhängig kontrollierbaren Unterlagen oder Originalstellen klären den bezeichneten offenen Punkt?"
+        "Bei rechtmäßiger Offenlegung Identität und eigene Erkenntnisgrundlage des Gesprächspartners sowie das konkrete Gespräch prüfen; historische Merkel-Unterlagen gesondert bewerten."
       ],
       "occurrences": [
         {
@@ -1993,7 +2309,46 @@
           "timeHistory": []
         }
       ],
-      "relations": []
+      "relations": [],
+      "research": {
+        "gap": "Derzeit nicht überprüfbar",
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-18",
+            "agent": "Codex",
+            "strategy": "Dokumentierten Erstprüfstand vom 18.11.2026 mit seinen bestehenden Quellenverweisen übernommen. Die damaligen Zugriffsbeschreibungen stehen im Quellenverzeichnis; keine erneute Lektüre dieser Sachquellen am 01.12.2026 behauptet.",
+            "sourceIds": [
+              "S001",
+              "S002"
+            ],
+            "result": "Damals offener Sachkern und Grenzen der Quellenprüfung; Statusklärung am 01.12.2026 nach neuem Originaltextabgleich separat dokumentiert."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Codex",
+            "strategy": "Wissenssuche UG/HP zu Seibt, Überwachung, Auskunft, Informant sowie Musk-/Vance-Kontakten; direkte automatische Textfassung der Reaktion und gegebenenfalls Originalstelle erneut gelesen. Frühere Originalurteile nur als Suchhilfe.",
+            "sourceIds": [
+              "S001",
+              "S002",
+              "S015",
+              "S016"
+            ],
+            "result": "Seibt sagt ausdrücklich, den Namen nicht nennen zu können. Behauptete Nähe zu Vance, biografische Kenntnisse und mitgeteilte Einschätzung dieses Kontakts sind ohne identifizierbaren Gesprächspartner kein öffentlich prüfbarer Vorgang. Ein solcher Fremdverdacht belegt auch keine Stasi-Tätigkeit Merkels. Deren historische Tätigkeit bleibt ein eigener öffentlich recherchierbarer Sachgegenstand."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Codex",
+            "strategy": "Anderer Prüfweg: ausgeklappte öffentliche Uploadbeschreibung und ihre offengelegten Quellen-/Dokumentengrenzen gegen den abgegrenzten privaten Sachkern kontrolliert.",
+            "sourceIds": [
+              "S015"
+            ],
+            "result": "Die öffentliche Darstellung ersetzt weder persönliche Akten/Schreiben noch identifizierbare Gesprächspartner oder ein vollständiges internes Prüfprotokoll. Kein bloßer Zugangsfehler als Sachurteil verwendet."
+          }
+        ],
+        "missingInformation": "Bei rechtmäßiger Offenlegung Identität und eigene Erkenntnisgrundlage des Gesprächspartners sowie das konkrete Gespräch prüfen; historische Merkel-Unterlagen gesondert bewerten.",
+        "conflicts": null
+      }
     },
     {
       "id": "zUnxDR5ttRU-A0034",
@@ -2177,14 +2532,14 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Seibt begründet die Nichtherausgabe von Merkel-Unterlagen mit einem angeblichen Nachteil für die Bundesregierung.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Die Wiedergabe passt zum Originaltext. Die konkret identifizierte Gerichtsmitteilung enthält eine andere Begründung; ein anderes gemeintes Verfahren bleibt unbenannt.",
-      "assessmentBasis": "Im Reaktionsvideo wiedergegebene Interviewbehauptung; nicht Hank Loose als eigene Tatsachenbehauptung zugerechnet. Vergleich mit Originaltext und getrennte Sachprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Der genaue Vorwurf steht sowohl im Originaltext als auch im Einspieler. Die veröffentlichte Mitteilung zum identifizierten Verfahren VG 1 K 297/23 begründet die Ablehnung jedoch mit den gesetzlichen Voraussetzungen des Zugangs und personenbezogenen Daten. Sie nennt keine Anhaltspunkte für eine gezielte Begünstigung Merkels und keinen behaupteten Nachteil der Bundesregierung als Ablehnungsgrund. Die im Gespräch angeführte Erklärung verzerrt diesen dokumentierten Verfahrensinhalt. Das ist kein Beweis, dass Merkel nie eine Tätigkeit für die Stasi ausgeübt habe. Die Bewertung ist auf das identifizierte Verfahren und die gelesene amtliche Zusammenfassung begrenzt; ein anderes Verfahren wird nicht unterstellt.",
+      "assessmentBasis": "Im Reaktionsvideo wiedergegebene Interviewbehauptung; nicht Hank Loose als eigene Tatsachenbehauptung zugerechnet. Vergleich mit Originaltext und getrennte Sachprüfung. [Codex] 01.12.2026: direkte Textfenster von Reaktion und Original sowie unten genannte Quellen selbst gelesen. Keine Hörprüfung; Zurechnung unverändert.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Eigenständige Analyse zu Issue #10; keine Übernahme einer Bewertung aus dem Originalcheck.",
-        "assessmentChange": "Erstbewertung am 18.11.2026 durch Codex; offene Grenzen ausdrücklich erhalten."
+        "assessmentChange": "Erstbewertung am 18.11.2026 durch Codex; offene Grenzen ausdrücklich erhalten. Nachrecherche 2026-12-01 (Codex): vorher Offen ohne Urteil (Noch nicht geprüft – Die Wiedergabe passt zum Originaltext. Die konkret identifizierte Gerichtsmitteilung enthält eine andere Begründung; ein anderes gemeintes Verfahren bleibt unbenannt.), jetzt Abgeschlossen mit Irreführend / Kontext fehlt. Grund: Im identifizierten Verfahren geht es um gesetzliche Zugangsvoraussetzungen und personenbezogene Daten; ein Nachteil der Bundesregierung ist nicht der genannte Grund."
       },
       "sourceRefs": [
         {
@@ -2194,11 +2549,21 @@
         {
           "sourceId": "S002",
           "note": "Originalkontext textlich verglichen; keine privaten Einzelfallunterlagen."
+        },
+        {
+          "sourceId": "S015",
+          "note": "Fenster 1:50–2:08, 3:10–3:35, 3:49–4:40, 10:21–11:10, 16:12–16:45 und 23:47–24:23 gelesen. Beschreibung mit ausdrücklicher Grenze zu Behördenauskunft und Informantenerklärung gelesen. Keine Hör-/Sichtkontrolle der Einspieler. Zusätzlich Fenster 26:27–28:40 mit Gerichtseinordnung und Kopienvermutung gelesen."
+        },
+        {
+          "sourceId": "S016",
+          "note": "Fenster 1:26:07–1:27:17, 1:27:55–1:29:29, 1:37:06–1:37:36 und 2:02:58–2:03:44 gelesen. Keine Bestätigung der privaten Inhalte oder der Personenidentität des anonymen Kontakts; Zuordnungen bleiben plausibel. Zusätzlich Originalfenster 2:05:05–2:06:44 gelesen."
+        },
+        {
+          "sourceId": "S017",
+          "note": "Vollständigen Mitteilungstext erneut gelesen: gesetzliche Zugangsvoraussetzungen, personenbezogene Daten, keine Anhaltspunkte für zielgerichtete Begünstigung. Kein Urteilsvolltext oder Rechtskraftstand kontrolliert."
         }
       ],
-      "openQuestions": [
-        "Welche unabhängig kontrollierbaren Unterlagen oder Originalstellen klären den bezeichneten offenen Punkt?"
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "zUnxDR5ttRU-O0037",
@@ -2218,7 +2583,37 @@
           "timeHistory": []
         }
       ],
-      "relations": []
+      "relations": [],
+      "shortReason": "Im identifizierten Verfahren geht es um gesetzliche Zugangsvoraussetzungen und personenbezogene Daten; ein Nachteil der Bundesregierung ist nicht der genannte Grund.",
+      "research": {
+        "gap": null,
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-18",
+            "agent": "Codex",
+            "strategy": "Bestehenden dokumentierten Erstprüfstand mit seinen damaligen Quellenverweisen übernommen; neue Original- und Quellenprüfung separat dokumentiert.",
+            "sourceIds": [
+              "S001",
+              "S002"
+            ],
+            "result": "Offene Grenzen der damaligen Sachprüfung."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Codex",
+            "strategy": "Wissenssuche und Rückabgleich mit Original-A0192; direkte Original- und Reaktionsfenster mit vollständiger amtlicher Pressemitteilung verglichen.",
+            "sourceIds": [
+              "S015",
+              "S016",
+              "S017"
+            ],
+            "result": "Wiedergabe ist textlich nachgewiesen; angeblicher Ablehnungsgrund passt nicht zur amtlichen Erklärung des identifizierten Verfahrens."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
+      }
     },
     {
       "id": "zUnxDR5ttRU-A0038",
@@ -2307,14 +2702,14 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Seibt vermutet vernichtete Merkel-Unterlagen und verbliebene Kopien in Russland oder den USA.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Die Spekulation steht im Originaltext. Weder konkrete belastende Dokumente noch Vernichtung oder Kopien sind damit nachgewiesen.",
-      "assessmentBasis": "Im Reaktionsvideo wiedergegebene Interviewbehauptung; nicht Hank Loose als eigene Tatsachenbehauptung zugerechnet. Vergleich mit Originaltext und getrennte Sachprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Nicht ausreichend belegbar",
+      "reason": "Die Aussage ist eine ausdrücklich geäußerte Vermutung über konkrete belastende Unterlagen, ihre Vernichtung und ausländische Kopien. Für diese drei Sachkerne liefern die gelesenen Quellen keine hinreichende Grundlage. Die Mitteilung des VG Berlin dokumentiert einen Streit über Aktenzugang und verweist darauf, dass das Bundesarchiv die Existenz herausgabefähiger Merkel-Unterlagen bestreitet. Daraus folgt weder eine gezielte Vernichtung noch ein Beweis, dass solche Unterlagen nie existiert haben. Die Bundesarchivdarstellung bestätigt allgemein HV-A-Archivvernichtung und aus den USA zurückgeführte Karteien. Sie benennt dabei keine belastenden Merkel-Unterlagen oder entsprechende Kopien in Russland oder den USA. Allgemeine Aktenverluste belegen diesen konkreten Verdacht nicht.",
+      "assessmentBasis": "Im Reaktionsvideo wiedergegebene Interviewbehauptung; nicht Hank Loose als eigene Tatsachenbehauptung zugerechnet. Vergleich mit Originaltext und getrennte Sachprüfung. [Codex] 01.12.2026: direkte Textfenster von Reaktion und Original sowie unten genannte Quellen selbst gelesen. Keine Hörprüfung; Zurechnung unverändert.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Eigenständige Analyse zu Issue #10; keine Übernahme einer Bewertung aus dem Originalcheck.",
-        "assessmentChange": "Erstbewertung am 18.11.2026 durch Codex; offene Grenzen ausdrücklich erhalten."
+        "assessmentChange": "Erstbewertung am 18.11.2026 durch Codex; offene Grenzen ausdrücklich erhalten. Nachrecherche 2026-12-01 (Codex): vorher Offen ohne Urteil (Noch nicht geprüft – Die Spekulation steht im Originaltext. Weder konkrete belastende Dokumente noch Vernichtung oder Kopien sind damit nachgewiesen.), jetzt Abgeschlossen mit Nicht ausreichend belegbar. Grund: Allgemeine Archivvernichtung und Rosenholz-Karteien belegen keine konkreten belastenden Merkel-Unterlagen oder entsprechende Kopien im Ausland."
       },
       "sourceRefs": [
         {
@@ -2324,10 +2719,26 @@
         {
           "sourceId": "S002",
           "note": "Originalkontext textlich verglichen; keine privaten Einzelfallunterlagen."
+        },
+        {
+          "sourceId": "S015",
+          "note": "Fenster 1:50–2:08, 3:10–3:35, 3:49–4:40, 10:21–11:10, 16:12–16:45 und 23:47–24:23 gelesen. Beschreibung mit ausdrücklicher Grenze zu Behördenauskunft und Informantenerklärung gelesen. Keine Hör-/Sichtkontrolle der Einspieler. Zusätzlich Fenster 26:27–28:40 mit Gerichtseinordnung und Kopienvermutung gelesen."
+        },
+        {
+          "sourceId": "S016",
+          "note": "Fenster 1:26:07–1:27:17, 1:27:55–1:29:29, 1:37:06–1:37:36 und 2:02:58–2:03:44 gelesen. Keine Bestätigung der privaten Inhalte oder der Personenidentität des anonymen Kontakts; Zuordnungen bleiben plausibel. Zusätzlich Originalfenster 2:05:05–2:06:44 gelesen."
+        },
+        {
+          "sourceId": "S017",
+          "note": "Vollständigen Mitteilungstext erneut gelesen: gesetzliche Zugangsvoraussetzungen, personenbezogene Daten, keine Anhaltspunkte für zielgerichtete Begünstigung. Kein Urteilsvolltext oder Rechtskraftstand kontrolliert."
+        },
+        {
+          "sourceId": "S018",
+          "note": "Einleitung, Herkunft/Bezeichnung, Nutzung und HV-A-Überlieferung gelesen. Allgemeine Angaben zu Beständen und Archivvernichtung, kein Nachweis konkreter belastender Merkel-Unterlagen."
         }
       ],
       "openQuestions": [
-        "Welche unabhängig kontrollierbaren Unterlagen oder Originalstellen klären den bezeichneten offenen Punkt?"
+        "Konkrete Aktenzeichen, Bestandsnachweise oder authentifizierte Dokumente zu den behaupteten Merkel-Unterlagen und Kopien suchen; allgemeine HV-A-Verluste nicht als Einzelfallbeleg übernehmen."
       ],
       "occurrences": [
         {
@@ -2348,7 +2759,46 @@
           "timeHistory": []
         }
       ],
-      "relations": []
+      "relations": [],
+      "shortReason": "Allgemeine Archivvernichtung und Rosenholz-Karteien belegen keine konkreten belastenden Merkel-Unterlagen oder entsprechende Kopien im Ausland.",
+      "research": {
+        "gap": "Quellenlage unzureichend",
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-18",
+            "agent": "Codex",
+            "strategy": "Bestehenden dokumentierten Erstprüfstand mit seinen damaligen Quellenverweisen übernommen; neue Original- und Quellenprüfung separat dokumentiert.",
+            "sourceIds": [
+              "S001",
+              "S002"
+            ],
+            "result": "Offene Grenzen der damaligen Sachprüfung."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Codex",
+            "strategy": "Wissenssuche UG/HP und Rückabgleich mit Original-A0193; direkte Textfenster und amtliche Gerichtsmitteilung auf Aussagen über Existenz und Vernichtung bestimmter Unterlagen geprüft.",
+            "sourceIds": [
+              "S015",
+              "S016",
+              "S017"
+            ],
+            "result": "Gerichtsmitteilung belegt die behauptete Vernichtung oder ausländische Kopien nicht."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Codex",
+            "strategy": "Gezielt anderer Prüfweg über die Bestands- und Überlieferungsgeschichte des Bundesarchivs: Rosenholz, HV-A-Vernichtung und US-Bestände abgegrenzt.",
+            "sourceIds": [
+              "S018"
+            ],
+            "result": "Realer allgemeiner Hintergrund, aber keine identifizierten Merkel-Unterlagen oder konkreten Kopien. Keine hinreichende Bestätigung oder Widerlegung des konkreten Verdachts."
+          }
+        ],
+        "missingInformation": "Benennbare belastende Merkel-Unterlagen sowie überprüfbare Nachweise ihrer Vernichtung oder Aufbewahrung im Ausland fehlen.",
+        "conflicts": null
+      }
     },
     {
       "id": "zUnxDR5ttRU-A0040",
