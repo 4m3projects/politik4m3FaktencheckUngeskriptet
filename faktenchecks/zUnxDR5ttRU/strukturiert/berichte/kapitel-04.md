@@ -2,7 +2,7 @@
 
 Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Textprüfung über alle elf Themenabschnitte; 43 getrennte Prüfgegenstände einschließlich Fremdbezügen und Meinungen. Beide deutschen Spuren sind identisch und daher keine unabhängigen Quellen. Text beginnt bei 00:00:05,800; textfreie Intervalle 00:05:42,194–00:05:47,894 und 00:34:46,213–00:34:50,414; letzter Eintrag reicht rechnerisch über die Metadatenlaufzeit. Keine Garantie, dass alle Bild-, Ton- oder Nebenaussagen erfasst sind. Alle Personenzuordnungen und Zeiten nur plausibel bzw. ungefähr. Deshalb Teilbestand und keine Gesamtfehlerquote. Wiederholungen sind nicht lückenlos als einzelne Vorkommen vermessen.
 
-Codex: eigenständige Neuerfassung zu Issue #10. Gesamte verfügbare automatische deutsche Textfassung gelesen und relevante Originalpassagen separat verglichen. Geöffnete Primärquellen und ausdrücklich begrenzte Quellenwiedergaben; keine Übernahme der Originalbewertungen. Keine vollständige Audio-/Videosichtung oder unabhängige Zweitprüfung.
+Codex: eigenständige Neuerfassung zu Issue #10. Gesamte verfügbare automatische deutsche Textfassung gelesen und relevante Originalpassagen separat verglichen. Geöffnete Primärquellen und ausdrücklich begrenzte Quellenwiedergaben; keine Übernahme der Originalbewertungen. Keine vollständige Audio-/Videosichtung oder unabhängige Zweitprüfung. [Codex] 01.12.2026: Sieben bisher offene Angaben (A0005/A0006/A0007/A0012/A0015/A0021/A0033) nach erneutem direktem Originaltext- und Beschreibungsabgleich als nicht öffentlich prüfbare interne oder private Vorgänge eingeordnet. Sachlich recherchierbare und noch nicht kontrollierte Fragen bleiben offen. Rückabgleich mit Original-A0134/A0135/A0136/A0140/A0141/A0153/A0184 bestätigt denselben begrenzten Privatbezug, ohne neue Sachbeweise; keine Originalurteile oder Zurechnungen verändert. Zusätzlich A0037 anhand der amtlichen Gerichtsmitteilung als irreführend und A0039 nach zwei Prüfwegen als nicht ausreichend belegbar eingeordnet. Original-A0192/A0193 bleiben nach erneuter Quellenlektüre konsistent; keine Änderung ihrer Urteile.
 
 ## zUnxDR5ttRU-A0011
 
@@ -29,7 +29,7 @@ Zeitgrundlage: Deutsche automatische YouTube-Untertitel; keine manuelle Synchron
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Der im Video genannte Medienbericht war hier nicht zuverlässig lesbar. Datum, genaue Formulierung, Reichweite und zugrunde liegendes Dokument bleiben unkontrolliert. Hank Loose kennzeichnet die Abhängigkeit vom Medienbericht selbst. Keine zweite unabhängige Bestätigung aus dieser Kette ableiten.
+Noch nicht geprüft – Der im Video genannte Medienbericht war hier nicht zuverlässig lesbar. Datum, genaue Formulierung, Reichweite und zugrunde liegendes Dokument bleiben unkontrolliert. Hank Loose kennzeichnet die Abhängigkeit vom Medienbericht selbst. Keine zweite unabhängige Bestätigung aus dieser Kette ableiten.
 
 Grundlage der Bewertung: Eigene Paraphrase nach vollständiger Lektüre des verfügbaren Reaktionstextes; eigene Quellenprüfung im jeweils genannten Umfang. Keine Hör-/Sichtkontrolle.
 

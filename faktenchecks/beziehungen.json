@@ -573,6 +573,14 @@
         {
           "date": "2026-11-23",
           "change": "[Codex] Folgeabgleich zu den ergänzten Original-A0185/A0193: Hanks A0036/A0040 geben Knabes begrenzten Recherchebefund weiterhin zutreffend wieder; A0039 bleibt eine als Fremdbezug abgegrenzte Spekulationswiedergabe. Keine abgeleitete neue historische Bewertung und kein widersprechender neuer Beleg; Urteile und Status unverändert."
+        },
+        {
+          "date": "2026-12-01",
+          "change": "[Codex] Erneuter direkter Originaltextabgleich zu A0006/A0007/A0012/A0015/A0021/A0033; betreffende Originalstellen zu A0134/A0135/A0136/A0140/A0141/A0153/A0184 kontrolliert. Private Einzelfallunterlagen weiterhin keine Prüfgrundlage. Reaktionsstatus geklärt, keine neuen Belege für eine Änderung abgeschlossener Originalurteile. Verknüpfte Originalbewertungen bleiben konsistent; keine Folgekorrektur ausgelöst."
+        },
+        {
+          "date": "2026-12-01",
+          "change": "[Codex] A0037/A0039 mit Original-A0192/A0193, amtlicher Gerichtsmitteilung und Bundesarchivdarstellung neu abgeglichen. Irreführende Verfahrensbegründung bzw. nicht ausreichend belegbarer konkreter Aktenverdacht; Originalurteile bestätigt. Keine Bewertung allein aus der Reaktion übernommen."
         }
       ],
       "claimLinks": [
@@ -582,11 +590,15 @@
           "originalClaimId": "mdo14671BPE-A0134",
           "reactionClaimId": "zUnxDR5ttRU-A0006",
           "reactionSeconds": 115,
-          "note": "Vergleichsstand 7341daa (18.11.2026). Original 01:26:12–01:26:28: Überwachungsvorwurf bleibt offen; die Reaktion wird durch Wiederholung nicht zum eigenen Gewährsbericht.",
+          "note": "Vergleichsstand 7341daa (18.11.2026). Original 01:26:12–01:26:28: Überwachungsvorwurf bleibt offen; die Reaktion wird durch Wiederholung nicht zum eigenen Gewährsbericht. Aktualisierung 01.12.2026 [Codex]: Nach erneutem Originaltextabgleich Nicht überprüfbar wegen des privaten/unbenannten Sachkerns; frühere Offen-Vermerke beschreiben den historischen Prüfstand.",
           "history": [
             {
               "date": "2026-11-18",
               "change": "[Codex] Erstzuordnung nach Textvergleich; keine Originalbewertung geändert."
+            },
+            {
+              "date": "2026-12-01",
+              "change": "[Codex] Originalstelle erneut direkt textlich verglichen. Reaktionsaussage abschließend Nicht überprüfbar: privater/unbenannter Sachkern, kein Gegenbeweis. Historischer Vermerk bleibt erhalten."
             }
           ]
         },
@@ -596,11 +608,15 @@
           "originalClaimId": "mdo14671BPE-A0135",
           "reactionClaimId": "zUnxDR5ttRU-A0007",
           "reactionSeconds": 229,
-          "note": "Vergleichsstand 7341daa (18.11.2026). Original 01:26:28–01:26:47: berichtete anwaltliche Auskunft, kein vorliegender Bescheid.",
+          "note": "Vergleichsstand 7341daa (18.11.2026). Original 01:26:28–01:26:47: berichtete anwaltliche Auskunft, kein vorliegender Bescheid. Aktualisierung 01.12.2026 [Codex]: Nach erneutem Originaltextabgleich Nicht überprüfbar wegen des privaten/unbenannten Sachkerns; frühere Offen-Vermerke beschreiben den historischen Prüfstand.",
           "history": [
             {
               "date": "2026-11-18",
               "change": "[Codex] Erstzuordnung nach Textvergleich; keine Originalbewertung geändert."
+            },
+            {
+              "date": "2026-12-01",
+              "change": "[Codex] Originalstelle erneut direkt textlich verglichen. Reaktionsaussage abschließend Nicht überprüfbar: privater/unbenannter Sachkern, kein Gegenbeweis. Historischer Vermerk bleibt erhalten."
             }
           ]
         },
@@ -624,11 +640,15 @@
           "originalClaimId": "mdo14671BPE-A0136",
           "reactionClaimId": "zUnxDR5ttRU-A0012",
           "reactionSeconds": 249,
-          "note": "Vergleichsstand 7341daa (18.11.2026). Original 01:26:47–01:27:06: anonymer Informant. Der ausgelassene Kontext um 01:29:00 nennt fehlende eigene Fallbeteiligung.",
+          "note": "Vergleichsstand 7341daa (18.11.2026). Original 01:26:47–01:27:06: anonymer Informant. Der ausgelassene Kontext um 01:29:00 nennt fehlende eigene Fallbeteiligung. Aktualisierung 01.12.2026 [Codex]: Nach erneutem Originaltextabgleich Nicht überprüfbar wegen des privaten/unbenannten Sachkerns; frühere Offen-Vermerke beschreiben den historischen Prüfstand.",
           "history": [
             {
               "date": "2026-11-18",
               "change": "[Codex] Erstzuordnung nach Textvergleich; keine Originalbewertung geändert."
+            },
+            {
+              "date": "2026-12-01",
+              "change": "[Codex] Originalstelle erneut direkt textlich verglichen. Reaktionsaussage abschließend Nicht überprüfbar: privater/unbenannter Sachkern, kein Gegenbeweis. Historischer Vermerk bleibt erhalten."
             }
           ]
         },
@@ -652,11 +672,15 @@
           "originalClaimId": "mdo14671BPE-A0140",
           "reactionClaimId": "zUnxDR5ttRU-A0015",
           "reactionSeconds": 620,
-          "note": "Vergleichsstand 7341daa (18.11.2026). Original 01:28:04–01:29:02: behauptetes privates Detailwissen; tatsächliche Herkunft ungeklärt.",
+          "note": "Vergleichsstand 7341daa (18.11.2026). Original 01:28:04–01:29:02: behauptetes privates Detailwissen; tatsächliche Herkunft ungeklärt. Aktualisierung 01.12.2026 [Codex]: Nach erneutem Originaltextabgleich Nicht überprüfbar wegen des privaten/unbenannten Sachkerns; frühere Offen-Vermerke beschreiben den historischen Prüfstand.",
           "history": [
             {
               "date": "2026-11-18",
               "change": "[Codex] Erstzuordnung nach Textvergleich; keine Originalbewertung geändert."
+            },
+            {
+              "date": "2026-12-01",
+              "change": "[Codex] Originalstelle erneut direkt textlich verglichen. Reaktionsaussage abschließend Nicht überprüfbar: privater/unbenannter Sachkern, kein Gegenbeweis. Historischer Vermerk bleibt erhalten."
             }
           ]
         },
@@ -666,11 +690,15 @@
           "originalClaimId": "mdo14671BPE-A0141",
           "reactionClaimId": "zUnxDR5ttRU-A0015",
           "reactionSeconds": 645,
-          "note": "Vergleichsstand 7341daa (18.11.2026). Original 01:29:02–01:29:26: behauptete unterschriebene Erklärung; weder Echtheit noch Inhalt geprüft.",
+          "note": "Vergleichsstand 7341daa (18.11.2026). Original 01:29:02–01:29:26: behauptete unterschriebene Erklärung; weder Echtheit noch Inhalt geprüft. Aktualisierung 01.12.2026 [Codex]: Nach erneutem Originaltextabgleich Nicht überprüfbar wegen des privaten/unbenannten Sachkerns; frühere Offen-Vermerke beschreiben den historischen Prüfstand.",
           "history": [
             {
               "date": "2026-11-18",
               "change": "[Codex] Erstzuordnung nach Textvergleich; keine Originalbewertung geändert."
+            },
+            {
+              "date": "2026-12-01",
+              "change": "[Codex] Originalstelle erneut direkt textlich verglichen. Reaktionsaussage abschließend Nicht überprüfbar: privater/unbenannter Sachkern, kein Gegenbeweis. Historischer Vermerk bleibt erhalten."
             }
           ]
         },
@@ -694,11 +722,15 @@
           "originalClaimId": "mdo14671BPE-A0153",
           "reactionClaimId": "zUnxDR5ttRU-A0021",
           "reactionSeconds": 972,
-          "note": "Vergleichsstand 7341daa (18.11.2026). Original 01:37:12–01:37:27: private Musk-Warnung berichtet, Nachricht nicht eingesehen.",
+          "note": "Vergleichsstand 7341daa (18.11.2026). Original 01:37:12–01:37:27: private Musk-Warnung berichtet, Nachricht nicht eingesehen. Aktualisierung 01.12.2026 [Codex]: Nach erneutem Originaltextabgleich Nicht überprüfbar wegen des privaten/unbenannten Sachkerns; frühere Offen-Vermerke beschreiben den historischen Prüfstand.",
           "history": [
             {
               "date": "2026-11-18",
               "change": "[Codex] Erstzuordnung nach Textvergleich; keine Originalbewertung geändert."
+            },
+            {
+              "date": "2026-12-01",
+              "change": "[Codex] Originalstelle erneut direkt textlich verglichen. Reaktionsaussage abschließend Nicht überprüfbar: privater/unbenannter Sachkern, kein Gegenbeweis. Historischer Vermerk bleibt erhalten."
             }
           ]
         },
@@ -778,11 +810,15 @@
           "originalClaimId": "mdo14671BPE-A0184",
           "reactionClaimId": "zUnxDR5ttRU-A0033",
           "reactionSeconds": 1427,
-          "note": "Vergleichsstand 7341daa (18.11.2026). Original 02:03:07–02:03:35: anonymer Vance-naher Kontakt; seine Vermutung bleibt unbelegt.",
+          "note": "Vergleichsstand 7341daa (18.11.2026). Original 02:03:07–02:03:35: anonymer Vance-naher Kontakt; seine Vermutung bleibt unbelegt. Aktualisierung 01.12.2026 [Codex]: Nach erneutem Originaltextabgleich Nicht überprüfbar wegen des privaten/unbenannten Sachkerns; frühere Offen-Vermerke beschreiben den historischen Prüfstand.",
           "history": [
             {
               "date": "2026-11-18",
               "change": "[Codex] Erstzuordnung nach Textvergleich; keine Originalbewertung geändert."
+            },
+            {
+              "date": "2026-12-01",
+              "change": "[Codex] Originalstelle erneut direkt textlich verglichen. Reaktionsaussage abschließend Nicht überprüfbar: privater/unbenannter Sachkern, kein Gegenbeweis. Historischer Vermerk bleibt erhalten."
             }
           ]
         },
@@ -834,11 +870,15 @@
           "originalClaimId": "mdo14671BPE-A0192",
           "reactionClaimId": "zUnxDR5ttRU-A0037",
           "reactionSeconds": 1593,
-          "note": "Vergleichsstand 7341daa (18.11.2026). Original 02:05:20–02:05:54: angeblicher Nachteil für die Bundesregierung. Wiedergabe und externe Sachprüfung getrennt.",
+          "note": "Vergleichsstand 7341daa (18.11.2026). Original 02:05:20–02:05:54: angeblicher Nachteil für die Bundesregierung. Wiedergabe und externe Sachprüfung getrennt. Aktualisierung 01.12.2026 [Codex]: Sachprüfung mit selbst gelesenen Quellen abgeschlossen; früherer Offen-Vermerk ist historisch.",
           "history": [
             {
               "date": "2026-11-18",
               "change": "[Codex] Erstzuordnung nach Textvergleich; keine Originalbewertung geändert."
+            },
+            {
+              "date": "2026-12-01",
+              "change": "[Codex] Erneuter Quellen- und Originaltextabgleich; aktuelle Reaktionsbewertung entspricht dem begrenzten Originalbefund."
             }
           ]
         },
@@ -862,11 +902,15 @@
           "originalClaimId": "mdo14671BPE-A0193",
           "reactionClaimId": "zUnxDR5ttRU-A0039",
           "reactionSeconds": 1686,
-          "note": "Vergleichsstand 7341daa (18.11.2026). Original 02:05:55–02:06:24: vermutete Vernichtung und Auslandskopien, kein Dokumentennachweis.",
+          "note": "Vergleichsstand 7341daa (18.11.2026). Original 02:05:55–02:06:24: vermutete Vernichtung und Auslandskopien, kein Dokumentennachweis. Aktualisierung 01.12.2026 [Codex]: Sachprüfung mit selbst gelesenen Quellen abgeschlossen; früherer Offen-Vermerk ist historisch.",
           "history": [
             {
               "date": "2026-11-18",
               "change": "[Codex] Erstzuordnung nach Textvergleich; keine Originalbewertung geändert."
+            },
+            {
+              "date": "2026-12-01",
+              "change": "[Codex] Erneuter Quellen- und Originaltextabgleich; aktuelle Reaktionsbewertung entspricht dem begrenzten Originalbefund."
             }
           ]
         },

@@ -60,7 +60,7 @@ async function step(name, fn) {
 }
 
 (async () => {
-  const browser = await chromium.launch();
+  const browser = await chromium.launch(process.env.CHROMIUM_EXECUTABLE ? { executablePath: process.env.CHROMIUM_EXECUTABLE } : {});
   const real = await serve(buildSite(false));
   const fix = await serve(buildSite(true));
   const urlOf = s => `http://127.0.0.1:${s.address().port}/`;
@@ -273,9 +273,12 @@ async function step(name, fn) {
   await step('Echte Reaktion mobil: Vergleich und Berichte bleiben ohne Überlauf erreichbar', async () => {
     await page.setViewportSize({ width: 390, height: 800 });
     await open(urlOf(real), '#/video/zUnxDR5ttRU');
-    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+    const overflow = async () => page.evaluate(() => [...document.querySelectorAll('#inhalt *')]
+      .filter(el => el.getBoundingClientRect().right > innerWidth + 1)
+      .slice(0, 8).map(el => ({ tag: el.tagName, class: el.className, text: el.textContent.slice(0, 180) })));
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), JSON.stringify(await overflow()));
     await open(urlOf(real), '#/video/zUnxDR5ttRU/bericht/README.md');
-    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), JSON.stringify(await overflow()));
     await page.setViewportSize({ width: 1280, height: 900 });
   });
 

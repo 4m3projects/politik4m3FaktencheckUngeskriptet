@@ -2,7 +2,7 @@
 
 Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erweiterter, gezielt ausgewählter Teilbestand mit 73 Prüfgegenständen. Die gesamte automatische Originaltextfassung wurde als Suchgrundlage gelesen; die Sachrecherche betrifft die ausgewählten Aussagen. Offene Aussagen sind konkrete Folgeaufträge. Keine vollständige audiovisuelle Erfassung, keine Hochrechnung auf alle Aussagen des Videos und keine Gesamtfehlerquote. Die ausgewiesene Prüfabdeckung bezieht sich ausschließlich auf den strukturierten Teilbestand.
 
-[Kai] Nachprüfung zu #111. Bestehende zeitmarkierte Video-Prüfhinweise mit der automatischen Podcast-Textfassung desselben Gesprächs und mit eigenständig gelesenen Sachquellen abgeglichen. Die öffentlichen deutschen YouTube-Untertitel ließen sich in diesem Durchgang nicht erneut abrufen; kein vidIQ, keine Hör-/Sichtprüfung. [Codex] Noch am 24.11.2026 Originalplayer-Zugang hergestellt und fünf Suchfenster samt Frage/Antwort-Anschluss direkt an der automatischen YouTube-Textfassung kontrolliert. Ausschließlich Zurechnung geklärt; Sachurteile und Bedeutungsfaktoren nicht neu bewertet. Kein Audio-/Bildabgleich. [Codex] 24.11.2026, erweiterte Fortsetzung: 68 weitere eigene Prüfgegenstände; Originaltext mit Gesprächsanschluss und dokumentierte Sachquellen eigenständig geprüft. Frühere Aussagen, Urteile und Faktoren unverändert erhalten. [Codex] 25.11.2026: Veröffentlichungskontrolle der am 24.11. erstellten Erweiterung. Alle fünf zuvor publizierten Aussagen bleiben unverändert. Ausgewählte sensible Religions-, Rechts- und Entwicklungsbehauptungen erneut am privaten Originaltext und den genannten Quellen kontrolliert. Übrige neue Sachprüfungen mit ihrer dokumentierten Recherche vom 24.11. übernommen; keine neue Vollsichtung oder unabhängige Faktoren-Gegenprüfung.
+[Kai] Nachprüfung zu #111. Bestehende zeitmarkierte Video-Prüfhinweise mit der automatischen Podcast-Textfassung desselben Gesprächs und mit eigenständig gelesenen Sachquellen abgeglichen. Die öffentlichen deutschen YouTube-Untertitel ließen sich in diesem Durchgang nicht erneut abrufen; kein vidIQ, keine Hör-/Sichtprüfung. [Codex] Noch am 24.11.2026 Originalplayer-Zugang hergestellt und fünf Suchfenster samt Frage/Antwort-Anschluss direkt an der automatischen YouTube-Textfassung kontrolliert. Ausschließlich Zurechnung geklärt; Sachurteile und Bedeutungsfaktoren nicht neu bewertet. Kein Audio-/Bildabgleich. [Codex] 24.11.2026, erweiterte Fortsetzung: 68 weitere eigene Prüfgegenstände; Originaltext mit Gesprächsanschluss und dokumentierte Sachquellen eigenständig geprüft. Frühere Aussagen, Urteile und Faktoren unverändert erhalten. [Codex] 25.11.2026: Veröffentlichungskontrolle der am 24.11. erstellten Erweiterung. Alle fünf zuvor publizierten Aussagen bleiben unverändert. Ausgewählte sensible Religions-, Rechts- und Entwicklungsbehauptungen erneut am privaten Originaltext und den genannten Quellen kontrolliert. Übrige neue Sachprüfungen mit ihrer dokumentierten Recherche vom 24.11. übernommen; keine neue Vollsichtung oder unabhängige Faktoren-Gegenprüfung. [Codex] 01.12.2026: Sechs offene Prüfgegenstände A0067–A0072 nach erneutem Abgleich direkter Originaltextfenster mit selbst gelesenen Fachquellen eingeordnet. A0064/A0065 benötigen weiterhin akustische Klärung, A0066 eine belastbare globale Kausalbilanz. Keine abgeschlossenen Alteurteile, Gewichte oder Sprecheridentitäten geändert.
 
 ## Xw2tAp6UouE-A0004
 
@@ -318,7 +318,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Fast alle Schriften Epikurs seien wegen ihrer Unvereinbarkeit mit dem Christentum vernichtet worden.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Nicht ausreichend belegbar** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -337,30 +337,43 @@ Zeitgrundlage: Ungefähres Suchfenster der am 24.11.2026 direkt aus dem YouTube-
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Noch nicht geprüft – der geringe Überlieferungsumfang allein beweist nicht, wer welche Schriften aus welchem Motiv vernichtet hat.
+Christliche Feindschaft gegen epikureische Naturlehre und Verluste entsprechender Texte sind in der Forschung dokumentiert. Die pauschale Kausalbehauptung über fast sämtliche Schriften Epikurs ist damit nicht nachgewiesen. Rohmann unterscheidet aktive Vernichtung von bewusstem Nichtkopieren, Vernachlässigung und Materialverfall. Häufig sind die zerstörten Titel unbekannt; selbst die weitere Zirkulation ursprünglicher epikureischer Schriften nach dem vierten Jahrhundert bleibt unsicher. Das stützt die Möglichkeit religiös bedingter Verluste, erlaubt aber weder eine Bezifferung noch eine eindeutige Ursachenzuordnung für fast alle Schriften. Die gelesenen Quellen bestätigen und widerlegen diese starke Gesamtbehauptung nicht hinreichend.
 
-Grundlage der Bewertung: [Codex] 24.11.2026: Suchfenster im direkten automatischen YouTube-Originaltext samt Anschluss gelesen. Die in openQuestions bezeichnete Fach- beziehungsweise Wortlautprüfung ist noch nicht abgeschlossen; keine bestätigte Stimme.
+Grundlage der Bewertung: [Codex] 24.11.2026: Suchfenster im direkten automatischen YouTube-Originaltext samt Anschluss gelesen. Die in openQuestions bezeichnete Fach- beziehungsweise Wortlautprüfung ist noch nicht abgeschlossen; keine bestätigte Stimme. [Codex] 01.12.2026: Originaltextfenster erneut gelesen und unten dokumentierte Sachquellen selbst geprüft; keine neue Tonprüfung oder bestätigte Personenidentität.
 
 Uebernahme: Zusätzliche, eigenständig paraphrasierte Originalaussage. Historische Prüfhinweise nur als Suchhilfe; keine Urteile importiert.
 
-Bewertungsuebergang: [Codex] 24.11.2026: Neuer Prüfgegenstand nach Erweiterung der Originaltext- und Quellenprüfung.
+Bewertungsuebergang: [Codex] 24.11.2026: Neuer Prüfgegenstand nach Erweiterung der Originaltext- und Quellenprüfung. Nachrecherche 2026-12-01 (Codex): vorher Offen ohne Urteil (Noch nicht geprüft – der geringe Überlieferungsumfang allein beweist nicht, wer welche Schriften aus welchem Motiv vernichtet hat.), jetzt Abgeschlossen mit Nicht ausreichend belegbar. Grund: Religiöse Feindschaft und Textverluste sind dokumentiert; die gezielte Vernichtung fast aller Schriften Epikurs ist damit nicht nachgewiesen.
 
 ### Zugeordnete Quellen
 
 - [YouTube: erweiterte Prüfung der direkten deutschen Originaltextfassung](https://www.youtube.com/watch?v=Xw2tAp6UouE) · Originalplayer am 24.11.2026 direkt erschlossen; automatische deutsche Textfassung privat exportiert.
   Quellenzugriff am 2026-11-24. Gesamte automatische Textfassung von Gesprächsbeginn bis Ende gelesen; hier ausgewählte Suchfenster mit Frage/Antwort-Anschluss für neue Sachprüfungen verwendet. Zeiten ungefähr, Sprecherzuordnung plausibel. Keine Ton-/Bildkontrolle. Ungefähres Suchfenster und Gesprächsanschluss direkt an der automatischen Originaltextfassung gelesen; eigene Paraphrase.
 
+- [YouTube: erneuter Abgleich der automatischen deutschen Originaltextfassung](https://www.youtube.com/watch?v=Xw2tAp6UouE) · Originalplayer und Beschreibung am 01.12.2026 geöffnet; automatische Originalspur über die Transkriptansicht erschlossen. Nur eigene Paraphrasen veröffentlicht.
+  Quellenzugriff am 2026-12-01. Gesprächsanschluss in den Fenstern 41:55–43:20, 52:10–54:30, 58:20–59:20, 1:12:40–1:14:10 und 1:29:40–1:30:45 gelesen. Keine erneute Hörprüfung; Personen bleiben plausibel zugeordnet. Gesprächsanschluss in den Fenstern 41:55–43:20, 52:10–54:30, 58:20–59:20, 1:12:40–1:14:10 und 1:29:40–1:30:45 gelesen. Keine erneute Hörprüfung; Personen bleiben plausibel zugeordnet.
+
+- [Raphael Brendel: Rezension zu Rohmann, Christianity, Book-Burning and Censorship](https://bmcr.brynmawr.edu/2018/2018.05.27/) · Wissenschaftliche Rezension BMCR 2018.05.27; ergänzende Einordnung, kein unabhängiger antiker Ereignisbeleg.
+  Quellenzugriff am 2026-12-01. Darstellung der Kapitel zu materialistischer Philosophie, gezielter Vernichtung und Überlieferungsverlusten gelesen; anschließend die einschlägigen Originalpassagen Rohmanns kontrolliert. Darstellung der Kapitel zu materialistischer Philosophie, gezielter Vernichtung und Überlieferungsverlusten gelesen; anschließend die einschlägigen Originalpassagen Rohmanns kontrolliert.
+
+- [Dirk Rohmann: Christianity, Book-Burning and Censorship in Late Antiquity (2016)](https://www.academia.edu/42321821/Dirk_Rohmann_Christianity_Book_Burning_and_Censorship_in_Late_Antiquity) · Forschungsmonografie, DOI 10.1515/9783110486070; öffentlich zugänglicher Originalvolltext.
+  Quellenzugriff am 2026-12-01. Kapitel 4: Einleitung S. 149–150, Absätze zur Überlieferung epikureischer Texte und Schlussabschnitt S. 195–197 gelesen. Vernichtung, Nichtkopieren und religiöse Vorbehalte werden unterschieden. Kapitel 4: Einleitung S. 149–150, Absätze zur Überlieferung epikureischer Texte und Schlussabschnitt S. 195–197 gelesen. Vernichtung, Nichtkopieren und religiöse Vorbehalte werden unterschieden.
+
 ### Offene Fragen und Unsicherheiten
 
-- Antike Überlieferung, Papyrusfunde und wissenschaftliche Editionsgeschichte auf dokumentierte Vernichtungsakte und alternative Überlieferungsverluste prüfen.
+- Konkrete antike Zeugnisse oder papyrologische Überlieferungsrekonstruktionen suchen, die verlorene Originalschriften Epikurs, Vernichtungshandlung und religiöses Motiv verbinden.
 
 ### Recherchedokumentation
 
-Einordnung: kein offener Fall. Sicherheit der Einordnung: Niedrig.
+Einordnung: Quellenlage unzureichend. Sicherheit der Einordnung: Mittel.
 
-Fehlende Information: Antike Überlieferung, Papyrusfunde und wissenschaftliche Editionsgeschichte auf dokumentierte Vernichtungsakte und alternative Überlieferungsverluste prüfen.
+Fehlende Information: Für die verlorenen Schriften fehlen individuell zugeordnete Überlieferungswege und eine belastbare Aufschlüsselung der Verlustursachen.
 
 - Durchgang 1 am 2026-11-24 (Codex): Themenbezogene Vorprüfung in UG und HP und Originaltextfenster gelesen; ausstehende Schritte konkret bezeichnet. Kein abschließendes Sachurteil bei fehlendem Quellen- oder Tonabgleich. Gepruefte Quellen: S012. Ergebnis: Noch nicht geprüft – der geringe Überlieferungsumfang allein beweist nicht, wer welche Schriften aus welchem Motiv vernichtet hat.
+
+- Durchgang 2 am 2026-12-01 (Codex): Wissenssuche UG/HP: Epikur Schriften, Epikur Vernichtung; Originalstelle und wissenschaftliche Rezension zu Zensur und Überlieferung gelesen. Gepruefte Quellen: S069, S073. Ergebnis: Hinweis auf religiöse Konflikte und mehrere Mechanismen des Textverlusts.
+
+- Durchgang 3 am 2026-12-01 (Codex): Primärforschung gezielt kontrolliert: Rohmann, Kapitel 4, besonders Einleitung und Schluss; aktive Vernichtung gegen Nichtkopieren und unklare Titel abgegrenzt. Gepruefte Quellen: S072. Ergebnis: Keine belastbare quantitative oder durchgehende kausale Rekonstruktion fast aller verlorenen Epikur-Schriften.
 
 ## Xw2tAp6UouE-A0069
 
@@ -368,7 +381,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Die heutige Wissenschaft gehe von einem unendlichen Universum aus.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -387,30 +400,41 @@ Zeitgrundlage: Ungefähres Suchfenster der am 24.11.2026 direkt aus dem YouTube-
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Noch nicht geprüft – beobachtbares Universum, räumliche Krümmung und mögliche Unendlichkeit des Gesamtuniversums müssen getrennt an kosmologischen Originalquellen geprüft werden.
+Ein unendlicher Raum ist eine mögliche und verbreitete Modellannahme. Wissenschaftlich festgestellt ist damit keine Unendlichkeit des gesamten Universums. Die Planck-Auswertung begrenzt die räumliche Krümmung mit endlicher Messgenauigkeit. Das ESA-Fachinterview erläutert außerdem, dass auch ein flacher Raum bei anderer globaler Topologie endlich sein kann. Die im Gespräch hergestellte Gleichsetzung des heutigen gesicherten Weltbilds mit einem unendlichen Universum lässt diese Unterscheidung zwischen Messung, Modell und unbekannter Gesamtausdehnung weg.
 
-Grundlage der Bewertung: [Codex] 24.11.2026: Suchfenster im direkten automatischen YouTube-Originaltext samt Anschluss gelesen. Die in openQuestions bezeichnete Fach- beziehungsweise Wortlautprüfung ist noch nicht abgeschlossen; keine bestätigte Stimme.
+Grundlage der Bewertung: [Codex] 24.11.2026: Suchfenster im direkten automatischen YouTube-Originaltext samt Anschluss gelesen. Die in openQuestions bezeichnete Fach- beziehungsweise Wortlautprüfung ist noch nicht abgeschlossen; keine bestätigte Stimme. [Codex] 01.12.2026: Originaltextfenster erneut gelesen und unten dokumentierte Sachquellen selbst geprüft; keine neue Tonprüfung oder bestätigte Personenidentität.
 
 Uebernahme: Zusätzliche, eigenständig paraphrasierte Originalaussage. Historische Prüfhinweise nur als Suchhilfe; keine Urteile importiert.
 
-Bewertungsuebergang: [Codex] 24.11.2026: Neuer Prüfgegenstand nach Erweiterung der Originaltext- und Quellenprüfung.
+Bewertungsuebergang: [Codex] 24.11.2026: Neuer Prüfgegenstand nach Erweiterung der Originaltext- und Quellenprüfung. Nachrecherche 2026-12-01 (Codex): vorher Offen ohne Urteil (Noch nicht geprüft – beobachtbares Universum, räumliche Krümmung und mögliche Unendlichkeit des Gesamtuniversums müssen getrennt an kosmologischen Originalquellen geprüft werden.), jetzt Abgeschlossen mit Irreführend / Kontext fehlt. Grund: Räumliche Flachheit ist mit Messungen vereinbar; ob das gesamte Universum unendlich ist, folgt daraus nicht.
 
 ### Zugeordnete Quellen
 
 - [YouTube: erweiterte Prüfung der direkten deutschen Originaltextfassung](https://www.youtube.com/watch?v=Xw2tAp6UouE) · Originalplayer am 24.11.2026 direkt erschlossen; automatische deutsche Textfassung privat exportiert.
   Quellenzugriff am 2026-11-24. Gesamte automatische Textfassung von Gesprächsbeginn bis Ende gelesen; hier ausgewählte Suchfenster mit Frage/Antwort-Anschluss für neue Sachprüfungen verwendet. Zeiten ungefähr, Sprecherzuordnung plausibel. Keine Ton-/Bildkontrolle. Ungefähres Suchfenster und Gesprächsanschluss direkt an der automatischen Originaltextfassung gelesen; eigene Paraphrase.
 
+- [YouTube: erneuter Abgleich der automatischen deutschen Originaltextfassung](https://www.youtube.com/watch?v=Xw2tAp6UouE) · Originalplayer und Beschreibung am 01.12.2026 geöffnet; automatische Originalspur über die Transkriptansicht erschlossen. Nur eigene Paraphrasen veröffentlicht.
+  Quellenzugriff am 2026-12-01. Gesprächsanschluss in den Fenstern 41:55–43:20, 52:10–54:30, 58:20–59:20, 1:12:40–1:14:10 und 1:29:40–1:30:45 gelesen. Keine erneute Hörprüfung; Personen bleiben plausibel zugeordnet. Gesprächsanschluss in den Fenstern 41:55–43:20, 52:10–54:30, 58:20–59:20, 1:12:40–1:14:10 und 1:29:40–1:30:45 gelesen. Keine erneute Hörprüfung; Personen bleiben plausibel zugeordnet.
+
+- [ESA: Is the Universe finite or infinite? An interview with Joseph Silk](https://www.esa.int/fr/articles/about-us/directorates/science/is-the-universe-finite-or-infinite-an-interview-with-joseph-silk) · Institutionell veröffentlichtes Fachinterview von 2001, veröffentlicht 2003. Für heutige Messungen ergänzend S075.
+  Quellenzugriff am 2026-12-01. Antworten zu unbekannter Endlichkeit, räumlicher Flachheit und endlichem Torus gelesen; keine Gleichsetzung von Flachheit und Unendlichkeit. Antworten zu unbekannter Endlichkeit, räumlicher Flachheit und endlichem Torus gelesen; keine Gleichsetzung von Flachheit und Unendlichkeit.
+
+- [Planck Collaboration: Planck 2018 results. X. Constraints on inflation](https://arxiv.org/abs/1807.06211) · Autorenfassung, revidiert 2019; A&A 641, A10 (2020).
+  Quellenzugriff am 2026-12-01. Abstract der Originalstudie gelesen, insbesondere die Genauigkeit der Flachheitsmessung mit BAO. Kein Volltextabruf des Verlags-PDF behauptet. Abstract der Originalstudie gelesen, insbesondere die Genauigkeit der Flachheitsmessung mit BAO. Kein Volltextabruf des Verlags-PDF behauptet.
+
 ### Offene Fragen und Unsicherheiten
 
-- Planck-Auswertungen zu Raumkrümmung und offiziellen Erläuterungen zur Begrenztheit des beobachtbaren Universums lesen; Modellannahme von nachgewiesener Unendlichkeit unterscheiden.
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
 
 ### Recherchedokumentation
 
-Einordnung: kein offener Fall. Sicherheit der Einordnung: Niedrig.
-
-Fehlende Information: Planck-Auswertungen zu Raumkrümmung und offiziellen Erläuterungen zur Begrenztheit des beobachtbaren Universums lesen; Modellannahme von nachgewiesener Unendlichkeit unterscheiden.
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Mittel.
 
 - Durchgang 1 am 2026-11-24 (Codex): Themenbezogene Vorprüfung in UG und HP und Originaltextfenster gelesen; ausstehende Schritte konkret bezeichnet. Kein abschließendes Sachurteil bei fehlendem Quellen- oder Tonabgleich. Gepruefte Quellen: S012. Ergebnis: Noch nicht geprüft – beobachtbares Universum, räumliche Krümmung und mögliche Unendlichkeit des Gesamtuniversums müssen getrennt an kosmologischen Originalquellen geprüft werden.
+
+- Durchgang 2 am 2026-12-01 (Codex): Wissenssuche UG/HP: Universum unendlich, Kosmos Unendlichkeit; Originalstelle 42:46–43:03 und institutionelles Fachinterview zu Geometrie/Topologie geprüft. Gepruefte Quellen: S069, S074. Ergebnis: Flachheit und Unendlichkeit sind unterschiedliche Eigenschaften.
+
+- Durchgang 3 am 2026-12-01 (Codex): Abgleich mit späterer Planck-Originalstudie: Abstract zur Genauigkeit der Krümmungsmessung mit BAO gelesen. Gepruefte Quellen: S075. Ergebnis: Messung räumlicher Flachheit mit Unsicherheit, kein Nachweis globaler Unendlichkeit.
 
 ## Xw2tAp6UouE-A0071
 
@@ -418,7 +442,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Jacques Tilly wurde in Abwesenheit in Moskau zu achteinhalb Jahren Straflager wegen Religionskritik verurteilt.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Teilweise belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -450,29 +474,35 @@ Zeitgrundlage: Ungefähres Suchfenster der am 24.11.2026 direkt aus dem YouTube-
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Noch nicht geprüft – Strafmaß, Urteilsdatum und sämtliche abgeurteilten Tatvorwürfe müssen mit gerichtlichen oder anderweitig belastbaren Originalunterlagen kontrolliert werden.
+Die am 2. April 2026 veröffentlichte Meldung aus Tillys institutionellem Umfeld bestätigt eine Moskauer Verurteilung in Abwesenheit zu achteinhalb Jahren Haft. Religiöse Gefühle waren tatsächlich einer der genannten Tatvorwürfe. Daneben nennt derselbe Bericht die Verbreitung angeblicher Falschnachrichten über russische Streitkräfte und verweist auf unterschiedliche politische Karnevalsmotive. Im Gespräch wird Religionskritik dagegen von Putin-Kritik abgegrenzt, ohne den zweiten Vorwurf zu nennen. Strafhöhe und religiöser Bezug sind gestützt; die alleinige religiöse Erklärung verkürzt die dokumentierte Anklage- und Urteilsdarstellung. Ein russischer Urteilsvolltext wurde nicht kontrolliert.
 
-Grundlage der Bewertung: [Codex] 24.11.2026: Suchfenster im direkten automatischen YouTube-Originaltext samt Anschluss gelesen. Die in openQuestions bezeichnete Fach- beziehungsweise Wortlautprüfung ist noch nicht abgeschlossen; keine bestätigte Stimme.
+Grundlage der Bewertung: [Codex] 24.11.2026: Suchfenster im direkten automatischen YouTube-Originaltext samt Anschluss gelesen. Die in openQuestions bezeichnete Fach- beziehungsweise Wortlautprüfung ist noch nicht abgeschlossen; keine bestätigte Stimme. [Codex] 01.12.2026: Originaltextfenster erneut gelesen und unten dokumentierte Sachquellen selbst geprüft; keine neue Tonprüfung oder bestätigte Personenidentität.
 
 Uebernahme: Zusätzliche, eigenständig paraphrasierte Originalaussage. Historische Prüfhinweise nur als Suchhilfe; keine Urteile importiert.
 
-Bewertungsuebergang: [Codex] 24.11.2026: Neuer Prüfgegenstand nach Erweiterung der Originaltext- und Quellenprüfung.
+Bewertungsuebergang: [Codex] 24.11.2026: Neuer Prüfgegenstand nach Erweiterung der Originaltext- und Quellenprüfung. Nachrecherche 2026-12-01 (Codex): vorher Offen ohne Urteil (Noch nicht geprüft – Strafmaß, Urteilsdatum und sämtliche abgeurteilten Tatvorwürfe müssen mit gerichtlichen oder anderweitig belastbaren Originalunterlagen kontrolliert werden.), jetzt Abgeschlossen mit Teilweise belegt. Grund: Die Haftstrafe ist berichtet; neben religiösen Gefühlen war auch angebliche Falschinformation über russische Streitkräfte Gegenstand des Verfahrens.
 
 ### Zugeordnete Quellen
 
 - [YouTube: erweiterte Prüfung der direkten deutschen Originaltextfassung](https://www.youtube.com/watch?v=Xw2tAp6UouE) · Originalplayer am 24.11.2026 direkt erschlossen; automatische deutsche Textfassung privat exportiert.
   Quellenzugriff am 2026-11-24. Gesamte automatische Textfassung von Gesprächsbeginn bis Ende gelesen; hier ausgewählte Suchfenster mit Frage/Antwort-Anschluss für neue Sachprüfungen verwendet. Zeiten ungefähr, Sprecherzuordnung plausibel. Keine Ton-/Bildkontrolle. Ungefähres Suchfenster und Gesprächsanschluss direkt an der automatischen Originaltextfassung gelesen; eigene Paraphrase.
 
+- [YouTube: erneuter Abgleich der automatischen deutschen Originaltextfassung](https://www.youtube.com/watch?v=Xw2tAp6UouE) · Originalplayer und Beschreibung am 01.12.2026 geöffnet; automatische Originalspur über die Transkriptansicht erschlossen. Nur eigene Paraphrasen veröffentlicht.
+  Quellenzugriff am 2026-12-01. Gesprächsanschluss in den Fenstern 41:55–43:20, 52:10–54:30, 58:20–59:20, 1:12:40–1:14:10 und 1:29:40–1:30:45 gelesen. Keine erneute Hörprüfung; Personen bleiben plausibel zugeordnet. Gesprächsanschluss in den Fenstern 41:55–43:20, 52:10–54:30, 58:20–59:20, 1:12:40–1:14:10 und 1:29:40–1:30:45 gelesen. Keine erneute Hörprüfung; Personen bleiben plausibel zugeordnet.
+
+- [Giordano-Bruno-Stiftung: Putin hat Angst vor Pappfiguren (02.04.2026)](https://www.giordano-bruno-stiftung.de/node/3496) · Bericht aus dem institutionellen Umfeld des Gasts und Tillys; leicht veränderte Übernahme eines hpd-Beitrags, keine unabhängige Bestätigung derselben Meldungskette.
+  Quellenzugriff am 2026-12-01. Im Browser den vollständigen Artikel einschließlich beider genannten Tatvorwürfe, Strafhöhe, Abwesenheit und Tillys Reaktion gelesen. Kein russischer Urteilsvolltext kontrolliert. Im Browser den vollständigen Artikel einschließlich beider genannten Tatvorwürfe, Strafhöhe, Abwesenheit und Tillys Reaktion gelesen. Kein russischer Urteilsvolltext kontrolliert.
+
 ### Offene Fragen und Unsicherheiten
 
-- Verfahren gegen Jacques Tilly in Moskau mit Urteilsdokument, Künstlererklärung und dokumentierten Anklagepunkten abgleichen; Religion und politische Vorwürfe nicht pauschal gleichsetzen.
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
 
 ### Recherchedokumentation
 
-Einordnung: kein offener Fall. Sicherheit der Einordnung: Niedrig.
-
-Fehlende Information: Verfahren gegen Jacques Tilly in Moskau mit Urteilsdokument, Künstlererklärung und dokumentierten Anklagepunkten abgleichen; Religion und politische Vorwürfe nicht pauschal gleichsetzen.
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Mittel.
 
 - Durchgang 1 am 2026-11-24 (Codex): Themenbezogene Vorprüfung in UG und HP und Originaltextfenster gelesen; ausstehende Schritte konkret bezeichnet. Kein abschließendes Sachurteil bei fehlendem Quellen- oder Tonabgleich. Gepruefte Quellen: S012. Ergebnis: Noch nicht geprüft – Strafmaß, Urteilsdatum und sämtliche abgeurteilten Tatvorwürfe müssen mit gerichtlichen oder anderweitig belastbaren Originalunterlagen kontrolliert werden.
+
+- Durchgang 2 am 2026-12-01 (Codex): Wissenssuche UG/HP: Tilly, Jacques Tilly; Originaltextfenster 52:38–54:30 und im Browser vollständig gelesenen Bericht vom 02.04.2026 verglichen. Gepruefte Quellen: S069, S077. Ergebnis: Strafe und Abwesenheit bestätigt; religiösen und militärbezogenen Vorwurf getrennt berücksichtigt.
 
 [Uebersicht und Statistik](../README.md) · [Migrationsvergleich](../migration.md)

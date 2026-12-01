@@ -2,7 +2,7 @@
 
 Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erweiterter, gezielt ausgewählter Teilbestand mit 73 Prüfgegenständen. Die gesamte automatische Originaltextfassung wurde als Suchgrundlage gelesen; die Sachrecherche betrifft die ausgewählten Aussagen. Offene Aussagen sind konkrete Folgeaufträge. Keine vollständige audiovisuelle Erfassung, keine Hochrechnung auf alle Aussagen des Videos und keine Gesamtfehlerquote. Die ausgewiesene Prüfabdeckung bezieht sich ausschließlich auf den strukturierten Teilbestand.
 
-[Kai] Nachprüfung zu #111. Bestehende zeitmarkierte Video-Prüfhinweise mit der automatischen Podcast-Textfassung desselben Gesprächs und mit eigenständig gelesenen Sachquellen abgeglichen. Die öffentlichen deutschen YouTube-Untertitel ließen sich in diesem Durchgang nicht erneut abrufen; kein vidIQ, keine Hör-/Sichtprüfung. [Codex] Noch am 24.11.2026 Originalplayer-Zugang hergestellt und fünf Suchfenster samt Frage/Antwort-Anschluss direkt an der automatischen YouTube-Textfassung kontrolliert. Ausschließlich Zurechnung geklärt; Sachurteile und Bedeutungsfaktoren nicht neu bewertet. Kein Audio-/Bildabgleich. [Codex] 24.11.2026, erweiterte Fortsetzung: 68 weitere eigene Prüfgegenstände; Originaltext mit Gesprächsanschluss und dokumentierte Sachquellen eigenständig geprüft. Frühere Aussagen, Urteile und Faktoren unverändert erhalten. [Codex] 25.11.2026: Veröffentlichungskontrolle der am 24.11. erstellten Erweiterung. Alle fünf zuvor publizierten Aussagen bleiben unverändert. Ausgewählte sensible Religions-, Rechts- und Entwicklungsbehauptungen erneut am privaten Originaltext und den genannten Quellen kontrolliert. Übrige neue Sachprüfungen mit ihrer dokumentierten Recherche vom 24.11. übernommen; keine neue Vollsichtung oder unabhängige Faktoren-Gegenprüfung.
+[Kai] Nachprüfung zu #111. Bestehende zeitmarkierte Video-Prüfhinweise mit der automatischen Podcast-Textfassung desselben Gesprächs und mit eigenständig gelesenen Sachquellen abgeglichen. Die öffentlichen deutschen YouTube-Untertitel ließen sich in diesem Durchgang nicht erneut abrufen; kein vidIQ, keine Hör-/Sichtprüfung. [Codex] Noch am 24.11.2026 Originalplayer-Zugang hergestellt und fünf Suchfenster samt Frage/Antwort-Anschluss direkt an der automatischen YouTube-Textfassung kontrolliert. Ausschließlich Zurechnung geklärt; Sachurteile und Bedeutungsfaktoren nicht neu bewertet. Kein Audio-/Bildabgleich. [Codex] 24.11.2026, erweiterte Fortsetzung: 68 weitere eigene Prüfgegenstände; Originaltext mit Gesprächsanschluss und dokumentierte Sachquellen eigenständig geprüft. Frühere Aussagen, Urteile und Faktoren unverändert erhalten. [Codex] 25.11.2026: Veröffentlichungskontrolle der am 24.11. erstellten Erweiterung. Alle fünf zuvor publizierten Aussagen bleiben unverändert. Ausgewählte sensible Religions-, Rechts- und Entwicklungsbehauptungen erneut am privaten Originaltext und den genannten Quellen kontrolliert. Übrige neue Sachprüfungen mit ihrer dokumentierten Recherche vom 24.11. übernommen; keine neue Vollsichtung oder unabhängige Faktoren-Gegenprüfung. [Codex] 01.12.2026: Sechs offene Prüfgegenstände A0067–A0072 nach erneutem Abgleich direkter Originaltextfenster mit selbst gelesenen Fachquellen eingeordnet. A0064/A0065 benötigen weiterhin akustische Klärung, A0066 eine belastbare globale Kausalbilanz. Keine abgeschlossenen Alteurteile, Gewichte oder Sprecheridentitäten geändert.
 
 ## Xw2tAp6UouE-A0021
 
@@ -592,7 +592,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Ein Jahresgehalt von 250.000 Euro setze die obersten zwei bis drei Prozent intellektueller Fähigkeiten voraus.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -611,30 +611,43 @@ Zeitgrundlage: Ungefähres Suchfenster der am 24.11.2026 direkt aus dem YouTube-
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Noch nicht geprüft – für die konkrete Gehalts- und IQ-Schwelle fehlt ein auf die behauptete Grundgesamtheit übertragbarer Nachweis. Die gefundene Literatur aus nordischen Registern widerspricht sich zur Form des Zusammenhangs am oberen Rand und misst keine feste deutsche 250.000-Euro-Grenze.
+Einkommen und kognitive Fähigkeiten hängen in den untersuchten Populationen zusammen. Eine feste individuelle Voraussetzung lässt sich daraus nicht ableiten. Die schwedische Registerstudie fand unter hohen Löhnen ein Plateau, die Replikation in Finnland und Norwegen dagegen einen stärkeren Anstieg. Auch dort gab es unter dem obersten Einkommensprozent Männer mit Testergebnissen unter dem Median. Die Autoren warnen ausdrücklich davor, individuelle Fähigkeit aus Einkommen abzuleiten. Die Studien untersuchen unterschiedliche Lohn-/Einkommensgrößen und liefern keine deutsche 250.000-Euro-Grenze. Die behauptete notwendige Zugehörigkeit zu den intellektuellen Spitzenprozenten ist damit eine unzulässige Verallgemeinerung des statistischen Zusammenhangs.
 
-Grundlage der Bewertung: [Codex] 24.11.2026: Suchfenster im direkten automatischen YouTube-Originaltext samt Anschluss gelesen. Die in openQuestions bezeichnete Fach- beziehungsweise Wortlautprüfung ist noch nicht abgeschlossen; keine bestätigte Stimme.
+Grundlage der Bewertung: [Codex] 24.11.2026: Suchfenster im direkten automatischen YouTube-Originaltext samt Anschluss gelesen. Die in openQuestions bezeichnete Fach- beziehungsweise Wortlautprüfung ist noch nicht abgeschlossen; keine bestätigte Stimme. [Codex] 01.12.2026: Originaltextfenster erneut gelesen und unten dokumentierte Sachquellen selbst geprüft; keine neue Tonprüfung oder bestätigte Personenidentität.
 
 Uebernahme: Zusätzliche, eigenständig paraphrasierte Originalaussage. Historische Prüfhinweise nur als Suchhilfe; keine Urteile importiert.
 
-Bewertungsuebergang: [Codex] 24.11.2026: Neuer Prüfgegenstand nach Erweiterung der Originaltext- und Quellenprüfung.
+Bewertungsuebergang: [Codex] 24.11.2026: Neuer Prüfgegenstand nach Erweiterung der Originaltext- und Quellenprüfung. Nachrecherche 2026-12-01 (Codex): vorher Offen ohne Urteil (Noch nicht geprüft – für die konkrete Gehalts- und IQ-Schwelle fehlt ein auf die behauptete Grundgesamtheit übertragbarer Nachweis. Die gefundene Literatur aus nordischen Registern widerspricht sich zur Form des Zusammenhangs am oberen Rand und misst keine feste deutsche 250.000-Euro-Grenze.), jetzt Abgeschlossen mit Irreführend / Kontext fehlt. Grund: Ein statistischer Zusammenhang zwischen Einkommen und Fähigkeiten begründet keine feste individuelle IQ-Voraussetzung für 250.000 Euro Jahresgehalt.
 
 ### Zugeordnete Quellen
 
 - [YouTube: erweiterte Prüfung der direkten deutschen Originaltextfassung](https://www.youtube.com/watch?v=Xw2tAp6UouE) · Originalplayer am 24.11.2026 direkt erschlossen; automatische deutsche Textfassung privat exportiert.
   Quellenzugriff am 2026-11-24. Gesamte automatische Textfassung von Gesprächsbeginn bis Ende gelesen; hier ausgewählte Suchfenster mit Frage/Antwort-Anschluss für neue Sachprüfungen verwendet. Zeiten ungefähr, Sprecherzuordnung plausibel. Keine Ton-/Bildkontrolle. Ungefähres Suchfenster und Gesprächsanschluss direkt an der automatischen Originaltextfassung gelesen; eigene Paraphrase.
 
+- [YouTube: erneuter Abgleich der automatischen deutschen Originaltextfassung](https://www.youtube.com/watch?v=Xw2tAp6UouE) · Originalplayer und Beschreibung am 01.12.2026 geöffnet; automatische Originalspur über die Transkriptansicht erschlossen. Nur eigene Paraphrasen veröffentlicht.
+  Quellenzugriff am 2026-12-01. Gesprächsanschluss in den Fenstern 41:55–43:20, 52:10–54:30, 58:20–59:20, 1:12:40–1:14:10 und 1:29:40–1:30:45 gelesen. Keine erneute Hörprüfung; Personen bleiben plausibel zugeordnet. Gesprächsanschluss in den Fenstern 41:55–43:20, 52:10–54:30, 58:20–59:20, 1:12:40–1:14:10 und 1:29:40–1:30:45 gelesen. Keine erneute Hörprüfung; Personen bleiben plausibel zugeordnet.
+
+- [Keuschnigg, van de Rijt und Bol: The plateauing of cognitive ability among top earners (2023)](https://pure.uva.nl/ws/files/147216674/jcac076-final.pdf) · Originalstudie, European Sociological Review 39, 820–833; DOI 10.1093/esr/jcac076.
+  Quellenzugriff am 2026-12-01. Abstract, Data and measures und Ergebnis-/Diskussionsabsätze zur schwedischen Männerstichprobe, Lohnabgrenzung und Grenzen der Übertragbarkeit gelesen. Abstract, Data and measures und Ergebnis-/Diskussionsabsätze zur schwedischen Männerstichprobe, Lohnabgrenzung und Grenzen der Übertragbarkeit gelesen.
+
+- [Bratsberg, Rogeberg und Terviö: Steeper at the top: cognitive ability and earnings in Finland and Norway](https://frischsenteret.no/wp-content/uploads/2025/07/jcae020.pdf) · Originalstudie, online seit 26.04.2024, später ESR 41(3), 2025; DOI 10.1093/esr/jcae020.
+  Quellenzugriff am 2026-12-01. Datenabschnitt, Vergleich mit Schweden und Schlussdiskussion einschließlich individueller Streuung unter Spitzenverdienern gelesen. Datenabschnitt, Vergleich mit Schweden und Schlussdiskussion einschließlich individueller Streuung unter Spitzenverdienern gelesen.
+
 ### Offene Fragen und Unsicherheiten
 
-- Keuschnigg et al. 2023 und Steeper at the top 2025 vollständig mit Stichproben, Zeitbezug und Einkommensbegriffen vergleichen; keine feste IQ-Voraussetzung aus einem Durchschnittszusammenhang ableiten.
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
 
 ### Recherchedokumentation
 
-Einordnung: kein offener Fall. Sicherheit der Einordnung: Niedrig.
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Mittel.
 
-Fehlende Information: Keuschnigg et al. 2023 und Steeper at the top 2025 vollständig mit Stichproben, Zeitbezug und Einkommensbegriffen vergleichen; keine feste IQ-Voraussetzung aus einem Durchschnittszusammenhang ableiten.
+Widersprueche zwischen Quellen: Schweden zeigt ein Plateau, Finnland und Norwegen einen weiteren Anstieg. Unterschiede in Stichproben, Tests und Einkommensabgrenzung erlauben keine pauschale Übertragung; beide Befunde sind dokumentiert.
 
 - Durchgang 1 am 2026-11-24 (Codex): Themenbezogene Vorprüfung in UG und HP und Originaltextfenster gelesen; ausstehende Schritte konkret bezeichnet. Kein abschließendes Sachurteil bei fehlendem Quellen- oder Tonabgleich. Gepruefte Quellen: S012. Ergebnis: Noch nicht geprüft – für die konkrete Gehalts- und IQ-Schwelle fehlt ein auf die behauptete Grundgesamtheit übertragbarer Nachweis. Die gefundene Literatur aus nordischen Registern widerspricht sich zur Form des Zusammenhangs am oberen Rand und misst keine feste deutsche 250.000-Euro-Grenze.
+
+- Durchgang 2 am 2026-12-01 (Codex): Wissenssuche UG/HP: Intelligenz Einkommen, IQ Gehalt; direkte Originaltextstelle 1:13:22–1:13:43 und schwedische Registerstudie geprüft. Gepruefte Quellen: S069, S070. Ergebnis: Schwedische Männerstichprobe, keine universelle individuelle Einkommensschwelle.
+
+- Durchgang 3 am 2026-12-01 (Codex): Anders angelegter Vergleich: Replikation in zwei weiteren Ländern, Messgrößen und individuelle Streuung kontrolliert. Gepruefte Quellen: S071. Ergebnis: Steigende Gruppenmittel widerlegen nicht die erhebliche individuelle Streuung; Schluss aus Gehalt auf notwendige Fähigkeit nicht gedeckt.
 
 ## Xw2tAp6UouE-A0070
 
@@ -642,7 +655,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Eine eingeschleuste IS-Gruppe plante einen Anschlag auf die liberale Berliner Moschee von Seyran Ateş und wurde festgenommen.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Teilweise belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -661,29 +674,35 @@ Zeitgrundlage: Ungefähres Suchfenster der am 24.11.2026 direkt aus dem YouTube-
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Noch nicht geprüft – die konkrete Tätergruppe, der Status als Anschlagsplan und die gerichtliche Feststellung sind noch nicht abschließend abgeglichen.
+Der BGH-Haftprüfungsbeschluss vom 24. Januar 2024 dokumentiert die Festnahme von sieben Beschuldigten am 6. Juli 2023, ihre IS-Nähe und Kontakte zum ISPK. Eine liberale Berliner Moschee wurde als mögliches Anschlagsziel erwogen. Der Beschluss beschreibt eine Einreise aus der Ukraine und eine anschließende Gruppenbildung in Deutschland. Er hält zugleich fest, dass bis zur Festnahme keine konkreten Tatpläne entwickelt und keine unmittelbaren Anschlagsvorbereitungen begonnen worden waren. Festnahme und Zielüberlegungen sind damit gestützt; ein gezieltes Einschleusen durch den IS gerade zur Sprengung der Moschee ist damit nicht festgestellt. Die Quelle bewertet einen dringenden Tatverdacht, nicht rechtskräftige Schuld.
 
-Grundlage der Bewertung: [Codex] 24.11.2026: Suchfenster im direkten automatischen YouTube-Originaltext samt Anschluss gelesen. Die in openQuestions bezeichnete Fach- beziehungsweise Wortlautprüfung ist noch nicht abgeschlossen; keine bestätigte Stimme.
+Grundlage der Bewertung: [Codex] 24.11.2026: Suchfenster im direkten automatischen YouTube-Originaltext samt Anschluss gelesen. Die in openQuestions bezeichnete Fach- beziehungsweise Wortlautprüfung ist noch nicht abgeschlossen; keine bestätigte Stimme. [Codex] 01.12.2026: Originaltextfenster erneut gelesen und unten dokumentierte Sachquellen selbst geprüft; keine neue Tonprüfung oder bestätigte Personenidentität.
 
 Uebernahme: Zusätzliche, eigenständig paraphrasierte Originalaussage. Historische Prüfhinweise nur als Suchhilfe; keine Urteile importiert.
 
-Bewertungsuebergang: [Codex] 24.11.2026: Neuer Prüfgegenstand nach Erweiterung der Originaltext- und Quellenprüfung.
+Bewertungsuebergang: [Codex] 24.11.2026: Neuer Prüfgegenstand nach Erweiterung der Originaltext- und Quellenprüfung. Nachrecherche 2026-12-01 (Codex): vorher Offen ohne Urteil (Noch nicht geprüft – die konkrete Tätergruppe, der Status als Anschlagsplan und die gerichtliche Feststellung sind noch nicht abschließend abgeglichen.), jetzt Abgeschlossen mit Teilweise belegt. Grund: Festnahmen und Überlegungen zur liberalen Moschee als Ziel sind dokumentiert; ein konkreter Sprengplan und gezieltes Einschleusen sind damit nicht festgestellt.
 
 ### Zugeordnete Quellen
 
 - [YouTube: erweiterte Prüfung der direkten deutschen Originaltextfassung](https://www.youtube.com/watch?v=Xw2tAp6UouE) · Originalplayer am 24.11.2026 direkt erschlossen; automatische deutsche Textfassung privat exportiert.
   Quellenzugriff am 2026-11-24. Gesamte automatische Textfassung von Gesprächsbeginn bis Ende gelesen; hier ausgewählte Suchfenster mit Frage/Antwort-Anschluss für neue Sachprüfungen verwendet. Zeiten ungefähr, Sprecherzuordnung plausibel. Keine Ton-/Bildkontrolle. Ungefähres Suchfenster und Gesprächsanschluss direkt an der automatischen Originaltextfassung gelesen; eigene Paraphrase.
 
+- [YouTube: erneuter Abgleich der automatischen deutschen Originaltextfassung](https://www.youtube.com/watch?v=Xw2tAp6UouE) · Originalplayer und Beschreibung am 01.12.2026 geöffnet; automatische Originalspur über die Transkriptansicht erschlossen. Nur eigene Paraphrasen veröffentlicht.
+  Quellenzugriff am 2026-12-01. Gesprächsanschluss in den Fenstern 41:55–43:20, 52:10–54:30, 58:20–59:20, 1:12:40–1:14:10 und 1:29:40–1:30:45 gelesen. Keine erneute Hörprüfung; Personen bleiben plausibel zugeordnet. Gesprächsanschluss in den Fenstern 41:55–43:20, 52:10–54:30, 58:20–59:20, 1:12:40–1:14:10 und 1:29:40–1:30:45 gelesen. Keine erneute Hörprüfung; Personen bleiben plausibel zugeordnet.
+
+- [Bundesgerichtshof: Beschluss AK 100–106/23 vom 24.01.2024](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Strafsenate/3_StS/2023/AK_101-23.pdf?__blob=publicationFile&v=1) · Amtlicher Haftprüfungsbeschluss, ECLI:DE:BGH:2024:240124BAK100.23.0. Vorläufiger Tatverdacht, kein rechtskräftiges Strafurteil.
+  Quellenzugriff am 2026-12-01. Amtliches PDF unmittelbar abgerufen und insbesondere S. 2, 4–6 sowie 9–10 gelesen: Festnahmen, Einreise, Moschee als mögliches Ziel, Kommunikationsbelege und fehlende konkrete Tatpläne. Amtliches PDF unmittelbar abgerufen und insbesondere S. 2, 4–6 sowie 9–10 gelesen: Festnahmen, Einreise, Moschee als mögliches Ziel, Kommunikationsbelege und fehlende konkrete Tatpläne.
+
 ### Offene Fragen und Unsicherheiten
 
-- Mitteilungen des Generalbundesanwalts und des OLG Düsseldorf zur ISPK-Gruppe auf Seyran Ateş beziehungsweise die Ibn-Rushd-Goethe-Moschee, Tatvorwurf, Einreisedatum und rechtskräftigen Verfahrensstand prüfen.
+- Spätere veröffentlichte Urteilsfeststellungen zu genau dieser Gruppe auf zusätzlichen Nachweis eines Entsendungsauftrags und eines konkreten Moschee-Plans prüfen.
 
 ### Recherchedokumentation
 
-Einordnung: kein offener Fall. Sicherheit der Einordnung: Niedrig.
-
-Fehlende Information: Mitteilungen des Generalbundesanwalts und des OLG Düsseldorf zur ISPK-Gruppe auf Seyran Ateş beziehungsweise die Ibn-Rushd-Goethe-Moschee, Tatvorwurf, Einreisedatum und rechtskräftigen Verfahrensstand prüfen.
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Mittel.
 
 - Durchgang 1 am 2026-11-24 (Codex): Themenbezogene Vorprüfung in UG und HP und Originaltextfenster gelesen; ausstehende Schritte konkret bezeichnet. Kein abschließendes Sachurteil bei fehlendem Quellen- oder Tonabgleich. Gepruefte Quellen: S012. Ergebnis: Noch nicht geprüft – die konkrete Tätergruppe, der Status als Anschlagsplan und die gerichtliche Feststellung sind noch nicht abschließend abgeglichen.
+
+- Durchgang 2 am 2026-12-01 (Codex): Wissenssuche UG/HP: Moschee Seyran, Anschlag Moschee; direkten Originaltext und amtliche Gerichtsentscheidung zu den sieben Beschuldigten verglichen. Gepruefte Quellen: S069, S076. Ergebnis: Amtliches PDF AK 100–106/23 selbst gelesen. Tragfähiger Teilbefund, aber engere Reichweite als im Interview.
 
 [Uebersicht und Statistik](../README.md) · [Migrationsvergleich](../migration.md)

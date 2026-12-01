@@ -5,12 +5,12 @@
     "videoId": "Xw2tAp6UouE",
     "videoUrl": "https://www.youtube.com/watch?v=Xw2tAp6UouE",
     "durationSeconds": 10785,
-    "asOf": "2026-11-25",
+    "asOf": "2026-12-01",
     "baselineCommit": null,
     "selectedLegacyIds": [],
     "totalLegacyPoints": 0,
     "unmigratedLegacyPoints": 0,
-    "researchNote": "[Kai] Nachprüfung zu #111. Bestehende zeitmarkierte Video-Prüfhinweise mit der automatischen Podcast-Textfassung desselben Gesprächs und mit eigenständig gelesenen Sachquellen abgeglichen. Die öffentlichen deutschen YouTube-Untertitel ließen sich in diesem Durchgang nicht erneut abrufen; kein vidIQ, keine Hör-/Sichtprüfung. [Codex] Noch am 24.11.2026 Originalplayer-Zugang hergestellt und fünf Suchfenster samt Frage/Antwort-Anschluss direkt an der automatischen YouTube-Textfassung kontrolliert. Ausschließlich Zurechnung geklärt; Sachurteile und Bedeutungsfaktoren nicht neu bewertet. Kein Audio-/Bildabgleich. [Codex] 24.11.2026, erweiterte Fortsetzung: 68 weitere eigene Prüfgegenstände; Originaltext mit Gesprächsanschluss und dokumentierte Sachquellen eigenständig geprüft. Frühere Aussagen, Urteile und Faktoren unverändert erhalten. [Codex] 25.11.2026: Veröffentlichungskontrolle der am 24.11. erstellten Erweiterung. Alle fünf zuvor publizierten Aussagen bleiben unverändert. Ausgewählte sensible Religions-, Rechts- und Entwicklungsbehauptungen erneut am privaten Originaltext und den genannten Quellen kontrolliert. Übrige neue Sachprüfungen mit ihrer dokumentierten Recherche vom 24.11. übernommen; keine neue Vollsichtung oder unabhängige Faktoren-Gegenprüfung.",
+    "researchNote": "[Kai] Nachprüfung zu #111. Bestehende zeitmarkierte Video-Prüfhinweise mit der automatischen Podcast-Textfassung desselben Gesprächs und mit eigenständig gelesenen Sachquellen abgeglichen. Die öffentlichen deutschen YouTube-Untertitel ließen sich in diesem Durchgang nicht erneut abrufen; kein vidIQ, keine Hör-/Sichtprüfung. [Codex] Noch am 24.11.2026 Originalplayer-Zugang hergestellt und fünf Suchfenster samt Frage/Antwort-Anschluss direkt an der automatischen YouTube-Textfassung kontrolliert. Ausschließlich Zurechnung geklärt; Sachurteile und Bedeutungsfaktoren nicht neu bewertet. Kein Audio-/Bildabgleich. [Codex] 24.11.2026, erweiterte Fortsetzung: 68 weitere eigene Prüfgegenstände; Originaltext mit Gesprächsanschluss und dokumentierte Sachquellen eigenständig geprüft. Frühere Aussagen, Urteile und Faktoren unverändert erhalten. [Codex] 25.11.2026: Veröffentlichungskontrolle der am 24.11. erstellten Erweiterung. Alle fünf zuvor publizierten Aussagen bleiben unverändert. Ausgewählte sensible Religions-, Rechts- und Entwicklungsbehauptungen erneut am privaten Originaltext und den genannten Quellen kontrolliert. Übrige neue Sachprüfungen mit ihrer dokumentierten Recherche vom 24.11. übernommen; keine neue Vollsichtung oder unabhängige Faktoren-Gegenprüfung. [Codex] 01.12.2026: Sechs offene Prüfgegenstände A0067–A0072 nach erneutem Abgleich direkter Originaltextfenster mit selbst gelesenen Fachquellen eingeordnet. A0064/A0065 benötigen weiterhin akustische Klärung, A0066 eine belastbare globale Kausalbilanz. Keine abgeschlossenen Alteurteile, Gewichte oder Sprecheridentitäten geändert.",
     "coverageNote": "Erweiterter, gezielt ausgewählter Teilbestand mit 73 Prüfgegenständen. Die gesamte automatische Originaltextfassung wurde als Suchgrundlage gelesen; die Sachrecherche betrifft die ausgewählten Aussagen. Offene Aussagen sind konkrete Folgeaufträge. Keine vollständige audiovisuelle Erfassung, keine Hochrechnung auf alle Aussagen des Videos und keine Gesamtfehlerquote. Die ausgewiesene Prüfabdeckung bezieht sich ausschließlich auf den strukturierten Teilbestand."
   },
   "legacyPoints": [],
@@ -558,6 +558,94 @@
       "details": "Eigene universitäre Geschichte zum Abschluss von 1678.",
       "accessBasis": "Biografische Ergebnisabsätze zu Abschluss in Philosophie am 25.06.1678 und vorangehendem Studium gelesen.",
       "accessedOn": "2026-11-24"
+    },
+    {
+      "id": "S069",
+      "title": "YouTube: erneuter Abgleich der automatischen deutschen Originaltextfassung",
+      "url": "https://www.youtube.com/watch?v=Xw2tAp6UouE",
+      "details": "Originalplayer und Beschreibung am 01.12.2026 geöffnet; automatische Originalspur über die Transkriptansicht erschlossen. Nur eigene Paraphrasen veröffentlicht.",
+      "accessBasis": "Gesprächsanschluss in den Fenstern 41:55–43:20, 52:10–54:30, 58:20–59:20, 1:12:40–1:14:10 und 1:29:40–1:30:45 gelesen. Keine erneute Hörprüfung; Personen bleiben plausibel zugeordnet.",
+      "accessedOn": "2026-12-01"
+    },
+    {
+      "id": "S070",
+      "title": "Keuschnigg, van de Rijt und Bol: The plateauing of cognitive ability among top earners (2023)",
+      "url": "https://pure.uva.nl/ws/files/147216674/jcac076-final.pdf",
+      "details": "Originalstudie, European Sociological Review 39, 820–833; DOI 10.1093/esr/jcac076.",
+      "accessBasis": "Abstract, Data and measures und Ergebnis-/Diskussionsabsätze zur schwedischen Männerstichprobe, Lohnabgrenzung und Grenzen der Übertragbarkeit gelesen.",
+      "accessedOn": "2026-12-01"
+    },
+    {
+      "id": "S071",
+      "title": "Bratsberg, Rogeberg und Terviö: Steeper at the top: cognitive ability and earnings in Finland and Norway",
+      "url": "https://frischsenteret.no/wp-content/uploads/2025/07/jcae020.pdf",
+      "details": "Originalstudie, online seit 26.04.2024, später ESR 41(3), 2025; DOI 10.1093/esr/jcae020.",
+      "accessBasis": "Datenabschnitt, Vergleich mit Schweden und Schlussdiskussion einschließlich individueller Streuung unter Spitzenverdienern gelesen.",
+      "accessedOn": "2026-12-01"
+    },
+    {
+      "id": "S072",
+      "title": "Dirk Rohmann: Christianity, Book-Burning and Censorship in Late Antiquity (2016)",
+      "url": "https://www.academia.edu/42321821/Dirk_Rohmann_Christianity_Book_Burning_and_Censorship_in_Late_Antiquity",
+      "details": "Forschungsmonografie, DOI 10.1515/9783110486070; öffentlich zugänglicher Originalvolltext.",
+      "accessBasis": "Kapitel 4: Einleitung S. 149–150, Absätze zur Überlieferung epikureischer Texte und Schlussabschnitt S. 195–197 gelesen. Vernichtung, Nichtkopieren und religiöse Vorbehalte werden unterschieden.",
+      "accessedOn": "2026-12-01"
+    },
+    {
+      "id": "S073",
+      "title": "Raphael Brendel: Rezension zu Rohmann, Christianity, Book-Burning and Censorship",
+      "url": "https://bmcr.brynmawr.edu/2018/2018.05.27/",
+      "details": "Wissenschaftliche Rezension BMCR 2018.05.27; ergänzende Einordnung, kein unabhängiger antiker Ereignisbeleg.",
+      "accessBasis": "Darstellung der Kapitel zu materialistischer Philosophie, gezielter Vernichtung und Überlieferungsverlusten gelesen; anschließend die einschlägigen Originalpassagen Rohmanns kontrolliert.",
+      "accessedOn": "2026-12-01"
+    },
+    {
+      "id": "S074",
+      "title": "ESA: Is the Universe finite or infinite? An interview with Joseph Silk",
+      "url": "https://www.esa.int/fr/articles/about-us/directorates/science/is-the-universe-finite-or-infinite-an-interview-with-joseph-silk",
+      "details": "Institutionell veröffentlichtes Fachinterview von 2001, veröffentlicht 2003. Für heutige Messungen ergänzend S075.",
+      "accessBasis": "Antworten zu unbekannter Endlichkeit, räumlicher Flachheit und endlichem Torus gelesen; keine Gleichsetzung von Flachheit und Unendlichkeit.",
+      "accessedOn": "2026-12-01"
+    },
+    {
+      "id": "S075",
+      "title": "Planck Collaboration: Planck 2018 results. X. Constraints on inflation",
+      "url": "https://arxiv.org/abs/1807.06211",
+      "details": "Autorenfassung, revidiert 2019; A&A 641, A10 (2020).",
+      "accessBasis": "Abstract der Originalstudie gelesen, insbesondere die Genauigkeit der Flachheitsmessung mit BAO. Kein Volltextabruf des Verlags-PDF behauptet.",
+      "accessedOn": "2026-12-01"
+    },
+    {
+      "id": "S076",
+      "title": "Bundesgerichtshof: Beschluss AK 100–106/23 vom 24.01.2024",
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Strafsenate/3_StS/2023/AK_101-23.pdf?__blob=publicationFile&v=1",
+      "details": "Amtlicher Haftprüfungsbeschluss, ECLI:DE:BGH:2024:240124BAK100.23.0. Vorläufiger Tatverdacht, kein rechtskräftiges Strafurteil.",
+      "accessBasis": "Amtliches PDF unmittelbar abgerufen und insbesondere S. 2, 4–6 sowie 9–10 gelesen: Festnahmen, Einreise, Moschee als mögliches Ziel, Kommunikationsbelege und fehlende konkrete Tatpläne.",
+      "accessedOn": "2026-12-01"
+    },
+    {
+      "id": "S077",
+      "title": "Giordano-Bruno-Stiftung: Putin hat Angst vor Pappfiguren (02.04.2026)",
+      "url": "https://www.giordano-bruno-stiftung.de/node/3496",
+      "details": "Bericht aus dem institutionellen Umfeld des Gasts und Tillys; leicht veränderte Übernahme eines hpd-Beitrags, keine unabhängige Bestätigung derselben Meldungskette.",
+      "accessBasis": "Im Browser den vollständigen Artikel einschließlich beider genannten Tatvorwürfe, Strafhöhe, Abwesenheit und Tillys Reaktion gelesen. Kein russischer Urteilsvolltext kontrolliert.",
+      "accessedOn": "2026-12-01"
+    },
+    {
+      "id": "S078",
+      "title": "NaturFreunde: Interview mit Michael Braungart vom 28.11.2018",
+      "url": "https://www.naturfreunde.de/warum-professor-michael-braungart-ein-verbot-bestimmter-plastiksorten-fordert",
+      "details": "Direkte Erläuterung des Cradle-to-cradle-Konzepts durch dessen Mitentwickler; kein Feldversuchsbericht.",
+      "accessBasis": "Windelabschnitt gelesen: behauptete Versuche mit Zellulose-Wasserspeichern und vorgeschlagene Nutzung zum Pflanzen von Bäumen in Wüsten.",
+      "accessedOn": "2026-12-01"
+    },
+    {
+      "id": "S079",
+      "title": "Shishkhanova et al.: The Potential for Reusing Superabsorbent Polymer from Baby Diapers for Water Retention in Agriculture (2025)",
+      "url": "https://www.mdpi.com/2310-2861/11/10/795",
+      "details": "Originalstudie Gels 11(10), 795; DOI 10.3390/gels11100795.",
+      "accessBasis": "Abstract, Schlussfolgerungen und Material-/Methodenabschnitte gelesen: Sandmodell, Senfkeimlinge, Wasserspeicherung und ausdrücklich benannte Grenzen großmaßstäblicher Umsetzung.",
+      "accessedOn": "2026-12-01"
     }
   ],
   "speakers": [
@@ -6372,24 +6460,34 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Ein Jahresgehalt von 250.000 Euro setze die obersten zwei bis drei Prozent intellektueller Fähigkeiten voraus.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – für die konkrete Gehalts- und IQ-Schwelle fehlt ein auf die behauptete Grundgesamtheit übertragbarer Nachweis. Die gefundene Literatur aus nordischen Registern widerspricht sich zur Form des Zusammenhangs am oberen Rand und misst keine feste deutsche 250.000-Euro-Grenze.",
-      "assessmentBasis": "[Codex] 24.11.2026: Suchfenster im direkten automatischen YouTube-Originaltext samt Anschluss gelesen. Die in openQuestions bezeichnete Fach- beziehungsweise Wortlautprüfung ist noch nicht abgeschlossen; keine bestätigte Stimme.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Einkommen und kognitive Fähigkeiten hängen in den untersuchten Populationen zusammen. Eine feste individuelle Voraussetzung lässt sich daraus nicht ableiten. Die schwedische Registerstudie fand unter hohen Löhnen ein Plateau, die Replikation in Finnland und Norwegen dagegen einen stärkeren Anstieg. Auch dort gab es unter dem obersten Einkommensprozent Männer mit Testergebnissen unter dem Median. Die Autoren warnen ausdrücklich davor, individuelle Fähigkeit aus Einkommen abzuleiten. Die Studien untersuchen unterschiedliche Lohn-/Einkommensgrößen und liefern keine deutsche 250.000-Euro-Grenze. Die behauptete notwendige Zugehörigkeit zu den intellektuellen Spitzenprozenten ist damit eine unzulässige Verallgemeinerung des statistischen Zusammenhangs.",
+      "assessmentBasis": "[Codex] 24.11.2026: Suchfenster im direkten automatischen YouTube-Originaltext samt Anschluss gelesen. Die in openQuestions bezeichnete Fach- beziehungsweise Wortlautprüfung ist noch nicht abgeschlossen; keine bestätigte Stimme. [Codex] 01.12.2026: Originaltextfenster erneut gelesen und unten dokumentierte Sachquellen selbst geprüft; keine neue Tonprüfung oder bestätigte Personenidentität.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Zusätzliche, eigenständig paraphrasierte Originalaussage. Historische Prüfhinweise nur als Suchhilfe; keine Urteile importiert.",
-        "assessmentChange": "[Codex] 24.11.2026: Neuer Prüfgegenstand nach Erweiterung der Originaltext- und Quellenprüfung."
+        "assessmentChange": "[Codex] 24.11.2026: Neuer Prüfgegenstand nach Erweiterung der Originaltext- und Quellenprüfung. Nachrecherche 2026-12-01 (Codex): vorher Offen ohne Urteil (Noch nicht geprüft – für die konkrete Gehalts- und IQ-Schwelle fehlt ein auf die behauptete Grundgesamtheit übertragbarer Nachweis. Die gefundene Literatur aus nordischen Registern widerspricht sich zur Form des Zusammenhangs am oberen Rand und misst keine feste deutsche 250.000-Euro-Grenze.), jetzt Abgeschlossen mit Irreführend / Kontext fehlt. Grund: Ein statistischer Zusammenhang zwischen Einkommen und Fähigkeiten begründet keine feste individuelle IQ-Voraussetzung für 250.000 Euro Jahresgehalt."
       },
       "sourceRefs": [
         {
           "sourceId": "S012",
           "note": "Ungefähres Suchfenster und Gesprächsanschluss direkt an der automatischen Originaltextfassung gelesen; eigene Paraphrase."
+        },
+        {
+          "sourceId": "S069",
+          "note": "Gesprächsanschluss in den Fenstern 41:55–43:20, 52:10–54:30, 58:20–59:20, 1:12:40–1:14:10 und 1:29:40–1:30:45 gelesen. Keine erneute Hörprüfung; Personen bleiben plausibel zugeordnet."
+        },
+        {
+          "sourceId": "S070",
+          "note": "Abstract, Data and measures und Ergebnis-/Diskussionsabsätze zur schwedischen Männerstichprobe, Lohnabgrenzung und Grenzen der Übertragbarkeit gelesen."
+        },
+        {
+          "sourceId": "S071",
+          "note": "Datenabschnitt, Vergleich mit Schweden und Schlussdiskussion einschließlich individueller Streuung unter Spitzenverdienern gelesen."
         }
       ],
-      "openQuestions": [
-        "Keuschnigg et al. 2023 und Steeper at the top 2025 vollständig mit Stichproben, Zeitbezug und Einkommensbegriffen vergleichen; keine feste IQ-Voraussetzung aus einem Durchschnittszusammenhang ableiten."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "Xw2tAp6UouE-O0070",
@@ -6422,7 +6520,7 @@
       },
       "research": {
         "gap": null,
-        "confidence": "Niedrig",
+        "confidence": "Mittel",
         "rounds": [
           {
             "date": "2026-11-24",
@@ -6432,11 +6530,31 @@
               "S012"
             ],
             "result": "Noch nicht geprüft – für die konkrete Gehalts- und IQ-Schwelle fehlt ein auf die behauptete Grundgesamtheit übertragbarer Nachweis. Die gefundene Literatur aus nordischen Registern widerspricht sich zur Form des Zusammenhangs am oberen Rand und misst keine feste deutsche 250.000-Euro-Grenze."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Codex",
+            "strategy": "Wissenssuche UG/HP: Intelligenz Einkommen, IQ Gehalt; direkte Originaltextstelle 1:13:22–1:13:43 und schwedische Registerstudie geprüft.",
+            "sourceIds": [
+              "S069",
+              "S070"
+            ],
+            "result": "Schwedische Männerstichprobe, keine universelle individuelle Einkommensschwelle."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Codex",
+            "strategy": "Anders angelegter Vergleich: Replikation in zwei weiteren Ländern, Messgrößen und individuelle Streuung kontrolliert.",
+            "sourceIds": [
+              "S071"
+            ],
+            "result": "Steigende Gruppenmittel widerlegen nicht die erhebliche individuelle Streuung; Schluss aus Gehalt auf notwendige Fähigkeit nicht gedeckt."
           }
         ],
-        "missingInformation": "Keuschnigg et al. 2023 und Steeper at the top 2025 vollständig mit Stichproben, Zeitbezug und Einkommensbegriffen vergleichen; keine feste IQ-Voraussetzung aus einem Durchschnittszusammenhang ableiten.",
-        "conflicts": null
-      }
+        "missingInformation": null,
+        "conflicts": "Schweden zeigt ein Plateau, Finnland und Norwegen einen weiteren Anstieg. Unterschiede in Stichproben, Tests und Einkommensabgrenzung erlauben keine pauschale Übertragung; beide Befunde sind dokumentiert."
+      },
+      "shortReason": "Ein statistischer Zusammenhang zwischen Einkommen und Fähigkeiten begründet keine feste individuelle IQ-Voraussetzung für 250.000 Euro Jahresgehalt."
     },
     {
       "id": "Xw2tAp6UouE-A0068",
@@ -6445,23 +6563,35 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Fast alle Schriften Epikurs seien wegen ihrer Unvereinbarkeit mit dem Christentum vernichtet worden.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – der geringe Überlieferungsumfang allein beweist nicht, wer welche Schriften aus welchem Motiv vernichtet hat.",
-      "assessmentBasis": "[Codex] 24.11.2026: Suchfenster im direkten automatischen YouTube-Originaltext samt Anschluss gelesen. Die in openQuestions bezeichnete Fach- beziehungsweise Wortlautprüfung ist noch nicht abgeschlossen; keine bestätigte Stimme.",
+      "status": "Abgeschlossen",
+      "verdict": "Nicht ausreichend belegbar",
+      "reason": "Christliche Feindschaft gegen epikureische Naturlehre und Verluste entsprechender Texte sind in der Forschung dokumentiert. Die pauschale Kausalbehauptung über fast sämtliche Schriften Epikurs ist damit nicht nachgewiesen. Rohmann unterscheidet aktive Vernichtung von bewusstem Nichtkopieren, Vernachlässigung und Materialverfall. Häufig sind die zerstörten Titel unbekannt; selbst die weitere Zirkulation ursprünglicher epikureischer Schriften nach dem vierten Jahrhundert bleibt unsicher. Das stützt die Möglichkeit religiös bedingter Verluste, erlaubt aber weder eine Bezifferung noch eine eindeutige Ursachenzuordnung für fast alle Schriften. Die gelesenen Quellen bestätigen und widerlegen diese starke Gesamtbehauptung nicht hinreichend.",
+      "assessmentBasis": "[Codex] 24.11.2026: Suchfenster im direkten automatischen YouTube-Originaltext samt Anschluss gelesen. Die in openQuestions bezeichnete Fach- beziehungsweise Wortlautprüfung ist noch nicht abgeschlossen; keine bestätigte Stimme. [Codex] 01.12.2026: Originaltextfenster erneut gelesen und unten dokumentierte Sachquellen selbst geprüft; keine neue Tonprüfung oder bestätigte Personenidentität.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Zusätzliche, eigenständig paraphrasierte Originalaussage. Historische Prüfhinweise nur als Suchhilfe; keine Urteile importiert.",
-        "assessmentChange": "[Codex] 24.11.2026: Neuer Prüfgegenstand nach Erweiterung der Originaltext- und Quellenprüfung."
+        "assessmentChange": "[Codex] 24.11.2026: Neuer Prüfgegenstand nach Erweiterung der Originaltext- und Quellenprüfung. Nachrecherche 2026-12-01 (Codex): vorher Offen ohne Urteil (Noch nicht geprüft – der geringe Überlieferungsumfang allein beweist nicht, wer welche Schriften aus welchem Motiv vernichtet hat.), jetzt Abgeschlossen mit Nicht ausreichend belegbar. Grund: Religiöse Feindschaft und Textverluste sind dokumentiert; die gezielte Vernichtung fast aller Schriften Epikurs ist damit nicht nachgewiesen."
       },
       "sourceRefs": [
         {
           "sourceId": "S012",
           "note": "Ungefähres Suchfenster und Gesprächsanschluss direkt an der automatischen Originaltextfassung gelesen; eigene Paraphrase."
+        },
+        {
+          "sourceId": "S069",
+          "note": "Gesprächsanschluss in den Fenstern 41:55–43:20, 52:10–54:30, 58:20–59:20, 1:12:40–1:14:10 und 1:29:40–1:30:45 gelesen. Keine erneute Hörprüfung; Personen bleiben plausibel zugeordnet."
+        },
+        {
+          "sourceId": "S073",
+          "note": "Darstellung der Kapitel zu materialistischer Philosophie, gezielter Vernichtung und Überlieferungsverlusten gelesen; anschließend die einschlägigen Originalpassagen Rohmanns kontrolliert."
+        },
+        {
+          "sourceId": "S072",
+          "note": "Kapitel 4: Einleitung S. 149–150, Absätze zur Überlieferung epikureischer Texte und Schlussabschnitt S. 195–197 gelesen. Vernichtung, Nichtkopieren und religiöse Vorbehalte werden unterschieden."
         }
       ],
       "openQuestions": [
-        "Antike Überlieferung, Papyrusfunde und wissenschaftliche Editionsgeschichte auf dokumentierte Vernichtungsakte und alternative Überlieferungsverluste prüfen."
+        "Konkrete antike Zeugnisse oder papyrologische Überlieferungsrekonstruktionen suchen, die verlorene Originalschriften Epikurs, Vernichtungshandlung und religiöses Motiv verbinden."
       ],
       "occurrences": [
         {
@@ -6503,8 +6633,8 @@
         "history": []
       },
       "research": {
-        "gap": null,
-        "confidence": "Niedrig",
+        "gap": "Quellenlage unzureichend",
+        "confidence": "Mittel",
         "rounds": [
           {
             "date": "2026-11-24",
@@ -6514,11 +6644,31 @@
               "S012"
             ],
             "result": "Noch nicht geprüft – der geringe Überlieferungsumfang allein beweist nicht, wer welche Schriften aus welchem Motiv vernichtet hat."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Codex",
+            "strategy": "Wissenssuche UG/HP: Epikur Schriften, Epikur Vernichtung; Originalstelle und wissenschaftliche Rezension zu Zensur und Überlieferung gelesen.",
+            "sourceIds": [
+              "S069",
+              "S073"
+            ],
+            "result": "Hinweis auf religiöse Konflikte und mehrere Mechanismen des Textverlusts."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Codex",
+            "strategy": "Primärforschung gezielt kontrolliert: Rohmann, Kapitel 4, besonders Einleitung und Schluss; aktive Vernichtung gegen Nichtkopieren und unklare Titel abgegrenzt.",
+            "sourceIds": [
+              "S072"
+            ],
+            "result": "Keine belastbare quantitative oder durchgehende kausale Rekonstruktion fast aller verlorenen Epikur-Schriften."
           }
         ],
-        "missingInformation": "Antike Überlieferung, Papyrusfunde und wissenschaftliche Editionsgeschichte auf dokumentierte Vernichtungsakte und alternative Überlieferungsverluste prüfen.",
+        "missingInformation": "Für die verlorenen Schriften fehlen individuell zugeordnete Überlieferungswege und eine belastbare Aufschlüsselung der Verlustursachen.",
         "conflicts": null
-      }
+      },
+      "shortReason": "Religiöse Feindschaft und Textverluste sind dokumentiert; die gezielte Vernichtung fast aller Schriften Epikurs ist damit nicht nachgewiesen."
     },
     {
       "id": "Xw2tAp6UouE-A0069",
@@ -6527,24 +6677,34 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Die heutige Wissenschaft gehe von einem unendlichen Universum aus.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – beobachtbares Universum, räumliche Krümmung und mögliche Unendlichkeit des Gesamtuniversums müssen getrennt an kosmologischen Originalquellen geprüft werden.",
-      "assessmentBasis": "[Codex] 24.11.2026: Suchfenster im direkten automatischen YouTube-Originaltext samt Anschluss gelesen. Die in openQuestions bezeichnete Fach- beziehungsweise Wortlautprüfung ist noch nicht abgeschlossen; keine bestätigte Stimme.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Ein unendlicher Raum ist eine mögliche und verbreitete Modellannahme. Wissenschaftlich festgestellt ist damit keine Unendlichkeit des gesamten Universums. Die Planck-Auswertung begrenzt die räumliche Krümmung mit endlicher Messgenauigkeit. Das ESA-Fachinterview erläutert außerdem, dass auch ein flacher Raum bei anderer globaler Topologie endlich sein kann. Die im Gespräch hergestellte Gleichsetzung des heutigen gesicherten Weltbilds mit einem unendlichen Universum lässt diese Unterscheidung zwischen Messung, Modell und unbekannter Gesamtausdehnung weg.",
+      "assessmentBasis": "[Codex] 24.11.2026: Suchfenster im direkten automatischen YouTube-Originaltext samt Anschluss gelesen. Die in openQuestions bezeichnete Fach- beziehungsweise Wortlautprüfung ist noch nicht abgeschlossen; keine bestätigte Stimme. [Codex] 01.12.2026: Originaltextfenster erneut gelesen und unten dokumentierte Sachquellen selbst geprüft; keine neue Tonprüfung oder bestätigte Personenidentität.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Zusätzliche, eigenständig paraphrasierte Originalaussage. Historische Prüfhinweise nur als Suchhilfe; keine Urteile importiert.",
-        "assessmentChange": "[Codex] 24.11.2026: Neuer Prüfgegenstand nach Erweiterung der Originaltext- und Quellenprüfung."
+        "assessmentChange": "[Codex] 24.11.2026: Neuer Prüfgegenstand nach Erweiterung der Originaltext- und Quellenprüfung. Nachrecherche 2026-12-01 (Codex): vorher Offen ohne Urteil (Noch nicht geprüft – beobachtbares Universum, räumliche Krümmung und mögliche Unendlichkeit des Gesamtuniversums müssen getrennt an kosmologischen Originalquellen geprüft werden.), jetzt Abgeschlossen mit Irreführend / Kontext fehlt. Grund: Räumliche Flachheit ist mit Messungen vereinbar; ob das gesamte Universum unendlich ist, folgt daraus nicht."
       },
       "sourceRefs": [
         {
           "sourceId": "S012",
           "note": "Ungefähres Suchfenster und Gesprächsanschluss direkt an der automatischen Originaltextfassung gelesen; eigene Paraphrase."
+        },
+        {
+          "sourceId": "S069",
+          "note": "Gesprächsanschluss in den Fenstern 41:55–43:20, 52:10–54:30, 58:20–59:20, 1:12:40–1:14:10 und 1:29:40–1:30:45 gelesen. Keine erneute Hörprüfung; Personen bleiben plausibel zugeordnet."
+        },
+        {
+          "sourceId": "S074",
+          "note": "Antworten zu unbekannter Endlichkeit, räumlicher Flachheit und endlichem Torus gelesen; keine Gleichsetzung von Flachheit und Unendlichkeit."
+        },
+        {
+          "sourceId": "S075",
+          "note": "Abstract der Originalstudie gelesen, insbesondere die Genauigkeit der Flachheitsmessung mit BAO. Kein Volltextabruf des Verlags-PDF behauptet."
         }
       ],
-      "openQuestions": [
-        "Planck-Auswertungen zu Raumkrümmung und offiziellen Erläuterungen zur Begrenztheit des beobachtbaren Universums lesen; Modellannahme von nachgewiesener Unendlichkeit unterscheiden."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "Xw2tAp6UouE-O0072",
@@ -6586,7 +6746,7 @@
       },
       "research": {
         "gap": null,
-        "confidence": "Niedrig",
+        "confidence": "Mittel",
         "rounds": [
           {
             "date": "2026-11-24",
@@ -6596,11 +6756,31 @@
               "S012"
             ],
             "result": "Noch nicht geprüft – beobachtbares Universum, räumliche Krümmung und mögliche Unendlichkeit des Gesamtuniversums müssen getrennt an kosmologischen Originalquellen geprüft werden."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Codex",
+            "strategy": "Wissenssuche UG/HP: Universum unendlich, Kosmos Unendlichkeit; Originalstelle 42:46–43:03 und institutionelles Fachinterview zu Geometrie/Topologie geprüft.",
+            "sourceIds": [
+              "S069",
+              "S074"
+            ],
+            "result": "Flachheit und Unendlichkeit sind unterschiedliche Eigenschaften."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Codex",
+            "strategy": "Abgleich mit späterer Planck-Originalstudie: Abstract zur Genauigkeit der Krümmungsmessung mit BAO gelesen.",
+            "sourceIds": [
+              "S075"
+            ],
+            "result": "Messung räumlicher Flachheit mit Unsicherheit, kein Nachweis globaler Unendlichkeit."
           }
         ],
-        "missingInformation": "Planck-Auswertungen zu Raumkrümmung und offiziellen Erläuterungen zur Begrenztheit des beobachtbaren Universums lesen; Modellannahme von nachgewiesener Unendlichkeit unterscheiden.",
+        "missingInformation": null,
         "conflicts": null
-      }
+      },
+      "shortReason": "Räumliche Flachheit ist mit Messungen vereinbar; ob das gesamte Universum unendlich ist, folgt daraus nicht."
     },
     {
       "id": "Xw2tAp6UouE-A0070",
@@ -6609,23 +6789,31 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Eine eingeschleuste IS-Gruppe plante einen Anschlag auf die liberale Berliner Moschee von Seyran Ateş und wurde festgenommen.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – die konkrete Tätergruppe, der Status als Anschlagsplan und die gerichtliche Feststellung sind noch nicht abschließend abgeglichen.",
-      "assessmentBasis": "[Codex] 24.11.2026: Suchfenster im direkten automatischen YouTube-Originaltext samt Anschluss gelesen. Die in openQuestions bezeichnete Fach- beziehungsweise Wortlautprüfung ist noch nicht abgeschlossen; keine bestätigte Stimme.",
+      "status": "Abgeschlossen",
+      "verdict": "Teilweise belegt",
+      "reason": "Der BGH-Haftprüfungsbeschluss vom 24. Januar 2024 dokumentiert die Festnahme von sieben Beschuldigten am 6. Juli 2023, ihre IS-Nähe und Kontakte zum ISPK. Eine liberale Berliner Moschee wurde als mögliches Anschlagsziel erwogen. Der Beschluss beschreibt eine Einreise aus der Ukraine und eine anschließende Gruppenbildung in Deutschland. Er hält zugleich fest, dass bis zur Festnahme keine konkreten Tatpläne entwickelt und keine unmittelbaren Anschlagsvorbereitungen begonnen worden waren. Festnahme und Zielüberlegungen sind damit gestützt; ein gezieltes Einschleusen durch den IS gerade zur Sprengung der Moschee ist damit nicht festgestellt. Die Quelle bewertet einen dringenden Tatverdacht, nicht rechtskräftige Schuld.",
+      "assessmentBasis": "[Codex] 24.11.2026: Suchfenster im direkten automatischen YouTube-Originaltext samt Anschluss gelesen. Die in openQuestions bezeichnete Fach- beziehungsweise Wortlautprüfung ist noch nicht abgeschlossen; keine bestätigte Stimme. [Codex] 01.12.2026: Originaltextfenster erneut gelesen und unten dokumentierte Sachquellen selbst geprüft; keine neue Tonprüfung oder bestätigte Personenidentität.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Zusätzliche, eigenständig paraphrasierte Originalaussage. Historische Prüfhinweise nur als Suchhilfe; keine Urteile importiert.",
-        "assessmentChange": "[Codex] 24.11.2026: Neuer Prüfgegenstand nach Erweiterung der Originaltext- und Quellenprüfung."
+        "assessmentChange": "[Codex] 24.11.2026: Neuer Prüfgegenstand nach Erweiterung der Originaltext- und Quellenprüfung. Nachrecherche 2026-12-01 (Codex): vorher Offen ohne Urteil (Noch nicht geprüft – die konkrete Tätergruppe, der Status als Anschlagsplan und die gerichtliche Feststellung sind noch nicht abschließend abgeglichen.), jetzt Abgeschlossen mit Teilweise belegt. Grund: Festnahmen und Überlegungen zur liberalen Moschee als Ziel sind dokumentiert; ein konkreter Sprengplan und gezieltes Einschleusen sind damit nicht festgestellt."
       },
       "sourceRefs": [
         {
           "sourceId": "S012",
           "note": "Ungefähres Suchfenster und Gesprächsanschluss direkt an der automatischen Originaltextfassung gelesen; eigene Paraphrase."
+        },
+        {
+          "sourceId": "S069",
+          "note": "Gesprächsanschluss in den Fenstern 41:55–43:20, 52:10–54:30, 58:20–59:20, 1:12:40–1:14:10 und 1:29:40–1:30:45 gelesen. Keine erneute Hörprüfung; Personen bleiben plausibel zugeordnet."
+        },
+        {
+          "sourceId": "S076",
+          "note": "Amtliches PDF unmittelbar abgerufen und insbesondere S. 2, 4–6 sowie 9–10 gelesen: Festnahmen, Einreise, Moschee als mögliches Ziel, Kommunikationsbelege und fehlende konkrete Tatpläne."
         }
       ],
       "openQuestions": [
-        "Mitteilungen des Generalbundesanwalts und des OLG Düsseldorf zur ISPK-Gruppe auf Seyran Ateş beziehungsweise die Ibn-Rushd-Goethe-Moschee, Tatvorwurf, Einreisedatum und rechtskräftigen Verfahrensstand prüfen."
+        "Spätere veröffentlichte Urteilsfeststellungen zu genau dieser Gruppe auf zusätzlichen Nachweis eines Entsendungsauftrags und eines konkreten Moschee-Plans prüfen."
       ],
       "occurrences": [
         {
@@ -6668,7 +6856,7 @@
       },
       "research": {
         "gap": null,
-        "confidence": "Niedrig",
+        "confidence": "Mittel",
         "rounds": [
           {
             "date": "2026-11-24",
@@ -6678,11 +6866,22 @@
               "S012"
             ],
             "result": "Noch nicht geprüft – die konkrete Tätergruppe, der Status als Anschlagsplan und die gerichtliche Feststellung sind noch nicht abschließend abgeglichen."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Codex",
+            "strategy": "Wissenssuche UG/HP: Moschee Seyran, Anschlag Moschee; direkten Originaltext und amtliche Gerichtsentscheidung zu den sieben Beschuldigten verglichen.",
+            "sourceIds": [
+              "S069",
+              "S076"
+            ],
+            "result": "Amtliches PDF AK 100–106/23 selbst gelesen. Tragfähiger Teilbefund, aber engere Reichweite als im Interview."
           }
         ],
-        "missingInformation": "Mitteilungen des Generalbundesanwalts und des OLG Düsseldorf zur ISPK-Gruppe auf Seyran Ateş beziehungsweise die Ibn-Rushd-Goethe-Moschee, Tatvorwurf, Einreisedatum und rechtskräftigen Verfahrensstand prüfen.",
+        "missingInformation": null,
         "conflicts": null
-      }
+      },
+      "shortReason": "Festnahmen und Überlegungen zur liberalen Moschee als Ziel sind dokumentiert; ein konkreter Sprengplan und gezieltes Einschleusen sind damit nicht festgestellt."
     },
     {
       "id": "Xw2tAp6UouE-A0071",
@@ -6691,24 +6890,30 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Jacques Tilly wurde in Abwesenheit in Moskau zu achteinhalb Jahren Straflager wegen Religionskritik verurteilt.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Strafmaß, Urteilsdatum und sämtliche abgeurteilten Tatvorwürfe müssen mit gerichtlichen oder anderweitig belastbaren Originalunterlagen kontrolliert werden.",
-      "assessmentBasis": "[Codex] 24.11.2026: Suchfenster im direkten automatischen YouTube-Originaltext samt Anschluss gelesen. Die in openQuestions bezeichnete Fach- beziehungsweise Wortlautprüfung ist noch nicht abgeschlossen; keine bestätigte Stimme.",
+      "status": "Abgeschlossen",
+      "verdict": "Teilweise belegt",
+      "reason": "Die am 2. April 2026 veröffentlichte Meldung aus Tillys institutionellem Umfeld bestätigt eine Moskauer Verurteilung in Abwesenheit zu achteinhalb Jahren Haft. Religiöse Gefühle waren tatsächlich einer der genannten Tatvorwürfe. Daneben nennt derselbe Bericht die Verbreitung angeblicher Falschnachrichten über russische Streitkräfte und verweist auf unterschiedliche politische Karnevalsmotive. Im Gespräch wird Religionskritik dagegen von Putin-Kritik abgegrenzt, ohne den zweiten Vorwurf zu nennen. Strafhöhe und religiöser Bezug sind gestützt; die alleinige religiöse Erklärung verkürzt die dokumentierte Anklage- und Urteilsdarstellung. Ein russischer Urteilsvolltext wurde nicht kontrolliert.",
+      "assessmentBasis": "[Codex] 24.11.2026: Suchfenster im direkten automatischen YouTube-Originaltext samt Anschluss gelesen. Die in openQuestions bezeichnete Fach- beziehungsweise Wortlautprüfung ist noch nicht abgeschlossen; keine bestätigte Stimme. [Codex] 01.12.2026: Originaltextfenster erneut gelesen und unten dokumentierte Sachquellen selbst geprüft; keine neue Tonprüfung oder bestätigte Personenidentität.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Zusätzliche, eigenständig paraphrasierte Originalaussage. Historische Prüfhinweise nur als Suchhilfe; keine Urteile importiert.",
-        "assessmentChange": "[Codex] 24.11.2026: Neuer Prüfgegenstand nach Erweiterung der Originaltext- und Quellenprüfung."
+        "assessmentChange": "[Codex] 24.11.2026: Neuer Prüfgegenstand nach Erweiterung der Originaltext- und Quellenprüfung. Nachrecherche 2026-12-01 (Codex): vorher Offen ohne Urteil (Noch nicht geprüft – Strafmaß, Urteilsdatum und sämtliche abgeurteilten Tatvorwürfe müssen mit gerichtlichen oder anderweitig belastbaren Originalunterlagen kontrolliert werden.), jetzt Abgeschlossen mit Teilweise belegt. Grund: Die Haftstrafe ist berichtet; neben religiösen Gefühlen war auch angebliche Falschinformation über russische Streitkräfte Gegenstand des Verfahrens."
       },
       "sourceRefs": [
         {
           "sourceId": "S012",
           "note": "Ungefähres Suchfenster und Gesprächsanschluss direkt an der automatischen Originaltextfassung gelesen; eigene Paraphrase."
+        },
+        {
+          "sourceId": "S069",
+          "note": "Gesprächsanschluss in den Fenstern 41:55–43:20, 52:10–54:30, 58:20–59:20, 1:12:40–1:14:10 und 1:29:40–1:30:45 gelesen. Keine erneute Hörprüfung; Personen bleiben plausibel zugeordnet."
+        },
+        {
+          "sourceId": "S077",
+          "note": "Im Browser den vollständigen Artikel einschließlich beider genannten Tatvorwürfe, Strafhöhe, Abwesenheit und Tillys Reaktion gelesen. Kein russischer Urteilsvolltext kontrolliert."
         }
       ],
-      "openQuestions": [
-        "Verfahren gegen Jacques Tilly in Moskau mit Urteilsdokument, Künstlererklärung und dokumentierten Anklagepunkten abgleichen; Religion und politische Vorwürfe nicht pauschal gleichsetzen."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "Xw2tAp6UouE-O0074",
@@ -6767,7 +6972,7 @@
       },
       "research": {
         "gap": null,
-        "confidence": "Niedrig",
+        "confidence": "Mittel",
         "rounds": [
           {
             "date": "2026-11-24",
@@ -6777,11 +6982,22 @@
               "S012"
             ],
             "result": "Noch nicht geprüft – Strafmaß, Urteilsdatum und sämtliche abgeurteilten Tatvorwürfe müssen mit gerichtlichen oder anderweitig belastbaren Originalunterlagen kontrolliert werden."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Codex",
+            "strategy": "Wissenssuche UG/HP: Tilly, Jacques Tilly; Originaltextfenster 52:38–54:30 und im Browser vollständig gelesenen Bericht vom 02.04.2026 verglichen.",
+            "sourceIds": [
+              "S069",
+              "S077"
+            ],
+            "result": "Strafe und Abwesenheit bestätigt; religiösen und militärbezogenen Vorwurf getrennt berücksichtigt."
           }
         ],
-        "missingInformation": "Verfahren gegen Jacques Tilly in Moskau mit Urteilsdokument, Künstlererklärung und dokumentierten Anklagepunkten abgleichen; Religion und politische Vorwürfe nicht pauschal gleichsetzen.",
+        "missingInformation": null,
         "conflicts": null
-      }
+      },
+      "shortReason": "Die Haftstrafe ist berichtet; neben religiösen Gefühlen war auch angebliche Falschinformation über russische Streitkräfte Gegenstand des Verfahrens."
     },
     {
       "id": "Xw2tAp6UouE-A0072",
@@ -6790,23 +7006,35 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Es gebe Babywindeln, mit denen die Ausbreitung von Wüsten verhindert werden könne.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – die konkrete Windeltechnik und Feldbelege für den behaupteten Effekt auf Wüstenbildung fehlen in der bisherigen Sachprüfung.",
-      "assessmentBasis": "[Codex] 24.11.2026: Suchfenster im direkten automatischen YouTube-Originaltext samt Anschluss gelesen. Die in openQuestions bezeichnete Fach- beziehungsweise Wortlautprüfung ist noch nicht abgeschlossen; keine bestätigte Stimme.",
+      "status": "Abgeschlossen",
+      "verdict": "Nicht ausreichend belegbar",
+      "reason": "Die Idee hat einen realen technischen Hintergrund. Braungart beschreibt veränderte Zellulose-Wasserspeicher und eine mögliche Nutzung zum Pflanzen von Bäumen in Wüsten. Die Originalstudie von 2025 zeigt im Sandmodell eine verbesserte Wasserverfügbarkeit durch Windelgele und positive Effekte auf Senfkeimlinge. Sie untersucht jedoch andere Materialien und kontrollierte Bedingungen; sie dokumentiert keinen Nachweis, dass eine bestimmte Babywindel die weitere Ausbreitung von Wüsten verhindert. Die Autoren nennen selbst Hürden für eine großmaßstäbliche Wiederverwendung. Die gelesenen Quellen stützen das Nutzungspotenzial, reichen aber für die im Interview behauptete Wirkung auf Wüstenbildung nicht aus. Daraus folgt nicht, dass eine solche Anwendung grundsätzlich unmöglich ist.",
+      "assessmentBasis": "[Codex] 24.11.2026: Suchfenster im direkten automatischen YouTube-Originaltext samt Anschluss gelesen. Die in openQuestions bezeichnete Fach- beziehungsweise Wortlautprüfung ist noch nicht abgeschlossen; keine bestätigte Stimme. [Codex] 01.12.2026: Originaltextfenster erneut gelesen und unten dokumentierte Sachquellen selbst geprüft; keine neue Tonprüfung oder bestätigte Personenidentität.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Zusätzliche, eigenständig paraphrasierte Originalaussage. Historische Prüfhinweise nur als Suchhilfe; keine Urteile importiert.",
-        "assessmentChange": "[Codex] 24.11.2026: Neuer Prüfgegenstand nach Erweiterung der Originaltext- und Quellenprüfung."
+        "assessmentChange": "[Codex] 24.11.2026: Neuer Prüfgegenstand nach Erweiterung der Originaltext- und Quellenprüfung. Nachrecherche 2026-12-01 (Codex): vorher Offen ohne Urteil (Noch nicht geprüft – die konkrete Windeltechnik und Feldbelege für den behaupteten Effekt auf Wüstenbildung fehlen in der bisherigen Sachprüfung.), jetzt Abgeschlossen mit Nicht ausreichend belegbar. Grund: Windelgele können Wasser im Boden speichern; die behauptete Verhinderung weiterer Wüstenausbreitung ist durch die gelesenen Versuche nicht belegt."
       },
       "sourceRefs": [
         {
           "sourceId": "S012",
           "note": "Ungefähres Suchfenster und Gesprächsanschluss direkt an der automatischen Originaltextfassung gelesen; eigene Paraphrase."
+        },
+        {
+          "sourceId": "S069",
+          "note": "Gesprächsanschluss in den Fenstern 41:55–43:20, 52:10–54:30, 58:20–59:20, 1:12:40–1:14:10 und 1:29:40–1:30:45 gelesen. Keine erneute Hörprüfung; Personen bleiben plausibel zugeordnet."
+        },
+        {
+          "sourceId": "S078",
+          "note": "Windelabschnitt gelesen: behauptete Versuche mit Zellulose-Wasserspeichern und vorgeschlagene Nutzung zum Pflanzen von Bäumen in Wüsten."
+        },
+        {
+          "sourceId": "S079",
+          "note": "Abstract, Schlussfolgerungen und Material-/Methodenabschnitte gelesen: Sandmodell, Senfkeimlinge, Wasserspeicherung und ausdrücklich benannte Grenzen großmaßstäblicher Umsetzung."
         }
       ],
       "openQuestions": [
-        "Produkt und gemeinte Anwendung identifizieren; unabhängige Messungen zu Wasserretention, Abbauprodukten, Flächenmaßstab und tatsächlicher Wüstenbegrenzung prüfen."
+        "Das gemeinte Windelprojekt identifizieren und unabhängige Feldstudien zur Anwendung im Trockengebiet einschließlich Langzeit- und Umweltwirkungen prüfen."
       ],
       "occurrences": [
         {
@@ -6848,8 +7076,8 @@
         "history": []
       },
       "research": {
-        "gap": null,
-        "confidence": "Niedrig",
+        "gap": "Quellenlage unzureichend",
+        "confidence": "Mittel",
         "rounds": [
           {
             "date": "2026-11-24",
@@ -6859,11 +7087,31 @@
               "S012"
             ],
             "result": "Noch nicht geprüft – die konkrete Windeltechnik und Feldbelege für den behaupteten Effekt auf Wüstenbildung fehlen in der bisherigen Sachprüfung."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Codex",
+            "strategy": "Wissenssuche UG/HP: Babywindeln Wüste, Windeln Desertifikation; Originaltext und direkte Konzeptbeschreibung Braungarts gesucht und gelesen.",
+            "sourceIds": [
+              "S069",
+              "S078"
+            ],
+            "result": "Reale Entwicklungsidee und berichtete Versuche, kein ausgewerteter Feldnachweis zur Wüstenausbreitung."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Codex",
+            "strategy": "Alternative Fachrecherche auf Englisch nach wiederverwendeten Windel-Hydrogelen und Bodenversuchen; Originalstudie von 2025, Methoden und Schlussfolgerungen gelesen.",
+            "sourceIds": [
+              "S079"
+            ],
+            "result": "Wasserretention und Keimlingswachstum im Versuch gestützt; anderer Materialansatz und kein gemessener Effekt auf Wüstenbildung."
           }
         ],
-        "missingInformation": "Produkt und gemeinte Anwendung identifizieren; unabhängige Messungen zu Wasserretention, Abbauprodukten, Flächenmaßstab und tatsächlicher Wüstenbegrenzung prüfen.",
+        "missingInformation": "Es fehlen die eindeutige Produkt-/Projektzuordnung und mehrjährige Feldmessungen zu Vegetationsetablierung, Bodenfolgen und tatsächlicher Desertifikationsbegrenzung.",
         "conflicts": null
-      }
+      },
+      "shortReason": "Windelgele können Wasser im Boden speichern; die behauptete Verhinderung weiterer Wüstenausbreitung ist durch die gelesenen Versuche nicht belegt."
     },
     {
       "id": "Xw2tAp6UouE-A0073",
