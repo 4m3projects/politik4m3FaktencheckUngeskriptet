@@ -72,6 +72,19 @@ function walkMd(dir, rel = '') {
   return out;
 }
 
+/* Ein öffentlicher Zwischenbericht braucht dieselben Prüfdaten wie ein fertiger Check.
+   Entwürfe ohne erfasste Aussagen gehören nicht in die veröffentlichte Videoliste. */
+function requirePublicClaims(dir, id) {
+  const claimsFile = path.join(dir, 'strukturiert', 'aussagen.json');
+  const statsFile = path.join(dir, 'strukturiert', 'statistik.json');
+  if (!fs.existsSync(claimsFile) || !readJson(claimsFile).claims?.length) {
+    fail(`Video ${id}: Öffentliche Faktenchecks brauchen mindestens eine strukturierte Aussage (AGENTS.md). Text ohne Prüfeinträge bleibt Entwurf.`);
+  }
+  if (!fs.existsSync(statsFile)) {
+    fail(`Video ${id}: statistik.json fehlt. Build-Factcheck.ps1 ausführen, bevor der Bericht veröffentlicht wird.`);
+  }
+}
+
 /* Daten je sichtbarem Video kopieren und daten/index.json schreiben. */
 function copyVideoData(out, { commit, repository, generated, hidden = AUSGEBLENDET, requireTopics = REQUIRE_TOPICS } = {}) {
   const daten = path.join(out, 'daten');
@@ -83,6 +96,7 @@ function copyVideoData(out, { commit, repository, generated, hidden = AUSGEBLEND
     const dir = path.join(FC, id);
     if (!fs.statSync(dir).isDirectory() || !fs.existsSync(path.join(dir, 'README.md'))) continue;
     if (hidden.includes(id)) { console.log('Ausgeblendet: ' + id); continue; }
+    requirePublicClaims(dir, id);
     const hasClaims = fs.existsSync(path.join(dir, 'strukturiert', 'aussagen.json'));
     /* Jedes sichtbare Video mit strukturierten Aussagen braucht eine Themenzuordnung (AGENTS.md, „Themen bei jedem Video
        prüfen“). Eine leere Zuordnung ist erlaubt, wenn sie in „basis“ begründet ist. */
@@ -268,7 +282,7 @@ function refresh(out) {
   writeSharePages(out);
 }
 
-module.exports = { AUSGEBLENDET, PUBLIC_URL, DEFAULT_REPOSITORY, refresh, siteFiles, copySiteFiles, copyVideoData, writeOverview, writeSharePages, checkHidden, build, readmeHead, OVERVIEW_CLAIM_FIELDS };
+module.exports = { AUSGEBLENDET, PUBLIC_URL, DEFAULT_REPOSITORY, refresh, siteFiles, copySiteFiles, copyVideoData, requirePublicClaims, writeOverview, writeSharePages, checkHidden, build, readmeHead, OVERVIEW_CLAIM_FIELDS };
 
 if (require.main === module) {
   const out = process.argv[2];

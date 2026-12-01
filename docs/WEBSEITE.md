@@ -12,6 +12,8 @@ Die Übersicht „Prüfstand aller Videos“ führt zusätzlich Originale und zu
 
 ## Aufbau
 
+Öffentliche Zwischenberichte benötigen ebenso wie abgeschlossene Faktenchecks mindestens eine tatsächliche strukturierte Aussage und eine erzeugte `strukturiert/statistik.json`. `scripts/build-site.js` bricht bei fehlenden oder leeren Aussagen sowie fehlender Statistik ab; leere Projekte ohne Videoverzeichnisse bleiben zulässig. Tests in `site/build-site-test.js` sichern diese Voraussetzung. Die sichtbare Verteilung mit Anzahlen, Aussagenliste und Filtern wird für den Millmann-Teilbestand in beiden Ansichten bei 1280 und 390 Pixeln durch `site/portal-browser-test.js` geprüft. Nach dem Deployment folgt zusätzlich die Kontrolle der öffentlichen Videoseite gemäß `AGENTS.md`.
+
 - `site/index.html`, `site/style.css`, `site/app.js`: statische Seite aus eigenem Code. Keine Fremdbibliotheken, keine externen Schriften, keine Tracker.
 - `site/sync.js`, `site/video.js`: Video-Ansicht mit zeitlich synchronisierten Aussagen (siehe unten). Das Originalvideo wird nur nach ausdrücklichem Klick über den offiziellen YouTube-Player eingebettet.
 - `*-test.js` und `*-fixtures.js` in `site/`: Tests und Testdaten; werden nicht veröffentlicht.

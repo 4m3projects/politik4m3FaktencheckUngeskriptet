@@ -1,0 +1,733 @@
+{
+  "schemaVersion": 2,
+  "scope": {
+    "kind": "Teilbestand",
+    "videoId": "DlN92Xno6oY",
+    "videoUrl": "https://www.youtube.com/watch?v=DlN92Xno6oY",
+    "durationSeconds": 10514,
+    "asOf": "2026-12-01",
+    "baselineCommit": null,
+    "selectedLegacyIds": [],
+    "totalLegacyPoints": 0,
+    "unmigratedLegacyPoints": 0,
+    "researchNote": "[Codex] Erste strukturierte Teilprüfung. Vorab gezielte Wissenssuchen zu Bundeswehr/Fallschirmjägern/Afghanistan und Soldatengesetz/Tradition/Trauma sowie alternative Suchbegriffe zu Rot-Grün/Karfreitagsgefecht und Wehrmacht/Stauffenberg, auch im Hauptprojekt HP: keine passenden Einträge gefunden. Vorarbeiten von Kai dienten als Fundstellenhinweise, nicht als Sachbelege. Originalplayer-Metadaten und ausgewählte deutsche automatische Untertitel erneut selbst kontrolliert; genannte Sachquellen gelesen. Keine Rohtranskripte oder Medien veröffentlicht.",
+    "coverageNote": "11 ausgewählte Aussagen, keine vollständige Erschließung der 2:55:14. Abgearbeitet bezieht sich ausschließlich auf diese erfassten Einträge, nicht auf den Anteil des Gesamtvideos. Die übrigen Kapitel, insbesondere Afghanistan-Erlebnisse, PTBS und spätere Behörden-/Personenschutztätigkeit, sind nicht vollständig geprüft. Offene Aussagen enthalten konkrete nächste Prüfschritte. Kein vollständiger hörender oder visueller Abgleich."
+  },
+  "legacyPoints": [],
+  "sources": [
+    {
+      "id": "S001",
+      "title": "Originalinterview mit Maximilian Millmann",
+      "url": "https://www.youtube.com/watch?v=DlN92Xno6oY",
+      "details": "Originalplayer: Titel, Veröffentlichung 30.11.2026, Laufzeit 2:55:14, Beschreibung mit Aufnahmedatum 07.10.2026 und automatische deutsche Untertitel. Ausgewählte Textstellen erneut kontrolliert; keine vollständige Hörprüfung.",
+      "accessedOn": "2026-12-01",
+      "accessBasis": "[Codex] Am Prüfstichtag im hier beschriebenen Umfang selbst geöffnet und gelesen."
+    },
+    {
+      "id": "S002",
+      "title": "Bundeswehr: Auftrag des Fallschirmjägerregiments 26",
+      "url": "https://www.bundeswehr.de/de/organisation/heer/struktur/division-schnelle-kraefte/luftlandebrigade-1/fallschirmjaegerregiment-26",
+      "details": "Abschnitt Auftrag: Infanterie, Luftlandeoperationen und zeitweise eigenständiger Kampf. Die zuvor im Bericht genannte allgemeine Infanterieseite war beim erneuten Abruf nicht verfügbar.",
+      "accessedOn": "2026-12-01",
+      "accessBasis": "[Codex] Am Prüfstichtag im hier beschriebenen Umfang selbst geöffnet und gelesen."
+    },
+    {
+      "id": "S003",
+      "title": "Carl von Clausewitz: Vom Kriege, Erstes Buch, Kapitel 1",
+      "url": "https://projekt-gutenberg.org/authors/carl-von-clausewitz/books/vom-kriege-erster-teil/chapter/3/",
+      "details": "Abschnitt 24 in der digitalen Ausgabe des Originalwerks.",
+      "accessedOn": "2026-12-01",
+      "accessBasis": "[Codex] Am Prüfstichtag im hier beschriebenen Umfang selbst geöffnet und gelesen."
+    },
+    {
+      "id": "S004",
+      "title": "Bundeswehr: Afghanistan – ISAF",
+      "url": "https://www.bundeswehr.de/de/auftrag/einsaetze/missionen/abgeschlossene-einsaetze-der-bundeswehr/afghanistan-isaf",
+      "details": "Abschnitt Erstes Mandat: Camp Marmal als Hauptquartier des Regionalkommandos Nord in Masar-i Scharif.",
+      "accessedOn": "2026-12-01",
+      "accessBasis": "[Codex] Am Prüfstichtag im hier beschriebenen Umfang selbst geöffnet und gelesen."
+    },
+    {
+      "id": "S005",
+      "title": "Bundeswehr: Tradition",
+      "url": "https://www.bundeswehr.de/de/selbstverstaendnis/tradition-bundeswehr",
+      "details": "Abschnitte zu militärischer Fachlichkeit, Wehrmacht und Widerstand vom 20. Juli 1944.",
+      "accessedOn": "2026-12-01",
+      "accessBasis": "[Codex] Am Prüfstichtag im hier beschriebenen Umfang selbst geöffnet und gelesen."
+    },
+    {
+      "id": "S006",
+      "title": "Soldatengesetz § 12: Kameradschaft",
+      "url": "https://www.gesetze-im-internet.de/sg/__12.html",
+      "details": "Gesetzestext zu Achtung, Anerkennung und Beistand.",
+      "accessedOn": "2026-12-01",
+      "accessBasis": "[Codex] Am Prüfstichtag im hier beschriebenen Umfang selbst geöffnet und gelesen."
+    },
+    {
+      "id": "S007",
+      "title": "Bundestag: Afghanistan-Einsatz vor zehn Jahren beschlossen",
+      "url": "https://www.bundestag.de/webarchiv/textarchiv/2011/37148635_kw51_10_jahre_isaf-207270",
+      "details": "Rot-grüne Regierung und Bundestagsbeschlüsse im November und Dezember 2001.",
+      "accessedOn": "2026-12-01",
+      "accessBasis": "[Codex] Am Prüfstichtag im hier beschriebenen Umfang selbst geöffnet und gelesen."
+    },
+    {
+      "id": "S008",
+      "title": "Bundestag: Kontingent aufgestockt, 26. Februar 2010",
+      "url": "https://www.bundestag.de/webarchiv/textarchiv/2010/28780774_kw08_de_afghanistan-201030",
+      "details": "Eigenständiger späterer Mandatsbeschluss; keine persönliche Entsendungsanordnung.",
+      "accessedOn": "2026-12-01",
+      "accessBasis": "[Codex] Am Prüfstichtag im hier beschriebenen Umfang selbst geöffnet und gelesen."
+    },
+    {
+      "id": "S009",
+      "title": "Bundestag: Afghanistan-Mandat verlängert, 31. Januar 2013",
+      "url": "https://www.bundestag.de/webarchiv/textarchiv/2013/42727671_kw05_de_afghanistan-210772",
+      "details": "Verlängerung bis Februar 2014; Zustimmung von Koalitionsfraktionen und SPD, Kritik von Grünen und Linken.",
+      "accessedOn": "2026-12-01",
+      "accessBasis": "[Codex] Am Prüfstichtag im hier beschriebenen Umfang selbst geöffnet und gelesen."
+    },
+    {
+      "id": "S010",
+      "title": "Bundeswehr/ZMSBw: Karfreitagsgefecht 2010",
+      "url": "https://www.bundeswehr.de/de/organisation/militaerseelsorge/katholische-militaerseelsorge/auftrag-und-angebote/einsatzbegleitung/sonderdruck-mzh-karfreitagsgefecht-2010-5049078",
+      "details": "Einleitender Sachtext: 2. April 2010, drei Gefallene des Fallschirmjägerbataillons 373 aus Seedorf. Kein Download des verlinkten Sonderdrucks ausgewertet.",
+      "accessedOn": "2026-12-01",
+      "accessBasis": "[Codex] Am Prüfstichtag im hier beschriebenen Umfang selbst geöffnet und gelesen."
+    },
+    {
+      "id": "S011",
+      "title": "Bundeswehr: Hitlers Elitetruppe? Mythos Fallschirmjäger",
+      "url": "https://www.bundeswehr.de/de/organisation/zentrum-innere-fuehrung/unsere-angebote/if-zeitschrift-fuer-innere-fuehrung/hitlers-elitetruppe-mythos-fallschirmjaeger-5092942",
+      "details": "Ausstellungserläuterung zu NS-Verflechtung, Kreta, militärischer Leistung und Traditionsgrenzen.",
+      "accessedOn": "2026-12-01",
+      "accessBasis": "[Codex] Am Prüfstichtag im hier beschriebenen Umfang selbst geöffnet und gelesen."
+    },
+    {
+      "id": "S012",
+      "title": "Bundeswehr: Check Waffen, Munition, Personal – Komet beginnt",
+      "url": "https://www.bundeswehr.de/de/organisation/heer/aktuelles/check-waffen-munition-personal-komet-beginnt-5681874",
+      "details": "Übung Komet 2023: mindestens 48 Stunden autark ohne Nachschub; kein allgemeiner Nachweis einer 72-Stunden-Regel.",
+      "accessedOn": "2026-12-01",
+      "accessBasis": "[Codex] Am Prüfstichtag im hier beschriebenen Umfang selbst geöffnet und gelesen."
+    }
+  ],
+  "speakers": [
+    {
+      "id": "SP01",
+      "name": "Ben Berndt",
+      "videoRole": "Host",
+      "identityBasis": "Kanalidentität und Vorstellung des Gasts; einzelne Stimme nicht kontrolliert."
+    },
+    {
+      "id": "SP02",
+      "name": "Maximilian Millmann",
+      "videoRole": "Interviewgast",
+      "identityBasis": "Gastname in der Originalbeschreibung und eigene Antworten; einzelne Stimme nicht kontrolliert."
+    }
+  ],
+  "claims": [
+    {
+      "id": "DlN92Xno6oY-A0001",
+      "videoId": "DlN92Xno6oY",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Der Kernauftrag von Fallschirmjägern ist infanteristischer Kampf nach dem Absetzen aus der Luft.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Bundeswehr beschreibt infanteristischen Kampf, Luftlandeoperationen und eigenständiges Vorgehen im feindlichen Gebiet. Millmann nennt zusätzliche Aufgaben selbst. Geprüft ist der Auftragstyp, keine Behauptung, jede Tätigkeit bestehe ausschließlich im Töten.",
+      "assessmentBasis": "[Codex] Ausgewählte Stellen der automatischen deutschen Untertitel im Originalplayer am 01.12.2026 mit Kontext gelesen und eigenständig mit den genannten Sachquellen abgeglichen. Sprecher aus Frage-Antwort-Kontext plausibel, nicht akustisch bestätigt. Keine vollständige Videoanalyse.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erste strukturierte Erfassung; eigene Paraphrase der kontrollierten Originalstelle.",
+        "assessmentChange": "[Codex] 01.12.2026: Die Textbefunde von Kai wurden als Hinweise genutzt; nur nach eigenem Originaltext-/Quellenabgleich erfasst. Kein früheres strukturiertes Urteil ersetzt."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Beleg und Grenzen des abgegrenzten Sachkerns; Einzelheiten in reason."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "DlN92Xno6oY-O0001",
+          "startSeconds": 172,
+          "endSeconds": 203,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Eigene Antworten und Ich-Bezüge im Originaltranskript; nicht durch Stimme/Bild bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Einordnung/Antwort des Gasts im Gespräch erkennbar; keine bloße Frage des Hosts.",
+          "note": "Kontextbereich aus deutschen automatischen Originaluntertiteln; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "YouTube-Originalplayer, automatische deutsche Untertitel; keine Podcast-Zeitachse.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Maximilian Millmann",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Codex] Eigene Antwort des Interviewgasts im Originaltext; keine im jeweiligen Kontext erkennbare Zurückweisung dieses Sachkerns. Eine Zustimmung des Hosts wird nicht unterstellt. Sprecherzuordnung bleibt plausibel.",
+        "assessedBy": "Codex",
+        "assessedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "DlN92Xno6oY-A0002",
+      "videoId": "DlN92Xno6oY",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Fallschirmjäger sollen nach Möglichkeit 48 bis 72 Stunden ohne Anschlussversorgung kämpfen können.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Noch nicht geprüft – zeitweise Autarkie und eine Übung mit mindestens 48 Stunden sind amtlich dokumentiert. Die genaue Spannweite bis 72 Stunden und ihre Geltung für den beschriebenen Dienstzeitraum sind damit noch nicht geklärt.",
+      "assessmentBasis": "[Codex] Ausgewählte Stellen der automatischen deutschen Untertitel im Originalplayer am 01.12.2026 mit Kontext gelesen und eigenständig mit den genannten Sachquellen abgeglichen. Sprecher aus Frage-Antwort-Kontext plausibel, nicht akustisch bestätigt. Keine vollständige Videoanalyse.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erste strukturierte Erfassung; eigene Paraphrase der kontrollierten Originalstelle.",
+        "assessmentChange": "[Codex] 01.12.2026: Die Textbefunde von Kai wurden als Hinweise genutzt; nur nach eigenem Originaltext-/Quellenabgleich erfasst. Kein früheres strukturiertes Urteil ersetzt."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Beleg und Grenzen des abgegrenzten Sachkerns; Einzelheiten in reason."
+        },
+        {
+          "sourceId": "S012",
+          "note": "Beleg und Grenzen des abgegrenzten Sachkerns; Einzelheiten in reason."
+        }
+      ],
+      "openQuestions": [
+        "Zeitgenössische öffentlich zugängliche Ausbildungsvorgaben für die genannte Zeitspanne und den Dienstzeitraum suchen."
+      ],
+      "occurrences": [
+        {
+          "id": "DlN92Xno6oY-O0002",
+          "startSeconds": 198,
+          "endSeconds": 204,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Eigene Antworten und Ich-Bezüge im Originaltranskript; nicht durch Stimme/Bild bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Einordnung/Antwort des Gasts im Gespräch erkennbar; keine bloße Frage des Hosts.",
+          "note": "Kontextbereich aus deutschen automatischen Originaluntertiteln; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "YouTube-Originalplayer, automatische deutsche Untertitel; keine Podcast-Zeitachse.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Maximilian Millmann",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Codex] Eigene Antwort des Interviewgasts im Originaltext; keine im jeweiligen Kontext erkennbare Zurückweisung dieses Sachkerns. Eine Zustimmung des Hosts wird nicht unterstellt. Sprecherzuordnung bleibt plausibel.",
+        "assessedBy": "Codex",
+        "assessedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "DlN92Xno6oY-A0003",
+      "videoId": "DlN92Xno6oY",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Clausewitz beschrieb Krieg als Fortsetzung der Politik mit anderen Mitteln.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der sinngemäße Verweis trifft Abschnitt 24 im ersten Kapitel von Vom Kriege. Geprüft wird die Zuschreibung an Clausewitz, nicht eine allgemeine Rechtfertigung militärischer Gewalt.",
+      "assessmentBasis": "[Codex] Ausgewählte Stellen der automatischen deutschen Untertitel im Originalplayer am 01.12.2026 mit Kontext gelesen und eigenständig mit den genannten Sachquellen abgeglichen. Sprecher aus Frage-Antwort-Kontext plausibel, nicht akustisch bestätigt. Keine vollständige Videoanalyse.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erste strukturierte Erfassung; eigene Paraphrase der kontrollierten Originalstelle.",
+        "assessmentChange": "[Codex] 01.12.2026: Die Textbefunde von Kai wurden als Hinweise genutzt; nur nach eigenem Originaltext-/Quellenabgleich erfasst. Kein früheres strukturiertes Urteil ersetzt."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S003",
+          "note": "Beleg und Grenzen des abgegrenzten Sachkerns; Einzelheiten in reason."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "DlN92Xno6oY-O0003",
+          "startSeconds": 287,
+          "endSeconds": 295,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Eigene Antworten und Ich-Bezüge im Originaltranskript; nicht durch Stimme/Bild bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Einordnung/Antwort des Gasts im Gespräch erkennbar; keine bloße Frage des Hosts.",
+          "note": "Kontextbereich aus deutschen automatischen Originaluntertiteln; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "YouTube-Originalplayer, automatische deutsche Untertitel; keine Podcast-Zeitachse.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Maximilian Millmann",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Codex] Eigene Antwort des Interviewgasts im Originaltext; keine im jeweiligen Kontext erkennbare Zurückweisung dieses Sachkerns. Eine Zustimmung des Hosts wird nicht unterstellt. Sprecherzuordnung bleibt plausibel.",
+        "assessedBy": "Codex",
+        "assessedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "DlN92Xno6oY-A0004",
+      "videoId": "DlN92Xno6oY",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Millmann führt die politische Verantwortung für seine Afghanistan-Einsätze auf Rot-Grün zurück.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Noch nicht geprüft – die Hauptstelle wurde zusätzlich zum Teaser gefunden. Sie spricht erst vom Beginn des Einsatzes und anschließend von jedem eigenen Auslandseinsatz. Der Bundestag belegt 2001 unter Rot-Grün sowie spätere eigene Mandatsbeschlüsse 2010 und 2013. Vor einem Urteil müssen der genaue persönliche Zeitbezug und der Sprecherwechsel im Originalton geklärt werden.",
+      "assessmentBasis": "[Codex] Ausgewählte Stellen der automatischen deutschen Untertitel im Originalplayer am 01.12.2026 mit Kontext gelesen und eigenständig mit den genannten Sachquellen abgeglichen. Sprecher aus Frage-Antwort-Kontext plausibel, nicht akustisch bestätigt. Keine vollständige Videoanalyse.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erste strukturierte Erfassung; eigene Paraphrase der kontrollierten Originalstelle.",
+        "assessmentChange": "[Codex] 01.12.2026: Die Textbefunde von Kai wurden als Hinweise genutzt; nur nach eigenem Originaltext-/Quellenabgleich erfasst. Kein früheres strukturiertes Urteil ersetzt."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S007",
+          "note": "Beleg und Grenzen des abgegrenzten Sachkerns; Einzelheiten in reason."
+        },
+        {
+          "sourceId": "S008",
+          "note": "Beleg und Grenzen des abgegrenzten Sachkerns; Einzelheiten in reason."
+        },
+        {
+          "sourceId": "S009",
+          "note": "Beleg und Grenzen des abgegrenzten Sachkerns; Einzelheiten in reason."
+        }
+      ],
+      "openQuestions": [
+        "Originalton 15:55–17:40 einschließlich Sprecherwechsel kontrollieren; allgemeinen Einsatzbeginn von individuellen Entsendungen unterscheiden."
+      ],
+      "occurrences": [
+        {
+          "id": "DlN92Xno6oY-O0004",
+          "startSeconds": 959,
+          "endSeconds": 1007,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Eigene Antworten und Ich-Bezüge im Originaltranskript; nicht durch Stimme/Bild bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Einordnung/Antwort des Gasts im Gespräch erkennbar; keine bloße Frage des Hosts.",
+          "note": "Kontextbereich aus deutschen automatischen Originaluntertiteln; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "YouTube-Originalplayer, automatische deutsche Untertitel; keine Podcast-Zeitachse.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Maximilian Millmann",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Codex] Eigene Antwort des Interviewgasts im Originaltext; keine im jeweiligen Kontext erkennbare Zurückweisung dieses Sachkerns. Eine Zustimmung des Hosts wird nicht unterstellt. Sprecherzuordnung bleibt plausibel.",
+        "assessedBy": "Codex",
+        "assessedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "DlN92Xno6oY-A0005",
+      "videoId": "DlN92Xno6oY",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Millmann berichtet, er habe mit 17 bei der Bundeswehr unterschrieben und sei 2007 eingetreten.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Noch nicht geprüft – eine allgemeine Einstiegsregel ab 17 bestätigt keine individuelle Dienstbiografie. Die persönliche Zeitangabe wurde im Originaltranskript gefunden, aber noch nicht mit unabhängigen öffentlichen Angaben abgeglichen.",
+      "assessmentBasis": "[Codex] Ausgewählte Stellen der automatischen deutschen Untertitel im Originalplayer am 01.12.2026 mit Kontext gelesen und eigenständig mit den genannten Sachquellen abgeglichen. Sprecher aus Frage-Antwort-Kontext plausibel, nicht akustisch bestätigt. Keine vollständige Videoanalyse.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erste strukturierte Erfassung; eigene Paraphrase der kontrollierten Originalstelle.",
+        "assessmentChange": "[Codex] 01.12.2026: Die Textbefunde von Kai wurden als Hinweise genutzt; nur nach eigenem Originaltext-/Quellenabgleich erfasst. Kein früheres strukturiertes Urteil ersetzt."
+      },
+      "sourceRefs": [],
+      "openQuestions": [
+        "Öffentliche biografische Primärangaben zu Dienstbeginn und Alter suchen; keine privaten Personalakten anfordern."
+      ],
+      "occurrences": [
+        {
+          "id": "DlN92Xno6oY-O0005",
+          "startSeconds": 1709,
+          "endSeconds": 1758,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Eigene Antworten und Ich-Bezüge im Originaltranskript; nicht durch Stimme/Bild bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Einordnung/Antwort des Gasts im Gespräch erkennbar; keine bloße Frage des Hosts.",
+          "note": "Kontextbereich aus deutschen automatischen Originaluntertiteln; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "YouTube-Originalplayer, automatische deutsche Untertitel; keine Podcast-Zeitachse.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Maximilian Millmann",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Codex] Eigene Antwort des Interviewgasts im Originaltext; keine im jeweiligen Kontext erkennbare Zurückweisung dieses Sachkerns. Eine Zustimmung des Hosts wird nicht unterstellt. Sprecherzuordnung bleibt plausibel.",
+        "assessedBy": "Codex",
+        "assessedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "DlN92Xno6oY-A0006",
+      "videoId": "DlN92Xno6oY",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Beim Karfreitagsgefecht 2010 fielen drei Soldaten aus dem Standort Seedorf.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der einleitende Sachtext des Zentrums für Militärgeschichte nennt drei Gefallene des Fallschirmjägerbataillons 373 aus Seedorf am 2. April 2010. Damit stimmen Jahr, Anzahl und Standortbezug überein; Millmanns persönliche Beziehung zu ihnen wird nicht mitbestätigt.",
+      "assessmentBasis": "[Codex] Ausgewählte Stellen der automatischen deutschen Untertitel im Originalplayer am 01.12.2026 mit Kontext gelesen und eigenständig mit den genannten Sachquellen abgeglichen. Sprecher aus Frage-Antwort-Kontext plausibel, nicht akustisch bestätigt. Keine vollständige Videoanalyse.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erste strukturierte Erfassung; eigene Paraphrase der kontrollierten Originalstelle.",
+        "assessmentChange": "[Codex] 01.12.2026: Die Textbefunde von Kai wurden als Hinweise genutzt; nur nach eigenem Originaltext-/Quellenabgleich erfasst. Kein früheres strukturiertes Urteil ersetzt."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S010",
+          "note": "Beleg und Grenzen des abgegrenzten Sachkerns; Einzelheiten in reason."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "DlN92Xno6oY-O0006",
+          "startSeconds": 3873,
+          "endSeconds": 3890,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Eigene Antworten und Ich-Bezüge im Originaltranskript; nicht durch Stimme/Bild bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Einordnung/Antwort des Gasts im Gespräch erkennbar; keine bloße Frage des Hosts.",
+          "note": "Kontextbereich aus deutschen automatischen Originaluntertiteln; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "YouTube-Originalplayer, automatische deutsche Untertitel; keine Podcast-Zeitachse.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Maximilian Millmann",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Codex] Eigene Antwort des Interviewgasts im Originaltext; keine im jeweiligen Kontext erkennbare Zurückweisung dieses Sachkerns. Eine Zustimmung des Hosts wird nicht unterstellt. Sprecherzuordnung bleibt plausibel.",
+        "assessedBy": "Codex",
+        "assessedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "DlN92Xno6oY-A0007",
+      "videoId": "DlN92Xno6oY",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Masar-i Scharif war damals ein deutscher Hauptstützpunkt in Afghanistan.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Bundeswehr dokumentiert dort Camp Marmal als Hauptquartier des von Deutschland geführten Regionalkommandos Nord seit 2006. Das stützt die umgangssprachliche Beschreibung als Hauptstützpunkt im besprochenen Zeitraum, nicht die persönliche Reiseroute des Gasts.",
+      "assessmentBasis": "[Codex] Ausgewählte Stellen der automatischen deutschen Untertitel im Originalplayer am 01.12.2026 mit Kontext gelesen und eigenständig mit den genannten Sachquellen abgeglichen. Sprecher aus Frage-Antwort-Kontext plausibel, nicht akustisch bestätigt. Keine vollständige Videoanalyse.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erste strukturierte Erfassung; eigene Paraphrase der kontrollierten Originalstelle.",
+        "assessmentChange": "[Codex] 01.12.2026: Die Textbefunde von Kai wurden als Hinweise genutzt; nur nach eigenem Originaltext-/Quellenabgleich erfasst. Kein früheres strukturiertes Urteil ersetzt."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S004",
+          "note": "Beleg und Grenzen des abgegrenzten Sachkerns; Einzelheiten in reason."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "DlN92Xno6oY-O0007",
+          "startSeconds": 3972,
+          "endSeconds": 3977,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Eigene Antworten und Ich-Bezüge im Originaltranskript; nicht durch Stimme/Bild bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Einordnung/Antwort des Gasts im Gespräch erkennbar; keine bloße Frage des Hosts.",
+          "note": "Kontextbereich aus deutschen automatischen Originaluntertiteln; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "YouTube-Originalplayer, automatische deutsche Untertitel; keine Podcast-Zeitachse.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Maximilian Millmann",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Codex] Eigene Antwort des Interviewgasts im Originaltext; keine im jeweiligen Kontext erkennbare Zurückweisung dieses Sachkerns. Eine Zustimmung des Hosts wird nicht unterstellt. Sprecherzuordnung bleibt plausibel.",
+        "assessedBy": "Codex",
+        "assessedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "DlN92Xno6oY-A0008",
+      "videoId": "DlN92Xno6oY",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Bundeswehr sieht den militärischen Widerstand um das Stauffenberg-Attentat als ethisches Traditionsvorbild.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die offizielle Traditionserläuterung würdigt die Mitglieder des militärischen Widerstands vom 20. Juli 1944 als soldatisch-ethische Vorbilder. Dies ist eine wichtige Traditionslinie neben der eigenen Bundeswehrgeschichte und der Inneren Führung, nicht deren einzige Grundlage.",
+      "assessmentBasis": "[Codex] Ausgewählte Stellen der automatischen deutschen Untertitel im Originalplayer am 01.12.2026 mit Kontext gelesen und eigenständig mit den genannten Sachquellen abgeglichen. Sprecher aus Frage-Antwort-Kontext plausibel, nicht akustisch bestätigt. Keine vollständige Videoanalyse.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erste strukturierte Erfassung; eigene Paraphrase der kontrollierten Originalstelle.",
+        "assessmentChange": "[Codex] 01.12.2026: Die Textbefunde von Kai wurden als Hinweise genutzt; nur nach eigenem Originaltext-/Quellenabgleich erfasst. Kein früheres strukturiertes Urteil ersetzt."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S005",
+          "note": "Beleg und Grenzen des abgegrenzten Sachkerns; Einzelheiten in reason."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "DlN92Xno6oY-O0008",
+          "startSeconds": 6080,
+          "endSeconds": 6102,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Eigene Antworten und Ich-Bezüge im Originaltranskript; nicht durch Stimme/Bild bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Einordnung/Antwort des Gasts im Gespräch erkennbar; keine bloße Frage des Hosts.",
+          "note": "Kontextbereich aus deutschen automatischen Originaluntertiteln; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "YouTube-Originalplayer, automatische deutsche Untertitel; keine Podcast-Zeitachse.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Maximilian Millmann",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Codex] Eigene Antwort des Interviewgasts im Originaltext; keine im jeweiligen Kontext erkennbare Zurückweisung dieses Sachkerns. Eine Zustimmung des Hosts wird nicht unterstellt. Sprecherzuordnung bleibt plausibel.",
+        "assessedBy": "Codex",
+        "assessedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "DlN92Xno6oY-A0009",
+      "videoId": "DlN92Xno6oY",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Fallschirmjägertruppe führe ihre militärische Fachtradition nahtlos auf die Wehrmacht zurück; das sei unpolitisch.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Noch nicht geprüft – die Hauptstelle grenzt eine fachliche von einer politischen Tradition ab. Die Bundeswehr erlaubt das Lernen aus militärischem Können, verlangt aber historischen und politischen Kontext und lehnt die Wehrmacht als Institution als Traditionsstifter ab. Noch zu klären sind Wortlaut und Reichweite des behaupteten nahtlosen Übergangs sowie die konkret gemeinten Ausbildungsinhalte. Kein Urteil allein aus einer Gleichsetzung mit offizieller Traditionswürdigkeit.",
+      "assessmentBasis": "[Codex] Ausgewählte Stellen der automatischen deutschen Untertitel im Originalplayer am 01.12.2026 mit Kontext gelesen und eigenständig mit den genannten Sachquellen abgeglichen. Sprecher aus Frage-Antwort-Kontext plausibel, nicht akustisch bestätigt. Keine vollständige Videoanalyse.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erste strukturierte Erfassung; eigene Paraphrase der kontrollierten Originalstelle.",
+        "assessmentChange": "[Codex] 01.12.2026: Die Textbefunde von Kai wurden als Hinweise genutzt; nur nach eigenem Originaltext-/Quellenabgleich erfasst. Kein früheres strukturiertes Urteil ersetzt."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S005",
+          "note": "Beleg und Grenzen des abgegrenzten Sachkerns; Einzelheiten in reason."
+        },
+        {
+          "sourceId": "S011",
+          "note": "Beleg und Grenzen des abgegrenzten Sachkerns; Einzelheiten in reason."
+        }
+      ],
+      "openQuestions": [
+        "Originalton 1:41:20–1:43:30 kontrollieren; konkrete fachliche Kontinuitäten anhand historischer Ausbildungsquellen prüfen."
+      ],
+      "occurrences": [
+        {
+          "id": "DlN92Xno6oY-O0009",
+          "startSeconds": 6102,
+          "endSeconds": 6199,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Eigene Antworten und Ich-Bezüge im Originaltranskript; nicht durch Stimme/Bild bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Einordnung/Antwort des Gasts im Gespräch erkennbar; keine bloße Frage des Hosts.",
+          "note": "Kontextbereich aus deutschen automatischen Originaluntertiteln; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "YouTube-Originalplayer, automatische deutsche Untertitel; keine Podcast-Zeitachse.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Maximilian Millmann",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Codex] Eigene Antwort des Interviewgasts im Originaltext; keine im jeweiligen Kontext erkennbare Zurückweisung dieses Sachkerns. Eine Zustimmung des Hosts wird nicht unterstellt. Sprecherzuordnung bleibt plausibel.",
+        "assessedBy": "Codex",
+        "assessedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "DlN92Xno6oY-A0010",
+      "videoId": "DlN92Xno6oY",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Im Soldatengesetz steht eine Pflicht zur Kameradschaft.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "§ 12 Soldatengesetz verpflichtet Soldaten zu Achtung der Würde, Ehre und Rechte ihrer Kameraden sowie zum Beistand in Not und Gefahr. Auch Rücksicht und Achtung anderer Anschauungen gehören dazu. Die gesetzliche Pflicht wird getrennt von Millmanns persönlicher lebenslanger Loyalität bewertet.",
+      "assessmentBasis": "[Codex] Ausgewählte Stellen der automatischen deutschen Untertitel im Originalplayer am 01.12.2026 mit Kontext gelesen und eigenständig mit den genannten Sachquellen abgeglichen. Sprecher aus Frage-Antwort-Kontext plausibel, nicht akustisch bestätigt. Keine vollständige Videoanalyse.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erste strukturierte Erfassung; eigene Paraphrase der kontrollierten Originalstelle.",
+        "assessmentChange": "[Codex] 01.12.2026: Die Textbefunde von Kai wurden als Hinweise genutzt; nur nach eigenem Originaltext-/Quellenabgleich erfasst. Kein früheres strukturiertes Urteil ersetzt."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S006",
+          "note": "Beleg und Grenzen des abgegrenzten Sachkerns; Einzelheiten in reason."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "DlN92Xno6oY-O0010",
+          "startSeconds": 6934,
+          "endSeconds": 6941,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Eigene Antworten und Ich-Bezüge im Originaltranskript; nicht durch Stimme/Bild bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Einordnung/Antwort des Gasts im Gespräch erkennbar; keine bloße Frage des Hosts.",
+          "note": "Kontextbereich aus deutschen automatischen Originaluntertiteln; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "YouTube-Originalplayer, automatische deutsche Untertitel; keine Podcast-Zeitachse.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Maximilian Millmann",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Codex] Eigene Antwort des Interviewgasts im Originaltext; keine im jeweiligen Kontext erkennbare Zurückweisung dieses Sachkerns. Eine Zustimmung des Hosts wird nicht unterstellt. Sprecherzuordnung bleibt plausibel.",
+        "assessedBy": "Codex",
+        "assessedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "DlN92Xno6oY-A0011",
+      "videoId": "DlN92Xno6oY",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Meinung",
+      "description": "Für Millmann ist Kameradschaft die stärkste zwischenmenschliche Beziehung.",
+      "status": "Abgeschlossen",
+      "verdict": "Meinung / Prognose",
+      "reason": "Er kennzeichnet den Vergleich ausdrücklich als persönliche Wertung. Für ein objektives Ranking zwischen Kameradschaft, Freundschaft und Familie nennt er keinen überprüfbaren Maßstab. Die Aussage wird als Meinung eingeordnet und nicht als Faktenfehler gezählt.",
+      "assessmentBasis": "[Codex] Ausgewählte Stellen der automatischen deutschen Untertitel im Originalplayer am 01.12.2026 mit Kontext gelesen und eigenständig mit den genannten Sachquellen abgeglichen. Sprecher aus Frage-Antwort-Kontext plausibel, nicht akustisch bestätigt. Keine vollständige Videoanalyse.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Erste strukturierte Erfassung; eigene Paraphrase der kontrollierten Originalstelle.",
+        "assessmentChange": "[Codex] 01.12.2026: Die Textbefunde von Kai wurden als Hinweise genutzt; nur nach eigenem Originaltext-/Quellenabgleich erfasst. Kein früheres strukturiertes Urteil ersetzt."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Beleg und Grenzen des abgegrenzten Sachkerns; Einzelheiten in reason."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "DlN92Xno6oY-O0011",
+          "startSeconds": 6917,
+          "endSeconds": 6934,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Eigene Antworten und Ich-Bezüge im Originaltranskript; nicht durch Stimme/Bild bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Einordnung/Antwort des Gasts im Gespräch erkennbar; keine bloße Frage des Hosts.",
+          "note": "Kontextbereich aus deutschen automatischen Originaluntertiteln; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "YouTube-Originalplayer, automatische deutsche Untertitel; keine Podcast-Zeitachse.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Maximilian Millmann",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Codex] Eigene Antwort des Interviewgasts im Originaltext; keine im jeweiligen Kontext erkennbare Zurückweisung dieses Sachkerns. Eine Zustimmung des Hosts wird nicht unterstellt. Sprecherzuordnung bleibt plausibel.",
+        "assessedBy": "Codex",
+        "assessedOn": "2026-12-01"
+      }
+    }
+  ]
+}

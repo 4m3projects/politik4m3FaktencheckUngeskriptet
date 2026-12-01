@@ -749,7 +749,15 @@ function videoFacts(v, link = false) {
 /* Arbeitsstand aus den aktuellen Einzelstatus, getrennt von Ergebnis und Ampel.
    Auch ein Bestand ohne offene Einträge kann eine unvollständige Videoauswahl sein. */
 function pendingClaims(v) {
-  return (v.data?.claims || []).filter(c => (!c.verdict && ['Offen', 'In Bearbeitung'].includes(c.status)) || FactIndex.classify(c) === 'zuordnung_offen');
+  return FactProgress.pendingClaims(v.data);
+}
+function assessmentProgress(v) {
+  const p = FactProgress.assessment(v.data);
+  if (!p.total) return '<div class="assessment-progress"><strong>Abgearbeitet: –</strong><p class="small">Noch keine strukturierten Aussagen erfasst.</p></div>';
+  return `<div class="assessment-progress"><strong>Abgearbeitet: ${p.percent} % der erfassten Aussagen</strong>
+    <progress value="${p.done}" max="${p.total}" aria-label="Abgearbeitete erfasste Aussagen">${p.done} von ${p.total}</progress>
+    <p class="small">${p.done} von ${p.total} eingeordnet · ${p.pending} offene Prüfaufgaben</p>
+    <p class="small muted">Meinungen und nicht überprüfbare Aussagen zählen als eingeordnet. Offene Sachprüfungen und ungeklärte Zurechnungen bleiben ausstehend. 100 % bezieht sich auf den erfassten Bestand; Umfang und Grenzen stehen im Prüfbericht.</p></div>`;
 }
 function ampelTasks(v) {
   const a = FactProgress.audit(v.data, v.video);
@@ -762,9 +770,9 @@ function progressOverview(videos) {
     const pending = pendingClaims(v);
     const status = !v.data ? 'Keine strukturierten Aussagen' : pending.length ? `${pending.length} offene Prüfaufgaben (Sachprüfung oder Zurechnung)` : 'Keine offenen erfassten Aussagen';
     const rhetoric = FactRhetoric.reviewState(v.rhet);
-    return `<tr><th scope="row"><a href="#/video/${esc(v.id)}">${esc(v.title)}</a><div class="small muted">${v.video?.role === 'reaction' ? 'Reaktion' : 'Originalinterview'}</div></th><td>${esc(status)}${ampelTasks(v)}${v.data ? `<br><a href="#/video/${esc(v.id)}/pruefaufgaben">Umfang und nächste Schritte</a>` : ''}</td><td>${esc(rhetoric.status)}${v.rhet ? ` · ${rhetoric.annotations} KI-Hinweise` : ''}</td></tr>`;
+    return `<tr><th scope="row"><a href="#/video/${esc(v.id)}">${esc(v.title)}</a><div class="small muted">${v.video?.role === 'reaction' ? 'Reaktion' : 'Originalinterview'}</div></th><td>${assessmentProgress(v)}${esc(status)}${ampelTasks(v)}${v.data ? `<br><a href="#/video/${esc(v.id)}/pruefaufgaben">Umfang und nächste Schritte</a>` : ''}</td><td>${ampelView(v, 'compact')}</td><td>${esc(rhetoric.status)}${v.rhet ? ` · ${rhetoric.annotations} KI-Hinweise` : ''}</td></tr>`;
   };
-  return `<section class="section" id="pruefstand" aria-labelledby="h-pruefstand"><div class="section-head"><h2 id="h-pruefstand">Prüfstand aller Videos</h2><p>Originale und zugehörige Reaktionen: Was ist noch zu bearbeiten? Die Zahl offener Aussagen beschreibt nur den erfassten Bestand. Auch ohne offene Einträge ist damit keine vollständige Prüfung des Videos bestätigt. Darstellungshinweise werden getrennt geprüft.</p></div><div class="table-wrap"><table><thead><tr><th>Video</th><th>Sachprüfung</th><th>Darstellung</th></tr></thead><tbody>${sorted.map(row).join('')}</tbody></table></div></section>`;
+  return `<section class="section" id="pruefstand" aria-labelledby="h-pruefstand"><div class="section-head"><h2 id="h-pruefstand">Prüfstand aller Videos</h2><p>Originale und zugehörige Reaktionen: Was ist noch zu bearbeiten? „Abgearbeitet“ zählt alle abschließend eingeordneten erfassten Aussagen, einschließlich Meinungen und nicht überprüfbarer Angaben. Offene Aussagen sind bereits erfasst, aber noch nicht abgearbeitet. Auch bei 100 % ist damit keine vollständige Prüfung des Videos bestätigt. Die Prüfabdeckung der Ampel betrifft nur relevante Tatsachenbehauptungen. Darstellungshinweise werden getrennt geprüft.</p></div><div class="table-wrap"><table><thead><tr><th>Video</th><th>Bearbeitungsstand</th><th>Faktenampel</th><th>Darstellung</th></tr></thead><tbody>${sorted.map(row).join('')}</tbody></table></div></section>`;
 }
 function pendingSection(v) {
   const pending = pendingClaims(v);
@@ -839,6 +847,7 @@ async function pageHome() {
     return `<a class="card" href="#/video/${esc(v.id)}">
       ${thumbImg(v.id, v.video?.videoUrl || scope?.videoUrl, 'card-thumb')}
       ${ampelView(v)}
+      ${assessmentProgress(v)}
       <div class="claim-top">${shortBadge(v)}${scope ? `<span class="badge kind">${esc(scope.kind)}</span>` : '<span class="badge kind">Bericht</span>'}
       ${v.meta.Status ? `<span class="small">${esc(v.meta.Status)}</span>` : ''}</div>
       <h3>${esc(v.title)}</h3>
@@ -1196,6 +1205,7 @@ function videoHeader(v, tab) {
     ${roleLine(v)}
     ${typeof videoTopicLine === 'function' ? videoTopicLine(v.id) : ''}
     ${fiHeader(v)}
+    ${assessmentProgress(v)}
     <ul class="facts">${videoFacts(v, true)}</ul>
     ${preview ? `<a class="video-preview" href="${playPath}" aria-label="Video mit Faktencheck hier abspielen" data-tip="${playbackTip}">${preview}<span class="video-preview-play" aria-hidden="true">▶</span></a>` : ''}
     <div class="btn-row">
@@ -1435,6 +1445,8 @@ async function pageMethod() {
     </section>
 
     <section class="section prose-plain" id="pruefstatus"><h2>Noch nicht geprüft, nicht überprüfbar oder nicht belegbar?</h2>
+      <p><strong>Abgearbeitet: … % der erfassten Aussagen</strong> zeigt den Bearbeitungsstand aller strukturierten Einträge, einschließlich Meinungen und nicht überprüfbarer Angaben. Eingeordnet sind Einträge mit abschließendem Status und ohne noch ungeklärte Zurechnung. Offene und laufende Prüfungen bleiben ausstehend; eine erfasste offene Aussage ist noch nicht abgearbeitet. Ohne erfasste Aussagen wird kein Prozentwert angezeigt. Die Prozentzahl wird abgerundet.</p>
+      <p>100 % bedeutet, dass alle bisher erfassten Aussagen eingeordnet sind. Ob sämtliche Aussagen des Videos erfasst wurden, beschreibt der Prüfbericht. Die <strong>Prüfabdeckung</strong> des Faktenindex zählt dagegen nur relevante Tatsachenbehauptungen nach der gemeinsamen Indexregel. Bearbeitungsstand, Faktenurteil und Darstellungshinweise sind voneinander unabhängig; ein abgeschlossener Bearbeitungsstand legt keine Ampelfarbe fest.</p>
       <p>Drei Fälle ohne Wahr/Falsch-Urteil sehen ähnlich aus, bedeuten aber Verschiedenes. Wir halten sie strikt auseinander:</p>
       <ul class="verdict-list">
         <li><span class="badge plain badge-todo"><i class="fill-offen" aria-hidden="true"></i>Noch nicht geprüft</span><p>Die Aussage ließe sich mit öffentlichen Quellen prüfen, wir haben es aber noch nicht getan. Das ist ein offener Arbeitsauftrag, kein Ergebnis – solche Aussagen werden nachgearbeitet.</p></li>

@@ -11,6 +11,7 @@ function app() {
     FactRelations: require('./relations.js'), FactRhetoric: require('./rhetoric.js'),
     FactIndex: require('./faktenindex.js'), FactProgress: require('./pruefstand.js')
   });
+  vm.runInContext(fs.readFileSync(path.join(__dirname, 'faktenindex-ui.js'), 'utf8'), context);
   vm.runInContext(fs.readFileSync(path.join(__dirname, 'app.js'), 'utf8'), context);
   return context;
 }
@@ -25,6 +26,34 @@ test('Prüfaufgaben trennen unbearbeitete Aussagen von abgeschlossenen Einordnun
     { id: 'belegt', status: 'Abgeschlossen', verdict: 'Belegt' }
   ] } };
   assert.equal(vm.runInContext('pendingClaims(video).map(c => c.id).join(",")', ctx), 'offen,laufend');
+});
+
+test('Bearbeitungsstand zeigt 100 % einschließlich Meinungen und nicht überprüfbarer Aussagen', () => {
+  const ctx = app();
+  ctx.video = { data: { claims: [
+    { status: 'Abgeschlossen', kind: 'Tatsachenbehauptung', verdict: 'Belegt' },
+    { status: 'Abgeschlossen', kind: 'Meinung', verdict: 'Meinung / Prognose' },
+    { status: 'Nicht überprüfbar', kind: 'Tatsachenbehauptung', verdict: null }
+  ] } };
+  const html = vm.runInContext('assessmentProgress(video)', ctx);
+  assert.match(html, /Abgearbeitet: 100 % der erfassten Aussagen/);
+  assert.match(html, /3 von 3 eingeordnet/);
+  assert.match(html, /value="3" max="3"/);
+  assert.match(html, /100 % bezieht sich auf den erfassten Bestand/);
+  ctx.video.data.claims = [];
+  assert.doesNotMatch(vm.runInContext('assessmentProgress(video)', ctx), /100 %/);
+});
+
+test('Prüfstand zeigt getrennte Faktenampel und lässt offene Fremdaussagen als Arbeit sichtbar', () => {
+  const ctx = app();
+  ctx.videos = [{ id: 'abcdefghijk', title: 'Reaktion', video: { role: 'reaction' }, meta: {}, data: {
+    claims: [{ id: 'A1', kind: 'Tatsachenbehauptung', status: 'Offen', verdict: null,
+      attribution: { statementBy: 'Zitierte Person', creatorStance: 'Distanziert' } }]
+  } }];
+  const html = vm.runInContext('progressOverview(videos)', ctx);
+  assert.match(html, /Faktenampel/);
+  assert.match(html, /Abgearbeitet: 0 %/);
+  assert.match(html, /1 offene Prüfaufgaben/);
 });
 
 test('Prüfstand behandelt fehlende Daten und leeren Bestand ohne Vollständigkeitsbehauptung', () => {

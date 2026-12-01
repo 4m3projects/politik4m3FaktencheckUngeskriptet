@@ -48,7 +48,7 @@ async function step(name, fn) {
     .map(v => [v.id, claimsOf(v.id).claims.length]).sort((a, b) => b[1] - a[1])[0][0];
   const data = claimsOf(VIDEO);
 
-  const browser = await chromium.launch();
+  const browser = await chromium.launch(process.env.CHROMIUM_EXECUTABLE ? { executablePath: process.env.CHROMIUM_EXECUTABLE } : {});
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
   await ctx.route(u => !u.href.startsWith('http://127.0.0.1:'), r => r.abort());
   const page = await ctx.newPage();
@@ -71,6 +71,19 @@ async function step(name, fn) {
     const heavy = requests.filter(u => /\/daten\/[^/]+\/(strukturiert\/|README\.md|rhetorik\.json|01_kurz\.md)/.test(u));
     assert.deepEqual(heavy, [], 'keine Einzeldateien je Video');
     assert.ok(await page.locator('.cards a.card').count() > 0);
+  });
+
+  await step('Bearbeitungsstand und Ampel stehen für alle Videos getrennt im Prüfstand', async () => {
+    await open(url, '#/');
+    const index = JSON.parse(fs.readFileSync(path.join(dir, 'daten', 'index.json'), 'utf8'));
+    assert.equal(await page.locator('#pruefstand tbody tr').count(), index.videos.length);
+    assert.equal(await page.locator('#pruefstand tbody .ampel').count(), index.videos.length);
+    const finished = page.locator('#pruefstand tbody tr').filter({ has: page.locator('a[href="#/video/mlxFA9T88I0"]') });
+    assert.match(await finished.innerText(), /Abgearbeitet: 100 % der erfassten Aussagen/);
+    assert.equal(await finished.locator('.ampel').getAttribute('data-ampel-key'), 'gelb');
+    const millmann = page.locator('#pruefstand tbody tr').filter({ has: page.locator('a[href="#/video/DlN92Xno6oY"]') });
+    assert.match(await millmann.innerText(), /Abgearbeitet: 63 % der erfassten Aussagen/);
+    assert.equal(await millmann.locator('progress').getAttribute('value'), '7');
   });
 
   for (const hash of ['#/', '#/methodik', '#/rangliste', '#/rangliste/kanaele']) {
@@ -108,6 +121,7 @@ async function step(name, fn) {
     await first.locator(':scope > details > summary').click();
     await first.locator(':scope > details > summary').click();
     assert.equal(await first.locator('.claim-body').count(), 1, 'nicht doppelt eingefügt');
+    assert.match(await page.locator('.video-head .assessment-progress').innerText(), /Abgearbeitet: 100 % der erfassten Aussagen/);
   });
 
   await step('Videoseite: Suche findet auch Text aus noch geschlossenen Details', async () => {
@@ -179,11 +193,42 @@ async function step(name, fn) {
     assert.ok(m.bar <= 130, 'Kopfzeile ' + m.bar + ' px hoch');
     assert.ok(m.oneRow, 'Navigation in einer Zeile');
     assert.equal(m.overflow, false);
+    await p.goto(url + '#/');
+    await p.waitForFunction(() => document.documentElement.dataset.route === '#/');
+    assert.equal(await p.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, 'Prüfstand bleibt auf dem Handy innerhalb der Seitenbreite');
+    assert.ok(await p.locator('#pruefstand .assessment-progress progress').count() > 0);
     await p.locator('.mainnav a[data-nav="verlauf"]').scrollIntoViewIfNeeded();
     await p.locator('.mainnav a[data-nav="verlauf"]').tap();
     await p.waitForFunction(() => document.documentElement.dataset.route === '#/verlauf');
     await mobile.close();
   });
+
+  for (const width of [1280, 390]) {
+    for (const view of ['', '/video']) {
+      await step(`Millmann ${width}px ${view || '/aussagen'}: Prüfleiste, Zahlen, Liste und Filter`, async () => {
+        await page.setViewportSize({ width, height: 900 });
+        await open(url, '#/video/DlN92Xno6oY' + view);
+        const area = page.locator(view ? '.vc-overview' : '#inhalt');
+        assert.match(await page.locator('.video-head .assessment-progress').innerText(), /Abgearbeitet: 63 % der erfassten Aussagen/);
+        assert.match(await area.locator('.dist-interactive').getAttribute('aria-label'), /11 strukturierten Aussagen/);
+        const legend = await area.locator('.legend').filter({ has: page.locator('.legend-filter') }).innerText();
+        assert.match(legend, /Belegt\s+6/);
+        assert.match(legend, /Meinung.*Prognose\s+1/);
+        assert.match(legend, /Noch nicht geprüft\s+4/);
+        const items = page.locator(view ? '#vc-list .vc-item' : '#claims .claim');
+        assert.equal(await items.count(), 11);
+        assert.equal(await area.locator('.dist-filter').count(), 3);
+        assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
+        await area.locator('.dist-filter[data-verdict-filter="belegt"]').click();
+        assert.equal(await items.filter({ visible: true }).count(), 6);
+        await area.locator('.legend-filter[data-verdict-filter="offen"]').click();
+        assert.equal(await items.filter({ visible: true }).count(), 4);
+        await page.selectOption(view ? '#vc-v' : '#f-v', '');
+        assert.equal(await items.filter({ visible: true }).count(), 11);
+      });
+    }
+  }
+  await page.setViewportSize({ width: 1280, height: 900 });
 
   await step('Keine Skriptfehler und keine fehlenden Dateien', async () => {
     /* Der Vergleichsaufbau ohne Übersichtsdaten meldet für uebersicht.json absichtlich 404. */

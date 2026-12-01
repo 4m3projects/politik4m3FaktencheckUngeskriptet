@@ -31,6 +31,21 @@ function appFunction(name) {
 }
 const readmeMeta = appFunction('readmeMeta');
 
+test('Öffentliche Zwischenberichte brauchen Aussagen und Statistik; leere Bestände liefern keine Scheinprüfung', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'p4m3-public-claims-'));
+  try {
+    assert.throws(() => B.requirePublicClaims(dir, 'TESTVIDEO01'), /mindestens eine strukturierte Aussage/);
+    fs.mkdirSync(path.join(dir, 'strukturiert'));
+    const ap = path.join(dir, 'strukturiert', 'aussagen.json');
+    fs.writeFileSync(ap, JSON.stringify({ claims: [] }));
+    assert.throws(() => B.requirePublicClaims(dir, 'TESTVIDEO01'), /mindestens eine strukturierte Aussage/);
+    fs.writeFileSync(ap, JSON.stringify({ claims: [{ id: 'TESTVIDEO01-A0001' }] }));
+    assert.throws(() => B.requirePublicClaims(dir, 'TESTVIDEO01'), /statistik.json fehlt/);
+    fs.writeFileSync(path.join(dir, 'strukturiert', 'statistik.json'), '{}');
+    assert.doesNotThrow(() => B.requirePublicClaims(dir, 'TESTVIDEO01'));
+  } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+});
+
 test('Veröffentlicht alle Seitendateien außer Tests und Testdaten', () => {
   for (const f of fs.readdirSync(__dirname)) {
     const published = fs.existsSync(path.join(OUT, f));
