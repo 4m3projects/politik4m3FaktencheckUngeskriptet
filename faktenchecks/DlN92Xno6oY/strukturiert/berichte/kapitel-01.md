@@ -274,12 +274,12 @@ Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
-- [01:06:12–01:06:17](https://www.youtube.com/watch?v=DlN92Xno6oY&t=3972s) · nicht bestaetigt; Kandidat: Maximilian Millmann · Behauptung · Ungefähr
+- [01:06:12–01:06:17](https://www.youtube.com/watch?v=DlN92Xno6oY&t=3972s) · nicht bestaetigt; Kandidat: Ben Berndt · Behauptung · Ungefähr
   Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
 
-Grundlage der Sprecherzuordnung: Eigene Antworten und Ich-Bezüge im Originaltranskript; nicht durch Stimme/Bild bestätigt.
+Grundlage der Sprecherzuordnung: Die Bemerkung folgt auf die Reiseerzählung und unmittelbar vor der Rückfrage zur Stimmung auf dem Flug; deshalb plausibel dem Host zugeordnet, ohne akustische Bestätigung.
 
-Grundlage des Aussagebezugs: Als eigene Einordnung/Antwort des Gasts im Gespräch erkennbar; keine bloße Frage des Hosts.
+Grundlage des Aussagebezugs: Feststellende Einordnung des Stützpunkts im Übergang zur nächsten Frage; die Frage selbst wird nicht als Behauptung erfasst.
 
 Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
 

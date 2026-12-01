@@ -488,28 +488,19 @@
           "endSeconds": 3977,
           "precision": "Ungefähr",
           "speakerId": null,
-          "candidateSpeakerId": "SP02",
+          "candidateSpeakerId": "SP01",
           "attributionStatus": "Plausibel",
-          "attributionBasis": "Eigene Antworten und Ich-Bezüge im Originaltranskript; nicht durch Stimme/Bild bestätigt.",
+          "attributionBasis": "Die Bemerkung folgt auf die Reiseerzählung und unmittelbar vor der Rückfrage zur Stimmung auf dem Flug; deshalb plausibel dem Host zugeordnet, ohne akustische Bestätigung.",
           "legacySpeaker": null,
           "role": "Behauptung",
           "roleStatus": "Plausibel",
-          "roleBasis": "Als eigene Einordnung/Antwort des Gasts im Gespräch erkennbar; keine bloße Frage des Hosts.",
+          "roleBasis": "Feststellende Einordnung des Stützpunkts im Übergang zur nächsten Frage; die Frage selbst wird nicht als Behauptung erfasst.",
           "note": "Kontextbereich aus deutschen automatischen Originaluntertiteln; keine wörtliche oder schnittgenaue Wiedergabe.",
           "timeBasis": "YouTube-Originalplayer, automatische deutsche Untertitel; keine Podcast-Zeitachse.",
           "timeHistory": []
         }
       ],
-      "relations": [],
-      "attribution": {
-        "statementBy": "Gast",
-        "person": "Maximilian Millmann",
-        "presentation": "Gespräch",
-        "creatorStance": "Nur wiedergegeben",
-        "basis": "[Codex] Eigene Antwort des Interviewgasts im Originaltext; keine im jeweiligen Kontext erkennbare Zurückweisung dieses Sachkerns. Eine Zustimmung des Hosts wird nicht unterstellt. Sprecherzuordnung bleibt plausibel.",
-        "assessedBy": "Codex",
-        "assessedOn": "2026-12-01"
-      }
+      "relations": []
     },
     {
       "id": "DlN92Xno6oY-A0008",
