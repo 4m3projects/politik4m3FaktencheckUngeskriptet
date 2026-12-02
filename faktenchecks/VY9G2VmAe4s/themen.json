@@ -59,5 +59,12 @@
         "corona"
       ]
     }
+  ],
+  "history": [
+    {
+      "date": "2026-12-02",
+      "agent": "Kai",
+      "change": "Erste inhaltliche Zuordnung der strukturierten Teilprüfung."
+    }
   ]
 }
