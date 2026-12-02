@@ -26,6 +26,18 @@
       "relevance": "Behandelt",
       "basis": "In einer zugeordneten Originalstelle behandelt; keine Hochrechnung.",
       "segments": []
+    },
+    {
+      "topic": "recht",
+      "relevance": "Behandelt",
+      "basis": "Originalpassage des zweiten Teilbestands.",
+      "segments": []
+    },
+    {
+      "topic": "wirtschaft",
+      "relevance": "Behandelt",
+      "basis": "Originalpassage des zweiten Teilbestands.",
+      "segments": []
     }
   ],
   "claims": [
@@ -58,6 +70,78 @@
       "topics": [
         "corona"
       ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0006",
+      "topics": [
+        "religion"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0007",
+      "topics": [
+        "religion"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0008",
+      "topics": [
+        "recht"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0009",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0010",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0011",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0012",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0013",
+      "topics": [
+        "recht"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0014",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0015",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0016",
+      "topics": [
+        "religion"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0017",
+      "topics": [
+        "religion"
+      ]
     }
   ],
   "history": [
@@ -65,6 +149,11 @@
       "date": "2026-12-02",
       "agent": "Kai",
       "change": "Erste inhaltliche Zuordnung der strukturierten Teilprüfung."
+    },
+    {
+      "date": "2026-12-02",
+      "agent": "Kai",
+      "change": "Weitere Themen aus dem zweiten Prüfstand zugeordnet."
     }
   ]
 }

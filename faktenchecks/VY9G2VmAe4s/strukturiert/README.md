@@ -2,23 +2,23 @@
 
 Automatisch aus aussagen.json erzeugt. Nicht separat bearbeiten.
 
-**Abdeckung: Teilbestand.** Selektiver erster Teilbestand. Die übernommenen Fundstellen decken einzelne Abschnitte des 3:20:28 langen Originals ab, keine vollständigen Kapitel. Unbearbeitete Passagen sind nicht im Nenner enthalten; die Gesamtampel bleibt nach den bestehenden Regeln unbewertet. Die Zeitmarken sind Näherungen aus der gleich langen Podcastfassung und den abgeglichenen Texthinweisen.
+**Abdeckung: Teilbestand.** Zweiter Teilbestand mit 17 erfassten Aussagen. Die Rohtranskription umfasst die gesamte 3:20:28 lange Herausgeberfassung, aber viele Abschnitte sind noch nicht vollständig erschlossen und nicht quellengeprüft. Anzahlen und Anteil bearbeiteter Aussagen beziehen sich ausschließlich auf die Einträge. Keine abgeschlossene Hör- oder Bildprüfung; die Gesamtampel bleibt nach den bestehenden Regeln unbewertet.
 
 Stand: 2026-12-02 · Video: VY9G2VmAe4s
 
-[Kai] Nur die Originalfolge untersucht. YouTube-Metadaten, lokal maschinell erschlossene Abschnitte aus dem veröffentlichten Herausgeberaudio und ein separates sprecherbeschriftetes automatisches Transkript abgeglichen. Eigene Suchläufe in der Ungeskriptet-Wissensdatenbank zu Befragung, Freiheitsforderungen, Steinmeier und Stahl; keine unmittelbar übertragbaren Treffer. Primärquellen unabhängig auf Sachkern und Grenzen geprüft. Kein persönlicher Hör- oder Bildabgleich und keine fremden Medien im Bericht.
+[Kai] Nur die Originalfolge untersucht. YouTube-Metadaten, lokal maschinell erschlossene Abschnitte aus dem veröffentlichten Herausgeberaudio und ein separates sprecherbeschriftetes automatisches Transkript abgeglichen. Eigene Suchläufe in der Ungeskriptet-Wissensdatenbank zu Befragung, Freiheitsforderungen, Steinmeier und Stahl; keine unmittelbar übertragbaren Treffer. Primärquellen unabhängig auf Sachkern und Grenzen geprüft. Kein persönlicher Hör- oder Bildabgleich und keine fremden Medien im Bericht. Zweiter Durchgang: Aus der vollständigen maschinellen Textbasis wurden gezielt weitere überprüfbare Passagen in frühen, mittleren und späteren Abschnitten gesucht. Quellenabgleich und Sprecherzuordnung beziehen sich nur auf die erfassten Punkte. Werbung ist vom Gastgespräch getrennt.
 
 ## Umfang und Bearbeitungsstand
 
 - Ausgewaehlte bisherige Pruefpunkte: 0 von 0
 - Uebrige bisherige Pruefpunkte bleiben unveraendert: 0
-- Eigenstaendige Aussagen mit mindestens einer eigenen Behauptung: 5
-- Abgeschlossen: 4
-- Offen (noch nicht geprueft): 1
+- Eigenstaendige Aussagen mit mindestens einer eigenen Behauptung: 17
+- Abgeschlossen: 12
+- Offen (noch nicht geprueft): 5
 - In Bearbeitung: 0
 - Nicht ueberpruefbar (abschliessend ohne Urteil): 0
-- Erfasste Behauptungsvorkommen: 5
-- Zusaetzliche eigene Aussagevorkommen nach dem ersten je Aussage: 0
+- Erfasste Behauptungsvorkommen: 20
+- Zusaetzliche eigene Aussagevorkommen nach dem ersten je Aussage: 3
 - Davon bestaetigte Wiederholungen derselben Person: 0
 - Rueckfragen/Fremdbezuege/Zurueckweisungen: 0
 - Vorkommen mit ungeklaertem eigenem Aussagebezug: 0
@@ -30,16 +30,16 @@ Zusaetzliche Vorkommen umfassen auch ausdrueckliche Zustimmung anderer Personen.
 
 ## Bewertungen und Prozentnenner
 
-Nenner der folgenden Tatsachenprozente: 4 abgeschlossene eigenstaendige Tatsachenpruefungen.
+Nenner der folgenden Tatsachenprozente: 12 abgeschlossene eigenstaendige Tatsachenpruefungen.
 
 Einmalig gezaehlte abgeschlossene Tatsachenbehauptungen mit mindestens einem eigenen Behauptungs-, Zustimmungs- oder Selbstkorrekturvorkommen (Bezug bestaetigt oder plausibel). Sprecheridentitaet unabhaengig davon; Unsicherheit separat ausgewiesen. Meinungen, Prognosen, offene/laufende, nicht ueberpruefbare und nur erwaehnte Aussagen ausgeschlossen; abgeschlossen nicht ausreichend belegbar eingeschlossen.
 
 | Bewertung | Abgeschlossene Aussagen | Anteil am Tatsachen-Nenner |
 | --- | ---: | ---: |
-| Belegt | 1 | 25.0 % |
+| Belegt | 4 | 33.3 % |
 | Teilweise belegt | 0 | 0.0 % |
-| Irreführend / Kontext fehlt | 3 | 75.0 % |
-| Widerlegt | 0 | 0.0 % |
+| Irreführend / Kontext fehlt | 7 | 58.3 % |
+| Widerlegt | 1 | 8.3 % |
 | Nicht ausreichend belegbar | 0 | 0.0 % |
 | Meinung / Prognose | 0 | nicht anwendbar |
 
@@ -52,13 +52,13 @@ Keine Endbewertung fuer offene, laufende und nicht ueberpruefbare Aussagen. Bei 
 
 Nur eigenstaendige Tatsachen mit bestaetigter Personenzuordnung und bestaetigtem eigenem Aussagebezug. Je Person und Aussage hoechstens einmal. Gemeinsame Zustimmung kann mehreren Personen zugerechnet werden; Personensummen sind nicht additiv. Keine Glaubwuerdigkeitsnote.
 
-Regulaer einer Person zugeordnete Tatsachen: 0 von 5. Ohne verlaessliche Personenzuordnung: 5.
+Regulaer einer Person zugeordnete Tatsachen: 0 von 17. Ohne verlaessliche Personenzuordnung: 17.
 
-Tatsachen mit unsicherer Sprecherzuordnung: 5; mit unsicherem eigenem Aussagebezug: 5. Diese Mengen koennen sich ueberschneiden.
+Tatsachen mit unsicherer Sprecherzuordnung: 17; mit unsicherem eigenem Aussagebezug: 17. Diese Mengen koennen sich ueberschneiden.
 
 - Bestätigt: Sprecherzuordnung 0, Aussagebezug 0 Vorkommen.
-- Plausibel: Sprecherzuordnung 5, Aussagebezug 5 Vorkommen.
-- Ungeklärt: Sprecherzuordnung 0, Aussagebezug 0 Vorkommen.
+- Plausibel: Sprecherzuordnung 18, Aussagebezug 20 Vorkommen.
+- Ungeklärt: Sprecherzuordnung 2, Aussagebezug 0 Vorkommen.
 
 | Person | Zugeordnete Tatsachen | Abgeschlossen | Offen | In Bearbeitung | Nicht ueberpruefbar | Prozentnenner |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -73,5 +73,10 @@ Null zugeordnete Tatsachen bedeutet keine bestaetigte Zurechnung in dieser Auswa
 - [Kapitel 2](berichte/kapitel-02.md)
 - [Kapitel 3](berichte/kapitel-03.md)
 - [Kapitel 4](berichte/kapitel-04.md)
+- [Kapitel 5](berichte/kapitel-05.md)
+- [Kapitel 6](berichte/kapitel-06.md)
+- [Kapitel 7](berichte/kapitel-07.md)
+- [Kapitel 8](berichte/kapitel-08.md)
+- [Kapitel 9](berichte/kapitel-09.md)
 - [Vorher/Nachher und vollstaendige eigene Alttexte](migration.md)
 - [Zentrale JSON-Daten](aussagen.json) · [Maschinenlesbare Statistik](statistik.json)

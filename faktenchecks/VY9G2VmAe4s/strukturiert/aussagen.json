@@ -10,8 +10,8 @@
     "selectedLegacyIds": [],
     "totalLegacyPoints": 0,
     "unmigratedLegacyPoints": 0,
-    "researchNote": "[Kai] Nur die Originalfolge untersucht. YouTube-Metadaten, lokal maschinell erschlossene Abschnitte aus dem veröffentlichten Herausgeberaudio und ein separates sprecherbeschriftetes automatisches Transkript abgeglichen. Eigene Suchläufe in der Ungeskriptet-Wissensdatenbank zu Befragung, Freiheitsforderungen, Steinmeier und Stahl; keine unmittelbar übertragbaren Treffer. Primärquellen unabhängig auf Sachkern und Grenzen geprüft. Kein persönlicher Hör- oder Bildabgleich und keine fremden Medien im Bericht.",
-    "coverageNote": "Selektiver erster Teilbestand. Die übernommenen Fundstellen decken einzelne Abschnitte des 3:20:28 langen Originals ab, keine vollständigen Kapitel. Unbearbeitete Passagen sind nicht im Nenner enthalten; die Gesamtampel bleibt nach den bestehenden Regeln unbewertet. Die Zeitmarken sind Näherungen aus der gleich langen Podcastfassung und den abgeglichenen Texthinweisen."
+    "researchNote": "[Kai] Nur die Originalfolge untersucht. YouTube-Metadaten, lokal maschinell erschlossene Abschnitte aus dem veröffentlichten Herausgeberaudio und ein separates sprecherbeschriftetes automatisches Transkript abgeglichen. Eigene Suchläufe in der Ungeskriptet-Wissensdatenbank zu Befragung, Freiheitsforderungen, Steinmeier und Stahl; keine unmittelbar übertragbaren Treffer. Primärquellen unabhängig auf Sachkern und Grenzen geprüft. Kein persönlicher Hör- oder Bildabgleich und keine fremden Medien im Bericht. Zweiter Durchgang: Aus der vollständigen maschinellen Textbasis wurden gezielt weitere überprüfbare Passagen in frühen, mittleren und späteren Abschnitten gesucht. Quellenabgleich und Sprecherzuordnung beziehen sich nur auf die erfassten Punkte. Werbung ist vom Gastgespräch getrennt.",
+    "coverageNote": "Zweiter Teilbestand mit 17 erfassten Aussagen. Die Rohtranskription umfasst die gesamte 3:20:28 lange Herausgeberfassung, aber viele Abschnitte sind noch nicht vollständig erschlossen und nicht quellengeprüft. Anzahlen und Anteil bearbeiteter Aussagen beziehen sich ausschließlich auf die Einträge. Keine abgeschlossene Hör- oder Bildprüfung; die Gesamtampel bleibt nach den bestehenden Regeln unbewertet."
   },
   "legacyPoints": [],
   "sources": [
@@ -78,6 +78,134 @@
       "details": "Betreiberbericht zur Elektrolyse mit Windstrom am Stahlstandort, keine Vollversorgung des Werks.",
       "accessedOn": "2026-12-02",
       "accessBasis": "[Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft."
+    },
+    {
+      "id": "S009",
+      "title": "Zentralrat der Muslime: Gebetsruf",
+      "url": "https://audio.islam.de/40.php",
+      "details": "Dokumentiert die regelmäßige liturgische Verwendung der Formel im Gebetsruf.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Im genannten Umfang selbst abgerufen und gelesen."
+    },
+    {
+      "id": "S010",
+      "title": "Ṣaḥīḥ Muslim 580c, Abschnitt zum rituellen Gebet",
+      "url": "https://sunnah.com/muslim/5/149",
+      "details": "Religiöse Primärüberlieferung, die das Zeigen mit dem Zeigefinger im Gebet beschreibt.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Im genannten Umfang selbst abgerufen und gelesen."
+    },
+    {
+      "id": "S011",
+      "title": "Bundesamt für Verfassungsschutz: Türkischer Rechtsextremismus, Tauhid-Finger",
+      "url": "https://www.verfassungsschutz.de/SharedDocs/publikationen/DE/auslandsbezogener-extremismus/2023-08-tuerkischer-rechtsextremismus-die-grauen-woelfe-in-deutschland.pdf?__blob=publicationFile&v=12#page=17",
+      "details": "Beschreibt die Verwendung in extremistischen Zusammenhängen und den Bezug zum islamischen Ein-Gott-Glauben.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Im genannten Umfang selbst abgerufen und gelesen."
+    },
+    {
+      "id": "S012",
+      "title": "OLG Stuttgart: Urteil im Verfahren zum Angriff auf dem Mannheimer Marktplatz",
+      "url": "https://oberlandesgericht-stuttgart.justiz-bw.de/pb/%2CLde/Startseite/Medien/Angeklagter%2Bim%2BVerfahren%2Bwegen%2Bdes%2BMesserangriffs%2Bauf%2Bdem%2BMannheimer%2BMarktplatz%2Bzu%2Blebenslanger%2BFreiheitsstrafe%2Bbei%2BFeststellung%2Bder%2Bbesonderen%2BSchwere%2Bder%2BSchuld%2Bverurteilt/?LISTPAGE=26228071",
+      "details": "Die Gerichtsmitteilung unterscheidet den ursprünglich ausgewählten Adressaten von der vorsätzlichen Tat gegen den einschreitenden Beamten und dokumentiert den Schuldspruch wegen Mordes.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Im genannten Umfang selbst abgerufen und gelesen."
+    },
+    {
+      "id": "S013",
+      "title": "Axel Springer: Reichelt von Aufgaben entbunden",
+      "url": "https://www.axelspringer.com/de/pressemitteilungen/nach-neuen-erkenntnissen-axel-springer-entbindet-julian-reichelt-von-seinen-aufgaben",
+      "details": "Mitteilung des Arbeitgebers aus Oktober 2021 zu Status und Ende der Tätigkeit als BILD-Chefredakteur.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Im genannten Umfang selbst abgerufen und gelesen."
+    },
+    {
+      "id": "S014",
+      "title": "Charité: ursprüngliche Auswertung zur Viruslast nach Alter",
+      "url": "https://internationale-gesundheit.charite.de/fileadmin/user_upload/microsites/m_cc11/virologie-ccm/dateien_upload/Weitere_Dateien/analysis-of-SARS-CoV-2-viral-load-by-patient-age.pdf#page=1",
+      "details": "Frühe Analyse, die Viruslast in Tests betrachtet. Vom Autorenteam ausdrücklich als Grundlage zur vorsichtigen Einordnung beschrieben.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Im genannten Umfang selbst abgerufen und gelesen."
+    },
+    {
+      "id": "S015",
+      "title": "Jones et al., Science 2021: Viral load and infectiousness",
+      "url": "https://www.repository.cam.ac.uk/items/386642ca-fe3b-4ced-a5bc-93fde46db7f4",
+      "details": "Spätere publizierte Analyse mit deutlich größerer Fallzahl. Schätzt Unterschiede der Viruslast und der Zellkultur-Replikationswahrscheinlichkeit, keine Messung der einzelnen Schulübertragungen.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Im genannten Umfang selbst abgerufen und gelesen."
+    },
+    {
+      "id": "S016",
+      "title": "Bundestag: Rede und Abstimmung zum Ermächtigungsgesetz 1933",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/1933-03-23-ermaechtigungsgesetz-938540",
+      "details": "Dokumentiert die Rede von Otto Wels und das Nein der anwesenden SPD-Abgeordneten.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Im genannten Umfang selbst abgerufen und gelesen."
+    },
+    {
+      "id": "S017",
+      "title": "BMG: Sachverständigenausschuss zum Infektionsschutzgesetz",
+      "url": "https://www.bundesgesundheitsministerium.de/service/begriffe-von-a-z/s/sachverstaendigenausschuss-infektionsschutzgesetz",
+      "details": "Dokumentiert die externe Evaluation von Vorschriften und die Stellungnahme der Bundesregierung 2022.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Im genannten Umfang selbst abgerufen und gelesen."
+    },
+    {
+      "id": "S018",
+      "title": "Bundestag: Einsetzung der Corona-Enquete",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw26-de-corona-aufarbeitung-1094374",
+      "details": "Beschluss des Bundestags zur Einsetzung im Juli 2025.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Im genannten Umfang selbst abgerufen und gelesen."
+    },
+    {
+      "id": "S019",
+      "title": "Bundestag: öffentliche Anhörung der Corona-Enquete",
+      "url": "https://www.bundestag.de/presse/pressemitteilungen/2026/pm-260123-0128-oepm-enquete-1139348",
+      "details": "Belegt ein öffentliches parlamentarisches Aufarbeitungsverfahren vor dem Interview.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Im genannten Umfang selbst abgerufen und gelesen."
+    },
+    {
+      "id": "S020",
+      "title": "Bundestag: namentliche Abstimmung zum Selbstbestimmungsgesetz",
+      "url": "https://www.bundestag.de/parlament/plenum/abstimmung/abstimmung/?id=910",
+      "details": "Endergebnis 372 Ja-Stimmen, 251 Nein-Stimmen, 11 Enthaltungen.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Im genannten Umfang selbst abgerufen und gelesen."
+    },
+    {
+      "id": "S021",
+      "title": "Bundestag: namentliches Abstimmungsprotokoll, FDP-Summe",
+      "url": "https://www.bundestag.de/resource/blob/997702/3536622acc5c2b066bd08e447b6a5edc/20240412_1.pdf#page=15",
+      "details": "Die FDP-Summe lautet 64 Ja, 9 Nein und 5 Enthaltungen.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Im genannten Umfang selbst abgerufen und gelesen."
+    },
+    {
+      "id": "S022",
+      "title": "Forschungszulagengesetz § 3, insbesondere Absatz 5",
+      "url": "https://www.gesetze-im-internet.de/fzulg/__3.html",
+      "details": "Ab 2026 beträgt die maximale Bemessungsgrundlage 12 Millionen Euro; frühere Zeiträume haben andere Obergrenzen.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Im genannten Umfang selbst abgerufen und gelesen."
+    },
+    {
+      "id": "S023",
+      "title": "Forschungszulagengesetz § 4",
+      "url": "https://www.gesetze-im-internet.de/fzulg/__4.html",
+      "details": "25 Prozent nach Absatz 1; begünstigte kleine und mittlere Unternehmen können die Erhöhung um zehn Prozentpunkte beantragen.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Im genannten Umfang selbst abgerufen und gelesen."
+    },
+    {
+      "id": "S024",
+      "title": "BMF: Verfahrenshinweise zur Forschungszulage",
+      "url": "https://www.bundesfinanzministerium.de/Web/DE/Themen/Steuern/Steuerliche_Themengebiete/Forschungszulage/forschungszulage.html",
+      "details": "Bescheinigung und Antrag beim Finanzamt sind getrennte Schritte; Festsetzungsfristen und Sonderregelungen unterscheiden sich.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Im genannten Umfang selbst abgerufen und gelesen."
     }
   ],
   "speakers": [
@@ -384,6 +512,799 @@
           "id": "VY9G2VmAe4s-O0005",
           "startSeconds": 6245,
           "endSeconds": 6262,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastbeitrag nach getrenntem automatischem Sprechertranskript und dem Gesprächszusammenhang; Stimme nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Aussage bzw. Einordnung des Gasts laut Textkontext; keine Zuschreibung an die Moderation.",
+          "note": "Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-Audio, lokale Spracherkennung; sekundäres Transkript zur Kontrolle. YouTube hat dieselbe Gesamtlaufzeit; Bildabgleich offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Julian Reichelt",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Der Gast trägt den Sachkern vor; keine Zustimmung oder Ablehnung des Hosts für diese Einzelstelle unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "VY9G2VmAe4s-A0006",
+      "videoId": "VY9G2VmAe4s",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Reichelt charakterisiert die Formel Allahu Akbar auch im Streit um ihre gewöhnliche Bedeutung als islamistischen Schlachtruf.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die Formel ist ein Bestandteil des gewöhnlichen islamischen Gebetsrufs. Dieser Beleg schließt eine Verwendung in extremistischen Situationen nicht aus. Er widerspricht aber der pauschalen Gleichsetzung der Formel mit einer islamistischen Äußerung; über die relative Häufigkeit in bestimmten Situationen und ihren historischen Ursprung sagt der Beleg nichts.",
+      "assessmentBasis": "[Kai] Abgleich lokaler Transkription des veröffentlichten Originalaudios mit dem Gesprächskontext und der zweiten automatischen Textfassung; keine vollständige audiovisuelle Sichtung. Sachquellen getrennt geprüft.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Neue eigene Paraphrase aus der unabhängig erschlossenen Originalfolge.",
+        "assessmentChange": "[Kai] 02.12.2026: Im zweiten Prüfstand neu aufgenommen; kein früheres Urteil ersetzt."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S009",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "VY9G2VmAe4s-O0006",
+          "startSeconds": 387,
+          "endSeconds": 401,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastbeitrag nach getrenntem automatischem Sprechertranskript und dem Gesprächszusammenhang; Stimme nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Aussage bzw. Einordnung des Gasts laut Textkontext; keine Zuschreibung an die Moderation.",
+          "note": "Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-Audio, lokale Spracherkennung; sekundäres Transkript zur Kontrolle. YouTube hat dieselbe Gesamtlaufzeit; Bildabgleich offen.",
+          "timeHistory": []
+        },
+        {
+          "id": "VY9G2VmAe4s-O0007",
+          "startSeconds": 487,
+          "endSeconds": 509,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastbeitrag nach getrenntem automatischem Sprechertranskript und dem Gesprächszusammenhang; Stimme nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Aussage bzw. Einordnung des Gasts laut Textkontext; keine Zuschreibung an die Moderation.",
+          "note": "Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-Audio, lokale Spracherkennung; sekundäres Transkript zur Kontrolle. YouTube hat dieselbe Gesamtlaufzeit; Bildabgleich offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Julian Reichelt",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Der Gast trägt den Sachkern vor; keine Zustimmung oder Ablehnung des Hosts für diese Einzelstelle unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      },
+      "shortReason": "Die Formel gehört zum regulären islamischen Gebetsruf; der jeweilige Gebrauch hängt vom Kontext ab."
+    },
+    {
+      "id": "VY9G2VmAe4s-A0007",
+      "videoId": "VY9G2VmAe4s",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Der aufgerichtete Zeigefinger sei ein eindeutiges islamistisches Zeichen und nicht einfach eine religiöse Geste.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Ein Gebrauch in extremistischen Kontexten ist dokumentiert. Daneben zeigt eine religiöse Überlieferung das Zeigen mit dem Zeigefinger als Teil des Gebets. Dieselbe sichtbare Geste allein reicht deshalb nicht aus, um die Absicht oder Ideologie einer konkreten Person zu bestimmen. Die Bedeutungen im religiösen und im extremistischen Kontext sind zu trennen.",
+      "assessmentBasis": "[Kai] Abgleich lokaler Transkription des veröffentlichten Originalaudios mit dem Gesprächskontext und der zweiten automatischen Textfassung; keine vollständige audiovisuelle Sichtung. Sachquellen getrennt geprüft.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Neue eigene Paraphrase aus der unabhängig erschlossenen Originalfolge.",
+        "assessmentChange": "[Kai] 02.12.2026: Im zweiten Prüfstand neu aufgenommen; kein früheres Urteil ersetzt."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S010",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S011",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "VY9G2VmAe4s-O0008",
+          "startSeconds": 520,
+          "endSeconds": 555,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastbeitrag nach getrenntem automatischem Sprechertranskript und dem Gesprächszusammenhang; Stimme nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Aussage bzw. Einordnung des Gasts laut Textkontext; keine Zuschreibung an die Moderation.",
+          "note": "Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-Audio, lokale Spracherkennung; sekundäres Transkript zur Kontrolle. YouTube hat dieselbe Gesamtlaufzeit; Bildabgleich offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Julian Reichelt",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Der Gast trägt den Sachkern vor; keine Zustimmung oder Ablehnung des Hosts für diese Einzelstelle unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      },
+      "shortReason": "Die Geste kommt sowohl im religiösen Gebet als auch im extremistischen Umfeld vor."
+    },
+    {
+      "id": "VY9G2VmAe4s-A0008",
+      "videoId": "VY9G2VmAe4s",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Beim Mannheimer Fall habe es nie einen Angriff auf den Polizisten gegeben; dieser sei beim Eingreifen zum Opfer geworden.",
+      "status": "Abgeschlossen",
+      "verdict": "Widerlegt",
+      "reason": "Reichelt spricht zutreffend an, dass der Polizist einschritt. Der vom Gericht festgestellte ursprüngliche Adressat war eine andere Person. Das ist aber nicht dasselbe wie die wiederholte Verneinung eines Angriffs auf den Polizisten: Das OLG stellte die vorsätzliche Tat gegen den Beamten fest und verurteilte den Täter wegen Mordes. Der Befund betrifft allein diese Unterscheidung.",
+      "assessmentBasis": "[Kai] Abgleich lokaler Transkription des veröffentlichten Originalaudios mit dem Gesprächskontext und der zweiten automatischen Textfassung; keine vollständige audiovisuelle Sichtung. Sachquellen getrennt geprüft.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Neue eigene Paraphrase aus der unabhängig erschlossenen Originalfolge.",
+        "assessmentChange": "[Kai] 02.12.2026: Im zweiten Prüfstand neu aufgenommen; kein früheres Urteil ersetzt."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S012",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "VY9G2VmAe4s-O0009",
+          "startSeconds": 634,
+          "endSeconds": 658,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastbeitrag nach getrenntem automatischem Sprechertranskript und dem Gesprächszusammenhang; Stimme nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Aussage bzw. Einordnung des Gasts laut Textkontext; keine Zuschreibung an die Moderation.",
+          "note": "Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-Audio, lokale Spracherkennung; sekundäres Transkript zur Kontrolle. YouTube hat dieselbe Gesamtlaufzeit; Bildabgleich offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Julian Reichelt",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Der Gast trägt den Sachkern vor; keine Zustimmung oder Ablehnung des Hosts für diese Einzelstelle unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      },
+      "shortReason": "Der Beamte war nicht das anfängliche Ziel, wurde laut Urteil aber vorsätzlich angegriffen."
+    },
+    {
+      "id": "VY9G2VmAe4s-A0009",
+      "videoId": "VY9G2VmAe4s",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Ben Berndt ordnet Reichelts Tätigkeit bei BILD zeitlich bis 2021 ein.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die damalige Mitteilung von Axel Springer bestätigt, dass Reichelt 2021 als BILD-Chefredakteur von seinen Aufgaben entbunden wurde. Das prüft nur das genannte Endjahr, nicht die anschließende allgemeine Bewertung klassischer Medien.",
+      "assessmentBasis": "[Kai] Abgleich lokaler Transkription des veröffentlichten Originalaudios mit dem Gesprächskontext und der zweiten automatischen Textfassung; keine vollständige audiovisuelle Sichtung. Sachquellen getrennt geprüft.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Neue eigene Paraphrase aus der unabhängig erschlossenen Originalfolge.",
+        "assessmentChange": "[Kai] 02.12.2026: Im zweiten Prüfstand neu aufgenommen; kein früheres Urteil ersetzt."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S013",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "VY9G2VmAe4s-O0010",
+          "startSeconds": 792,
+          "endSeconds": 802,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Moderation im sprecherbeschrifteten Text; nicht akustisch zugeordnet.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene biografische Einordnung des Hosts im Gespräch.",
+          "note": "Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-Audio, lokale Spracherkennung; sekundäres Transkript zur Kontrolle. YouTube hat dieselbe Gesamtlaufzeit; Bildabgleich offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "VY9G2VmAe4s-A0010",
+      "videoId": "VY9G2VmAe4s",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die von Reichelt gemeinte frühe Viruslast-Auswertung sei wegen eines Rechenfehlers falsch gewesen.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Noch nicht geprüft – die ursprüngliche Auswertung und die später veröffentlichte Untersuchung sind auffindbar. Dass sich Designs und Schätzungen unterscheiden, belegt keinen bestimmten Rechenfehler beim ursprünglichen Ergebnis. Die von Reichelt geschilderten privaten Anrufe sind kein unabhängiger Nachweis.",
+      "assessmentBasis": "[Kai] Abgleich lokaler Transkription des veröffentlichten Originalaudios mit dem Gesprächskontext und der zweiten automatischen Textfassung; keine vollständige audiovisuelle Sichtung. Sachquellen getrennt geprüft.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Neue eigene Paraphrase aus der unabhängig erschlossenen Originalfolge.",
+        "assessmentChange": "[Kai] 02.12.2026: Im zweiten Prüfstand neu aufgenommen; kein früheres Urteil ersetzt."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S014",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S015",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [
+        "Exakte Version, Zeitpunkt und behaupteten statistischen Fehler im damaligen Versionsverlauf und öffentlichen Autorenreaktionen identifizieren."
+      ],
+      "occurrences": [
+        {
+          "id": "VY9G2VmAe4s-O0011",
+          "startSeconds": 1375,
+          "endSeconds": 1413,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastbeitrag nach getrenntem automatischem Sprechertranskript und dem Gesprächszusammenhang; Stimme nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Aussage bzw. Einordnung des Gasts laut Textkontext; keine Zuschreibung an die Moderation.",
+          "note": "Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-Audio, lokale Spracherkennung; sekundäres Transkript zur Kontrolle. YouTube hat dieselbe Gesamtlaufzeit; Bildabgleich offen.",
+          "timeHistory": []
+        },
+        {
+          "id": "VY9G2VmAe4s-O0012",
+          "startSeconds": 1431,
+          "endSeconds": 1462,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastbeitrag nach getrenntem automatischem Sprechertranskript und dem Gesprächszusammenhang; Stimme nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Aussage bzw. Einordnung des Gasts laut Textkontext; keine Zuschreibung an die Moderation.",
+          "note": "Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-Audio, lokale Spracherkennung; sekundäres Transkript zur Kontrolle. YouTube hat dieselbe Gesamtlaufzeit; Bildabgleich offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Julian Reichelt",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Der Gast trägt den Sachkern vor; keine Zustimmung oder Ablehnung des Hosts für diese Einzelstelle unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "VY9G2VmAe4s-A0011",
+      "videoId": "VY9G2VmAe4s",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Otto Wels begründete 1933 das Nein der SPD zum Ermächtigungsgesetz mit einer Rede, in der er Freiheit, Leben und Ehre gegenüberstellte.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Bundestag dokumentiert sowohl Wels' Rede als auch die anschließenden Nein-Stimmen der anwesenden SPD-Abgeordneten. Die Wiedergabe ist sinngemäß richtig. Die Charakterisierung als letzte freie Worte Deutschlands ist ein historisch wertender Zusatz und nicht Teil dieses Belegs.",
+      "assessmentBasis": "[Kai] Abgleich lokaler Transkription des veröffentlichten Originalaudios mit dem Gesprächskontext und der zweiten automatischen Textfassung; keine vollständige audiovisuelle Sichtung. Sachquellen getrennt geprüft.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Neue eigene Paraphrase aus der unabhängig erschlossenen Originalfolge.",
+        "assessmentChange": "[Kai] 02.12.2026: Im zweiten Prüfstand neu aufgenommen; kein früheres Urteil ersetzt."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S016",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "VY9G2VmAe4s-O0013",
+          "startSeconds": 2975,
+          "endSeconds": 2999,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastbeitrag nach getrenntem automatischem Sprechertranskript und dem Gesprächszusammenhang; Stimme nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Aussage bzw. Einordnung des Gasts laut Textkontext; keine Zuschreibung an die Moderation.",
+          "note": "Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-Audio, lokale Spracherkennung; sekundäres Transkript zur Kontrolle. YouTube hat dieselbe Gesamtlaufzeit; Bildabgleich offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Julian Reichelt",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Der Gast trägt den Sachkern vor; keine Zustimmung oder Ablehnung des Hosts für diese Einzelstelle unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "VY9G2VmAe4s-A0012",
+      "videoId": "VY9G2VmAe4s",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Zur Corona-Politik habe es bis zum Gespräch keinerlei Aufklärung gegeben.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die Aussage lässt dokumentierte Aufarbeitung aus: Eine externe Evaluation nach dem Infektionsschutzgesetz lag 2022 vor; der Bundestag setzte 2025 eine Enquete-Kommission ein, die vor dem Interview öffentliche Anhörungen hielt. Diese Schritte belegen Aufarbeitung, aber weder deren Vollständigkeit noch die Klärung aller Verantwortungsfragen. Eine Kritik an der Qualität oder an noch offenen Fragen bleibt davon unberührt.",
+      "assessmentBasis": "[Kai] Abgleich lokaler Transkription des veröffentlichten Originalaudios mit dem Gesprächskontext und der zweiten automatischen Textfassung; keine vollständige audiovisuelle Sichtung. Sachquellen getrennt geprüft.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Neue eigene Paraphrase aus der unabhängig erschlossenen Originalfolge.",
+        "assessmentChange": "[Kai] 02.12.2026: Im zweiten Prüfstand neu aufgenommen; kein früheres Urteil ersetzt."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S017",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S018",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S019",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "VY9G2VmAe4s-O0014",
+          "startSeconds": 6136,
+          "endSeconds": 6149,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastbeitrag nach getrenntem automatischem Sprechertranskript und dem Gesprächszusammenhang; Stimme nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Aussage bzw. Einordnung des Gasts laut Textkontext; keine Zuschreibung an die Moderation.",
+          "note": "Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-Audio, lokale Spracherkennung; sekundäres Transkript zur Kontrolle. YouTube hat dieselbe Gesamtlaufzeit; Bildabgleich offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Julian Reichelt",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Der Gast trägt den Sachkern vor; keine Zustimmung oder Ablehnung des Hosts für diese Einzelstelle unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      },
+      "shortReason": "Expertengutachten und öffentliche Bundestagsanhörungen gab es; sie klären nicht alle Verantwortungsfragen."
+    },
+    {
+      "id": "VY9G2VmAe4s-A0013",
+      "videoId": "VY9G2VmAe4s",
+      "chapter": 7,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Ohne die FDP wäre das Selbstbestimmungsgesetz nach Reichelts Aussage nicht zustande gekommen.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die FDP hat als Koalitionspartei mitgewirkt, und 64 ihrer Abgeordneten stimmten dafür. Bei der dokumentierten Abstimmung hätten die übrigen abgegebenen Stimmen allein rechnerisch 308 Ja zu 242 Nein ergeben. Ein Wechsel der Ja-Stimmen ins Nein oder eine andere Koalitionspolitik wäre eine andere hypothetische Situation. Das Abstimmungsergebnis belegt deshalb keine generelle Unverzichtbarkeit der FDP.",
+      "assessmentBasis": "[Kai] Abgleich lokaler Transkription des veröffentlichten Originalaudios mit dem Gesprächskontext und der zweiten automatischen Textfassung; keine vollständige audiovisuelle Sichtung. Sachquellen getrennt geprüft.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Neue eigene Paraphrase aus der unabhängig erschlossenen Originalfolge.",
+        "assessmentChange": "[Kai] 02.12.2026: Im zweiten Prüfstand neu aufgenommen; kein früheres Urteil ersetzt."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S020",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S021",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "VY9G2VmAe4s-O0015",
+          "startSeconds": 8765,
+          "endSeconds": 8773,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastbeitrag nach getrenntem automatischem Sprechertranskript und dem Gesprächszusammenhang; Stimme nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Aussage bzw. Einordnung des Gasts laut Textkontext; keine Zuschreibung an die Moderation.",
+          "note": "Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-Audio, lokale Spracherkennung; sekundäres Transkript zur Kontrolle. YouTube hat dieselbe Gesamtlaufzeit; Bildabgleich offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Julian Reichelt",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Der Gast trägt den Sachkern vor; keine Zustimmung oder Ablehnung des Hosts für diese Einzelstelle unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      },
+      "shortReason": "Ohne die abgegebenen FDP-Stimmen blieben bei dieser Abstimmung rechnerisch 308 Ja- gegen 242 Nein-Stimmen."
+    },
+    {
+      "id": "VY9G2VmAe4s-A0014",
+      "videoId": "VY9G2VmAe4s",
+      "chapter": 8,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Im Werbeblock wird eine Forschungszulage von bis zu 4,2 Millionen Euro im Jahr für Unternehmen genannt.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Höchstzahl ist als erreichbare Obergrenze für anspruchsberechtigte kleine und mittlere Unternehmen unter den ab 2026 geltenden Voraussetzungen rechnerisch richtig: 35 Prozent von 12 Millionen Euro sind 4,2 Millionen Euro. Der reguläre Satz von 25 Prozent ergibt in demselben Rahmen bis zu 3 Millionen Euro. Ältere Jahre, die allgemeinen Anspruchsvoraussetzungen und mögliche Beihilfegrenzen sind getrennt zu betrachten; es ist keine pauschale Rückzahlung.",
+      "assessmentBasis": "[Kai] Abgleich lokaler Transkription des veröffentlichten Originalaudios mit dem Gesprächskontext und der zweiten automatischen Textfassung; keine vollständige audiovisuelle Sichtung. Sachquellen getrennt geprüft.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Neue eigene Paraphrase aus der unabhängig erschlossenen Originalfolge.",
+        "assessmentChange": "[Kai] 02.12.2026: Im zweiten Prüfstand neu aufgenommen; kein früheres Urteil ersetzt."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S022",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S023",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "VY9G2VmAe4s-O0016",
+          "startSeconds": 9336,
+          "endSeconds": 9344,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Eigenständiger Werbeblock im Original; keine sichere Einzelpersonenzuordnung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als Behauptung im Werbeblock erkennbar, unabhängig vom Interviewgast.",
+          "note": "Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-Audio, lokale Spracherkennung; sekundäres Transkript zur Kontrolle. YouTube hat dieselbe Gesamtlaufzeit; Bildabgleich offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "VY9G2VmAe4s-A0015",
+      "videoId": "VY9G2VmAe4s",
+      "chapter": 8,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Im Werbeblock wird eine Beantragung der Forschungszulage rückwirkend bis 2022 in Aussicht gestellt.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Noch nicht geprüft – Rückwirkung und Förderhöhe sind verschiedene Aussagen. Für frühere Aufwendungen gelten eigene Bemessungsgrenzen und die maßgebliche Festsetzungsfrist. Der Werbesatz nennt keine Anspruchsvoraussetzungen und kein konkretes Wirtschaftsjahr.",
+      "assessmentBasis": "[Kai] Abgleich lokaler Transkription des veröffentlichten Originalaudios mit dem Gesprächskontext und der zweiten automatischen Textfassung; keine vollständige audiovisuelle Sichtung. Sachquellen getrennt geprüft.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Neue eigene Paraphrase aus der unabhängig erschlossenen Originalfolge.",
+        "assessmentChange": "[Kai] 02.12.2026: Im zweiten Prüfstand neu aufgenommen; kein früheres Urteil ersetzt."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S024",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [
+        "BMF-Schreiben in der am Veröffentlichungsdatum geltenden Fassung auf den konkreten Zeitablauf für 2022 abgleichen."
+      ],
+      "occurrences": [
+        {
+          "id": "VY9G2VmAe4s-O0017",
+          "startSeconds": 9340,
+          "endSeconds": 9347,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Eigenständiger Werbeblock im Original; keine sichere Einzelpersonenzuordnung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als Behauptung im Werbeblock erkennbar, unabhängig vom Interviewgast.",
+          "note": "Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-Audio, lokale Spracherkennung; sekundäres Transkript zur Kontrolle. YouTube hat dieselbe Gesamtlaufzeit; Bildabgleich offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "VY9G2VmAe4s-A0016",
+      "videoId": "VY9G2VmAe4s",
+      "chapter": 9,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Nach Reichelts Einschätzung stelle eine Mehrheit der muslimischen Bevölkerung in Deutschland religiöse Regeln über staatliches Recht oder das Grundgesetz.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Noch nicht geprüft – die repräsentative MiD-Erhebung misst islamismusaffine Einstellungen anhand mehrerer Befragungsaussagen. Ihre Gruppenkategorien sind nicht ohne Weiteres dieselbe Messgröße wie die hier genannte Vorrangfrage. Eine persönliche Beobachtung belegt keinen Bevölkerungsanteil.",
+      "assessmentBasis": "[Kai] Abgleich lokaler Transkription des veröffentlichten Originalaudios mit dem Gesprächskontext und der zweiten automatischen Textfassung; keine vollständige audiovisuelle Sichtung. Sachquellen getrennt geprüft.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Neue eigene Paraphrase aus der unabhängig erschlossenen Originalfolge.",
+        "assessmentChange": "[Kai] 02.12.2026: Im zweiten Prüfstand neu aufgenommen; kein früheres Urteil ersetzt."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S004",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S005",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [
+        "Öffentliche Befragungsdaten mit konkretem, vergleichbarem Fragewortlaut und Bezugsgruppe auffinden und gewichten; keine Schätzung aus den Summenkategorien ableiten."
+      ],
+      "occurrences": [
+        {
+          "id": "VY9G2VmAe4s-O0018",
+          "startSeconds": 9427,
+          "endSeconds": 9458,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastbeitrag nach getrenntem automatischem Sprechertranskript und dem Gesprächszusammenhang; Stimme nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Aussage bzw. Einordnung des Gasts laut Textkontext; keine Zuschreibung an die Moderation.",
+          "note": "Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-Audio, lokale Spracherkennung; sekundäres Transkript zur Kontrolle. YouTube hat dieselbe Gesamtlaufzeit; Bildabgleich offen.",
+          "timeHistory": []
+        },
+        {
+          "id": "VY9G2VmAe4s-O0019",
+          "startSeconds": 9531,
+          "endSeconds": 9548,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastbeitrag nach getrenntem automatischem Sprechertranskript und dem Gesprächszusammenhang; Stimme nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Aussage bzw. Einordnung des Gasts laut Textkontext; keine Zuschreibung an die Moderation.",
+          "note": "Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-Audio, lokale Spracherkennung; sekundäres Transkript zur Kontrolle. YouTube hat dieselbe Gesamtlaufzeit; Bildabgleich offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Julian Reichelt",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Der Gast trägt den Sachkern vor; keine Zustimmung oder Ablehnung des Hosts für diese Einzelstelle unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "VY9G2VmAe4s-A0017",
+      "videoId": "VY9G2VmAe4s",
+      "chapter": 9,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Für den arabisch geprägten Islam gebe es nach Reichelts Aussage keine Trennung von Staat und Religion.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Noch nicht geprüft – die Aussage umfasst unklar religiöse Lehre und staatliche Praxis. Rechtsordnungen, Verfassungen und Auslegungen dürfen nicht über eine gemeinsame Sprache gleichgesetzt werden.",
+      "assessmentBasis": "[Kai] Abgleich lokaler Transkription des veröffentlichten Originalaudios mit dem Gesprächskontext und der zweiten automatischen Textfassung; keine vollständige audiovisuelle Sichtung. Sachquellen getrennt geprüft.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Neue eigene Paraphrase aus der unabhängig erschlossenen Originalfolge.",
+        "assessmentChange": "[Kai] 02.12.2026: Im zweiten Prüfstand neu aufgenommen; kein früheres Urteil ersetzt."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Aussagebezug und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [
+        "Abgrenzung im Original klären und mehrere arabischsprachige Rechtsordnungen anhand ihrer Verfassungen mit religiösen Positionen getrennt vergleichen."
+      ],
+      "occurrences": [
+        {
+          "id": "VY9G2VmAe4s-O0020",
+          "startSeconds": 9509,
+          "endSeconds": 9530,
           "precision": "Ungefähr",
           "speakerId": null,
           "candidateSpeakerId": "SP02",
