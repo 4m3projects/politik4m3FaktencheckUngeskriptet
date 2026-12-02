@@ -1,0 +1,55 @@
+# Kapitel 03: strukturierte Faktenprüfung
+
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Selektiver erster Teilbestand. Die übernommenen Fundstellen decken einzelne Abschnitte des 3:20:28 langen Originals ab, keine vollständigen Kapitel. Unbearbeitete Passagen sind nicht im Nenner enthalten; die Gesamtampel bleibt nach den bestehenden Regeln unbewertet. Die Zeitmarken sind Näherungen aus der gleich langen Podcastfassung und den abgeglichenen Texthinweisen.
+
+[Kai] Nur die Originalfolge untersucht. YouTube-Metadaten, lokal maschinell erschlossene Abschnitte aus dem veröffentlichten Herausgeberaudio und ein separates sprecherbeschriftetes automatisches Transkript abgeglichen. Eigene Suchläufe in der Ungeskriptet-Wissensdatenbank zu Befragung, Freiheitsforderungen, Steinmeier und Stahl; keine unmittelbar übertragbaren Treffer. Primärquellen unabhängig auf Sachkern und Grenzen geprüft. Kein persönlicher Hör- oder Bildabgleich und keine fremden Medien im Bericht.
+
+## VY9G2VmAe4s-A0003
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Mit Windrädern könne man keine Stahlwerke betreiben.
+
+Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [01:39:24–01:39:29](https://www.youtube.com/watch?v=VY9G2VmAe4s&t=5964s) · nicht bestaetigt; Kandidat: Julian Reichelt · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastbeitrag nach getrenntem automatischem Sprechertranskript und dem Gesprächszusammenhang; Stimme nicht akustisch bestätigt.
+
+Grundlage des Aussagebezugs: Eigene Aussage bzw. Einordnung des Gasts laut Textkontext; keine Zuschreibung an die Moderation.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.
+
+Zeitgrundlage: Herausgeber-Audio, lokale Spracherkennung; sekundäres Transkript zur Kontrolle. YouTube hat dieselbe Gesamtlaufzeit; Bildabgleich offen.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Noch nicht geprüft – Salzgitter dokumentiert Windstrom für die Wasserstoffgewinnung am Stahlstandort. Das belegt einen Teilprozess, aber nicht die durchgehende alleinige Versorgung eines Werks. Die pauschale Formulierung legt die technische Systemgrenze nicht fest.
+
+Grundlage der Bewertung: [Kai] Lokale Spracherkennung der Original-Podcastdatei mit dem getrennten Sprechertranskript abgeglichen; Sachquellen separat gelesen. Keine akustische Identitätsprüfung.
+
+Uebernahme: Eigene Paraphrase aus ausgewählter Originalpassage.
+
+Bewertungsuebergang: [Kai] 02.12.2026: Erster unabhängiger Quellenabgleich; kein bestehendes Urteil ersetzt.
+
+### Zugeordnete Quellen
+
+- [Originalton aus dem RSS-Angebot des Herausgebers](https://traffic.megaphone.fm/UNGESKRIPTETMEDIAGMBH4441411523.mp3) · Datei aus dem Episodeneintrag des Herausgeber-Feeds. Lokal und abschnittsweise per Whisper erschlossen. Laufzeit 3:20:28. Mindestens drei Zeitanker gegen das sprecherbeschriftete Transkript geprüft; Angaben sind Näherungen.
+  Quellenzugriff am 2026-12-02. [Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft. Grundlage und Grenze siehe Begründung.
+
+- [Sprecherbeschriftetes automatisches Podcasttranskript](https://podcasts.happyscribe.com/de/ungeskriptet-der-meinungsfreiheit-verpflichtet/350-unser-blinder-gehorsam-wird-uns-umbringen-julian-reichelt) · Automatische Transkription als zweite Textfassung, Sprecherzuordnung anhand der Gesprächsrolle. Die Kopfzeit eines langen Gesprächsbeitrags ist nicht der Beginn der einzelnen Aussage.
+  Quellenzugriff am 2026-12-02. [Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft. Grundlage und Grenze siehe Begründung.
+
+- [Salzgitter AG: Windwasserstoff-Projekt in Betrieb genommen](https://www.salzgitter-ag.com/de/newsroom/pressemeldungen/details/windwasserstoff-salzgitter-windh2-ein-wichtiger-schritt-auf-dem-weg-zur-dekarbonisierung-der-stahlindustrie-14823.html) · Betreiberbericht zur Elektrolyse mit Windstrom am Stahlstandort, keine Vollversorgung des Werks.
+  Quellenzugriff am 2026-12-02. [Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft. Grundlage und Grenze siehe Begründung.
+
+### Offene Fragen und Unsicherheiten
+
+- Versorgungsart und Anlagengrenze im Gespräch prüfen sowie netzgekoppelte Betriebskonzepte und die Rolle von Windenergie für konkrete Stahlprozesse getrennt recherchieren.
+
+[Uebersicht und Statistik](../README.md) · [Migrationsvergleich](../migration.md)
