@@ -1,0 +1,103 @@
+# Kapitel 04: strukturierte Faktenprüfung
+
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Selektiver erster Teilbestand. Die übernommenen Fundstellen decken einzelne Abschnitte des 3:20:28 langen Originals ab, keine vollständigen Kapitel. Unbearbeitete Passagen sind nicht im Nenner enthalten; die Gesamtampel bleibt nach den bestehenden Regeln unbewertet. Die Zeitmarken sind Näherungen aus der gleich langen Podcastfassung und den abgeglichenen Texthinweisen.
+
+[Kai] Nur die Originalfolge untersucht. YouTube-Metadaten, lokal maschinell erschlossene Abschnitte aus dem veröffentlichten Herausgeberaudio und ein separates sprecherbeschriftetes automatisches Transkript abgeglichen. Eigene Suchläufe in der Ungeskriptet-Wissensdatenbank zu Befragung, Freiheitsforderungen, Steinmeier und Stahl; keine unmittelbar übertragbaren Treffer. Primärquellen unabhängig auf Sachkern und Grenzen geprüft. Kein persönlicher Hör- oder Bildabgleich und keine fremden Medien im Bericht.
+
+## VY9G2VmAe4s-A0004
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Reichelt gibt Steinmeiers Äußerung wieder, dem Spaziergang sei seine Unschuld verloren gegangen.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [01:44:04–01:44:08](https://www.youtube.com/watch?v=VY9G2VmAe4s&t=6244s) · nicht bestaetigt; Kandidat: Julian Reichelt · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastbeitrag nach getrenntem automatischem Sprechertranskript und dem Gesprächszusammenhang; Stimme nicht akustisch bestätigt.
+
+Grundlage des Aussagebezugs: Eigene Aussage bzw. Einordnung des Gasts laut Textkontext; keine Zuschreibung an die Moderation.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.
+
+Zeitgrundlage: Herausgeber-Audio, lokale Spracherkennung; sekundäres Transkript zur Kontrolle. YouTube hat dieselbe Gesamtlaufzeit; Bildabgleich offen.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Der veröffentlichte Wortlaut der Rede vom 24. Januar 2022 bestätigt den zitierten Satz. Steinmeier sprach bei einer Gesprächsrunde über Hass und Gewalt während der Pandemie und erklärte unmittelbar, welche Vorfälle im Umfeld der damaligen Proteste er meinte. Der anschließende private Spaziergang, den Reichelt anführt, ist nicht Inhalt des Satzes.
+
+Grundlage der Bewertung: [Kai] Lokale Spracherkennung der Original-Podcastdatei mit dem getrennten Sprechertranskript abgeglichen; Sachquellen separat gelesen. Keine akustische Identitätsprüfung.
+
+Uebernahme: Eigene Paraphrase aus ausgewählter Originalpassage.
+
+Bewertungsuebergang: [Kai] 02.12.2026: Erster unabhängiger Quellenabgleich; kein bestehendes Urteil ersetzt.
+
+### Zugeordnete Quellen
+
+- [Originalton aus dem RSS-Angebot des Herausgebers](https://traffic.megaphone.fm/UNGESKRIPTETMEDIAGMBH4441411523.mp3) · Datei aus dem Episodeneintrag des Herausgeber-Feeds. Lokal und abschnittsweise per Whisper erschlossen. Laufzeit 3:20:28. Mindestens drei Zeitanker gegen das sprecherbeschriftete Transkript geprüft; Angaben sind Näherungen.
+  Quellenzugriff am 2026-12-02. [Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft. Grundlage und Grenze siehe Begründung.
+
+- [Sprecherbeschriftetes automatisches Podcasttranskript](https://podcasts.happyscribe.com/de/ungeskriptet-der-meinungsfreiheit-verpflichtet/350-unser-blinder-gehorsam-wird-uns-umbringen-julian-reichelt) · Automatische Transkription als zweite Textfassung, Sprecherzuordnung anhand der Gesprächsrolle. Die Kopfzeit eines langen Gesprächsbeitrags ist nicht der Beginn der einzelnen Aussage.
+  Quellenzugriff am 2026-12-02. [Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft. Grundlage und Grenze siehe Begründung.
+
+- [Amtlicher Redetext: Frank-Walter Steinmeier am 24. Januar 2022](https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/bulletin/rede-von-bundespraesident-dr-frank-walter-steinmeier-2002382) · Der Auftakt verwendet den Ausdruck Spaziergang im Kontext von Corona-Protesten, Drohungen und Gewalt; kein Verbot privater Spaziergänge.
+  Quellenzugriff am 2026-12-02. [Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft. Grundlage und Grenze siehe Begründung.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## VY9G2VmAe4s-A0005
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Reichelt verbindet Steinmeiers Aussage über den Spaziergang direkt mit einem privaten Spaziergang mit der Ehefrau.
+
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [01:44:05–01:44:22](https://www.youtube.com/watch?v=VY9G2VmAe4s&t=6245s) · nicht bestaetigt; Kandidat: Julian Reichelt · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastbeitrag nach getrenntem automatischem Sprechertranskript und dem Gesprächszusammenhang; Stimme nicht akustisch bestätigt.
+
+Grundlage des Aussagebezugs: Eigene Aussage bzw. Einordnung des Gasts laut Textkontext; keine Zuschreibung an die Moderation.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.
+
+Zeitgrundlage: Herausgeber-Audio, lokale Spracherkennung; sekundäres Transkript zur Kontrolle. YouTube hat dieselbe Gesamtlaufzeit; Bildabgleich offen.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Der Redetext meint keine gewöhnlichen privaten Spaziergänge. Der Auftakt bezieht sich auf damalige Corona-Proteste, Bedrohungen und Übergriffe. Die direkte Gegenüberstellung lässt den Protestbezug weg und legt einen anderen Bezugsgegenstand nahe. Sie ist nicht als ausdrückliches Zitat eines angeblichen Spazierverbots zu lesen. Ob am konkreten Wohnort ein privater Spaziergang unter eine zeitlich und örtlich bestimmte Regel fiel, ist eine andere Frage; aus dieser Rede lässt sich das nicht ableiten.
+
+Grundlage der Bewertung: [Kai] Lokale Spracherkennung der Original-Podcastdatei mit dem getrennten Sprechertranskript abgeglichen; Sachquellen separat gelesen. Keine akustische Identitätsprüfung.
+
+Uebernahme: Eigene Paraphrase aus ausgewählter Originalpassage.
+
+Bewertungsuebergang: [Kai] 02.12.2026: Erster unabhängiger Quellenabgleich; kein bestehendes Urteil ersetzt.
+
+### Zugeordnete Quellen
+
+- [Originalton aus dem RSS-Angebot des Herausgebers](https://traffic.megaphone.fm/UNGESKRIPTETMEDIAGMBH4441411523.mp3) · Datei aus dem Episodeneintrag des Herausgeber-Feeds. Lokal und abschnittsweise per Whisper erschlossen. Laufzeit 3:20:28. Mindestens drei Zeitanker gegen das sprecherbeschriftete Transkript geprüft; Angaben sind Näherungen.
+  Quellenzugriff am 2026-12-02. [Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft. Grundlage und Grenze siehe Begründung.
+
+- [Sprecherbeschriftetes automatisches Podcasttranskript](https://podcasts.happyscribe.com/de/ungeskriptet-der-meinungsfreiheit-verpflichtet/350-unser-blinder-gehorsam-wird-uns-umbringen-julian-reichelt) · Automatische Transkription als zweite Textfassung, Sprecherzuordnung anhand der Gesprächsrolle. Die Kopfzeit eines langen Gesprächsbeitrags ist nicht der Beginn der einzelnen Aussage.
+  Quellenzugriff am 2026-12-02. [Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft. Grundlage und Grenze siehe Begründung.
+
+- [Amtlicher Redetext: Frank-Walter Steinmeier am 24. Januar 2022](https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/bulletin/rede-von-bundespraesident-dr-frank-walter-steinmeier-2002382) · Der Auftakt verwendet den Ausdruck Spaziergang im Kontext von Corona-Protesten, Drohungen und Gewalt; kein Verbot privater Spaziergänge.
+  Quellenzugriff am 2026-12-02. [Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft. Grundlage und Grenze siehe Begründung.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+[Uebersicht und Statistik](../README.md) · [Migrationsvergleich](../migration.md)

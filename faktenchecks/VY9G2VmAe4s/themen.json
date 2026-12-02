@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "videoId": "VY9G2VmAe4s",
+  "basis": "[Kai] Aus den erfassten Originalstellen; Teilbestand.",
+  "topics": [
+    {
+      "topic": "religion",
+      "relevance": "Behandelt",
+      "basis": "In einer zugeordneten Originalstelle behandelt; keine Hochrechnung.",
+      "segments": []
+    },
+    {
+      "topic": "geschichte",
+      "relevance": "Behandelt",
+      "basis": "In einer zugeordneten Originalstelle behandelt; keine Hochrechnung.",
+      "segments": []
+    },
+    {
+      "topic": "energie",
+      "relevance": "Behandelt",
+      "basis": "In einer zugeordneten Originalstelle behandelt; keine Hochrechnung.",
+      "segments": []
+    },
+    {
+      "topic": "corona",
+      "relevance": "Behandelt",
+      "basis": "In einer zugeordneten Originalstelle behandelt; keine Hochrechnung.",
+      "segments": []
+    }
+  ],
+  "claims": [
+    {
+      "claimId": "VY9G2VmAe4s-A0001",
+      "topics": [
+        "religion"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0002",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0003",
+      "topics": [
+        "energie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0004",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0005",
+      "topics": [
+        "corona"
+      ]
+    }
+  ]
+}

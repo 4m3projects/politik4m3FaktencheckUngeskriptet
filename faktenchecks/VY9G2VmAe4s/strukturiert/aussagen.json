@@ -1,0 +1,413 @@
+{
+  "schemaVersion": 2,
+  "scope": {
+    "kind": "Teilbestand",
+    "videoId": "VY9G2VmAe4s",
+    "videoUrl": "https://www.youtube.com/watch?v=VY9G2VmAe4s",
+    "durationSeconds": 12028,
+    "asOf": "2026-12-02",
+    "baselineCommit": null,
+    "selectedLegacyIds": [],
+    "totalLegacyPoints": 0,
+    "unmigratedLegacyPoints": 0,
+    "researchNote": "[Kai] Nur die Originalfolge untersucht. YouTube-Metadaten, lokal maschinell erschlossene Abschnitte aus dem veröffentlichten Herausgeberaudio und ein separates sprecherbeschriftetes automatisches Transkript abgeglichen. Eigene Suchläufe in der Ungeskriptet-Wissensdatenbank zu Befragung, Freiheitsforderungen, Steinmeier und Stahl; keine unmittelbar übertragbaren Treffer. Primärquellen unabhängig auf Sachkern und Grenzen geprüft. Kein persönlicher Hör- oder Bildabgleich und keine fremden Medien im Bericht.",
+    "coverageNote": "Selektiver erster Teilbestand. Die übernommenen Fundstellen decken einzelne Abschnitte des 3:20:28 langen Originals ab, keine vollständigen Kapitel. Unbearbeitete Passagen sind nicht im Nenner enthalten; die Gesamtampel bleibt nach den bestehenden Regeln unbewertet. Die Zeitmarken sind Näherungen aus der gleich langen Podcastfassung und den abgeglichenen Texthinweisen."
+  },
+  "legacyPoints": [],
+  "sources": [
+    {
+      "id": "S001",
+      "title": "Originalfolge von {ungeskriptet}",
+      "url": "https://www.youtube.com/watch?v=VY9G2VmAe4s",
+      "details": "Originalseiten-Metadaten: Titel, Veröffentlichungsdatum und Laufzeit 3:20:28; keine vollständige audiovisuelle Sichtung.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft."
+    },
+    {
+      "id": "S002",
+      "title": "Originalton aus dem RSS-Angebot des Herausgebers",
+      "url": "https://traffic.megaphone.fm/UNGESKRIPTETMEDIAGMBH4441411523.mp3",
+      "details": "Datei aus dem Episodeneintrag des Herausgeber-Feeds. Lokal und abschnittsweise per Whisper erschlossen. Laufzeit 3:20:28. Mindestens drei Zeitanker gegen das sprecherbeschriftete Transkript geprüft; Angaben sind Näherungen.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft."
+    },
+    {
+      "id": "S003",
+      "title": "Sprecherbeschriftetes automatisches Podcasttranskript",
+      "url": "https://podcasts.happyscribe.com/de/ungeskriptet-der-meinungsfreiheit-verpflichtet/350-unser-blinder-gehorsam-wird-uns-umbringen-julian-reichelt",
+      "details": "Automatische Transkription als zweite Textfassung, Sprecherzuordnung anhand der Gesprächsrolle. Die Kopfzeit eines langen Gesprächsbeitrags ist nicht der Beginn der einzelnen Aussage.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft."
+    },
+    {
+      "id": "S004",
+      "title": "Wetzels und Brettfeld: MiD 2021–2025, Vortragsfolien September 2026",
+      "url": "https://www.jura.uni-hamburg.de/die-fakultaet/professuren/kriminologie/media/wetzels-brettfeld-jgt-2026-vortrag-26-9-26.pdf#page=13",
+      "details": "Altersdiagramm mit gewichteten Untergruppenwerten: 2025 11,5 % manifest islamismusaffin, 33,6 % offen; 2023 17,8 % und 29,0 %.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft."
+    },
+    {
+      "id": "S005",
+      "title": "MOTRA-Monitor 2024/25: Menschen in Deutschland 2021 bis 2025",
+      "url": "https://www.jura.uni-hamburg.de/media/die-fakultaet/aktuelles/motra-monitor-2024-25-buch-kemmesies-et-al-2026.pdf#page=122",
+      "details": "Forschungsbericht zu Erhebung und Operationalisierung. Geschätzte Einstellungsgruppen, keine Personenregistrierung.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft."
+    },
+    {
+      "id": "S006",
+      "title": "Deutscher Bundestag: Die Grundrechte des deutschen Volkes von 1848",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/1848-12-21-grundrechte-584354",
+      "details": "Archivbeitrag mit Dokumentation der Freiheitsforderungen in deutschen Einzelstaaten im März 1848 und des Grundrechtekatalogs der Nationalversammlung.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft."
+    },
+    {
+      "id": "S007",
+      "title": "Amtlicher Redetext: Frank-Walter Steinmeier am 24. Januar 2022",
+      "url": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/bulletin/rede-von-bundespraesident-dr-frank-walter-steinmeier-2002382",
+      "details": "Der Auftakt verwendet den Ausdruck Spaziergang im Kontext von Corona-Protesten, Drohungen und Gewalt; kein Verbot privater Spaziergänge.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft."
+    },
+    {
+      "id": "S008",
+      "title": "Salzgitter AG: Windwasserstoff-Projekt in Betrieb genommen",
+      "url": "https://www.salzgitter-ag.com/de/newsroom/pressemeldungen/details/windwasserstoff-salzgitter-windh2-ein-wichtiger-schritt-auf-dem-weg-zur-dekarbonisierung-der-stahlindustrie-14823.html",
+      "details": "Betreiberbericht zur Elektrolyse mit Windstrom am Stahlstandort, keine Vollversorgung des Werks.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft."
+    }
+  ],
+  "speakers": [
+    {
+      "id": "SP01",
+      "name": "Ben Berndt",
+      "videoRole": "Host",
+      "identityBasis": "Herausgeber und Gesprächsrolle; einzelne Stimme nicht akustisch geprüft."
+    },
+    {
+      "id": "SP02",
+      "name": "Julian Reichelt",
+      "videoRole": "Interviewgast",
+      "identityBasis": "Originalbeschreibung und Sprecherrolle in den Transkriptfassungen; nicht akustisch identifiziert."
+    }
+  ],
+  "claims": [
+    {
+      "id": "VY9G2VmAe4s-A0001",
+      "videoId": "VY9G2VmAe4s",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Fast die Hälfte der in Deutschland lebenden Musliminnen und Muslime unter 40 seien laut BKA-Umfragen Islamisten.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die Größenordnung lässt sich für zwei zusammengezählte Einstellungsgruppen nachvollziehen, nicht für die Bezeichnung aller Personen als Islamisten. Die MiD-Autoren berichten 2025 für muslimische Befragte von 18 bis 39 Jahren gewichtet 11,5 % manifest islamismusaffin und 33,6 % offen für islamistische Ideologien (zusammen 45,1 %). 2023 waren es 17,8 % und 29,0 % (zusammen 46,8 %). Die Kategorien beruhen auf Befragungsantworten und sind voneinander getrennt; nicht einmal die engere Kategorie ist eine amtliche Einstufung einzelner Menschen. Minderjährige gehören nicht zur ausgewiesenen Altersgruppe. Reichelt nennt keinen konkreten Bericht oder Jahrgang; die MiD-Auswertung ist eine passende Vergleichsquelle, nicht die sicher identifizierte Referenz.",
+      "shortReason": "2025 waren bei den muslimischen Befragten von 18 bis 39 Jahren 11,5 % manifest islamismusaffin und weitere 33,6 % offen für islamistische Ideologien.",
+      "assessmentBasis": "[Kai] Lokale Spracherkennung der Original-Podcastdatei mit dem getrennten Sprechertranskript abgeglichen; Sachquellen separat gelesen. Keine akustische Identitätsprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase aus ausgewählter Originalpassage.",
+        "assessmentChange": "[Kai] 02.12.2026: Erster unabhängiger Quellenabgleich; kein bestehendes Urteil ersetzt."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Grundlage und Grenze siehe Begründung."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Grundlage und Grenze siehe Begründung."
+        },
+        {
+          "sourceId": "S004",
+          "note": "Grundlage und Grenze siehe Begründung."
+        },
+        {
+          "sourceId": "S005",
+          "note": "Grundlage und Grenze siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "VY9G2VmAe4s-O0001",
+          "startSeconds": 598,
+          "endSeconds": 610,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastbeitrag nach getrenntem automatischem Sprechertranskript und dem Gesprächszusammenhang; Stimme nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Aussage bzw. Einordnung des Gasts laut Textkontext; keine Zuschreibung an die Moderation.",
+          "note": "Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-Audio, lokale Spracherkennung; sekundäres Transkript zur Kontrolle. YouTube hat dieselbe Gesamtlaufzeit; Bildabgleich offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Julian Reichelt",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Der Gast trägt den Sachkern vor; keine Zustimmung oder Ablehnung des Hosts für diese Einzelstelle unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "VY9G2VmAe4s-A0002",
+      "videoId": "VY9G2VmAe4s",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Nur Ostdeutsche hätten in der deutschen Geschichte Freiheit eingefordert; Reichelt räumt unmittelbar danach historische Ausnahmen ein.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die Forderung nach Freiheitsrechten ist nicht auf die DDR-Opposition begrenzt. Der Bundestag dokumentiert Freiheitsforderungen in deutschen Einzelstaaten 1848 und die Verabschiedung eines Grundrechtekatalogs durch die Frankfurter Nationalversammlung. Im Gespräch nennt Reichelt selbst als Ausnahme die Novemberrevolution und markiert die Aussage als Vereinfachung. Deshalb richtet sich die Einordnung gegen die historische Verallgemeinerung, nicht gegen die besondere Rolle ostdeutscher Bürgerinnen und Bürger 1989. Das Einfordern von Rechten ist nicht mit der erfolgreichen Beendigung einer Diktatur gleichzusetzen.",
+      "shortReason": "Schon 1848 wurden in deutschen Einzelstaaten Grund- und Freiheitsrechte gefordert.",
+      "assessmentBasis": "[Kai] Lokale Spracherkennung der Original-Podcastdatei mit dem getrennten Sprechertranskript abgeglichen; Sachquellen separat gelesen. Keine akustische Identitätsprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase aus ausgewählter Originalpassage.",
+        "assessmentChange": "[Kai] 02.12.2026: Erster unabhängiger Quellenabgleich; kein bestehendes Urteil ersetzt."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Grundlage und Grenze siehe Begründung."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Grundlage und Grenze siehe Begründung."
+        },
+        {
+          "sourceId": "S006",
+          "note": "Grundlage und Grenze siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "VY9G2VmAe4s-O0002",
+          "startSeconds": 4990,
+          "endSeconds": 5036,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastbeitrag nach getrenntem automatischem Sprechertranskript und dem Gesprächszusammenhang; Stimme nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Aussage bzw. Einordnung des Gasts laut Textkontext; keine Zuschreibung an die Moderation.",
+          "note": "Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-Audio, lokale Spracherkennung; sekundäres Transkript zur Kontrolle. YouTube hat dieselbe Gesamtlaufzeit; Bildabgleich offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Julian Reichelt",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Der Gast trägt den Sachkern vor; keine Zustimmung oder Ablehnung des Hosts für diese Einzelstelle unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "VY9G2VmAe4s-A0003",
+      "videoId": "VY9G2VmAe4s",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Mit Windrädern könne man keine Stahlwerke betreiben.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Noch nicht geprüft – Salzgitter dokumentiert Windstrom für die Wasserstoffgewinnung am Stahlstandort. Das belegt einen Teilprozess, aber nicht die durchgehende alleinige Versorgung eines Werks. Die pauschale Formulierung legt die technische Systemgrenze nicht fest.",
+      "assessmentBasis": "[Kai] Lokale Spracherkennung der Original-Podcastdatei mit dem getrennten Sprechertranskript abgeglichen; Sachquellen separat gelesen. Keine akustische Identitätsprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase aus ausgewählter Originalpassage.",
+        "assessmentChange": "[Kai] 02.12.2026: Erster unabhängiger Quellenabgleich; kein bestehendes Urteil ersetzt."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Grundlage und Grenze siehe Begründung."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Grundlage und Grenze siehe Begründung."
+        },
+        {
+          "sourceId": "S008",
+          "note": "Grundlage und Grenze siehe Begründung."
+        }
+      ],
+      "openQuestions": [
+        "Versorgungsart und Anlagengrenze im Gespräch prüfen sowie netzgekoppelte Betriebskonzepte und die Rolle von Windenergie für konkrete Stahlprozesse getrennt recherchieren."
+      ],
+      "occurrences": [
+        {
+          "id": "VY9G2VmAe4s-O0003",
+          "startSeconds": 5964,
+          "endSeconds": 5969,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastbeitrag nach getrenntem automatischem Sprechertranskript und dem Gesprächszusammenhang; Stimme nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Aussage bzw. Einordnung des Gasts laut Textkontext; keine Zuschreibung an die Moderation.",
+          "note": "Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-Audio, lokale Spracherkennung; sekundäres Transkript zur Kontrolle. YouTube hat dieselbe Gesamtlaufzeit; Bildabgleich offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Julian Reichelt",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Der Gast trägt den Sachkern vor; keine Zustimmung oder Ablehnung des Hosts für diese Einzelstelle unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "VY9G2VmAe4s-A0004",
+      "videoId": "VY9G2VmAe4s",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Reichelt gibt Steinmeiers Äußerung wieder, dem Spaziergang sei seine Unschuld verloren gegangen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der veröffentlichte Wortlaut der Rede vom 24. Januar 2022 bestätigt den zitierten Satz. Steinmeier sprach bei einer Gesprächsrunde über Hass und Gewalt während der Pandemie und erklärte unmittelbar, welche Vorfälle im Umfeld der damaligen Proteste er meinte. Der anschließende private Spaziergang, den Reichelt anführt, ist nicht Inhalt des Satzes.",
+      "assessmentBasis": "[Kai] Lokale Spracherkennung der Original-Podcastdatei mit dem getrennten Sprechertranskript abgeglichen; Sachquellen separat gelesen. Keine akustische Identitätsprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase aus ausgewählter Originalpassage.",
+        "assessmentChange": "[Kai] 02.12.2026: Erster unabhängiger Quellenabgleich; kein bestehendes Urteil ersetzt."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Grundlage und Grenze siehe Begründung."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Grundlage und Grenze siehe Begründung."
+        },
+        {
+          "sourceId": "S007",
+          "note": "Grundlage und Grenze siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "VY9G2VmAe4s-O0004",
+          "startSeconds": 6244,
+          "endSeconds": 6248,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastbeitrag nach getrenntem automatischem Sprechertranskript und dem Gesprächszusammenhang; Stimme nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Aussage bzw. Einordnung des Gasts laut Textkontext; keine Zuschreibung an die Moderation.",
+          "note": "Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-Audio, lokale Spracherkennung; sekundäres Transkript zur Kontrolle. YouTube hat dieselbe Gesamtlaufzeit; Bildabgleich offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Julian Reichelt",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Der Gast trägt den Sachkern vor; keine Zustimmung oder Ablehnung des Hosts für diese Einzelstelle unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "VY9G2VmAe4s-A0005",
+      "videoId": "VY9G2VmAe4s",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Reichelt verbindet Steinmeiers Aussage über den Spaziergang direkt mit einem privaten Spaziergang mit der Ehefrau.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Der Redetext meint keine gewöhnlichen privaten Spaziergänge. Der Auftakt bezieht sich auf damalige Corona-Proteste, Bedrohungen und Übergriffe. Die direkte Gegenüberstellung lässt den Protestbezug weg und legt einen anderen Bezugsgegenstand nahe. Sie ist nicht als ausdrückliches Zitat eines angeblichen Spazierverbots zu lesen. Ob am konkreten Wohnort ein privater Spaziergang unter eine zeitlich und örtlich bestimmte Regel fiel, ist eine andere Frage; aus dieser Rede lässt sich das nicht ableiten.",
+      "shortReason": "Steinmeier sprach über Drohungen und Gewalt im Zusammenhang mit Corona-Protesten, nicht über private Spaziergänge.",
+      "assessmentBasis": "[Kai] Lokale Spracherkennung der Original-Podcastdatei mit dem getrennten Sprechertranskript abgeglichen; Sachquellen separat gelesen. Keine akustische Identitätsprüfung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase aus ausgewählter Originalpassage.",
+        "assessmentChange": "[Kai] 02.12.2026: Erster unabhängiger Quellenabgleich; kein bestehendes Urteil ersetzt."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Grundlage und Grenze siehe Begründung."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Grundlage und Grenze siehe Begründung."
+        },
+        {
+          "sourceId": "S007",
+          "note": "Grundlage und Grenze siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "VY9G2VmAe4s-O0005",
+          "startSeconds": 6245,
+          "endSeconds": 6262,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastbeitrag nach getrenntem automatischem Sprechertranskript und dem Gesprächszusammenhang; Stimme nicht akustisch bestätigt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Aussage bzw. Einordnung des Gasts laut Textkontext; keine Zuschreibung an die Moderation.",
+          "note": "Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-Audio, lokale Spracherkennung; sekundäres Transkript zur Kontrolle. YouTube hat dieselbe Gesamtlaufzeit; Bildabgleich offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Julian Reichelt",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Der Gast trägt den Sachkern vor; keine Zustimmung oder Ablehnung des Hosts für diese Einzelstelle unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    }
+  ]
+}
