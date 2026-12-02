@@ -1,0 +1,471 @@
+{
+  "schemaVersion": 2,
+  "scope": {
+    "kind": "Teilbestand",
+    "videoId": "qY9dSadh6_M",
+    "videoUrl": "https://www.youtube.com/watch?v=qY9dSadh6_M",
+    "durationSeconds": 11268,
+    "asOf": "2026-12-02",
+    "baselineCommit": null,
+    "selectedLegacyIds": [],
+    "totalLegacyPoints": 0,
+    "unmigratedLegacyPoints": 0,
+    "researchNote": "[Kai] YouTube-Metadaten gegen den Originalton des Herausgebers abgeglichen. Die ausgewählten Stellen wurden mit lokaler deutscher Whisper-Transkription (Modell base) erschlossen. Sprechrollen aus dem Gesprächskontext; keine personenbezogene Stimmerkennung. Betreiberchronik, Bibeltext, zeitgenössische Lokalberichte und Eigendarstellung nach ihrem jeweiligen Beweiswert getrennt. Wissenssuche im Ungeskriptet-Projekt zu Strandcafé Wanner, Jakobsweg und Children Smile ohne unmittelbar übertragbaren Treffer.",
+    "coverageNote": "Selektiver Teilbestand, keine vollständige Prüfung der Folge. Die Verteilungsleiste zählt nur die erfassten Aussagen. Persönliche Erinnerungen und Glaubenserfahrungen werden nicht als objektiv bewiesene Tatsachen oder als Falschaussagen gewertet."
+  },
+  "legacyPoints": [],
+  "sources": [
+    {
+      "id": "S001",
+      "title": "Originalfolge von {ungeskriptet}",
+      "url": "https://www.youtube.com/watch?v=qY9dSadh6_M",
+      "details": "Videotitel, Veröffentlichungsdatum, Laufzeit 3:07:48, Beschreibung und Kapitelmarken. Die Beschreibung ist nicht automatisch dem Gast zuzurechnen.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft."
+    },
+    {
+      "id": "S002",
+      "title": "Herausgeber-Audio der Folge 359",
+      "url": "https://traffic.megaphone.fm/UNGESKRIPTETMEDIAGMBH9191162507.mp3",
+      "details": "Datei aus dem Episodeneintrag des Podcast-Feeds. Lokal abschnittsweise per Whisper erschlossen. Audiolänge 3:07:48; auch YouTube gibt 3:07:48 an.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft."
+    },
+    {
+      "id": "S003",
+      "title": "Gutmann am Dutzendteich: Geschichte des Standorts",
+      "url": "https://www.gutmann-am-dutzendteich.de/aktuelles/2-uncategorised.html",
+      "details": "Betreiberchronik: Das ehemalige Café Wanner wurde 2005 von der Stadt Nürnberg erworben. Keine Angabe zum Ende von Fusaros Pacht.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft."
+    },
+    {
+      "id": "S004",
+      "title": "Nordbayern: Die Rettung kam aus der Bibel",
+      "url": "https://www.nordbayern.de/nuernberg/die-rettung-kam-aus-der-bibel-1.8898712",
+      "details": "Vor-Ort-Reportage vom 13.05.2019. Nennt Fusaro als früheren Wirt des Strandcafés Wanner am Dutzendteich und gibt zehn Jahre an; kein Pachtvertrag.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft."
+    },
+    {
+      "id": "S005",
+      "title": "Curt: Zabo Linde",
+      "url": "https://www.curt.de/inhalt/artikel/195/74/",
+      "details": "Lokalbericht aus dem März 2018: Fusaro war früher Wirt des Strandhauses; der Bericht trennt diese frühere Tätigkeit vom Ende des damaligen Strandhausbetriebs.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft."
+    },
+    {
+      "id": "S006",
+      "title": "Fusaro: Vita und eigene Projektangaben",
+      "url": "https://www.pino-fusaro.com/",
+      "details": "Selbstdarstellung: Gründung von Children Smile zusammen mit Ralf Bauer im Jahr 2001; erste Pilgerreise 2007 mit 2.700 km. Keine unabhängigen Gründungs- oder Reisedokumente.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft."
+    },
+    {
+      "id": "S007",
+      "title": "adeo Verlag: Frühjahrsvorschau 2020",
+      "url": "https://www.scm-mediengruppe.de/app/uploads/2020/05/adeo_Gesamtvorschau_F2020_Screen_Einzelseiten.pdf#page=6",
+      "details": "Die Verlagsvorschau nennt Ralf Bauer als Mitgründer, aber kein Gründungsjahr; für den Pilgerweg nennt sie 3.000 km. Keine unabhängigen Register- oder Routendaten.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft."
+    },
+    {
+      "id": "S008",
+      "title": "Deutsche Bibelgesellschaft: Jeremia 30 (Lutherbibel 2017)",
+      "url": "https://www.die-bibel.de/bibel/LU17/JER.30",
+      "details": "Verse 3–4, 7, 10–14 und 17: Israel und Juda, Jakob/Israel, Rettung und Heilung von Wunden. Belegt den Text, nicht persönliche Erlebnisse oder eine medizinische Wirkung.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "[Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft."
+    }
+  ],
+  "speakers": [
+    {
+      "id": "SP01",
+      "name": "Ben Berndt",
+      "videoRole": "Host",
+      "identityBasis": "Herausgeber und Gesprächsrolle."
+    },
+    {
+      "id": "SP02",
+      "name": "Giuseppe Pino Fusaro",
+      "videoRole": "Interviewgast",
+      "identityBasis": "Die Originalbeschreibung nennt ihn als Gast. Die Zuordnung einzelner Passagen folgt dem Wechsel aus Rückfrage und autobiografischer Antwort."
+    }
+  ],
+  "claims": [
+    {
+      "id": "qY9dSadh6_M-A0001",
+      "videoId": "qY9dSadh6_M",
+      "chapter": 7,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Fusaro datiert den Beginn von Children Smile mit Ralf Bauer im Gespräch ungefähr auf 1998.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Seine eigene Website nennt für die Gründung mit Bauer 2001. Die Verlagsvorschau nennt beide als Gründer, aber kein Gründungsjahr. Der Unterschied kann verschiedene Schritte einer Initiative bezeichnen. Ein formelles Gründungsjahr ist dadurch nicht nachgewiesen.",
+      "assessmentBasis": "[Kai] Stelle im lokal transkribierten Original-Podcast und Sachquellen abgeglichen. Keine schnitt- oder wortgenaue Wiedergabe.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase aus ausgewählter Originalpassage.",
+        "assessmentChange": "[Kai] 02.12.2026: Erster Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Grundlage und Grenze siehe Begründung."
+        },
+        {
+          "sourceId": "S006",
+          "note": "Grundlage und Grenze siehe Begründung."
+        },
+        {
+          "sourceId": "S007",
+          "note": "Grundlage und Grenze siehe Begründung."
+        }
+      ],
+      "openQuestions": [
+        "Damals erschienene Vereinsunterlagen oder eine datierte Erklärung eines weiteren Mitgründers finden. Beginn der Arbeit und formelle Gründung unterscheiden."
+      ],
+      "occurrences": [
+        {
+          "id": "qY9dSadh6_M-O0001",
+          "startSeconds": 6750,
+          "endSeconds": 6758,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Autobiografische Antwort des Gasts laut Fragen und Antwortkontext; personenspezifischer Stimm- und Bildabgleich offen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Aussage des Gasts im jeweiligen Gesprächszusammenhang.",
+          "note": "Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-Audio, lokale Spracherkennung; Podcast und YouTube gleiche Gesamtlaufzeit. Einzelner Bildabgleich offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Giuseppe Pino Fusaro",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Der Gast schildert seinen eigenen Werdegang oder gibt Bibelinhalt wieder; keine inhaltliche Übernahme durch Moderation unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "qY9dSadh6_M-A0002",
+      "videoId": "qY9dSadh6_M",
+      "chapter": 8,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Fusaro war Wirt des Strandcafés Wanner am Nürnberger Dutzendteich.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Zwei getrennte Lokalberichte aus 2018 und 2019 nennen Fusaro ausdrücklich als früheren Wirt am Dutzendteich. Die Feststellung betrifft die Tätigkeit, nicht ihre genaue Dauer, die Sitzplatzzahl oder Einnahmen.",
+      "assessmentBasis": "[Kai] Stelle im lokal transkribierten Original-Podcast und Sachquellen abgeglichen. Keine schnitt- oder wortgenaue Wiedergabe.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase aus ausgewählter Originalpassage.",
+        "assessmentChange": "[Kai] 02.12.2026: Erster Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Grundlage und Grenze siehe Begründung."
+        },
+        {
+          "sourceId": "S004",
+          "note": "Grundlage und Grenze siehe Begründung."
+        },
+        {
+          "sourceId": "S005",
+          "note": "Grundlage und Grenze siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "qY9dSadh6_M-O0002",
+          "startSeconds": 6982,
+          "endSeconds": 7009,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Autobiografische Antwort des Gasts laut Fragen und Antwortkontext; personenspezifischer Stimm- und Bildabgleich offen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Aussage des Gasts im jeweiligen Gesprächszusammenhang.",
+          "note": "Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-Audio, lokale Spracherkennung; Podcast und YouTube gleiche Gesamtlaufzeit. Einzelner Bildabgleich offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Giuseppe Pino Fusaro",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Der Gast schildert seinen eigenen Werdegang oder gibt Bibelinhalt wieder; keine inhaltliche Übernahme durch Moderation unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "qY9dSadh6_M-A0003",
+      "videoId": "qY9dSadh6_M",
+      "chapter": 8,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Das ehemalige Café Wanner am Dutzendteich wurde 2005 verkauft.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die heutige Betreiberchronik datiert den Erwerb von der Stadt Nürnberg auf 2005. Das ist das Jahr der Übertragung, nicht zwingend das Ende der Pacht oder die Neueröffnung. Davon ist ein zweites Lokal zu unterscheiden: Im Gespräch nennt Fusaro nach dem Ende seiner Zeit im Wanner das benachbarte Millennium und im weiteren Verlauf einen eigenen Verkauf 2007 (ca. 2:08:10). Die Kurzbeschreibung zum Video nennt das zweite Lokal nicht namentlich; sie sagt nicht, dass er 2007 das Wanner verkauft habe.",
+      "assessmentBasis": "[Kai] Stelle im lokal transkribierten Original-Podcast und Sachquellen abgeglichen. Keine schnitt- oder wortgenaue Wiedergabe.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase aus ausgewählter Originalpassage.",
+        "assessmentChange": "[Kai] 02.12.2026: Erster Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Grundlage und Grenze siehe Begründung."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Grundlage und Grenze siehe Begründung."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Grundlage und Grenze siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "qY9dSadh6_M-O0003",
+          "startSeconds": 6982,
+          "endSeconds": 6997,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Autobiografische Antwort des Gasts laut Fragen und Antwortkontext; personenspezifischer Stimm- und Bildabgleich offen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Aussage des Gasts im jeweiligen Gesprächszusammenhang.",
+          "note": "Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-Audio, lokale Spracherkennung; Podcast und YouTube gleiche Gesamtlaufzeit. Einzelner Bildabgleich offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Giuseppe Pino Fusaro",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Der Gast schildert seinen eigenen Werdegang oder gibt Bibelinhalt wieder; keine inhaltliche Übernahme durch Moderation unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "qY9dSadh6_M-A0004",
+      "videoId": "qY9dSadh6_M",
+      "chapter": 8,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Fusaro sagt, die Immobilie des Strandcafés habe ihm nicht gehört.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Der heutige Betreiber nennt für seinen Erwerb die Stadt Nürnberg als Verkäuferin. Das stützt die Unterscheidung zwischen Betrieb und Immobilie, weist aber Fusaros Rechtsstellung und alle Zwischenschritte nicht lückenlos nach. Der Eigentümerwechsel wird separat erfasst.",
+      "assessmentBasis": "[Kai] Stelle im lokal transkribierten Original-Podcast und Sachquellen abgeglichen. Keine schnitt- oder wortgenaue Wiedergabe.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase aus ausgewählter Originalpassage.",
+        "assessmentChange": "[Kai] 02.12.2026: Erster Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Grundlage und Grenze siehe Begründung."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Grundlage und Grenze siehe Begründung."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Grundlage und Grenze siehe Begründung."
+        },
+        {
+          "sourceId": "S004",
+          "note": "Grundlage und Grenze siehe Begründung."
+        }
+      ],
+      "openQuestions": [
+        "Kommunalen Beschluss, zeitgenössische Vertragsdarstellung oder Pachtunterlagen suchen; Immobilie, Betrieb und Inventar unterscheiden."
+      ],
+      "occurrences": [
+        {
+          "id": "qY9dSadh6_M-O0004",
+          "startSeconds": 6997,
+          "endSeconds": 7010,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Autobiografische Antwort des Gasts laut Fragen und Antwortkontext; personenspezifischer Stimm- und Bildabgleich offen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Aussage des Gasts im jeweiligen Gesprächszusammenhang.",
+          "note": "Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-Audio, lokale Spracherkennung; Podcast und YouTube gleiche Gesamtlaufzeit. Einzelner Bildabgleich offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Giuseppe Pino Fusaro",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Der Gast schildert seinen eigenen Werdegang oder gibt Bibelinhalt wieder; keine inhaltliche Übernahme durch Moderation unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "qY9dSadh6_M-A0005",
+      "videoId": "qY9dSadh6_M",
+      "chapter": 8,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Fusaro datiert den Verkauf des zweiten Lokals in seiner Erzählung auf den 1. April 2007.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Im Interview beschreibt er zunächst den Wechsel vom Strandcafé Wanner zum benachbarten Millennium und nennt für das spätere Lokal 2006 als Eröffnungsjahr und 2007 als Verkaufsjahr. Die Videobeschreibung stützt nur, dass diese Schilderung zur Folge gehört, nicht den Verkaufstag oder den Vertragsgegenstand. Der Betreiberbeleg zum Wanner ist kein Beleg für das zweite Lokal.",
+      "assessmentBasis": "[Kai] Stelle im lokal transkribierten Original-Podcast und Sachquellen abgeglichen. Keine schnitt- oder wortgenaue Wiedergabe.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase aus ausgewählter Originalpassage.",
+        "assessmentChange": "[Kai] 02.12.2026: Erster Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Grundlage und Grenze siehe Begründung."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Grundlage und Grenze siehe Begründung."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Grundlage und Grenze siehe Begründung."
+        }
+      ],
+      "openQuestions": [
+        "Zeitgenössische Lokalberichte oder öffentliche Unterlagen zum Millennium und dazu suchen, was genau verkauft wurde."
+      ],
+      "occurrences": [
+        {
+          "id": "qY9dSadh6_M-O0005",
+          "startSeconds": 7720,
+          "endSeconds": 7748,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Autobiografische Antwort des Gasts laut Fragen und Antwortkontext; personenspezifischer Stimm- und Bildabgleich offen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Aussage des Gasts im jeweiligen Gesprächszusammenhang.",
+          "note": "Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-Audio, lokale Spracherkennung; Podcast und YouTube gleiche Gesamtlaufzeit. Einzelner Bildabgleich offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Giuseppe Pino Fusaro",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Der Gast schildert seinen eigenen Werdegang oder gibt Bibelinhalt wieder; keine inhaltliche Übernahme durch Moderation unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "qY9dSadh6_M-A0006",
+      "videoId": "qY9dSadh6_M",
+      "chapter": 10,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Fusaro fasst Jeremia 30 als eine Zusage von Rettung und Heilung für Jakob zusammen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Bibeltext spricht Jakob beziehungsweise Israel in Vers 10 Rettung und Rückkehr und in Vers 17 Heilung zu. Die Einleitung (V. 3–4) spricht von Israel und Juda; die Wunden gehören zur bildhaften Rede über das Volk. Fusaro bezeichnet seine Wiedergabe selbst als Kurzfassung. Geprüft wurde der Textbezug, nicht seine persönliche Glaubens- oder Gesundheitserfahrung.",
+      "assessmentBasis": "[Kai] Stelle im lokal transkribierten Original-Podcast und Sachquellen abgeglichen. Keine schnitt- oder wortgenaue Wiedergabe.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase aus ausgewählter Originalpassage.",
+        "assessmentChange": "[Kai] 02.12.2026: Erster Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Grundlage und Grenze siehe Begründung."
+        },
+        {
+          "sourceId": "S008",
+          "note": "Grundlage und Grenze siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "qY9dSadh6_M-O0006",
+          "startSeconds": 9820,
+          "endSeconds": 9868,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Autobiografische Antwort des Gasts laut Fragen und Antwortkontext; personenspezifischer Stimm- und Bildabgleich offen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Aussage des Gasts im jeweiligen Gesprächszusammenhang.",
+          "note": "Ungefähre Passage, keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-Audio, lokale Spracherkennung; Podcast und YouTube gleiche Gesamtlaufzeit. Einzelner Bildabgleich offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Giuseppe Pino Fusaro",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Der Gast schildert seinen eigenen Werdegang oder gibt Bibelinhalt wieder; keine inhaltliche Übernahme durch Moderation unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    }
+  ]
+}
