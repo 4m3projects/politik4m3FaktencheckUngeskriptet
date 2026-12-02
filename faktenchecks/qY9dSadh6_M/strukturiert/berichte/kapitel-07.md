@@ -29,7 +29,7 @@ Zeitgrundlage: Herausgeber-Audio, lokale Spracherkennung; Podcast und YouTube gl
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Seine eigene Website nennt für die Gründung mit Bauer 2001, das Autorenporträt des Verlags 2000. Das kann verschiedene Schritte einer Initiative bezeichnen. Die drei Jahresangaben allein belegen kein formelles Gründungsjahr.
+Seine eigene Website nennt für die Gründung mit Bauer 2001. Die Verlagsvorschau nennt beide als Gründer, aber kein Gründungsjahr. Der Unterschied kann verschiedene Schritte einer Initiative bezeichnen. Ein formelles Gründungsjahr ist dadurch nicht nachgewiesen.
 
 Grundlage der Bewertung: [Kai] Stelle im lokal transkribierten Original-Podcast und Sachquellen abgeglichen. Keine schnitt- oder wortgenaue Wiedergabe.
 
@@ -45,7 +45,7 @@ Bewertungsuebergang: [Kai] 02.12.2026: Erster Quellenabgleich.
 - [Fusaro: Vita und eigene Projektangaben](https://www.pino-fusaro.com/) · Selbstdarstellung: Gründung von Children Smile zusammen mit Ralf Bauer im Jahr 2001; erste Pilgerreise 2007 mit 2.700 km. Keine unabhängigen Gründungs- oder Reisedokumente.
   Quellenzugriff am 2026-12-02. [Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft. Grundlage und Grenze siehe Begründung.
 
-- [adeo Verlag: Autorenporträt Giuseppe Pino Fusaro](https://www.adeo-verlag.de/person/fusaro-giuseppe-pino.html) · Verlagsbiografie nennt 2000 für die Gründung mit Ralf Bauer und 3.000 km für den Weg nach Santiago. Keine unabhängigen Register- oder Routendaten.
+- [adeo Verlag: Frühjahrsvorschau 2020](https://www.scm-mediengruppe.de/app/uploads/2020/05/adeo_Gesamtvorschau_F2020_Screen_Einzelseiten.pdf#page=7) · Die Verlagsvorschau nennt Ralf Bauer als Mitgründer, aber kein Gründungsjahr; für den Pilgerweg nennt sie 3.000 km. Keine unabhängigen Register- oder Routendaten.
   Quellenzugriff am 2026-12-02. [Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft. Grundlage und Grenze siehe Begründung.
 
 ### Offene Fragen und Unsicherheiten

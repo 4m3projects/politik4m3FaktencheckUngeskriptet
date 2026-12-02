@@ -11,7 +11,7 @@
 
 ## Was bisher geprüft ist
 
-- **Ab ca. 1:52:30, Children Smile:** Gespräch, Website und Verlagsbiografie nennen unterschiedliche Jahre. Das genaue Gründungsjahr bleibt offen.
+- **Ab ca. 1:52:30, Children Smile:** Im Gespräch und auf Fusaros Website stehen unterschiedliche Jahresangaben. Das genaue Gründungsjahr bleibt offen.
 - **Ab ca. 1:56:22, Strandcafé Wanner:** Lokalberichte bestätigen Fusaros Tätigkeit als Wirt. Laut Betreiberchronik wurde das Anwesen 2005 von der Stadt Nürnberg erworben. 2005 betrifft das Anwesen des Wanner. Danach spricht Fusaro im Interview vom benachbarten Millennium und nennt für den eigenen späteren Verkauf 2007. Die Kurzbeschreibung nennt dieses zweite Lokal nicht namentlich. Verkauf des Anwesens, Ende der Pacht und Verkauf des späteren Betriebs sind zu unterscheiden.
 - **Ab ca. 2:43:40, Jeremia 30:** Rettung und Heilung haben eine Textgrundlage. Das Kapitel richtet sich an Israel und Juda und verwendet dafür auch den Namen Jakob. Das ist keine Prüfung einer persönlichen Glaubenserfahrung.
 
