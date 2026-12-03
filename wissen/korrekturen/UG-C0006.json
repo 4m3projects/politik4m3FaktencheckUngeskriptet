@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "UG-C0006",
+  "kind": "Fehlbewertung",
+  "status": "Gemeldet",
+  "reportedOn": "2026-12-02",
+  "reportedBy": "Codex",
+  "trigger": {
+    "claimId": "mlxFA9T88I0-A0291",
+    "entryId": null,
+    "description": "[Codex] Öffentlich überprüfbare Garantieangaben wurden abschließend als nicht überprüfbar behandelt. Die Reichelt-Nachprüfung findet öffentlich prüfbare Anbieterangaben. Keine Neubewertung dieses anderen Videos; Status und konkrete Werbebelege getrennt nachprüfen. Öffentlicher Prüfauftrag: https://github.com/4m3projects/politik4m3FaktencheckUngeskriptet/issues/167"
+  },
+  "evidence": [
+    {
+      "title": "Herstellerdarstellung",
+      "url": "https://swissbased.com/pages/our-mission",
+      "accessedOn": "2026-12-02",
+      "finding": "Öffentliche Angaben zur Herstellung sind nachlesbar; keine unabhängige Produktionsprüfung."
+    },
+    {
+      "title": "Garantieversprechen",
+      "url": "https://swissbased.com/",
+      "accessedOn": "2026-12-02",
+      "finding": "Öffentliches 90-Tage-Versprechen ist von seiner tatsächlichen Erfüllung zu trennen."
+    }
+  ],
+  "affected": [
+    {
+      "target": "mlxFA9T88I0-A0291",
+      "reason": "Ausgangspunkt"
+    }
+  ],
+  "decision": null,
+  "changes": [],
+  "history": [
+    {
+      "date": "2026-12-02",
+      "agent": "Codex",
+      "change": "Gemeldet; Betroffene automatisch über gleiche Quelle, Verknüpfungen und Abhängigkeiten ermittelt."
+    }
+  ]
+}

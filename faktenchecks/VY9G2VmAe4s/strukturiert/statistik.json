@@ -1,65 +1,65 @@
 {
   "schemaVersion": 2,
   "scope": "Teilbestand",
-  "coverageNote": "Zweiter Teilbestand mit 17 erfassten Aussagen. Die Rohtranskription umfasst die gesamte 3:20:28 lange Herausgeberfassung, aber viele Abschnitte sind noch nicht vollständig erschlossen und nicht quellengeprüft. Anzahlen und Anteil bearbeiteter Aussagen beziehen sich ausschließlich auf die Einträge. Keine abgeschlossene Hör- oder Bildprüfung; die Gesamtampel bleibt nach den bestehenden Regeln unbewertet.",
+  "coverageNote": "148 eigenständige Aussagen, Aussagekomplexe, zentrale Wertungen und Prognosen aus einem chronologischen Durchgang über das gesamte Originalplayertranskript. Alle erfassten Prüfpunkte eingeordnet; wiederholte Fundstellen zählen nicht zusätzlich. A0106 wurde als zusätzliche Fundstelle in A0104 zusammengeführt. Anzahlen und Kategorieanteile gelten für diesen erfassten Bestand, nicht für jeden gesprochenen Satz. Eine lückenlose audiovisuelle Vollprüfung wird nicht behauptet; fehleranfällige Untertitel, plausible Sprecherrollen und nur indirekt kontrollierte Einzelheiten bleiben als Grenzen sichtbar.",
   "videoId": "VY9G2VmAe4s",
   "selectedLegacyPoints": 0,
   "totalLegacyPoints": 0,
-  "statementRecords": 17,
-  "uniqueStatements": 17,
+  "statementRecords": 148,
+  "uniqueStatements": 148,
   "referenceOnlyStatements": 0,
   "unresolvedRoleOnlyStatements": 0,
-  "assertionOccurrences": 20,
-  "additionalAssertionOccurrences": 3,
+  "assertionOccurrences": 152,
+  "additionalAssertionOccurrences": 4,
   "sameSpeakerRepeatedAssertionOccurrences": 0,
   "referenceOccurrences": 0,
   "unresolvedRoleOccurrences": 0,
   "statusCounts": {
-    "Offen": 5,
+    "Offen": 0,
     "In Bearbeitung": 0,
-    "Nicht überprüfbar": 0,
-    "Abgeschlossen": 12
+    "Nicht überprüfbar": 8,
+    "Abgeschlossen": 140
   },
   "kindCounts": {
-    "Tatsachenbehauptung": 17,
-    "Meinung": 0,
-    "Prognose": 0
+    "Tatsachenbehauptung": 134,
+    "Meinung": 10,
+    "Prognose": 4
   },
-  "completedFacts": 12,
-  "openFacts": 5,
+  "completedFacts": 126,
+  "openFacts": 0,
   "inProgressFacts": 0,
-  "unverifiableFacts": 0,
-  "percentageDenominator": 12,
+  "unverifiableFacts": 8,
+  "percentageDenominator": 126,
   "percentageDenominatorDefinition": "Einmalig gezaehlte abgeschlossene Tatsachenbehauptungen mit mindestens einem eigenen Behauptungs-, Zustimmungs- oder Selbstkorrekturvorkommen (Bezug bestaetigt oder plausibel). Sprecheridentitaet unabhaengig davon; Unsicherheit separat ausgewiesen. Meinungen, Prognosen, offene/laufende, nicht ueberpruefbare und nur erwaehnte Aussagen ausgeschlossen; abgeschlossen nicht ausreichend belegbar eingeschlossen.",
   "categories": [
     {
       "category": "Belegt",
-      "completedCount": 4,
-      "completedFactPercent": 33.3
+      "completedCount": 35,
+      "completedFactPercent": 27.8
     },
     {
       "category": "Teilweise belegt",
-      "completedCount": 0,
-      "completedFactPercent": 0.0
+      "completedCount": 26,
+      "completedFactPercent": 20.6
     },
     {
       "category": "Irreführend / Kontext fehlt",
-      "completedCount": 7,
-      "completedFactPercent": 58.3
+      "completedCount": 36,
+      "completedFactPercent": 28.6
     },
     {
       "category": "Widerlegt",
-      "completedCount": 1,
-      "completedFactPercent": 8.3
+      "completedCount": 12,
+      "completedFactPercent": 9.5
     },
     {
       "category": "Nicht ausreichend belegbar",
-      "completedCount": 0,
-      "completedFactPercent": 0.0
+      "completedCount": 17,
+      "completedFactPercent": 13.5
     },
     {
       "category": "Meinung / Prognose",
-      "completedCount": 0,
+      "completedCount": 14,
       "completedFactPercent": null
     }
   ],
@@ -151,19 +151,19 @@
         ]
       }
     ],
-    "eligibleFacts": 17,
+    "eligibleFacts": 134,
     "reliablyAssignedFacts": 0,
-    "factsWithoutReliablePerson": 17,
-    "factsWithUncertainAttribution": 17,
-    "factsWithUncertainOwnRole": 17,
+    "factsWithoutReliablePerson": 134,
+    "factsWithUncertainAttribution": 134,
+    "factsWithUncertainOwnRole": 134,
     "occurrenceAttributionCounts": {
       "Bestätigt": 0,
-      "Plausibel": 18,
+      "Plausibel": 150,
       "Ungeklärt": 2
     },
     "occurrenceRoleStatusCounts": {
       "Bestätigt": 0,
-      "Plausibel": 20,
+      "Plausibel": 152,
       "Ungeklärt": 0
     }
   }

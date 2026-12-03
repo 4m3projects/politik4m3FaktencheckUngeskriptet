@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "UG-C0007",
+  "kind": "Fehlbewertung",
+  "status": "Gemeldet",
+  "reportedOn": "2026-12-02",
+  "reportedBy": "Codex",
+  "trigger": {
+    "claimId": "mlxFA9T88I0-A0288",
+    "entryId": null,
+    "description": "[Codex] Prüfhinweis aus der Reichelt-Nachprüfung: Die frühere Begründung zu größter Hautfettähnlichkeit, Vitaminwirkung und Komedogenität ist stärker als der neu gelesene Forschungsüberblick. Noch kein Nachweis eines Fehlers: damalige Apotheken-Fachquellen und konkrete Reichweite gesondert gegenprüfen; anderes Video bleibt unverändert. Öffentlicher Prüfauftrag: https://github.com/4m3projects/politik4m3FaktencheckUngeskriptet/issues/167"
+  },
+  "evidence": [
+    {
+      "title": "Forschungsüberblick 2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11193910/",
+      "accessedOn": "2026-12-02",
+      "finding": "Gelesener Überblick begrenzt die Aussagekraft; allein kein Beweis, dass eine frühere konkrete Apothekenquelle falsch ist."
+    }
+  ],
+  "affected": [
+    {
+      "target": "mlxFA9T88I0-A0288",
+      "reason": "Ausgangspunkt"
+    }
+  ],
+  "decision": null,
+  "changes": [],
+  "history": [
+    {
+      "date": "2026-12-02",
+      "agent": "Codex",
+      "change": "Gemeldet; Betroffene automatisch über gleiche Quelle, Verknüpfungen und Abhängigkeiten ermittelt."
+    }
+  ]
+}
