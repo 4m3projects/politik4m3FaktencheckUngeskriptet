@@ -185,13 +185,13 @@ Zeitgrundlage: Herausgeber-Audio, lokale Spracherkennung; Podcast und YouTube gl
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Im Interview beschreibt er zunächst den Wechsel vom Strandcafé Wanner zum benachbarten Millennium und nennt für das spätere Lokal 2006 als Eröffnungsjahr und 2007 als Verkaufsjahr. Die Videobeschreibung stützt nur, dass diese Schilderung zur Folge gehört, nicht den Verkaufstag oder den Vertragsgegenstand. Der Betreiberbeleg zum Wanner ist kein Beleg für das zweite Lokal.
+Im Interview beschreibt er zunächst den Wechsel vom Strandcafé Wanner zum benachbarten Millennium und nennt für das spätere Lokal 2006 als Eröffnungsjahr und 2007 als Verkaufsjahr. Die Videobeschreibung stützt nur, dass diese Schilderung zur Folge gehört, nicht den Verkaufstag oder den Vertragsgegenstand. Der Betreiberbeleg zum Wanner ist kein Beleg für das zweite Lokal. Die Nürnberger Abendzeitung befragt Fusaro im Februar 2007 als Wirt des Strandhauses. Das dokumentiert seine Tätigkeit, aber keinen Verkauf am 1. April oder dessen Gegenstand.
 
-Grundlage der Bewertung: [Kai] Stelle im lokal transkribierten Original-Podcast und Sachquellen abgeglichen. Keine schnitt- oder wortgenaue Wiedergabe.
+Grundlage der Bewertung: [Kai] Stelle im lokal transkribierten Original-Podcast und Sachquellen abgeglichen. Keine schnitt- oder wortgenaue Wiedergabe. [Andy/Kai] Zeitgenössischen Quellenhinweis abgeglichen; kein neuer Ton- oder Bildabgleich.
 
 Uebernahme: Eigene Paraphrase aus ausgewählter Originalpassage.
 
-Bewertungsuebergang: [Kai] 02.12.2026: Erster Quellenabgleich.
+Bewertungsuebergang: [Kai] 02.12.2026: Erster Quellenabgleich. [Andy/Kai] 03.12.2026: Zeitgenössischen Beleg ergänzt, Status unverändert.
 
 ### Zugeordnete Quellen
 
@@ -203,6 +203,9 @@ Bewertungsuebergang: [Kai] 02.12.2026: Erster Quellenabgleich.
 
 - [Gutmann am Dutzendteich: Geschichte des Standorts](https://www.gutmann-am-dutzendteich.de/aktuelles/2-uncategorised.html) · Betreiberchronik: Das ehemalige Café Wanner wurde 2005 von der Stadt Nürnberg erworben. Keine Angabe zum Ende von Fusaros Pacht.
   Quellenzugriff am 2026-12-02. [Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft. Grundlage und Grenze siehe Begründung.
+
+- [Abendzeitung Nürnberg: Dicke Luft!, 26. Februar 2007, S. 3](https://s609a1da83e8af6ad.jimcontent.com/download/version/1208179953/module/36724102/name/AZ_Fu_ball_Treff_07.pdf#page=1) · Der zeitgenössische Bericht befragt Fusaro als Wirt des Strandhauses. Kein Beleg für den offiziellen Namen Millennium, die Eröffnung oder einen Vertrag.
+  Quellenzugriff am 2026-12-03. [Andy] Fundstelle; [Kai] Originaltext auf die konkrete Angabe abgeglichen. Zeitgenössischer Nachweis der Tätigkeit als Wirt, kein Verkaufsnachweis.
 
 ### Offene Fragen und Unsicherheiten
 

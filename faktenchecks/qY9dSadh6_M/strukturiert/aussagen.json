@@ -174,6 +174,30 @@
       "details": "Die öffentliche Routenkarte nennt den markierten Kilometer null am Cap Fisterra als Ziel einer Weiterführung des Jakobswegs über Santiago hinaus.",
       "accessedOn": "2026-12-03",
       "accessBasis": "[Andy] Originalquelle gelesen; kein Beleg für Privatvorgänge."
+    },
+    {
+      "id": "S021",
+      "title": "essex pharma: Tage des Lachens, 8. Mai 2006",
+      "url": "https://www.openpr.de/news/86091/Tage-des-Lachens-Startklar-fuer-Runde-2.html",
+      "details": "Die Mitteilung des Initiators nennt Children Smile als Partner seit dem Start des Münchner Klinikprojekts im Frühjahr 2006. Kein Gründungsnachweis.",
+      "accessedOn": "2026-12-03",
+      "accessBasis": "[Andy] Fundstelle; [Kai] Originaltext auf die konkrete Angabe abgeglichen."
+    },
+    {
+      "id": "S022",
+      "title": "essex pharma: Tage des Lachens, 20. November 2006",
+      "url": "https://www.zeitdeslachens.de/wp-content/uploads/2014/07/PM_Tage_des_Lachens_04.pdf#page=1",
+      "details": "Die Veranstaltermitteilung kündigt Besuche von Children Smile auf Kinderstationen an. Kein Datum zur Gründung.",
+      "accessedOn": "2026-12-03",
+      "accessBasis": "[Andy] Fundstelle; [Kai] Originaltext auf die konkrete Angabe abgeglichen."
+    },
+    {
+      "id": "S023",
+      "title": "Abendzeitung Nürnberg: Dicke Luft!, 26. Februar 2007, S. 3",
+      "url": "https://s609a1da83e8af6ad.jimcontent.com/download/version/1208179953/module/36724102/name/AZ_Fu_ball_Treff_07.pdf#page=1",
+      "details": "Der zeitgenössische Bericht befragt Fusaro als Wirt des Strandhauses. Kein Beleg für den offiziellen Namen Millennium, die Eröffnung oder einen Vertrag.",
+      "accessedOn": "2026-12-03",
+      "accessBasis": "[Andy] Fundstelle; [Kai] Originaltext auf die konkrete Angabe abgeglichen."
     }
   ],
   "speakers": [
@@ -200,12 +224,12 @@
       "description": "Fusaro datiert den Beginn von Children Smile mit Ralf Bauer im Gespräch ungefähr auf 1998.",
       "status": "Offen",
       "verdict": null,
-      "reason": "Die eigene Website und eine SAT.1-Ankündigung zu Ralf Bauer von 2005 nennen 2001; der spätere Verlags-Begleittext nennt 2000. Keiner dieser Texte ist eine Gründungsurkunde. Ob der ungefähr auf 1998 datierte Beginn die praktische Arbeit vor der Vereinsgründung meint, bleibt offen.",
-      "assessmentBasis": "[Kai] Stelle im lokal transkribierten Original-Podcast und Sachquellen abgeglichen. Keine schnitt- oder wortgenaue Wiedergabe. [Andy] Zusätzliche Quellen geprüft; kein neuer Ton- oder Bildabgleich.",
+      "reason": "Die eigene Website und eine SAT.1-Ankündigung zu Ralf Bauer von 2005 nennen 2001; der spätere Verlags-Begleittext nennt 2000. Keiner dieser Texte ist eine Gründungsurkunde. Ob der ungefähr auf 1998 datierte Beginn die praktische Arbeit vor der Vereinsgründung meint, bleibt offen. Zeitgenössische Mitteilungen des Veranstalters dokumentieren Children Smile ab Frühjahr 2006 als Partner der Münchner „Tage des Lachens“, datieren aber nicht die Gründung.",
+      "assessmentBasis": "[Kai] Stelle im lokal transkribierten Original-Podcast und Sachquellen abgeglichen. Keine schnitt- oder wortgenaue Wiedergabe. [Andy] Zusätzliche Quellen geprüft; kein neuer Ton- oder Bildabgleich. [Andy/Kai] Zeitgenössischen Quellenhinweis abgeglichen; kein neuer Ton- oder Bildabgleich.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Eigene Paraphrase aus ausgewählter Originalpassage.",
-        "assessmentChange": "[Kai] 02.12.2026: Erster Quellenabgleich. [Andy] 03.12.2026: Abweichende Verlagsangabe ergänzt; bleibt offen. [Andy] Zeitgenössisch nähere Darstellung von 2005 ergänzt; Status unverändert."
+        "assessmentChange": "[Kai] 02.12.2026: Erster Quellenabgleich. [Andy] 03.12.2026: Abweichende Verlagsangabe ergänzt; bleibt offen. [Andy] Zeitgenössisch nähere Darstellung von 2005 ergänzt; Status unverändert. [Andy/Kai] 03.12.2026: Zeitgenössischen Beleg ergänzt, Status unverändert."
       },
       "sourceRefs": [
         {
@@ -227,6 +251,14 @@
         {
           "sourceId": "S014",
           "note": "Frühere datierte Darstellung, die ebenfalls 2001 nennt; kein Registerbeleg."
+        },
+        {
+          "sourceId": "S021",
+          "note": "Belegt die Partnerschaft ab Frühjahr 2006."
+        },
+        {
+          "sourceId": "S022",
+          "note": "Belegt die für November 2006 angekündigte Beteiligung."
         }
       ],
       "openQuestions": [
@@ -472,12 +504,12 @@
       "description": "Fusaro datiert den Verkauf des zweiten Lokals in seiner Erzählung auf den 1. April 2007.",
       "status": "Offen",
       "verdict": null,
-      "reason": "Im Interview beschreibt er zunächst den Wechsel vom Strandcafé Wanner zum benachbarten Millennium und nennt für das spätere Lokal 2006 als Eröffnungsjahr und 2007 als Verkaufsjahr. Die Videobeschreibung stützt nur, dass diese Schilderung zur Folge gehört, nicht den Verkaufstag oder den Vertragsgegenstand. Der Betreiberbeleg zum Wanner ist kein Beleg für das zweite Lokal.",
-      "assessmentBasis": "[Kai] Stelle im lokal transkribierten Original-Podcast und Sachquellen abgeglichen. Keine schnitt- oder wortgenaue Wiedergabe.",
+      "reason": "Im Interview beschreibt er zunächst den Wechsel vom Strandcafé Wanner zum benachbarten Millennium und nennt für das spätere Lokal 2006 als Eröffnungsjahr und 2007 als Verkaufsjahr. Die Videobeschreibung stützt nur, dass diese Schilderung zur Folge gehört, nicht den Verkaufstag oder den Vertragsgegenstand. Der Betreiberbeleg zum Wanner ist kein Beleg für das zweite Lokal. Die Nürnberger Abendzeitung befragt Fusaro im Februar 2007 als Wirt des Strandhauses. Das dokumentiert seine Tätigkeit, aber keinen Verkauf am 1. April oder dessen Gegenstand.",
+      "assessmentBasis": "[Kai] Stelle im lokal transkribierten Original-Podcast und Sachquellen abgeglichen. Keine schnitt- oder wortgenaue Wiedergabe. [Andy/Kai] Zeitgenössischen Quellenhinweis abgeglichen; kein neuer Ton- oder Bildabgleich.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Eigene Paraphrase aus ausgewählter Originalpassage.",
-        "assessmentChange": "[Kai] 02.12.2026: Erster Quellenabgleich."
+        "assessmentChange": "[Kai] 02.12.2026: Erster Quellenabgleich. [Andy/Kai] 03.12.2026: Zeitgenössischen Beleg ergänzt, Status unverändert."
       },
       "sourceRefs": [
         {
@@ -491,6 +523,10 @@
         {
           "sourceId": "S003",
           "note": "Grundlage und Grenze siehe Begründung."
+        },
+        {
+          "sourceId": "S023",
+          "note": "Zeitgenössischer Nachweis der Tätigkeit als Wirt, kein Verkaufsnachweis."
         }
       ],
       "openQuestions": [
