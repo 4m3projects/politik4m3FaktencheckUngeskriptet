@@ -451,7 +451,7 @@ async function loadOverview() {
 
 /* ---------- YouTube-Vorschaubilder nur nach Zustimmung ---------- */
 /* Ohne Zustimmung lädt die Seite keine Bilder von YouTube. Die Wahl wird nur im eigenen Browser
-   gespeichert und lässt sich in der Fußzeile jederzeit ändern. */
+   gespeichert und lässt sich in der unteren Werkzeugleiste jederzeit ändern. */
 const THUMB_KEY = 'p4m3.ytVorschaubilder';
 function thumbChoice() {
   try { const v = localStorage.getItem(THUMB_KEY); return v === 'ja' || v === 'nein' ? v : null; } catch (e) { return state.thumbChoice || null; }
@@ -474,7 +474,7 @@ function thumbImg(videoId, url, cls = 'thumb') {
 function thumbPrompt() {
   if (thumbChoice()) return '';
   return `<div class="notice thumb-ask" role="region" aria-label="Vorschaubilder von YouTube">
-    <p><strong>Vorschaubilder von YouTube anzeigen?</strong> Dann lädt dein Browser die Bilder direkt von YouTube (i.ytimg.com, Google); dabei werden mindestens deine IP-Adresse und technische Gerätedaten übertragen. Ohne Zustimmung lädt diese Seite nichts von YouTube. Die Wahl wird nur in deinem Browser gespeichert und lässt sich unten in der Fußzeile ändern.</p>
+    <p><strong>Vorschaubilder von YouTube anzeigen?</strong> Dann lädt dein Browser die Bilder direkt von YouTube (i.ytimg.com, Google); dabei werden mindestens deine IP-Adresse und technische Gerätedaten übertragen. Vorschaubilder werden nur mit deiner Zustimmung geladen. Die Wahl wird nur in deinem Browser gespeichert und lässt sich unten mit „YT an / aus“ ändern. Den Player erlaubst du separat in der Videoansicht.</p>
     <div class="btn-row"><button type="button" class="btn" data-thumbs="ja">Vorschaubilder anzeigen</button><button type="button" class="btn ghost" data-thumbs="nein">Nein, danke</button></div>
   </div>`;
 }
@@ -482,7 +482,11 @@ function updateThumbSetting() {
   const b = document.getElementById('thumb-setting');
   if (!b) return;
   const on = thumbChoice() === 'ja';
-  b.textContent = on ? 'YouTube-Vorschaubilder: an (ausschalten)' : 'YouTube-Vorschaubilder: aus (einschalten)';
+  const label = on ? 'YouTube-Vorschaubilder: an (ausschalten)' : 'YouTube-Vorschaubilder: aus (einschalten)';
+  const status = b.querySelector('[data-thumb-state]');
+  if (status) status.textContent = on ? 'YT an' : 'YT aus'; else b.textContent = label;
+  b.setAttribute('aria-label', label);
+  b.title = label;
   b.setAttribute('aria-pressed', on ? 'true' : 'false');
 }
 document.addEventListener('click', e => {
@@ -1737,6 +1741,10 @@ async function routePage(hash = location.hash, rjump = null) {
   const parts = h.split('/');
   if (state.cleanup) { try { state.cleanup(); } catch (e) { console.error(e); } state.cleanup = null; }
   try {
+    if (parts[0].split('#')[0] === 'hilfe' && window.PortalTools) {
+      setPage('<div class="wrap" id="portal-help-page"></div>', 'hilfe');
+      return await window.PortalTools.renderHelpPage(document.getElementById('portal-help-page'), parts[0].split('#')[1], hash);
+    }
     if (!state.index) {
       state.index = await getJson('index.json');
       const b = document.getElementById('build-info');
@@ -1826,6 +1834,7 @@ document.querySelector('a.skip[href="#inhalt"]')?.addEventListener('click', e =>
 });
 
 window.addEventListener('hashchange', route);
+document.addEventListener('DOMContentLoaded', updateThumbSetting);
 document.addEventListener('DOMContentLoaded', route);
 
 /* Dropdown „weitere Faktenchecks“ am Titel. Mit Maus öffnet es per Hover (CSS);

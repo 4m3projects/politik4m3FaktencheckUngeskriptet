@@ -16,6 +16,8 @@ function Test-PublicFile([string]$RelativePath,[string]$Content,[string]$Origin)
         $name -match '^(docs|faktenchecks)/[A-Za-z0-9_./-]+\.md$' -or
         $name -match '^scripts/[A-Za-z0-9_-]+\.(ps1|js)$' -or
         $name -match '^site/[A-Za-z0-9_-]+\.(html|css|js)$' -or
+        # Öffentlich formulierter Hilfekatalog der Oberfläche; keine allgemeine JSON-Freigabe.
+        $name -ceq 'site/help-topics.json' -or
         # Favicon der Webseite: SVG plus PNG/ICO-Fallback (einzige zugelassene Binaerdateien).
         $name -cmatch '^site/(favicon\.(svg|ico)|apple-touch-icon\.png)$' -or
         $name -match '^\.github/workflows/[A-Za-z0-9_-]+\.yml$' -or

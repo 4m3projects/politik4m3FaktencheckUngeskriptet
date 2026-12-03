@@ -1,0 +1,44 @@
+/* Gemeinsame Werkzeugleiste im 4M3-Stil, mit den Farbvariablen des Portals. */
+:root { scroll-padding-bottom: calc(var(--portal-tools-height, 64px) + 10px); }
+body { padding-bottom: var(--portal-tools-height, 64px); }
+.portal-tools { position: fixed; inset: auto 0 0; z-index: 20; background: var(--surface); border-top: 1px solid var(--line); padding-block-end: env(safe-area-inset-bottom, 0px); box-shadow: 0 -.25rem 1rem #0002; }
+.portal-tools-inner { display: grid; grid-template-columns: auto auto minmax(0, 1fr) auto auto; gap: .35rem; align-items: center; padding-block: .4rem; padding-inline: max(.6rem, env(safe-area-inset-left, 0px)) max(.6rem, env(safe-area-inset-right, 0px)); }
+.portal-control { display: inline-flex; align-items: center; justify-content: center; gap: .3rem; min-width: 44px; min-height: 44px; padding: .25rem .55rem; border: 1px solid var(--line-strong); border-radius: .55rem; background: var(--surface); color: var(--accent-ink); font: inherit; font-weight: 650; text-align: center; text-decoration: none; cursor: pointer; }
+.portal-tools .portal-control { font-size: .82rem; padding: .25rem .4rem; }
+.portal-tools .portal-control:not(#thumb-setting) { width: 44px; }
+.portal-control:hover { background: var(--surface-2); border-color: var(--accent); text-decoration: none; }
+.portal-control[aria-pressed="true"], .portal-overview { background: var(--accent-soft); }
+.portal-control svg { width: 18px; height: 18px; flex: none; }
+.portal-tools #thumb-setting { justify-self: center; white-space: nowrap; }
+.portal-tools #thumb-setting svg { width: 16px; height: 16px; }
+.portal-tools [hidden], .portal-control[hidden], .portal-dialog [hidden] { display: none !important; }
+.portal-help-open { width: 44px; padding: 0; font-size: 1.2rem; }
+@media (max-width: 999px) { .topbar-inner > .portal-help-open { grid-area: 1 / 2; justify-self: end; } }
+.portal-fullscreen-exit { position: fixed; z-index: 20; inset: auto max(.5rem, env(safe-area-inset-right,0px)) max(.5rem, env(safe-area-inset-bottom,0px)) auto; }
+.portal-dialog { width: min(40rem, calc(100vw - 2rem)); max-width: none; max-height: 90vh; max-height: 90dvh; margin: min(5vh, 2rem) auto auto; padding: 0; border: 1px solid var(--line); border-radius: .85rem; overflow: hidden; background: var(--surface); color: var(--text); box-shadow: var(--shadow); }
+.portal-dialog[open] { display: flex; flex-direction: column; }
+.portal-dialog::backdrop { background: #0c1525aa; }
+body:has(.portal-dialog[open]) { overflow: hidden; }
+.portal-dialog-head { display: flex; flex: none; justify-content: space-between; align-items: center; gap: .6rem; padding: .5rem .85rem; border-bottom: 1px solid var(--line); }
+.portal-dialog-head h2 { margin: 0; }
+.portal-dialog-close { width: 44px; height: 44px; padding: 0; font-size: 1.4rem; line-height: 1; }
+.portal-dialog-body { min-height: 0; padding: .85rem; overflow: auto; overscroll-behavior: contain; }
+.portal-dialog-body h3 { margin-top: 1rem; }
+.portal-dialog :is(select, input[type="url"]) { width: 100%; min-height: 44px; padding: .3rem .6rem; border: 1px solid var(--line-strong); border-radius: .4rem; background: var(--surface); color: var(--text); font: inherit; }
+.portal-theme { margin: 0 0 .65rem; padding: .4rem .65rem; border: 1px solid var(--line); border-radius: .5rem; }
+.portal-theme label { display: inline-flex; gap: .3rem; align-items: center; min-height: 44px; padding-inline: .35rem; }
+.portal-share-actions { display: flex; flex-wrap: wrap; gap: .35rem; margin-block: .65rem; }
+#portal-help-page .portal-help-topic { scroll-margin-block-start: 2rem; margin-block: 1.4rem; }
+#portal-help-page .portal-help-topic h2 { margin-bottom: .35rem; }
+#portal-help-page { padding-block: 1.15rem; }
+@media print {
+ .portal-tools, .portal-help-open, .portal-fullscreen-exit, .portal-dialog { display: none !important; }
+ body { padding-bottom: 0; }
+}
+
+/* Auch in der Player-Großansicht bleibt der Rahmen fest. Der iframe behält seinen DOM-Platz. */
+.vc-dialog-head { display: none; }
+.vc.is-expanded { display: flex; flex-direction: column; padding: 0; overflow: hidden; }
+.vc.is-expanded .vc-dialog-head { display: flex; background: var(--surface); padding-top: max(.5rem, env(safe-area-inset-top,0px)); }
+.vc.is-expanded .vc-shell { flex: 1; height: auto; min-height: 0; overflow: auto; overscroll-behavior: contain; padding: .65rem .85rem max(.65rem, env(safe-area-inset-bottom,0px)); }
+@media (min-width: 900px) { .vc.is-expanded .vc-shell { overflow: hidden; } }
