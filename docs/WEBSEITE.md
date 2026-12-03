@@ -152,3 +152,10 @@ Erstellt von: Claude, auf Auftrag von Jens, übernommen von der Hauptseite (dort
 - **Fokus nach Seitenwechsel** auf die Hauptüberschrift (ohne Scrollen); `<html>` trägt danach `data-route`, die Browsertests warten darauf.
 - **Handy-Kopfzeile**: Unter 720 px steht die Navigation in einer einzigen, waagerecht wischbaren Zeile. Lange Themenabzeichen und Commit-Kennungen brechen um, statt die Seite zu verbreitern.
 - **Link teilen**: Je Video erzeugt der Aufbau `video/<ID>/index.html` mit Titel, Beschreibung und Open-Graph-Angaben, die ohne Skript zur Videoseite weiterleitet. Als Vorschaubild dient das eigene Seitensymbol, nichts von YouTube.
+
+
+## Werkzeugleiste, Dialoge und kontextbezogene Hilfe
+
+Die feste untere Leiste enthält 4M3 (Faktencheck-Übersicht), Einstellungen, den vorhandenen Schalter für YouTube-Vorschaubilder, Vollbild und Teilen. Die Wahl der Darstellung benutzt den übergreifenden lokalen Schlüssel `4m3.theme.v1`. Das Teilen aus der Leiste verwendet die vollständige aktuelle URL, auch bei Aussage, Bericht und Abschnitt. Der gesonderte Video-Teilen-Knopf behält seine Messenger-Vorschau.
+
+Das Fragezeichen oben rechts öffnet den zur Ansicht passenden Hilfetext; `#/hilfe` zeigt alle Themen und `#/hilfe#ampel` öffnet direkt einen Abschnitt. `site/help-topics.json` wird erst beim Öffnen abgerufen. Der YT-Schalter steuert nur Vorschaubilder; der Player behält seine ausdrückliche Freigabe. Der [4M3-Projektstandard](https://github.com/4m3projects/4m3projects.github.io/blob/main/docs/4m3-projektstandard.md) regelt auch Darstellung und Fokus für Hilfe, Einstellungen, Teilen und die Großansicht des Players.

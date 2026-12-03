@@ -1,0 +1,38 @@
+{
+  "navigation": {
+    "title": "Navigation: Vom Interview zur Prüfung",
+    "paragraphs": [
+      "Wähle unter „Faktenchecks“ ein Originalinterview. Die zugehörigen Reaktionen findest du auf seiner Videoseite unter „Reaktionen“, sofern wir sie zugeordnet haben. „Themen“ führt zu Aussagen aus mehreren Videos.",
+      "Auf der Videoseite wechselst du zwischen „Aussagen“, „Berichte“ und, sofern angeboten, „Video mit Faktencheck“. Über „Teilen“ unten erhältst du den Link zur aktuell geöffneten Ansicht."
+    ]
+  },
+  "aussagen": {
+    "title": "Aussagen und Quellen nachlesen",
+    "paragraphs": [
+      "Öffne unter „Aussagen“ einen Eintrag. Bewertung oder Prüfstatus, Begründung und verlinkte Quellen zeigen, was wir geprüft haben und worauf die Einordnung beruht. Zeitmarken können ungefähr sein. Prüfe bei Bedarf auch das Original im Kontext.",
+      "„Offen“ ist keine Widerlegung. Es heißt, dass die Prüfung noch nicht abgeschlossen ist. Wenn eine Aussage nur zitiert wurde und dem Video nicht angerechnet wird, steht das getrennt beim Eintrag."
+    ]
+  },
+  "verteilung": {
+    "title": "Verteilungsleiste als Filter verwenden",
+    "paragraphs": [
+      "Über der Aussagenliste zeigt die Verteilungsleiste die Einordnung der bisher erfassten Einträge. Wähle einen farbigen Abschnitt oder die entsprechende Legende, um die Liste nach dieser Kategorie zu filtern. Wähle den gedrückten Filter erneut oder stell den Filter in der Liste zurück, um wieder alle Einträge zu sehen.",
+      "Die Leiste ist keine Gesamtnote. Sie kann bereits Ergebnisse zeigen, selbst wenn die Faktenampel grau bleibt."
+    ]
+  },
+  "ampel": {
+    "title": "Faktenampel, Prüfabdeckung und Zwischenstände",
+    "paragraphs": [
+      "Grün, Gelb und Rot beziehen sich auf die einbezogenen Tatsachenbehauptungen nach unserer Methodik. Eine farbige Ampel ist kein Urteil über die Person und kein Nachweis einer vollständigen Prüfung des Videos.",
+      "Grau bedeutet, dass es derzeit keine ausreichend belastbare Grundlage für eine farbige Gesamtampel gibt oder die Prüfung noch läuft. Die Gründe findest du beim Prüfstand. Auch bei grauer Ampel können einzelne Aussagen schon bewertet sein.",
+      "„Abgearbeitet: 100 % der erfassten Aussagen“ bedeutet nur: Alle bislang erfassten Einträge sind eingeordnet. Die Prüfabdeckung für die Ampel bezieht sich auf relevante Tatsachenbehauptungen. Der Bericht hält fest, welche Abschnitte wir tatsächlich geprüft haben."
+    ]
+  },
+  "player": {
+    "title": "Video mit Faktencheck und YouTube-Freigabe",
+    "paragraphs": [
+      "Öffne „Video mit Faktencheck“. Die Liste der Aussagen ist auch ohne Player lesbar. Erst wenn du das Video ausdrücklich hier lädst oder abspielst, baut dein Browser eine Verbindung zu YouTube auf. Zeitmarken helfen, die passende Stelle zu finden.",
+      "„YT an / aus“ unten erlaubt oder sperrt nur Vorschaubilder von YouTube. Es startet kein Video und erteilt keine Einwilligung für den Player. Wenn der Player nicht lädt, bleiben der Faktencheck und der Link zum Original verfügbar."
+    ]
+  }
+}

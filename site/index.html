@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Politik4M3 Faktencheck – Ungeskriptet</title>
 <meta name="application-name" content="Politik4M3 Faktencheck Ungeskriptet">
 <meta name="description" content="Offen entwickelte, quellengestützte Faktenchecks zu politischen und wirtschaftlichen Aussagen in YouTube-Videos.">
@@ -21,6 +21,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="portal-tools.css">
 <script src="sync.js" defer></script>
 <script src="relations.js" defer></script>
 <script src="rhetoric.js" defer></script>
@@ -30,6 +31,7 @@
 <script src="rangliste.js" defer></script>
 <script src="wissen.js" defer></script>
 <script src="gegendarstellung.js" defer></script>
+<script src="portal-tools.js" defer></script>
 <script src="app.js" defer></script>
 <script src="themen.js" defer></script>
 <script src="video.js" defer></script>
@@ -63,7 +65,7 @@
       <a href="#/methodik" data-nav="methodik">Methodik</a>
       <a href="#/verlauf" data-nav="verlauf">Verlauf</a>
     </nav>
-    <a class="project-portal" href="https://4m3projects.github.io/infos/projekte/faktenchecks/" aria-label="4M3: Übersicht der Faktencheck-Projekte" title="Zu den Faktencheck-Projekten von 4M3">4M3</a>
+    <button class="portal-control portal-help-open" id="portal-help-open" type="button" aria-label="Hilfe" aria-haspopup="dialog" title="Hilfe zu dieser Ansicht">?</button>
   </div>
 </header>
 <main id="inhalt" tabindex="-1">
@@ -77,10 +79,72 @@
     <p><strong>Politik4M3 Faktencheck Ungeskriptet</strong> ist ein unabhängiges, quellenorientiertes Projekt zu Interviews von ungeskriptet; keine offizielle Zusammenarbeit mit dem Kanal, Alfred oder Sinan. Die übertragenen Analysen sind Arbeitsstände und keine vollständig unabhängig verifizierten Endfassungen. Alle Texte sind eigene Beschreibungen und Einordnungen, keine Zitate. Quellen werden nur verlinkt. Originalvideos werden verlinkt und nur auf ausdrücklichen Klick in der Video-Ansicht über YouTube eingebettet.</p>
     <p>Rechte an verlinkten Videos und Drittquellen bleiben unberührt; die Projektlizenz wird gesondert geprüft. Diese Seite lädt keine externen Schriften oder Tracker; externe Skripte nur den YouTube-Player nach deinem Klick auf „Video laden“ bzw. „hier abspielen“, Vorschaubilder von YouTube nur nach deiner Zustimmung.</p>
     <p class="parent-project">Teil des Projekts <a href="https://4m3projects.github.io/politik4m3Facktencheck/">Politik4M3 Faktencheck</a> (Hauptseite). Diese Seite ist das Unterprojekt für Interviews von „ungeskriptet“.</p>
-    <p class="settings">Einstellungen: <button type="button" class="linkbtn" id="thumb-setting" aria-pressed="false">YouTube-Vorschaubilder: aus (einschalten)</button></p>
+    <p><a href="#/hilfe">Hilfe zur Benutzung der Faktenchecks</a></p>
     <p>Quellcode und Material: <a id="repo-link" href="https://github.com/4m3projects/politik4m3FaktencheckUngeskriptet" rel="noopener">GitHub</a></p>
     <p class="build" id="build-info"></p>
   </div>
 </footer>
+<nav class="portal-tools" aria-label="Seitenfunktionen">
+  <div class="wrap portal-tools-inner">
+    <a class="portal-control portal-overview" href="https://4m3projects.github.io/infos/projekte/faktenchecks/" aria-label="4M3: Übersicht der Faktencheck-Projekte" title="Zu den Faktencheck-Projekten von 4M3"><strong>4M3</strong></a>
+    <button class="portal-control" type="button" id="portal-settings-open" aria-label="Einstellungen" aria-haspopup="dialog" title="Einstellungen">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1 1.55V21a2 2 0 1 1-4 0v-.08a1.7 1.7 0 0 0-1-1.55 1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-1.55-1H3a2 2 0 1 1 0-4h.08a1.7 1.7 0 0 0 1.55-1 1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 9 4.6a1.7 1.7 0 0 0 1-1.55V3a2 2 0 1 1 4 0v.08a1.7 1.7 0 0 0 1 1.55 1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 19.4 9a1.7 1.7 0 0 0 1.55 1H21a2 2 0 1 1 0 4h-.08a1.7 1.7 0 0 0-1.52 1Z"/></svg>
+    </button>
+    <button class="portal-control" type="button" id="thumb-setting" aria-pressed="false" aria-label="YouTube-Vorschaubilder: aus (einschalten)" title="Nur YouTube-Vorschaubilder einschalten">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="m10 9 5 3-5 3z" fill="currentColor" stroke="none"/></svg>
+      <span data-thumb-state>YT aus</span>
+    </button>
+    <button class="portal-control" type="button" id="portal-fullscreen-toggle" aria-pressed="false" aria-label="Vollbild öffnen" title="Vollbild öffnen">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></svg>
+    </button>
+    <button class="portal-control" type="button" id="portal-share-open" aria-label="Teilen" aria-haspopup="dialog" title="Aktuelle Ansicht teilen">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4m-6.8 7 6.8 4"/></svg>
+    </button>
+  </div>
+</nav>
+<button id="portal-fullscreen-exit" class="portal-control portal-fullscreen-exit" type="button" title="Vollbild beenden" aria-label="Vollbild beenden" hidden>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 9h5V4m11 5h-5V4M4 15h5v5m11-5h-5v5"/></svg>
+</button>
+<dialog class="portal-dialog" id="portal-settings" aria-labelledby="portal-settings-title">
+  <div class="portal-dialog-head"><h2 id="portal-settings-title">Einstellungen</h2><button class="portal-control portal-dialog-close" type="button" aria-label="Schließen" title="Schließen">×</button></div>
+  <div class="portal-dialog-body">
+    <fieldset class="portal-theme">
+      <legend>Darstellung</legend>
+      <label><input type="radio" name="portal-theme" value="system"> System</label>
+      <label><input type="radio" name="portal-theme" value="light"> Hell</label>
+      <label><input type="radio" name="portal-theme" value="dark"> Dunkel</label>
+    </fieldset>
+    <p class="small">Die Einstellung gilt auch auf anderen 4M3-Seiten im selben Browser. Mit „System“ folgt die Darstellung deinem Gerät.</p>
+    <p class="small">„YT an / aus“ in der Leiste schaltet nur YouTube-Vorschaubilder um. Der YouTube-Player braucht eine eigene Einwilligung in der Videoansicht.</p>
+  </div>
+</dialog>
+<dialog class="portal-dialog" id="portal-share" aria-labelledby="portal-share-title">
+  <div class="portal-dialog-head"><h2 id="portal-share-title">Ansicht teilen</h2><button class="portal-control portal-dialog-close" type="button" aria-label="Schließen" title="Schließen">×</button></div>
+  <div class="portal-dialog-body">
+    <p>Der Link führt zur aktuellen Seite, zum Beispiel zu einer ausgewählten Aussage oder einem Bericht.</p>
+    <label for="portal-share-link">Link zur aktuellen Ansicht</label>
+    <input type="url" id="portal-share-link" readonly>
+    <div class="portal-share-actions">
+      <button class="portal-control" id="portal-share-copy" type="button">Link kopieren</button>
+      <button class="portal-control" id="portal-share-native" type="button" hidden>Weitere Apps …</button>
+    </div>
+    <p id="portal-share-status" class="small" role="status"></p>
+  </div>
+</dialog>
+<dialog class="portal-dialog" id="portal-help" aria-labelledby="portal-help-title">
+  <div class="portal-dialog-head"><h2 id="portal-help-title">Hilfe</h2><button class="portal-control portal-dialog-close" type="button" aria-label="Schließen" title="Schließen">×</button></div>
+  <div class="portal-dialog-body" tabindex="0">
+    <label for="portal-help-topic">Hilfethema</label>
+    <select id="portal-help-topic">
+      <option value="navigation">Navigation</option>
+      <option value="aussagen">Aussagen und Quellen</option>
+      <option value="verteilung">Verteilungsleiste</option>
+      <option value="ampel">Faktenampel und Prüfabdeckung</option>
+      <option value="player">Video und YouTube</option>
+    </select>
+    <section id="portal-help-content" aria-live="polite"></section>
+    <p><a id="portal-help-all" href="#/hilfe">Alle Hilfethemen ansehen</a></p>
+  </div>
+</dialog>
 </body>
 </html>

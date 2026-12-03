@@ -141,6 +141,10 @@ async function pageVideoSync(id, opts = {}) {
     ${d.scope.kind === 'Teilbestand' && !researchDone(d.scope) ? `<p class="notice warn"><strong>Teilbestand:</strong> Nur ein Teil der Aussagen dieses Videos ist strukturiert geprüft. Stellen ohne Eintrag sind nicht automatisch unproblematisch.</p>` : ''}
   </div>
   <section class="vc" id="vc" data-layout="${prefs.layout === 'stack' ? 'stack' : 'side'}" data-format="${FactRelations.isShort(v.video, d.scope.videoUrl) ? 'short' : 'video'}" aria-label="Video mit Faktencheck">
+    <div class="portal-dialog-head vc-dialog-head">
+      <h2 id="vc-dialog-title">Video mit Faktencheck</h2>
+      <button type="button" class="portal-control portal-dialog-close vc-close" id="vc-close" aria-label="Schließen" title="Großansicht schließen">×</button>
+    </div>
     <div class="vc-shell">
       <div class="vc-toolbar">
         <div class="seg" role="group" aria-label="Anordnung von Video und Aussagen">
@@ -150,7 +154,6 @@ async function pageVideoSync(id, opts = {}) {
         <label class="vc-check"><input type="checkbox" id="vc-auto"${prefs.autoscroll ? ' checked' : ''}> Liste automatisch mitscrollen</label>
         <button type="button" class="btn ghost" id="vc-hold" aria-pressed="false" disabled title="Hält die Hervorhebung an, z. B. während einer Werbung">⏸ Synchronisierung anhalten</button>
         <button type="button" class="btn ghost vc-expand" id="vc-expand" aria-haspopup="dialog">⛶ Großansicht</button>
-        <button type="button" class="btn ghost vc-close" id="vc-close">✕ Großansicht schließen</button>
       </div>
       <div class="vc-grid">
         <div class="vc-player-col">
@@ -258,6 +261,7 @@ async function pageVideoSync(id, opts = {}) {
   };
   // Alles außerhalb des Dialogs ist während der Großansicht nicht erreichbar (auch nicht per Tab aus dem Player heraus).
   const outside = () => [document.querySelector('.topbar'), document.querySelector('.footer'), document.querySelector('.skip'),
+    document.querySelector('.portal-tools'), $('portal-fullscreen-exit'),
     ...[...vc.parentElement.children].filter(el => el !== vc)].filter(Boolean);
   const setOutsideInert = on => outside().forEach(el => { if (on) el.setAttribute('inert', ''); else el.removeAttribute('inert'); });
   const setExpanded = on => {
@@ -268,10 +272,10 @@ async function pageVideoSync(id, opts = {}) {
     setOutsideInert(on);
     if (on) {
       lastFocus = document.activeElement;
-      vc.setAttribute('role', 'dialog'); vc.setAttribute('aria-modal', 'true');
+      vc.setAttribute('role', 'dialog'); vc.setAttribute('aria-modal', 'true'); vc.setAttribute('aria-labelledby', 'vc-dialog-title');
       $('vc-close').focus();
     } else {
-      vc.removeAttribute('role'); vc.removeAttribute('aria-modal');
+      vc.removeAttribute('role'); vc.removeAttribute('aria-modal'); vc.removeAttribute('aria-labelledby');
       (lastFocus && document.contains(lastFocus) ? lastFocus : $('vc-expand')).focus();
     }
     scrollToCurrent(true);
