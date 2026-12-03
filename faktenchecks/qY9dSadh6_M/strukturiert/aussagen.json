@@ -5,12 +5,12 @@
     "videoId": "qY9dSadh6_M",
     "videoUrl": "https://www.youtube.com/watch?v=qY9dSadh6_M",
     "durationSeconds": 11268,
-    "asOf": "2026-12-02",
+    "asOf": "2026-12-03",
     "baselineCommit": null,
     "selectedLegacyIds": [],
     "totalLegacyPoints": 0,
     "unmigratedLegacyPoints": 0,
-    "researchNote": "[Kai] YouTube-Metadaten gegen den Originalton des Herausgebers abgeglichen. Die ausgewählten Stellen wurden mit lokaler deutscher Whisper-Transkription (Modell base) erschlossen. Sprechrollen aus dem Gesprächskontext; keine personenbezogene Stimmerkennung. Betreiberchronik, Bibeltext, zeitgenössische Lokalberichte und Eigendarstellung nach ihrem jeweiligen Beweiswert getrennt. Wissenssuche im Ungeskriptet-Projekt zu Strandcafé Wanner, Jakobsweg und Children Smile ohne unmittelbar übertragbaren Treffer. [Andy] Nürnberger Originalakten zum Eigentumswechsel und eine abweichende Verlagsangabe zu Children Smile ergänzt.",
+    "researchNote": "[Kai] YouTube-Metadaten gegen den Originalton des Herausgebers abgeglichen. Die ausgewählten Stellen wurden mit lokaler deutscher Whisper-Transkription (Modell base) erschlossen. Sprechrollen aus dem Gesprächskontext; keine personenbezogene Stimmerkennung. Betreiberchronik, Bibeltext, zeitgenössische Lokalberichte und Eigendarstellung nach ihrem jeweiligen Beweiswert getrennt. Wissenssuche im Ungeskriptet-Projekt zu Strandcafé Wanner, Jakobsweg und Children Smile ohne unmittelbar übertragbaren Treffer. [Andy] Nürnberger Originalakten zum Eigentumswechsel und eine abweichende Verlagsangabe zu Children Smile ergänzt. [Andy] Drei überprüfbare Aussagen aus der lokalen automatischen Transkription der Herausgeber-Podcastspur ergänzt; YouTube-Ton und Bild an diesen Stellen nicht abgeglichen.",
     "coverageNote": "Selektiver Teilbestand, keine vollständige Prüfung der Folge. Die Verteilungsleiste zählt nur die erfassten Aussagen. Persönliche Erinnerungen und Glaubenserfahrungen werden nicht als objektiv bewiesene Tatsachen oder als Falschaussagen gewertet."
   },
   "legacyPoints": [],
@@ -102,6 +102,38 @@
       "details": "Der Verlags-Begleittext zum autobiografischen Buch nennt 2000. Es handelt sich nicht um einen unabhängigen Gründungsnachweis oder einen Registerauszug.",
       "accessedOn": "2026-12-03",
       "accessBasis": "[Andy] Quelle direkt gelesen; Aussagegrenzen in der Begründung."
+    },
+    {
+      "id": "S012",
+      "title": "Dokumentationszentrum der Stadt Nürnberg: Gaststätte Wanner",
+      "url": "https://museen.nuernberg.de/dokuzentrum/themen/das-gelaende/das-reichsparteitagsgelaende/gelaendeinformationssystem/station-09/",
+      "details": "Das spätere Park-Café Wanner wurde 1899 anstelle eines älteren Gasthauses errichtet. Es wurde im Zweiten Weltkrieg zerstört. Die Quelle trennt die Geschichte des Gebäudes von der des Ausflugsareals.",
+      "accessedOn": "2026-12-03",
+      "accessBasis": "[Andy] Quelle direkt gelesen; Prüfumfang siehe Begründung."
+    },
+    {
+      "id": "S013",
+      "title": "Miss World: Archiv der internationalen Endrunden",
+      "url": "https://www.missworld.com/history",
+      "details": "Die vom Veranstalter verlinkten Ausgaben 1995 bis 2005 nennen Endrunden in Sun City, Bengaluru, auf den Seychellen, in London und in Sanya; keine davon in Nürnberg. Das Archiv beweist nicht, wo mögliche regionale Wettbewerbe stattfanden.",
+      "accessedOn": "2026-12-03",
+      "accessBasis": "[Andy] Quelle direkt gelesen; Prüfumfang siehe Begründung."
+    },
+    {
+      "id": "S014",
+      "title": "SAT.1, Ankündigung zu Ralf Bauer in WECK UP (17.06.2005)",
+      "url": "https://www.presseportal.de/pm/6708/691425",
+      "details": "Die Ankündigung von 2005 nennt 2001 als Gründungsjahr des gemeinnützigen Vereins. Das ist eine datierte frühere Darstellung, kein Register- oder Gründungsnachweis.",
+      "accessedOn": "2026-12-03",
+      "accessBasis": "[Andy] Quelle direkt gelesen; Prüfumfang siehe Begründung."
+    },
+    {
+      "id": "S015",
+      "title": "National Statistics Office Nepal: Volkszählung 2021, Tabelle 14",
+      "url": "https://censusnepal.cbs.gov.np/results/files/result-folder/Caste%20Ethnicity_report_NPHC_2021.pdf#page=43",
+      "details": "Ausgewiesene Religionszugehörigkeit: Hindu 81,19 % und buddhistisch 8,21 % im Zensus 2021. Im Zensus 2011 waren es 81,34 % und 9,04 %.",
+      "accessedOn": "2026-12-03",
+      "accessBasis": "[Andy] Originaltabelle geprüft. Zugehörigkeit, nicht Bedeutung einzelner religiöser Traditionen."
     }
   ],
   "speakers": [
@@ -128,12 +160,12 @@
       "description": "Fusaro datiert den Beginn von Children Smile mit Ralf Bauer im Gespräch ungefähr auf 1998.",
       "status": "Offen",
       "verdict": null,
-      "reason": "Die eigene Website nennt 2001; der Verlags-Begleittext zur Autobiografie nennt 2000. Beides sind rückblickende Angaben, keine unabhängigen Datumsbelege. Dass die Quellen Beginn der Arbeit und formelle Vereinsgründung unterschiedlich meinen, ist möglich, aber nicht belegt.",
+      "reason": "Die eigene Website und eine SAT.1-Ankündigung zu Ralf Bauer von 2005 nennen 2001; der spätere Verlags-Begleittext nennt 2000. Keiner dieser Texte ist eine Gründungsurkunde. Ob der ungefähr auf 1998 datierte Beginn die praktische Arbeit vor der Vereinsgründung meint, bleibt offen.",
       "assessmentBasis": "[Kai] Stelle im lokal transkribierten Original-Podcast und Sachquellen abgeglichen. Keine schnitt- oder wortgenaue Wiedergabe. [Andy] Zusätzliche Quellen geprüft; kein neuer Ton- oder Bildabgleich.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Eigene Paraphrase aus ausgewählter Originalpassage.",
-        "assessmentChange": "[Kai] 02.12.2026: Erster Quellenabgleich. [Andy] 03.12.2026: Abweichende Verlagsangabe ergänzt; bleibt offen."
+        "assessmentChange": "[Kai] 02.12.2026: Erster Quellenabgleich. [Andy] 03.12.2026: Abweichende Verlagsangabe ergänzt; bleibt offen. [Andy] Zeitgenössisch nähere Darstellung von 2005 ergänzt; Status unverändert."
       },
       "sourceRefs": [
         {
@@ -151,6 +183,10 @@
         {
           "sourceId": "S011",
           "note": "Weitere datierte Darstellung; kein unabhängiger Nachweis."
+        },
+        {
+          "sourceId": "S014",
+          "note": "Frühere datierte Darstellung, die ebenfalls 2001 nennt; kein Registerbeleg."
         }
       ],
       "openQuestions": [
@@ -506,6 +542,172 @@
         "assessedBy": "Kai",
         "assessedOn": "2026-12-02"
       }
+    },
+    {
+      "id": "qY9dSadh6_M-A0007",
+      "videoId": "qY9dSadh6_M",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Fusaro datiert den Traditionsbiergarten, den er mit dem heutigen Gutmann am Dutzendteich gleichsetzt, ins 16. Jahrhundert.",
+      "status": "Abgeschlossen",
+      "verdict": "Widerlegt",
+      "reason": "Für die konkrete Gaststätte stimmt diese Datierung nicht: Das Nürnberger Dokumentationszentrum datiert die Errichtung des Parkrestaurants, das später Café Wanner hieß, auf 1899. Es gab am Ort ein älteres Gasthaus; dessen Geschichte und die des Ausflugsgebiets sind von der Geschichte des Wanner-Betriebs zu unterscheiden.",
+      "assessmentBasis": "[Andy] Automatisch transkribierte Herausgeber-Podcastspur und unabhängig veröffentlichte Sachquelle geprüft. Kein durchgehender Hör-/Bildabgleich der YouTube-Fassung; die Zeitmarke ist ein Suchanker.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase aus ausgewählter Passage der Herausgeber-Podcastspur.",
+        "assessmentChange": "[Andy] 03.12.2026: Chronologische Weiterprüfung; Fundstelle nach Herausgeber-Audio."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Suchfenster in der lokal automatisch transkribierten Herausgeber-Audiofassung; kein sicherer YouTube-Timecode."
+        },
+        {
+          "sourceId": "S012",
+          "note": "Beweisumfang und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "qY9dSadh6_M-O0007",
+          "startSeconds": 5648,
+          "endSeconds": 5661,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Autobiografische Antwort im Gesprächskontext; kein personenbezogener Stimm- oder Bildabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Schilderung des Gasts laut Fragen und Antwortkontext.",
+          "note": "Ungefähres Suchfenster; abweichende Einblendungen und Schnitte nicht geprüft.",
+          "timeBasis": "Herausgeber-Podcastspur, lokale automatische deutsche Transkription. Abgleich mit der YouTube-Fassung offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Giuseppe Pino Fusaro",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Plausible Zuordnung aus dem Gesprächskontext; keine inhaltliche Übernahme durch Moderation unterstellt.",
+        "assessedBy": "Andy",
+        "assessedOn": "2026-12-03"
+      },
+      "shortReason": "Das spätere Café Wanner entstand laut Nürnberger Dokumentationszentrum 1899, nicht im 16. Jahrhundert."
+    },
+    {
+      "id": "qY9dSadh6_M-A0008",
+      "videoId": "qY9dSadh6_M",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Fusaro sagt, im Biergarten habe eine Miss-World-Wahl stattgefunden.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Für die internationalen Miss-World-Endveranstaltungen in der Zeit seiner eigenen angegebenen Wanner-Tätigkeit nennt das Veranstalterarchiv keine Ausgabe in Nürnberg. Der Wortlaut legt nicht eindeutig fest, ob er das internationale Finale, einen regionalen Vorentscheid oder einen anderen Schönheitswettbewerb meint. Das konkrete Nürnberger Ereignis ist nicht identifiziert.",
+      "assessmentBasis": "[Andy] Automatisch transkribierte Herausgeber-Podcastspur und unabhängig veröffentlichte Sachquelle geprüft. Kein durchgehender Hör-/Bildabgleich der YouTube-Fassung; die Zeitmarke ist ein Suchanker.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase aus ausgewählter Passage der Herausgeber-Podcastspur.",
+        "assessmentChange": "[Andy] 03.12.2026: Chronologische Weiterprüfung; Fundstelle nach Herausgeber-Audio."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Suchfenster in der lokal automatisch transkribierten Herausgeber-Audiofassung; kein sicherer YouTube-Timecode."
+        },
+        {
+          "sourceId": "S013",
+          "note": "Beweisumfang und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [
+        "Datierte Veranstaltungshinweise oder Bilder finden und Wettbewerbsebene klären."
+      ],
+      "occurrences": [
+        {
+          "id": "qY9dSadh6_M-O0008",
+          "startSeconds": 5690,
+          "endSeconds": 5704,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Autobiografische Antwort im Gesprächskontext; kein personenbezogener Stimm- oder Bildabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Schilderung des Gasts laut Fragen und Antwortkontext.",
+          "note": "Ungefähres Suchfenster; abweichende Einblendungen und Schnitte nicht geprüft.",
+          "timeBasis": "Herausgeber-Podcastspur, lokale automatische deutsche Transkription. Abgleich mit der YouTube-Fassung offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Giuseppe Pino Fusaro",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Plausible Zuordnung aus dem Gesprächskontext; keine inhaltliche Übernahme durch Moderation unterstellt.",
+        "assessedBy": "Andy",
+        "assessedOn": "2026-12-03"
+      }
+    },
+    {
+      "id": "qY9dSadh6_M-A0009",
+      "videoId": "qY9dSadh6_M",
+      "chapter": 7,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Im Gespräch wird Nepal als überwiegend buddhistisch bezeichnet.",
+      "status": "Abgeschlossen",
+      "verdict": "Widerlegt",
+      "reason": "Die nepalesische Volkszählung 2021 weist 81,19 % der Bevölkerung als hinduistisch und 8,21 % als buddhistisch aus; auch 2011 war das Verhältnis ähnlich. Für die landesweite Religionszugehörigkeit ist die Aussage damit widerlegt. Sie sagt nichts über den Stellenwert des Buddhismus in einzelnen Regionen oder Traditionen.",
+      "assessmentBasis": "[Andy] Automatisch transkribierte Herausgeber-Podcastspur und unabhängig veröffentlichte Sachquelle geprüft. Kein durchgehender Hör-/Bildabgleich der YouTube-Fassung; die Zeitmarke ist ein Suchanker.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase aus ausgewählter Passage der Herausgeber-Podcastspur.",
+        "assessmentChange": "[Andy] 03.12.2026: Chronologische Weiterprüfung; Fundstelle nach Herausgeber-Audio."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Suchfenster in der lokal automatisch transkribierten Herausgeber-Audiofassung; kein sicherer YouTube-Timecode."
+        },
+        {
+          "sourceId": "S015",
+          "note": "Beweisumfang und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "qY9dSadh6_M-O0009",
+          "startSeconds": 6645,
+          "endSeconds": 6652,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Die Antwort des Gasts folgt ab etwa 1:50:50 und spricht Ben an. Zuordnung im Gespräch plausibel, kein Stimm- oder Bildabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Nebensatz zur Religionszugehörigkeit in der Einleitung einer Frage; keine gesicherte eigene Übernahme durch den Gast.",
+          "note": "Ungefähres Suchfenster; abweichende Einblendungen und Schnitte nicht geprüft.",
+          "timeBasis": "Herausgeber-Podcastspur, lokale automatische deutsche Transkription. Abgleich mit der YouTube-Fassung offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Nepals Volkszählung 2021 zählt 81,19 % Hindus und 8,21 % Buddhisten."
     }
   ]
 }

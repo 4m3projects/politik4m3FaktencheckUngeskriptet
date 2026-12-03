@@ -5,37 +5,37 @@
   "videoId": "qY9dSadh6_M",
   "selectedLegacyPoints": 0,
   "totalLegacyPoints": 0,
-  "statementRecords": 6,
-  "uniqueStatements": 6,
+  "statementRecords": 9,
+  "uniqueStatements": 9,
   "referenceOnlyStatements": 0,
   "unresolvedRoleOnlyStatements": 0,
-  "assertionOccurrences": 6,
+  "assertionOccurrences": 9,
   "additionalAssertionOccurrences": 0,
   "sameSpeakerRepeatedAssertionOccurrences": 0,
   "referenceOccurrences": 0,
   "unresolvedRoleOccurrences": 0,
   "statusCounts": {
-    "Offen": 3,
+    "Offen": 4,
     "In Bearbeitung": 0,
     "Nicht überprüfbar": 0,
-    "Abgeschlossen": 3
+    "Abgeschlossen": 5
   },
   "kindCounts": {
-    "Tatsachenbehauptung": 6,
+    "Tatsachenbehauptung": 9,
     "Meinung": 0,
     "Prognose": 0
   },
-  "completedFacts": 3,
-  "openFacts": 3,
+  "completedFacts": 5,
+  "openFacts": 4,
   "inProgressFacts": 0,
   "unverifiableFacts": 0,
-  "percentageDenominator": 3,
+  "percentageDenominator": 5,
   "percentageDenominatorDefinition": "Einmalig gezaehlte abgeschlossene Tatsachenbehauptungen mit mindestens einem eigenen Behauptungs-, Zustimmungs- oder Selbstkorrekturvorkommen (Bezug bestaetigt oder plausibel). Sprecheridentitaet unabhaengig davon; Unsicherheit separat ausgewiesen. Meinungen, Prognosen, offene/laufende, nicht ueberpruefbare und nur erwaehnte Aussagen ausgeschlossen; abgeschlossen nicht ausreichend belegbar eingeschlossen.",
   "categories": [
     {
       "category": "Belegt",
       "completedCount": 3,
-      "completedFactPercent": 100.0
+      "completedFactPercent": 60.0
     },
     {
       "category": "Teilweise belegt",
@@ -49,8 +49,8 @@
     },
     {
       "category": "Widerlegt",
-      "completedCount": 0,
-      "completedFactPercent": 0.0
+      "completedCount": 2,
+      "completedFactPercent": 40.0
     },
     {
       "category": "Nicht ausreichend belegbar",
@@ -151,19 +151,19 @@
         ]
       }
     ],
-    "eligibleFacts": 6,
+    "eligibleFacts": 9,
     "reliablyAssignedFacts": 0,
-    "factsWithoutReliablePerson": 6,
-    "factsWithUncertainAttribution": 6,
-    "factsWithUncertainOwnRole": 6,
+    "factsWithoutReliablePerson": 9,
+    "factsWithUncertainAttribution": 9,
+    "factsWithUncertainOwnRole": 9,
     "occurrenceAttributionCounts": {
       "Bestätigt": 0,
-      "Plausibel": 6,
+      "Plausibel": 9,
       "Ungeklärt": 0
     },
     "occurrenceRoleStatusCounts": {
       "Bestätigt": 0,
-      "Plausibel": 6,
+      "Plausibel": 9,
       "Ungeklärt": 0
     }
   }
