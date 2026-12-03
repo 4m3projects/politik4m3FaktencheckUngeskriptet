@@ -2,7 +2,7 @@
 
 Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Selektiver Teilbestand, keine vollständige Prüfung der Folge. Die Verteilungsleiste zählt nur die erfassten Aussagen. Persönliche Erinnerungen und Glaubenserfahrungen werden nicht als objektiv bewiesene Tatsachen oder als Falschaussagen gewertet.
 
-[Kai] YouTube-Metadaten gegen den Originalton des Herausgebers abgeglichen. Die ausgewählten Stellen wurden mit lokaler deutscher Whisper-Transkription (Modell base) erschlossen. Sprechrollen aus dem Gesprächskontext; keine personenbezogene Stimmerkennung. Betreiberchronik, Bibeltext, zeitgenössische Lokalberichte und Eigendarstellung nach ihrem jeweiligen Beweiswert getrennt. Wissenssuche im Ungeskriptet-Projekt zu Strandcafé Wanner, Jakobsweg und Children Smile ohne unmittelbar übertragbaren Treffer. [Andy] Nürnberger Originalakten zum Eigentumswechsel und eine abweichende Verlagsangabe zu Children Smile ergänzt.
+[Kai] YouTube-Metadaten gegen den Originalton des Herausgebers abgeglichen. Die ausgewählten Stellen wurden mit lokaler deutscher Whisper-Transkription (Modell base) erschlossen. Sprechrollen aus dem Gesprächskontext; keine personenbezogene Stimmerkennung. Betreiberchronik, Bibeltext, zeitgenössische Lokalberichte und Eigendarstellung nach ihrem jeweiligen Beweiswert getrennt. Wissenssuche im Ungeskriptet-Projekt zu Strandcafé Wanner, Jakobsweg und Children Smile ohne unmittelbar übertragbaren Treffer. [Andy] Nürnberger Originalakten zum Eigentumswechsel und eine abweichende Verlagsangabe zu Children Smile ergänzt. [Andy] Drei überprüfbare Aussagen aus der lokalen automatischen Transkription der Herausgeber-Podcastspur ergänzt; YouTube-Ton und Bild an diesen Stellen nicht abgeglichen.
 
 ## qY9dSadh6_M-A0002
 
