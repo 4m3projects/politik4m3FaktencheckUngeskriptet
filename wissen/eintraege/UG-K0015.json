@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "UG-K0015",
+  "revision": 1,
+  "claim": "Der Forschungsüberblick von Russell et al. 2024 beschreibt erhebliche Lücken bei kontrollierten Humanstudien zu Talg als Hautpflege.",
+  "topics": [
+    "gesundheit"
+  ],
+  "status": "Geprüft",
+  "verdict": "Belegt",
+  "reason": "Der gelesene Forschungsüberblick weist auf begrenzte Untersuchungen und heterogene Produkte beziehungsweise Verbindungen hin. Er belegt weder eine universelle Überlegenheit von Talg noch dessen generelle Wirkungslosigkeit. Die genaue Vitaminwirkung und der Superlativ größter Hautfettähnlichkeit erfordern jeweils eigene Produkt- und Vergleichsdaten.",
+  "validity": {
+    "asOf": "2026-12-02",
+    "timeScope": "Aussage über den veröffentlichten Forschungsüberblick von 2024, kein Anspruch auf eine vollständige Evidenzsuche bis Ende 2026.",
+    "subjectScope": "Begrenzte Aussage über öffentlich gelesene dermatologische Fachinformation; keine Prüfung sämtlicher kosmetischer Produkte.",
+    "validUntil": null
+  },
+  "checkedOn": "2026-12-02",
+  "sources": [
+    {
+      "id": "Q1",
+      "title": "Russell et al. 2024: Tallow und menschliche Haut",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11193910/",
+      "details": "Gelesen Abstract, Lipidgrundlagen und Schlussfolgerungen: erhebliche Lücken bei kontrollierten Humanstudien, Vergleichsversuche teils mit anderen Verbindungen als reinem Talg.",
+      "accessedOn": "2026-12-02",
+      "kind": "Primärquelle"
+    }
+  ],
+  "dependsOn": [],
+  "supersededBy": null,
+  "links": [
+    {
+      "claimId": "VY9G2VmAe4s-A0089",
+      "repo": null,
+      "relation": "verwandt",
+      "contextNote": "Die konkrete Werbeaussage zu größter Ähnlichkeit und Vitaminen reicht weiter als die Aussage über die Studienlage.",
+      "linkedBy": "Codex",
+      "linkedOn": "2026-12-02"
+    },
+    {
+      "claimId": "mlxFA9T88I0-A0288",
+      "repo": null,
+      "relation": "verwandt",
+      "contextNote": "Ähnliche Werbung; früheres Urteil und andere damalige Quellen bleiben bis zur gesonderten Korrekturprüfung UG-C0007 unverändert.",
+      "linkedBy": "Codex",
+      "linkedOn": "2026-12-02"
+    }
+  ],
+  "lock": null,
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-02",
+      "agent": "Codex",
+      "change": "Nach gezielter Wissenssuche und eigener Originalquellenkontrolle aus der Reichelt-Nachprüfung angelegt. Verwandte frühere Aussagen verknüpft, ohne ihre Urteile ungeprüft zu übernehmen.",
+      "previous": null
+    }
+  ]
+}

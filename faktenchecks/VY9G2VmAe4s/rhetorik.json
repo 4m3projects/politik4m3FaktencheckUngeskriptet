@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "videoId": "VY9G2VmAe4s",
+  "review": {
+    "status": "Teilweise geprüft",
+    "checkedOn": "2026-12-02",
+    "by": "Codex",
+    "basis": "Ausgewählte auffällige Originaltranskriptstellen mit Umfeld gelesen; keine Hörprüfung.",
+    "coverage": "5 Hinweise an 5 von 148 erfassten Prüfpunkten.",
+    "limits": [
+      "Kein vollständiger Durchgang auf sämtliche rhetorischen Merkmale.",
+      "Ironie und Sprecherrollen sind ohne Hör-/Bildabgleich begrenzt.",
+      "Nicht markierte Stellen gelten nicht als redaktionell unauffällig bestätigt."
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "by": "Codex",
+        "change": "Erste getrennte Darstellungsprüfung anhand konkreter gelesener Originalstellen."
+      }
+    ]
+  },
+  "annotations": [
+    {
+      "id": "VY9G2VmAe4s-R0001",
+      "claimId": "VY9G2VmAe4s-A0149",
+      "feature": "abwertung",
+      "startSeconds": 3755,
+      "endSeconds": 3775,
+      "speaker": {
+        "id": "SP02",
+        "attribution": "Plausibel",
+        "basis": "Gastrolle aus dem Originalplayertranskript, kein akustischer Identitätsabgleich."
+      },
+      "observation": "Reichelt verbindet die Vermutung eines repressiven Wunsches mit einer persönlichen Anspielung auf Eskens äußere Erscheinung.",
+      "reason": "Die äußere Erscheinung wird zur Abwertung einer politischen Gegnerin eingesetzt, ohne den behaupteten inneren Wunsch zu belegen.",
+      "context": "Politisches Interview; eigene Wertung des Gastes, keine vorgelesene Gegenposition.",
+      "assessment": "Erkennbar",
+      "reliability": "Mittel",
+      "uncertainty": "Automatische Untertitel; Tonfall und Bild nicht eigenständig kontrolliert.",
+      "missingInformation": null,
+      "status": "KI-Vorschlag",
+      "basis": "[Codex] Bezeichnete Originaltranskriptstelle mit unmittelbarem Umfeld selbst gelesen.",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "by": "Codex",
+          "change": "Als getrennten Darstellungshinweis erstmals erfasst; keine Änderung von Faktenurteil oder Fehlerstatistik."
+        }
+      ]
+    },
+    {
+      "id": "VY9G2VmAe4s-R0002",
+      "claimId": "VY9G2VmAe4s-A0066",
+      "feature": "abwertung",
+      "startSeconds": 3951,
+      "endSeconds": 3998,
+      "speaker": {
+        "id": "SP02",
+        "attribution": "Plausibel",
+        "basis": "Gastrolle aus dem Originalplayertranskript, kein akustischer Identitätsabgleich."
+      },
+      "observation": "Reichelt charakterisiert Günther als freiheitsfeindlich und verspottet Lanz als politischen Gesinnungsrichter.",
+      "reason": "Die Beschreibung geht über Kritik an den konkreten Sendungsäußerungen hinaus und wertet die Personen über zugeschriebene Motive und Rollen ab.",
+      "context": "Politisches Interview; eigene Wertung des Gastes, keine vorgelesene Gegenposition.",
+      "assessment": "Erkennbar",
+      "reliability": "Mittel",
+      "uncertainty": "Automatische Untertitel; Tonfall und Bild nicht eigenständig kontrolliert.",
+      "missingInformation": null,
+      "status": "KI-Vorschlag",
+      "basis": "[Codex] Bezeichnete Originaltranskriptstelle mit unmittelbarem Umfeld selbst gelesen.",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "by": "Codex",
+          "change": "Als getrennten Darstellungshinweis erstmals erfasst; keine Änderung von Faktenurteil oder Fehlerstatistik."
+        }
+      ]
+    },
+    {
+      "id": "VY9G2VmAe4s-R0003",
+      "claimId": "VY9G2VmAe4s-A0141",
+      "feature": "abwertung",
+      "startSeconds": 4391,
+      "endSeconds": 4434,
+      "speaker": {
+        "id": "SP02",
+        "attribution": "Plausibel",
+        "basis": "Gastrolle aus dem Originalplayertranskript, kein akustischer Identitätsabgleich."
+      },
+      "observation": "Die Systemerklärung teilt Beteiligte in bösartige Führungsfiguren und dumme Mitläufer ein.",
+      "reason": "Die pauschale persönliche Herabsetzung ersetzt an dieser Stelle eine Differenzierung von Verhalten, Zuständigkeiten und individuellen Gründen.",
+      "context": "Politisches Interview; eigene Wertung des Gastes, keine vorgelesene Gegenposition.",
+      "assessment": "Erkennbar",
+      "reliability": "Mittel",
+      "uncertainty": "Automatische Untertitel; Tonfall und Bild nicht eigenständig kontrolliert.",
+      "missingInformation": null,
+      "status": "KI-Vorschlag",
+      "basis": "[Codex] Bezeichnete Originaltranskriptstelle mit unmittelbarem Umfeld selbst gelesen.",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "by": "Codex",
+          "change": "Als getrennten Darstellungshinweis erstmals erfasst; keine Änderung von Faktenurteil oder Fehlerstatistik."
+        }
+      ]
+    },
+    {
+      "id": "VY9G2VmAe4s-R0004",
+      "claimId": "VY9G2VmAe4s-A0095",
+      "feature": "ironie",
+      "startSeconds": 7961,
+      "endSeconds": 7976,
+      "speaker": {
+        "id": "SP02",
+        "attribution": "Plausibel",
+        "basis": "Gastrolle aus dem Originalplayertranskript, kein akustischer Identitätsabgleich."
+      },
+      "observation": "Die zugespitzte Erklärung für CDU-Wählerverluste verweist auf das Sterben alter Wähler und Bestatter.",
+      "reason": "Die Pointe verwendet eine makabre Zuspitzung zur Altersstruktur. Aus dem Text allein lässt sich der genaue spöttische oder ironische Ton nicht sicher bestimmen.",
+      "context": "Politisches Interview; eigene Wertung des Gastes, keine vorgelesene Gegenposition.",
+      "assessment": "Möglich",
+      "reliability": "Mittel",
+      "uncertainty": "Automatische Untertitel; Tonfall und Bild nicht eigenständig kontrolliert.",
+      "missingInformation": null,
+      "status": "KI-Vorschlag",
+      "basis": "[Codex] Bezeichnete Originaltranskriptstelle mit unmittelbarem Umfeld selbst gelesen.",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "by": "Codex",
+          "change": "Als getrennten Darstellungshinweis erstmals erfasst; keine Änderung von Faktenurteil oder Fehlerstatistik."
+        }
+      ]
+    },
+    {
+      "id": "VY9G2VmAe4s-R0005",
+      "claimId": "VY9G2VmAe4s-A0133",
+      "feature": "abwertung",
+      "startSeconds": 11233,
+      "endSeconds": 11260,
+      "speaker": {
+        "id": "SP02",
+        "attribution": "Plausibel",
+        "basis": "Gastrolle aus dem Originalplayertranskript, kein akustischer Identitätsabgleich."
+      },
+      "observation": "Die historische Erzählung mündet in eine pauschale Abwertung der betreffenden Kultur als rückständig.",
+      "reason": "Eine weitreichende Gruppenwertung wird an die behauptete Forschungs- und Kunstgeschichte angeschlossen; die Sachfragen werden unabhängig davon bewertet.",
+      "context": "Politisches Interview; eigene Wertung des Gastes, keine vorgelesene Gegenposition.",
+      "assessment": "Erkennbar",
+      "reliability": "Mittel",
+      "uncertainty": "Automatische Untertitel; Tonfall und Bild nicht eigenständig kontrolliert.",
+      "missingInformation": null,
+      "status": "KI-Vorschlag",
+      "basis": "[Codex] Bezeichnete Originaltranskriptstelle mit unmittelbarem Umfeld selbst gelesen.",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "by": "Codex",
+          "change": "Als getrennten Darstellungshinweis erstmals erfasst; keine Änderung von Faktenurteil oder Fehlerstatistik."
+        }
+      ]
+    }
+  ]
+}

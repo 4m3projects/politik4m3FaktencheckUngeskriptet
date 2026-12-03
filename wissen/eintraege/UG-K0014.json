@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "UG-K0014",
+  "revision": 1,
+  "claim": "Gereinigte Vaseline kann als wasserverlusthemmende Hautpflege gegen trockene Haut eingesetzt werden; ihre Ableitung aus Erdöl macht sie nicht pauschal wirkungslos.",
+  "topics": [
+    "gesundheit"
+  ],
+  "status": "Geprüft",
+  "verdict": "Belegt",
+  "reason": "Die American Academy of Dermatology empfiehlt Vaseline für trockene Haut und erläutert die Anwendung auf feuchter Haut. Bestätigt wird dieser begrenzte Nutzen, keine Überlegenheit jedes mineralölhaltigen Produkts oder eines bestimmten Talg-Balsams.",
+  "validity": {
+    "asOf": "2026-12-02",
+    "timeScope": "Dermatologische Anwendung; öffentliches Fachgesellschaftsangebot am 02.12.2026 gelesen.",
+    "subjectScope": "Begrenzte Aussage über öffentlich gelesene dermatologische Fachinformation; keine Prüfung sämtlicher kosmetischer Produkte.",
+    "validUntil": null
+  },
+  "checkedOn": "2026-12-02",
+  "sources": [
+    {
+      "id": "Q1",
+      "title": "American Academy of Dermatology: Vaseline zur Hautpflege",
+      "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/petroleum-jelly",
+      "details": "Fachgesellschaft empfiehlt gereinigte Vaseline unter anderem zur Pflege trockener Haut; Anwendung auf feuchter Haut beschrieben.",
+      "accessedOn": "2026-12-02",
+      "kind": "Primärquelle"
+    }
+  ],
+  "dependsOn": [],
+  "supersededBy": null,
+  "links": [
+    {
+      "claimId": "VY9G2VmAe4s-A0087",
+      "repo": null,
+      "relation": "teilaspekt",
+      "contextNote": "Der Eintrag behandelt den abgegrenzten Nutzen von Petrolatum, während die Videoaussage zusätzlich Zusammensetzung und Nutzen üblicher Cremes pauschal bewertet.",
+      "linkedBy": "Codex",
+      "linkedOn": "2026-12-02"
+    },
+    {
+      "claimId": "mlxFA9T88I0-A0287",
+      "repo": null,
+      "relation": "teilaspekt",
+      "contextNote": "Gleicher kosmetischer Teilaspekt einer breiteren Werbeaussage; Marktmehrheit und Produktüberlegenheit sind nicht Gegenstand dieses Eintrags.",
+      "linkedBy": "Codex",
+      "linkedOn": "2026-12-02"
+    }
+  ],
+  "lock": null,
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-02",
+      "agent": "Codex",
+      "change": "Nach gezielter Wissenssuche und eigener Originalquellenkontrolle aus der Reichelt-Nachprüfung angelegt. Verwandte frühere Aussagen verknüpft, ohne ihre Urteile ungeprüft zu übernehmen.",
+      "previous": null
+    }
+  ]
+}

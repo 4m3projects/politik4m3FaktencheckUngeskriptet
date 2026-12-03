@@ -1,30 +1,60 @@
 {
   "schemaVersion": 1,
   "videoId": "VY9G2VmAe4s",
-  "basis": "[Kai] Aus den erfassten Originalstellen; Teilbestand.",
+  "basis": "[Kai/Codex] Themen der konkret erfassten Originalstellen; Aufnahme 30.09.2026, Nachprüfung 02.12.2026.",
   "topics": [
     {
       "topic": "religion",
-      "relevance": "Behandelt",
-      "basis": "In einer zugeordneten Originalstelle behandelt; keine Hochrechnung.",
+      "relevance": "Schwerpunkt",
+      "basis": "[Codex] Zugeordnete eigene Aussageparaphrasen aus dem chronologischen Originaltranskriptdurchgang; keine Ableitung allein aus Titel oder Gast.",
       "segments": []
     },
     {
       "topic": "geschichte",
       "relevance": "Behandelt",
-      "basis": "In einer zugeordneten Originalstelle behandelt; keine Hochrechnung.",
+      "basis": "[Codex] Zugeordnete eigene Aussageparaphrasen aus dem chronologischen Originaltranskriptdurchgang; keine Ableitung allein aus Titel oder Gast.",
       "segments": []
     },
     {
       "topic": "energie",
       "relevance": "Behandelt",
-      "basis": "In einer zugeordneten Originalstelle behandelt; keine Hochrechnung.",
+      "basis": "[Codex] Zugeordnete eigene Aussageparaphrasen aus dem chronologischen Originaltranskriptdurchgang; keine Ableitung allein aus Titel oder Gast.",
       "segments": []
     },
     {
       "topic": "corona",
+      "relevance": "Schwerpunkt",
+      "basis": "[Codex] Zugeordnete eigene Aussageparaphrasen aus dem chronologischen Originaltranskriptdurchgang; keine Ableitung allein aus Titel oder Gast.",
+      "segments": []
+    },
+    {
+      "topic": "recht",
       "relevance": "Behandelt",
-      "basis": "In einer zugeordneten Originalstelle behandelt; keine Hochrechnung.",
+      "basis": "[Codex] Zugeordnete eigene Aussageparaphrasen aus dem chronologischen Originaltranskriptdurchgang; keine Ableitung allein aus Titel oder Gast.",
+      "segments": []
+    },
+    {
+      "topic": "wirtschaft",
+      "relevance": "Behandelt",
+      "basis": "[Codex] Zugeordnete eigene Aussageparaphrasen aus dem chronologischen Originaltranskriptdurchgang; keine Ableitung allein aus Titel oder Gast.",
+      "segments": []
+    },
+    {
+      "topic": "gesundheit",
+      "relevance": "Behandelt",
+      "basis": "[Codex] Zugeordnete eigene Aussageparaphrasen aus dem chronologischen Originaltranskriptdurchgang; keine Ableitung allein aus Titel oder Gast.",
+      "segments": []
+    },
+    {
+      "topic": "demokratie",
+      "relevance": "Schwerpunkt",
+      "basis": "[Codex] Zugeordnete eigene Aussageparaphrasen aus dem chronologischen Originaltranskriptdurchgang; keine Ableitung allein aus Titel oder Gast.",
+      "segments": []
+    },
+    {
+      "topic": "migration",
+      "relevance": "Behandelt",
+      "basis": "[Codex] Zugeordnete eigene Aussageparaphrasen aus dem chronologischen Originaltranskriptdurchgang; keine Ableitung allein aus Titel oder Gast.",
       "segments": []
     }
   ],
@@ -58,6 +88,864 @@
       "topics": [
         "corona"
       ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0006",
+      "topics": [
+        "religion"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0007",
+      "topics": [
+        "religion"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0008",
+      "topics": [
+        "recht"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0009",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0010",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0011",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0012",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0013",
+      "topics": [
+        "recht"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0014",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0015",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0016",
+      "topics": [
+        "religion"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0017",
+      "topics": [
+        "religion"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0018",
+      "topics": [
+        "gesundheit"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0019",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0020",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0021",
+      "topics": [
+        "gesundheit"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0022",
+      "topics": [
+        "gesundheit"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0023",
+      "topics": [
+        "gesundheit"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0024",
+      "topics": [
+        "gesundheit"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0025",
+      "topics": [
+        "gesundheit"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0026",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0027",
+      "topics": [
+        "gesundheit"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0028",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0029",
+      "topics": [
+        "energie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0030",
+      "topics": [
+        "migration"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0031",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0032",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0033",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0034",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0035",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0036",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0037",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0038",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0039",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0040",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0041",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0042",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0043",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0044",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0045",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0046",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0047",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0048",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0049",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0050",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0051",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0052",
+      "topics": [
+        "gesundheit"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0053",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0054",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0055",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0056",
+      "topics": [
+        "religion"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0057",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0058",
+      "topics": [
+        "religion"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0059",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0060",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0061",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0062",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0063",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0064",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0065",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0066",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0067",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0068",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0069",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0070",
+      "topics": [
+        "energie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0071",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0072",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0073",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0074",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0075",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0076",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0077",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0078",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0079",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0080",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0081",
+      "topics": [
+        "migration"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0082",
+      "topics": [
+        "gesundheit"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0083",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0084",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0085",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0086",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0087",
+      "topics": [
+        "gesundheit"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0088",
+      "topics": [
+        "gesundheit"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0089",
+      "topics": [
+        "gesundheit"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0090",
+      "topics": [
+        "gesundheit"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0091",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0092",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0093",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0094",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0095",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0096",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0097",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0098",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0099",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0100",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0101",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0102",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0103",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0104",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0105",
+      "topics": [
+        "recht"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0107",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0108",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0109",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0110",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0111",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0112",
+      "topics": [
+        "religion"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0113",
+      "topics": [
+        "religion"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0114",
+      "topics": [
+        "religion"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0115",
+      "topics": [
+        "religion"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0116",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0117",
+      "topics": [
+        "religion"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0118",
+      "topics": [
+        "religion"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0119",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0120",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0121",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0122",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0123",
+      "topics": [
+        "religion"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0124",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0125",
+      "topics": [
+        "religion"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0126",
+      "topics": [
+        "religion"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0127",
+      "topics": [
+        "religion"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0128",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0129",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0130",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0131",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0132",
+      "topics": [
+        "religion"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0133",
+      "topics": [
+        "religion"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0134",
+      "topics": [
+        "religion"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0135",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0136",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0137",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0138",
+      "topics": [
+        "religion"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0139",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0140",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0141",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0142",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0143",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0144",
+      "topics": [
+        "recht"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0145",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0146",
+      "topics": [
+        "religion"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0147",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0148",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "VY9G2VmAe4s-A0149",
+      "topics": [
+        "demokratie"
+      ]
     }
   ],
   "history": [
@@ -65,6 +953,11 @@
       "date": "2026-12-02",
       "agent": "Kai",
       "change": "Erste inhaltliche Zuordnung der strukturierten Teilprüfung."
+    },
+    {
+      "date": "2026-12-02",
+      "agent": "Kai",
+      "change": "Weitere Themen aus dem zweiten Prüfstand zugeordnet."
     }
   ]
 }

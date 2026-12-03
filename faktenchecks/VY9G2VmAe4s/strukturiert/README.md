@@ -2,46 +2,46 @@
 
 Automatisch aus aussagen.json erzeugt. Nicht separat bearbeiten.
 
-**Abdeckung: Teilbestand.** Selektiver erster Teilbestand. Die übernommenen Fundstellen decken einzelne Abschnitte des 3:20:28 langen Originals ab, keine vollständigen Kapitel. Unbearbeitete Passagen sind nicht im Nenner enthalten; die Gesamtampel bleibt nach den bestehenden Regeln unbewertet. Die Zeitmarken sind Näherungen aus der gleich langen Podcastfassung und den abgeglichenen Texthinweisen.
+**Abdeckung: Teilbestand.** 148 eigenständige Aussagen, Aussagekomplexe, zentrale Wertungen und Prognosen aus einem chronologischen Durchgang über das gesamte Originalplayertranskript. Alle erfassten Prüfpunkte eingeordnet; wiederholte Fundstellen zählen nicht zusätzlich. A0106 wurde als zusätzliche Fundstelle in A0104 zusammengeführt. Anzahlen und Kategorieanteile gelten für diesen erfassten Bestand, nicht für jeden gesprochenen Satz. Eine lückenlose audiovisuelle Vollprüfung wird nicht behauptet; fehleranfällige Untertitel, plausible Sprecherrollen und nur indirekt kontrollierte Einzelheiten bleiben als Grenzen sichtbar.
 
 Stand: 2026-12-02 · Video: VY9G2VmAe4s
 
-[Kai] Nur die Originalfolge untersucht. YouTube-Metadaten, lokal maschinell erschlossene Abschnitte aus dem veröffentlichten Herausgeberaudio und ein separates sprecherbeschriftetes automatisches Transkript abgeglichen. Eigene Suchläufe in der Ungeskriptet-Wissensdatenbank zu Befragung, Freiheitsforderungen, Steinmeier und Stahl; keine unmittelbar übertragbaren Treffer. Primärquellen unabhängig auf Sachkern und Grenzen geprüft. Kein persönlicher Hör- oder Bildabgleich und keine fremden Medien im Bericht.
+[Kai] A0001–A0017 aus den ersten beiden Teilprüfungen übernommen und erhalten. [Codex] 02.12.2026: Originalplayer geöffnet, Beschreibung und deutsches automatisches Transkript geprüft; die gesamte Zeitachse 00:00–03:20:28 chronologisch gelesen. Prüfgegenstände als eigene Paraphrasen erweitert und mit zeitgenössischen Sachquellen abgeglichen. Eigene Wissensdatenbank und thematisch passende Hauptprojektbestände gezielt durchsucht, frühere KI-Urteile nicht als Belege verwendet. Zugriffsbasis und Grenzen je Quelle dokumentiert; nicht ausreichend belegbare Aussagen nach zwei unterschiedlichen Recherchewegen. Keine vollständige Hör-/Bildprüfung; Sprecherrollen aus Gesprächskontext nur plausibel zugeordnet. Werbung gesondert erfasst. Bedeutungsfaktoren durch getrennten Codex-Prüfagenten kontrolliert, keine unabhängige Zweitprüfung der Faktenurteile behauptet.
 
 ## Umfang und Bearbeitungsstand
 
 - Ausgewaehlte bisherige Pruefpunkte: 0 von 0
 - Uebrige bisherige Pruefpunkte bleiben unveraendert: 0
-- Eigenstaendige Aussagen mit mindestens einer eigenen Behauptung: 5
-- Abgeschlossen: 4
-- Offen (noch nicht geprueft): 1
+- Eigenstaendige Aussagen mit mindestens einer eigenen Behauptung: 148
+- Abgeschlossen: 140
+- Offen (noch nicht geprueft): 0
 - In Bearbeitung: 0
-- Nicht ueberpruefbar (abschliessend ohne Urteil): 0
-- Erfasste Behauptungsvorkommen: 5
-- Zusaetzliche eigene Aussagevorkommen nach dem ersten je Aussage: 0
+- Nicht ueberpruefbar (abschliessend ohne Urteil): 8
+- Erfasste Behauptungsvorkommen: 152
+- Zusaetzliche eigene Aussagevorkommen nach dem ersten je Aussage: 4
 - Davon bestaetigte Wiederholungen derselben Person: 0
 - Rueckfragen/Fremdbezuege/Zurueckweisungen: 0
 - Vorkommen mit ungeklaertem eigenem Aussagebezug: 0
 - Aussagen ausschliesslich mit ungeklaertem eigenem Bezug: 0
 - Nur referenzierte Aussagen ohne eigene Behauptung: 0
-- Meinungen: 0; Prognosen: 0
+- Meinungen: 10; Prognosen: 4
 
 Zusaetzliche Vorkommen umfassen auch ausdrueckliche Zustimmung anderer Personen. Nur erneut derselben Person mit bestaetigter Zuordnung und bestaetigtem eigenem Bezug zugerechnete Vorkommen zaehlen als bestaetigte Personenwiederholung. Null bedeutet nur: im dokumentierten Datenbestand keine solchen Faelle erfasst.
 
 ## Bewertungen und Prozentnenner
 
-Nenner der folgenden Tatsachenprozente: 4 abgeschlossene eigenstaendige Tatsachenpruefungen.
+Nenner der folgenden Tatsachenprozente: 126 abgeschlossene eigenstaendige Tatsachenpruefungen.
 
 Einmalig gezaehlte abgeschlossene Tatsachenbehauptungen mit mindestens einem eigenen Behauptungs-, Zustimmungs- oder Selbstkorrekturvorkommen (Bezug bestaetigt oder plausibel). Sprecheridentitaet unabhaengig davon; Unsicherheit separat ausgewiesen. Meinungen, Prognosen, offene/laufende, nicht ueberpruefbare und nur erwaehnte Aussagen ausgeschlossen; abgeschlossen nicht ausreichend belegbar eingeschlossen.
 
 | Bewertung | Abgeschlossene Aussagen | Anteil am Tatsachen-Nenner |
 | --- | ---: | ---: |
-| Belegt | 1 | 25.0 % |
-| Teilweise belegt | 0 | 0.0 % |
-| Irreführend / Kontext fehlt | 3 | 75.0 % |
-| Widerlegt | 0 | 0.0 % |
-| Nicht ausreichend belegbar | 0 | 0.0 % |
-| Meinung / Prognose | 0 | nicht anwendbar |
+| Belegt | 35 | 27.8 % |
+| Teilweise belegt | 26 | 20.6 % |
+| Irreführend / Kontext fehlt | 36 | 28.6 % |
+| Widerlegt | 12 | 9.5 % |
+| Nicht ausreichend belegbar | 17 | 13.5 % |
+| Meinung / Prognose | 14 | nicht anwendbar |
 
 Keine Endbewertung fuer offene, laufende und nicht ueberpruefbare Aussagen. Bei Nenner null sind Tatsachenprozente nicht anwendbar. Rundungsdifferenzen sind moeglich. Keine Gesamtnote und keine Hochrechnung auf das Video.
 
@@ -52,13 +52,13 @@ Keine Endbewertung fuer offene, laufende und nicht ueberpruefbare Aussagen. Bei 
 
 Nur eigenstaendige Tatsachen mit bestaetigter Personenzuordnung und bestaetigtem eigenem Aussagebezug. Je Person und Aussage hoechstens einmal. Gemeinsame Zustimmung kann mehreren Personen zugerechnet werden; Personensummen sind nicht additiv. Keine Glaubwuerdigkeitsnote.
 
-Regulaer einer Person zugeordnete Tatsachen: 0 von 5. Ohne verlaessliche Personenzuordnung: 5.
+Regulaer einer Person zugeordnete Tatsachen: 0 von 134. Ohne verlaessliche Personenzuordnung: 134.
 
-Tatsachen mit unsicherer Sprecherzuordnung: 5; mit unsicherem eigenem Aussagebezug: 5. Diese Mengen koennen sich ueberschneiden.
+Tatsachen mit unsicherer Sprecherzuordnung: 134; mit unsicherem eigenem Aussagebezug: 134. Diese Mengen koennen sich ueberschneiden.
 
 - Bestätigt: Sprecherzuordnung 0, Aussagebezug 0 Vorkommen.
-- Plausibel: Sprecherzuordnung 5, Aussagebezug 5 Vorkommen.
-- Ungeklärt: Sprecherzuordnung 0, Aussagebezug 0 Vorkommen.
+- Plausibel: Sprecherzuordnung 150, Aussagebezug 152 Vorkommen.
+- Ungeklärt: Sprecherzuordnung 2, Aussagebezug 0 Vorkommen.
 
 | Person | Zugeordnete Tatsachen | Abgeschlossen | Offen | In Bearbeitung | Nicht ueberpruefbar | Prozentnenner |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -73,5 +73,11 @@ Null zugeordnete Tatsachen bedeutet keine bestaetigte Zurechnung in dieser Auswa
 - [Kapitel 2](berichte/kapitel-02.md)
 - [Kapitel 3](berichte/kapitel-03.md)
 - [Kapitel 4](berichte/kapitel-04.md)
+- [Kapitel 5](berichte/kapitel-05.md)
+- [Kapitel 6](berichte/kapitel-06.md)
+- [Kapitel 7](berichte/kapitel-07.md)
+- [Kapitel 8](berichte/kapitel-08.md)
+- [Kapitel 9](berichte/kapitel-09.md)
+- [Kapitel 10](berichte/kapitel-10.md)
 - [Vorher/Nachher und vollstaendige eigene Alttexte](migration.md)
 - [Zentrale JSON-Daten](aussagen.json) · [Maschinenlesbare Statistik](statistik.json)
