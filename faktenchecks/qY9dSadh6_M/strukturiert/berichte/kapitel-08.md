@@ -2,7 +2,7 @@
 
 Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Selektiver Teilbestand, keine vollständige Prüfung der Folge. Die Verteilungsleiste zählt nur die erfassten Aussagen. Persönliche Erinnerungen und Glaubenserfahrungen werden nicht als objektiv bewiesene Tatsachen oder als Falschaussagen gewertet.
 
-[Kai] YouTube-Metadaten gegen den Originalton des Herausgebers abgeglichen. Die ausgewählten Stellen wurden mit lokaler deutscher Whisper-Transkription (Modell base) erschlossen. Sprechrollen aus dem Gesprächskontext; keine personenbezogene Stimmerkennung. Betreiberchronik, Bibeltext, zeitgenössische Lokalberichte und Eigendarstellung nach ihrem jeweiligen Beweiswert getrennt. Wissenssuche im Ungeskriptet-Projekt zu Strandcafé Wanner, Jakobsweg und Children Smile ohne unmittelbar übertragbaren Treffer.
+[Kai] YouTube-Metadaten gegen den Originalton des Herausgebers abgeglichen. Die ausgewählten Stellen wurden mit lokaler deutscher Whisper-Transkription (Modell base) erschlossen. Sprechrollen aus dem Gesprächskontext; keine personenbezogene Stimmerkennung. Betreiberchronik, Bibeltext, zeitgenössische Lokalberichte und Eigendarstellung nach ihrem jeweiligen Beweiswert getrennt. Wissenssuche im Ungeskriptet-Projekt zu Strandcafé Wanner, Jakobsweg und Children Smile ohne unmittelbar übertragbaren Treffer. [Andy] Nürnberger Originalakten zum Eigentumswechsel und eine abweichende Verlagsangabe zu Children Smile ergänzt.
 
 ## qY9dSadh6_M-A0002
 
@@ -77,13 +77,13 @@ Zeitgrundlage: Herausgeber-Audio, lokale Spracherkennung; Podcast und YouTube gl
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Die heutige Betreiberchronik datiert den Erwerb von der Stadt Nürnberg auf 2005. Das ist das Jahr der Übertragung, nicht zwingend das Ende der Pacht oder die Neueröffnung. Davon ist ein zweites Lokal zu unterscheiden: Im Gespräch nennt Fusaro nach dem Ende seiner Zeit im Wanner das benachbarte Millennium und im weiteren Verlauf einen eigenen Verkauf 2007 (ca. 2:08:10). Die Kurzbeschreibung zum Video nennt das zweite Lokal nicht namentlich; sie sagt nicht, dass er 2007 das Wanner verkauft habe.
+Die Betreiberchronik datiert den Erwerb von der Stadt Nürnberg auf 2005. Der städtische Planbericht bestätigt, dass die Stadt das Grundstück als Zwischeneigentümerin kaufte und an eine Brauerei weiterverkaufte; das genaue Datum nennt er nicht. Eigentumswechsel, Ende der Pacht und Neueröffnung sind verschiedene Vorgänge. Davon zu trennen ist der von Fusaro geschilderte Verkauf eines zweiten Lokals 2007 (A0005).
 
-Grundlage der Bewertung: [Kai] Stelle im lokal transkribierten Original-Podcast und Sachquellen abgeglichen. Keine schnitt- oder wortgenaue Wiedergabe.
+Grundlage der Bewertung: [Kai] Stelle im lokal transkribierten Original-Podcast und Sachquellen abgeglichen. Keine schnitt- oder wortgenaue Wiedergabe. [Andy] Zusätzliche Quellen geprüft; kein neuer Ton- oder Bildabgleich.
 
 Uebernahme: Eigene Paraphrase aus ausgewählter Originalpassage.
 
-Bewertungsuebergang: [Kai] 02.12.2026: Erster Quellenabgleich.
+Bewertungsuebergang: [Kai] 02.12.2026: Erster Quellenabgleich. [Andy] 03.12.2026: Amtlichen Beleg ergänzt; Bewertung unverändert.
 
 ### Zugeordnete Quellen
 
@@ -95,6 +95,9 @@ Bewertungsuebergang: [Kai] 02.12.2026: Erster Quellenabgleich.
 
 - [Gutmann am Dutzendteich: Geschichte des Standorts](https://www.gutmann-am-dutzendteich.de/aktuelles/2-uncategorised.html) · Betreiberchronik: Das ehemalige Café Wanner wurde 2005 von der Stadt Nürnberg erworben. Keine Angabe zum Ende von Fusaros Pacht.
   Quellenzugriff am 2026-12-02. [Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft. Grundlage und Grenze siehe Begründung.
+
+- [Stadt Nürnberg: Planbericht zur Satzung Nr. 46](https://online-service2.nuernberg.de/buergerinfo/getfile.asp?id=523655&type=do#page=2) · S. 2, Abschnitt 2: Die Stadt kaufte das Grundstück des Café Wanner und veräußerte es als Zwischeneigentümerin an eine Brauerei. Der Planbericht nennt nicht die Vertragsdaten und beschreibt nicht Fusaros Pacht.
+  Quellenzugriff am 2026-12-03. [Andy] Quelle direkt gelesen; Aussagegrenzen in der Begründung. Amtlicher Beleg für den Eigentumswechsel; die Jahresangabe 2005 stammt aus der Betreiberchronik.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -125,13 +128,13 @@ Zeitgrundlage: Herausgeber-Audio, lokale Spracherkennung; Podcast und YouTube gl
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Der heutige Betreiber nennt für seinen Erwerb die Stadt Nürnberg als Verkäuferin. Das stützt die Unterscheidung zwischen Betrieb und Immobilie, weist aber Fusaros Rechtsstellung und alle Zwischenschritte nicht lückenlos nach. Der Eigentümerwechsel wird separat erfasst.
+In einer öffentlichen Ausschusssitzung im Februar 2005 wird Wiesengrund als Eigentümer genannt. Der städtische Planbericht dokumentiert den anschließenden Erwerb durch die Stadt und den Weiterverkauf an eine Brauerei. Damit ist für den dokumentierten Eigentumswechsel die Immobilie vom Betrieb zu unterscheiden. Ob Fusaro in allen Jahren und hinsichtlich sämtlicher Flächen oder Betriebsteile nur Pächter war, belegen die Akten nicht.
 
-Grundlage der Bewertung: [Kai] Stelle im lokal transkribierten Original-Podcast und Sachquellen abgeglichen. Keine schnitt- oder wortgenaue Wiedergabe.
+Grundlage der Bewertung: [Kai] Stelle im lokal transkribierten Original-Podcast und Sachquellen abgeglichen. Keine schnitt- oder wortgenaue Wiedergabe. [Andy] Zusätzliche Quellen geprüft; kein neuer Ton- oder Bildabgleich.
 
 Uebernahme: Eigene Paraphrase aus ausgewählter Originalpassage.
 
-Bewertungsuebergang: [Kai] 02.12.2026: Erster Quellenabgleich.
+Bewertungsuebergang: [Kai] 02.12.2026: Erster Quellenabgleich. [Andy] 03.12.2026: Stadtakten ergänzen die belegte Eigentümerfolge; Umfang und Dauer der Pacht bleiben offen.
 
 ### Zugeordnete Quellen
 
@@ -147,9 +150,15 @@ Bewertungsuebergang: [Kai] 02.12.2026: Erster Quellenabgleich.
 - [Nordbayern: Die Rettung kam aus der Bibel](https://www.nordbayern.de/nuernberg/die-rettung-kam-aus-der-bibel-1.8898712) · Vor-Ort-Reportage vom 13.05.2019. Nennt Fusaro als früheren Wirt des Strandcafés Wanner am Dutzendteich und gibt zehn Jahre an; kein Pachtvertrag.
   Quellenzugriff am 2026-12-02. [Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft. Grundlage und Grenze siehe Begründung.
 
+- [Stadt Nürnberg: Protokoll des Stadtplanungsausschusses vom 24.02.2005](https://online-service2.nuernberg.de/buergerinfo/getfile.asp?id=402051&type=do#page=3) · TOP 12, S. 2–3: Verhandlungen mit dem Eigentümer des Grundstücks; der Vertreter des Bürgerforums nennt Wiesengrund als Eigentümer.
+  Quellenzugriff am 2026-12-03. [Andy] Quelle direkt gelesen; Aussagegrenzen in der Begründung. Zeitgenössisches Protokoll zur damaligen Eigentümerfrage.
+
+- [Stadt Nürnberg: Planbericht zur Satzung Nr. 46](https://online-service2.nuernberg.de/buergerinfo/getfile.asp?id=523655&type=do#page=2) · S. 2, Abschnitt 2: Die Stadt kaufte das Grundstück des Café Wanner und veräußerte es als Zwischeneigentümerin an eine Brauerei. Der Planbericht nennt nicht die Vertragsdaten und beschreibt nicht Fusaros Pacht.
+  Quellenzugriff am 2026-12-03. [Andy] Quelle direkt gelesen; Aussagegrenzen in der Begründung. Amtliche Dokumentation der späteren Eigentumsübertragung.
+
 ### Offene Fragen und Unsicherheiten
 
-- Kommunalen Beschluss, zeitgenössische Vertragsdarstellung oder Pachtunterlagen suchen; Immobilie, Betrieb und Inventar unterscheiden.
+- Pachtvertrag oder zeitgenössische Vertragsdarstellung suchen; Laufzeit, Immobilie und Inventar unterscheiden.
 
 ## qY9dSadh6_M-A0005
 

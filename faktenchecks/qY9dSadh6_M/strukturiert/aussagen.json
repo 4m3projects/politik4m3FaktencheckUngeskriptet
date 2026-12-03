@@ -10,7 +10,7 @@
     "selectedLegacyIds": [],
     "totalLegacyPoints": 0,
     "unmigratedLegacyPoints": 0,
-    "researchNote": "[Kai] YouTube-Metadaten gegen den Originalton des Herausgebers abgeglichen. Die ausgewählten Stellen wurden mit lokaler deutscher Whisper-Transkription (Modell base) erschlossen. Sprechrollen aus dem Gesprächskontext; keine personenbezogene Stimmerkennung. Betreiberchronik, Bibeltext, zeitgenössische Lokalberichte und Eigendarstellung nach ihrem jeweiligen Beweiswert getrennt. Wissenssuche im Ungeskriptet-Projekt zu Strandcafé Wanner, Jakobsweg und Children Smile ohne unmittelbar übertragbaren Treffer.",
+    "researchNote": "[Kai] YouTube-Metadaten gegen den Originalton des Herausgebers abgeglichen. Die ausgewählten Stellen wurden mit lokaler deutscher Whisper-Transkription (Modell base) erschlossen. Sprechrollen aus dem Gesprächskontext; keine personenbezogene Stimmerkennung. Betreiberchronik, Bibeltext, zeitgenössische Lokalberichte und Eigendarstellung nach ihrem jeweiligen Beweiswert getrennt. Wissenssuche im Ungeskriptet-Projekt zu Strandcafé Wanner, Jakobsweg und Children Smile ohne unmittelbar übertragbaren Treffer. [Andy] Nürnberger Originalakten zum Eigentumswechsel und eine abweichende Verlagsangabe zu Children Smile ergänzt.",
     "coverageNote": "Selektiver Teilbestand, keine vollständige Prüfung der Folge. Die Verteilungsleiste zählt nur die erfassten Aussagen. Persönliche Erinnerungen und Glaubenserfahrungen werden nicht als objektiv bewiesene Tatsachen oder als Falschaussagen gewertet."
   },
   "legacyPoints": [],
@@ -78,6 +78,30 @@
       "details": "Verse 3–4, 7, 10–14 und 17: Israel und Juda, Jakob/Israel, Rettung und Heilung von Wunden. Belegt den Text, nicht persönliche Erlebnisse oder eine medizinische Wirkung.",
       "accessedOn": "2026-12-02",
       "accessBasis": "[Kai] Tatsächlich im beschriebenen Umfang abgerufen und geprüft."
+    },
+    {
+      "id": "S009",
+      "title": "Stadt Nürnberg: Protokoll des Stadtplanungsausschusses vom 24.02.2005",
+      "url": "https://online-service2.nuernberg.de/buergerinfo/getfile.asp?id=402051&type=do#page=3",
+      "details": "TOP 12, S. 2–3: Verhandlungen mit dem Eigentümer des Grundstücks; der Vertreter des Bürgerforums nennt Wiesengrund als Eigentümer.",
+      "accessedOn": "2026-12-03",
+      "accessBasis": "[Andy] Quelle direkt gelesen; Aussagegrenzen in der Begründung."
+    },
+    {
+      "id": "S010",
+      "title": "Stadt Nürnberg: Planbericht zur Satzung Nr. 46",
+      "url": "https://online-service2.nuernberg.de/buergerinfo/getfile.asp?id=523655&type=do#page=2",
+      "details": "S. 2, Abschnitt 2: Die Stadt kaufte das Grundstück des Café Wanner und veräußerte es als Zwischeneigentümerin an eine Brauerei. Der Planbericht nennt nicht die Vertragsdaten und beschreibt nicht Fusaros Pacht.",
+      "accessedOn": "2026-12-03",
+      "accessBasis": "[Andy] Quelle direkt gelesen; Aussagegrenzen in der Begründung."
+    },
+    {
+      "id": "S011",
+      "title": "Pellegrino: Verlagsangabe bei Google Books (2020)",
+      "url": "https://books.google.com/books/about/Pellegrino_Vom_Playboy_zum_Pilger.html?id=QLfPDwAAQBAJ",
+      "details": "Der Verlags-Begleittext zum autobiografischen Buch nennt 2000. Es handelt sich nicht um einen unabhängigen Gründungsnachweis oder einen Registerauszug.",
+      "accessedOn": "2026-12-03",
+      "accessBasis": "[Andy] Quelle direkt gelesen; Aussagegrenzen in der Begründung."
     }
   ],
   "speakers": [
@@ -104,12 +128,12 @@
       "description": "Fusaro datiert den Beginn von Children Smile mit Ralf Bauer im Gespräch ungefähr auf 1998.",
       "status": "Offen",
       "verdict": null,
-      "reason": "Seine eigene Website nennt für die Gründung mit Bauer 2001. Die Verlagsvorschau nennt beide als Gründer, aber kein Gründungsjahr. Der Unterschied kann verschiedene Schritte einer Initiative bezeichnen. Ein formelles Gründungsjahr ist dadurch nicht nachgewiesen.",
-      "assessmentBasis": "[Kai] Stelle im lokal transkribierten Original-Podcast und Sachquellen abgeglichen. Keine schnitt- oder wortgenaue Wiedergabe.",
+      "reason": "Die eigene Website nennt 2001; der Verlags-Begleittext zur Autobiografie nennt 2000. Beides sind rückblickende Angaben, keine unabhängigen Datumsbelege. Dass die Quellen Beginn der Arbeit und formelle Vereinsgründung unterschiedlich meinen, ist möglich, aber nicht belegt.",
+      "assessmentBasis": "[Kai] Stelle im lokal transkribierten Original-Podcast und Sachquellen abgeglichen. Keine schnitt- oder wortgenaue Wiedergabe. [Andy] Zusätzliche Quellen geprüft; kein neuer Ton- oder Bildabgleich.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Eigene Paraphrase aus ausgewählter Originalpassage.",
-        "assessmentChange": "[Kai] 02.12.2026: Erster Quellenabgleich."
+        "assessmentChange": "[Kai] 02.12.2026: Erster Quellenabgleich. [Andy] 03.12.2026: Abweichende Verlagsangabe ergänzt; bleibt offen."
       },
       "sourceRefs": [
         {
@@ -123,6 +147,10 @@
         {
           "sourceId": "S007",
           "note": "Grundlage und Grenze siehe Begründung."
+        },
+        {
+          "sourceId": "S011",
+          "note": "Weitere datierte Darstellung; kein unabhängiger Nachweis."
         }
       ],
       "openQuestions": [
@@ -228,12 +256,12 @@
       "description": "Das ehemalige Café Wanner am Dutzendteich wurde 2005 verkauft.",
       "status": "Abgeschlossen",
       "verdict": "Belegt",
-      "reason": "Die heutige Betreiberchronik datiert den Erwerb von der Stadt Nürnberg auf 2005. Das ist das Jahr der Übertragung, nicht zwingend das Ende der Pacht oder die Neueröffnung. Davon ist ein zweites Lokal zu unterscheiden: Im Gespräch nennt Fusaro nach dem Ende seiner Zeit im Wanner das benachbarte Millennium und im weiteren Verlauf einen eigenen Verkauf 2007 (ca. 2:08:10). Die Kurzbeschreibung zum Video nennt das zweite Lokal nicht namentlich; sie sagt nicht, dass er 2007 das Wanner verkauft habe.",
-      "assessmentBasis": "[Kai] Stelle im lokal transkribierten Original-Podcast und Sachquellen abgeglichen. Keine schnitt- oder wortgenaue Wiedergabe.",
+      "reason": "Die Betreiberchronik datiert den Erwerb von der Stadt Nürnberg auf 2005. Der städtische Planbericht bestätigt, dass die Stadt das Grundstück als Zwischeneigentümerin kaufte und an eine Brauerei weiterverkaufte; das genaue Datum nennt er nicht. Eigentumswechsel, Ende der Pacht und Neueröffnung sind verschiedene Vorgänge. Davon zu trennen ist der von Fusaro geschilderte Verkauf eines zweiten Lokals 2007 (A0005).",
+      "assessmentBasis": "[Kai] Stelle im lokal transkribierten Original-Podcast und Sachquellen abgeglichen. Keine schnitt- oder wortgenaue Wiedergabe. [Andy] Zusätzliche Quellen geprüft; kein neuer Ton- oder Bildabgleich.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Eigene Paraphrase aus ausgewählter Originalpassage.",
-        "assessmentChange": "[Kai] 02.12.2026: Erster Quellenabgleich."
+        "assessmentChange": "[Kai] 02.12.2026: Erster Quellenabgleich. [Andy] 03.12.2026: Amtlichen Beleg ergänzt; Bewertung unverändert."
       },
       "sourceRefs": [
         {
@@ -247,6 +275,10 @@
         {
           "sourceId": "S003",
           "note": "Grundlage und Grenze siehe Begründung."
+        },
+        {
+          "sourceId": "S010",
+          "note": "Amtlicher Beleg für den Eigentumswechsel; die Jahresangabe 2005 stammt aus der Betreiberchronik."
         }
       ],
       "openQuestions": [],
@@ -289,12 +321,12 @@
       "description": "Fusaro sagt, die Immobilie des Strandcafés habe ihm nicht gehört.",
       "status": "Offen",
       "verdict": null,
-      "reason": "Der heutige Betreiber nennt für seinen Erwerb die Stadt Nürnberg als Verkäuferin. Das stützt die Unterscheidung zwischen Betrieb und Immobilie, weist aber Fusaros Rechtsstellung und alle Zwischenschritte nicht lückenlos nach. Der Eigentümerwechsel wird separat erfasst.",
-      "assessmentBasis": "[Kai] Stelle im lokal transkribierten Original-Podcast und Sachquellen abgeglichen. Keine schnitt- oder wortgenaue Wiedergabe.",
+      "reason": "In einer öffentlichen Ausschusssitzung im Februar 2005 wird Wiesengrund als Eigentümer genannt. Der städtische Planbericht dokumentiert den anschließenden Erwerb durch die Stadt und den Weiterverkauf an eine Brauerei. Damit ist für den dokumentierten Eigentumswechsel die Immobilie vom Betrieb zu unterscheiden. Ob Fusaro in allen Jahren und hinsichtlich sämtlicher Flächen oder Betriebsteile nur Pächter war, belegen die Akten nicht.",
+      "assessmentBasis": "[Kai] Stelle im lokal transkribierten Original-Podcast und Sachquellen abgeglichen. Keine schnitt- oder wortgenaue Wiedergabe. [Andy] Zusätzliche Quellen geprüft; kein neuer Ton- oder Bildabgleich.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Eigene Paraphrase aus ausgewählter Originalpassage.",
-        "assessmentChange": "[Kai] 02.12.2026: Erster Quellenabgleich."
+        "assessmentChange": "[Kai] 02.12.2026: Erster Quellenabgleich. [Andy] 03.12.2026: Stadtakten ergänzen die belegte Eigentümerfolge; Umfang und Dauer der Pacht bleiben offen."
       },
       "sourceRefs": [
         {
@@ -312,10 +344,18 @@
         {
           "sourceId": "S004",
           "note": "Grundlage und Grenze siehe Begründung."
+        },
+        {
+          "sourceId": "S009",
+          "note": "Zeitgenössisches Protokoll zur damaligen Eigentümerfrage."
+        },
+        {
+          "sourceId": "S010",
+          "note": "Amtliche Dokumentation der späteren Eigentumsübertragung."
         }
       ],
       "openQuestions": [
-        "Kommunalen Beschluss, zeitgenössische Vertragsdarstellung oder Pachtunterlagen suchen; Immobilie, Betrieb und Inventar unterscheiden."
+        "Pachtvertrag oder zeitgenössische Vertragsdarstellung suchen; Laufzeit, Immobilie und Inventar unterscheiden."
       ],
       "occurrences": [
         {
