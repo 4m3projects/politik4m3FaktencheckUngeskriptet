@@ -9,8 +9,18 @@ body { padding-bottom: var(--portal-tools-height, 64px); }
 .portal-control:hover { background: var(--surface-2); border-color: var(--accent); text-decoration: none; }
 .portal-control[aria-pressed="true"], .portal-overview { background: var(--accent-soft); }
 .portal-control svg { width: 18px; height: 18px; flex: none; }
-.portal-tools #thumb-setting { justify-self: center; white-space: nowrap; }
+.portal-tools #thumb-setting { justify-self: center; max-width: 100%; white-space: nowrap; }
 .portal-tools #thumb-setting svg { width: 16px; height: 16px; }
+@media (max-width: 380px) {
+  .portal-tools-inner { gap: .25rem; }
+  .portal-tools #thumb-setting { gap: .16rem; padding-inline: .2rem; font-size: .76rem; }
+  .portal-tools #thumb-setting svg { width: 13px; height: 13px; }
+}
+@media (max-width: 300px) {
+  .portal-tools #thumb-setting { padding-inline: .15rem; font-size: .71rem; }
+  .portal-tools #thumb-setting svg { display: none; }
+}
+
 .portal-tools [hidden], .portal-control[hidden], .portal-dialog [hidden] { display: none !important; }
 .portal-help-open { width: 44px; padding: 0; font-size: 1.2rem; }
 @media (max-width: 999px) { .topbar-inner > .portal-help-open { grid-area: 1 / 2; justify-self: end; } }
