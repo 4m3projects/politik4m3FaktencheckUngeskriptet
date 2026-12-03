@@ -184,6 +184,11 @@ function shallowCommits() {
   try { return new Set(fs.readFileSync(path.resolve(ROOT, git(['rev-parse', '--git-path', 'shallow']).trim()), 'utf8').split('\n').filter(Boolean)); } catch (e) { return new Set(); }
 }
 
+/* Git liefert ISO-Zeitstempel mit verschiedenen UTC-Offsets; Textreihenfolge ist keine Zeitreihenfolge. */
+function sortVideosByLatestChange(videos) {
+  return videos.slice().sort((a, b) => Date.parse(b.events[0].date) - Date.parse(a.events[0].date));
+}
+
 /* Alle Videos mit ihren Ereignissen, neuestes zuerst. ref: Stand, dessen erste Elternlinie gelesen wird. */
 function buildHistory(ref = 'HEAD') {
   const shallow = shallowCommits();
@@ -205,8 +210,7 @@ function buildHistory(ref = 'HEAD') {
     }
     if (events.length) videos.push({ id, events: events.reverse() });
   }
-  videos.sort((a, b) => (b.events[0].date > a.events[0].date ? 1 : b.events[0].date < a.events[0].date ? -1 : 0));
-  return { schemaVersion: 1, start, videos };
+  return { schemaVersion: 1, start, videos: sortVideosByLatestChange(videos) };
 }
 
 if (require.main === module) {
@@ -228,4 +232,4 @@ if (require.main === module) {
   }
 }
 
-module.exports = { KINDS, diffSnapshots, sortItems, buildHistory, canon, indexOf };
+module.exports = { KINDS, diffSnapshots, sortItems, sortVideosByLatestChange, buildHistory, canon, indexOf };

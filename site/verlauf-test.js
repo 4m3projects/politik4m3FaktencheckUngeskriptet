@@ -68,12 +68,24 @@ test('Darstellungshinweise, Themen, Videoangaben und Berichte', () => {
   assert.deepEqual(kinds(V.sortItems(V.diffSnapshots(prev, cur))), ['rhetorik', 'angaben', 'themen', 'bericht']);
 });
 
+test('Verlauf ordnet verschiedene Zeitzonen nach Zeitpunkt statt nach ISO-Text', () => {
+  const video = (id, date) => ({ id, events: [{ date }] });
+  const input = [
+    video('lokal', '2026-12-03T09:10:00+01:00'),
+    video('spaeter', '2026-12-03T08:15:00Z'),
+    video('gleich', '2026-12-03T03:10:00-05:00'),
+    video('frueher', '2026-12-03T08:05:00Z')
+  ];
+  assert.deepEqual(V.sortVideosByLatestChange(input).map(v => v.id), ['spaeter', 'lokal', 'gleich', 'frueher']);
+  assert.equal(input[0].id, 'lokal', 'Eingabe bleibt unverändert');
+});
+
 test('echte Historie: jedes Video höchstens einmal, neueste Änderung zuerst', () => {
   const h = V.buildHistory();
   assert.equal(h.schemaVersion, 1);
   const ids = h.videos.map(v => v.id);
   assert.equal(new Set(ids).size, ids.length);
-  for (let i = 1; i < h.videos.length; i++) assert.ok(h.videos[i - 1].events[0].date >= h.videos[i].events[0].date);
+  for (let i = 1; i < h.videos.length; i++) assert.ok(Date.parse(h.videos[i - 1].events[0].date) >= Date.parse(h.videos[i].events[0].date));
   for (const v of h.videos) {
     assert.ok(v.events.length > 0);
     for (const e of v.events) { assert.match(e.commit, /^[0-9a-f]{40}$/); assert.ok(e.items.length > 0); for (const i of e.items) assert.ok(V.KINDS[i.kind], i.kind); }

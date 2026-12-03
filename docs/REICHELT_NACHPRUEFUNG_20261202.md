@@ -29,3 +29,7 @@ Die Bedeutungsfaktoren wurden durch einen getrennten Codex-Prüfagenten kontroll
 - Statischer Seitenbau bestanden. Am gebauten Reichelt-Detailstand beide Ansichten „Aussagen“ und „Video mit Faktencheck“ bei 1280 × 900 und 390 × 844 geprüft: farbige Verteilungsleiste, Beschriftung und Anzahlen sichtbar, Listen vorhanden, Filter wirksam. 148 eigenständige Aussagen beziehungsweise 152 Fundstellen; der Filter „Widerlegt“ zeigt zwölf Aussagen beziehungsweise 13 Fundstellen. Temporäre Größenänderung zurückgesetzt.
 
 Diese Kontrollen ersetzen keine inhaltliche Zweitprüfung. CI und Kontrolle der öffentlichen Seite nach dem Deployment werden im zugehörigen PR beziehungsweise Issue nachgetragen; sie werden hier nicht vorweg als bestanden behauptet.
+
+## Technischer Befund im Veröffentlichungsdurchlauf
+
+Der erste vollständige CI-Durchlauf bestand Datenprüfungen, Regressionstests und Seitenbau, scheiterte danach an der Browserprüfung der Verlaufsreihenfolge. `scripts/verlauf.js` verglich ISO-Zeitstempel als Text. Bei unterschiedlichen Zeitzonen, etwa 09:10+01:00 gegenüber 08:15Z, ist diese Reihenfolge falsch. Die Sortierung vergleicht nun die tatsächlichen Zeitpunkte. Ein gezielter Regressionstest deckt verschiedene Offsets und gleiche Zeitpunkte ab; der bestehende Browsertest bleibt unverändert. Faktenurteile, Prüfstichtage und Indexregel werden dafür nicht geändert. Der erneute vollständige CI-Durchlauf ist vor dem Merge erforderlich.
