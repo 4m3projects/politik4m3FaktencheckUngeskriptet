@@ -29,13 +29,13 @@ Zeitgrundlage: Herausgeber-Audio, lokale Spracherkennung; Podcast und YouTube gl
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Die eigene Website und eine SAT.1-Ankündigung zu Ralf Bauer von 2005 nennen 2001; der spätere Verlags-Begleittext nennt 2000. Keiner dieser Texte ist eine Gründungsurkunde. Ob der ungefähr auf 1998 datierte Beginn die praktische Arbeit vor der Vereinsgründung meint, bleibt offen.
+Die eigene Website und eine SAT.1-Ankündigung zu Ralf Bauer von 2005 nennen 2001; der spätere Verlags-Begleittext nennt 2000. Keiner dieser Texte ist eine Gründungsurkunde. Ob der ungefähr auf 1998 datierte Beginn die praktische Arbeit vor der Vereinsgründung meint, bleibt offen. Zeitgenössische Mitteilungen des Veranstalters dokumentieren Children Smile ab Frühjahr 2006 als Partner der Münchner „Tage des Lachens“, datieren aber nicht die Gründung.
 
-Grundlage der Bewertung: [Kai] Stelle im lokal transkribierten Original-Podcast und Sachquellen abgeglichen. Keine schnitt- oder wortgenaue Wiedergabe. [Andy] Zusätzliche Quellen geprüft; kein neuer Ton- oder Bildabgleich.
+Grundlage der Bewertung: [Kai] Stelle im lokal transkribierten Original-Podcast und Sachquellen abgeglichen. Keine schnitt- oder wortgenaue Wiedergabe. [Andy] Zusätzliche Quellen geprüft; kein neuer Ton- oder Bildabgleich. [Andy/Kai] Zeitgenössischen Quellenhinweis abgeglichen; kein neuer Ton- oder Bildabgleich.
 
 Uebernahme: Eigene Paraphrase aus ausgewählter Originalpassage.
 
-Bewertungsuebergang: [Kai] 02.12.2026: Erster Quellenabgleich. [Andy] 03.12.2026: Abweichende Verlagsangabe ergänzt; bleibt offen. [Andy] Zeitgenössisch nähere Darstellung von 2005 ergänzt; Status unverändert.
+Bewertungsuebergang: [Kai] 02.12.2026: Erster Quellenabgleich. [Andy] 03.12.2026: Abweichende Verlagsangabe ergänzt; bleibt offen. [Andy] Zeitgenössisch nähere Darstellung von 2005 ergänzt; Status unverändert. [Andy/Kai] 03.12.2026: Zeitgenössischen Beleg ergänzt, Status unverändert.
 
 ### Zugeordnete Quellen
 
@@ -53,6 +53,12 @@ Bewertungsuebergang: [Kai] 02.12.2026: Erster Quellenabgleich. [Andy] 03.12.2026
 
 - [SAT.1, Ankündigung zu Ralf Bauer in WECK UP (17.06.2005)](https://www.presseportal.de/pm/6708/691425) · Die Ankündigung von 2005 nennt 2001 als Gründungsjahr des gemeinnützigen Vereins. Das ist eine datierte frühere Darstellung, kein Register- oder Gründungsnachweis.
   Quellenzugriff am 2026-12-03. [Andy] Quelle direkt gelesen; Prüfumfang siehe Begründung. Frühere datierte Darstellung, die ebenfalls 2001 nennt; kein Registerbeleg.
+
+- [essex pharma: Tage des Lachens, 8. Mai 2006](https://www.openpr.de/news/86091/Tage-des-Lachens-Startklar-fuer-Runde-2.html) · Die Mitteilung des Initiators nennt Children Smile als Partner seit dem Start des Münchner Klinikprojekts im Frühjahr 2006. Kein Gründungsnachweis.
+  Quellenzugriff am 2026-12-03. [Andy] Fundstelle; [Kai] Originaltext auf die konkrete Angabe abgeglichen. Belegt die Partnerschaft ab Frühjahr 2006.
+
+- [essex pharma: Tage des Lachens, 20. November 2006](https://www.zeitdeslachens.de/wp-content/uploads/2014/07/PM_Tage_des_Lachens_04.pdf#page=1) · Die Veranstaltermitteilung kündigt Besuche von Children Smile auf Kinderstationen an. Kein Datum zur Gründung.
+  Quellenzugriff am 2026-12-03. [Andy] Fundstelle; [Kai] Originaltext auf die konkrete Angabe abgeglichen. Belegt die für November 2006 angekündigte Beteiligung.
 
 ### Offene Fragen und Unsicherheiten
 
