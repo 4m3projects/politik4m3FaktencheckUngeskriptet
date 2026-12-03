@@ -6,18 +6,18 @@ Automatisch aus aussagen.json erzeugt. Nicht separat bearbeiten.
 
 Stand: 2026-12-03 · Video: qY9dSadh6_M
 
-[Kai] YouTube-Metadaten gegen den Originalton des Herausgebers abgeglichen. Die ausgewählten Stellen wurden mit lokaler deutscher Whisper-Transkription (Modell base) erschlossen. Sprechrollen aus dem Gesprächskontext; keine personenbezogene Stimmerkennung. Betreiberchronik, Bibeltext, zeitgenössische Lokalberichte und Eigendarstellung nach ihrem jeweiligen Beweiswert getrennt. Wissenssuche im Ungeskriptet-Projekt zu Strandcafé Wanner, Jakobsweg und Children Smile ohne unmittelbar übertragbaren Treffer. [Andy] Nürnberger Originalakten zum Eigentumswechsel und eine abweichende Verlagsangabe zu Children Smile ergänzt. [Andy] Drei überprüfbare Aussagen aus der lokalen automatischen Transkription der Herausgeber-Podcastspur ergänzt; YouTube-Ton und Bild an diesen Stellen nicht abgeglichen.
+[Kai] YouTube-Metadaten gegen den Originalton des Herausgebers abgeglichen. Die ausgewählten Stellen wurden mit lokaler deutscher Whisper-Transkription (Modell base) erschlossen. Sprechrollen aus dem Gesprächskontext; keine personenbezogene Stimmerkennung. Betreiberchronik, Bibeltext, zeitgenössische Lokalberichte und Eigendarstellung nach ihrem jeweiligen Beweiswert getrennt. Wissenssuche im Ungeskriptet-Projekt zu Strandcafé Wanner, Jakobsweg und Children Smile ohne unmittelbar übertragbaren Treffer. [Andy] Nürnberger Originalakten zum Eigentumswechsel und eine abweichende Verlagsangabe zu Children Smile ergänzt. [Andy] Drei überprüfbare Aussagen aus der lokalen automatischen Transkription der Herausgeber-Podcastspur ergänzt; YouTube-Ton und Bild an diesen Stellen nicht abgeglichen. [Andy] Die Herausgeber-Podcastspur wurde bis zum Ausklang anhand der automatischen Transkription gesichtet; der Bericht enthält ausgewählte überprüfbare Aussagen. Für den Lithium-Suchanker liegt ein zweiter Kurzabgleich mit lokaler Spracherkennung vor. Kein durchgehender Hör-/Bildabgleich der YouTube-Fassung.
 
 ## Umfang und Bearbeitungsstand
 
 - Ausgewaehlte bisherige Pruefpunkte: 0 von 0
 - Uebrige bisherige Pruefpunkte bleiben unveraendert: 0
-- Eigenstaendige Aussagen mit mindestens einer eigenen Behauptung: 9
-- Abgeschlossen: 5
+- Eigenstaendige Aussagen mit mindestens einer eigenen Behauptung: 12
+- Abgeschlossen: 8
 - Offen (noch nicht geprueft): 4
 - In Bearbeitung: 0
 - Nicht ueberpruefbar (abschliessend ohne Urteil): 0
-- Erfasste Behauptungsvorkommen: 9
+- Erfasste Behauptungsvorkommen: 12
 - Zusaetzliche eigene Aussagevorkommen nach dem ersten je Aussage: 0
 - Davon bestaetigte Wiederholungen derselben Person: 0
 - Rueckfragen/Fremdbezuege/Zurueckweisungen: 0
@@ -30,16 +30,16 @@ Zusaetzliche Vorkommen umfassen auch ausdrueckliche Zustimmung anderer Personen.
 
 ## Bewertungen und Prozentnenner
 
-Nenner der folgenden Tatsachenprozente: 5 abgeschlossene eigenstaendige Tatsachenpruefungen.
+Nenner der folgenden Tatsachenprozente: 8 abgeschlossene eigenstaendige Tatsachenpruefungen.
 
 Einmalig gezaehlte abgeschlossene Tatsachenbehauptungen mit mindestens einem eigenen Behauptungs-, Zustimmungs- oder Selbstkorrekturvorkommen (Bezug bestaetigt oder plausibel). Sprecheridentitaet unabhaengig davon; Unsicherheit separat ausgewiesen. Meinungen, Prognosen, offene/laufende, nicht ueberpruefbare und nur erwaehnte Aussagen ausgeschlossen; abgeschlossen nicht ausreichend belegbar eingeschlossen.
 
 | Bewertung | Abgeschlossene Aussagen | Anteil am Tatsachen-Nenner |
 | --- | ---: | ---: |
-| Belegt | 3 | 60.0 % |
+| Belegt | 5 | 62.5 % |
 | Teilweise belegt | 0 | 0.0 % |
 | Irreführend / Kontext fehlt | 0 | 0.0 % |
-| Widerlegt | 2 | 40.0 % |
+| Widerlegt | 3 | 37.5 % |
 | Nicht ausreichend belegbar | 0 | 0.0 % |
 | Meinung / Prognose | 0 | nicht anwendbar |
 
@@ -52,12 +52,12 @@ Keine Endbewertung fuer offene, laufende und nicht ueberpruefbare Aussagen. Bei 
 
 Nur eigenstaendige Tatsachen mit bestaetigter Personenzuordnung und bestaetigtem eigenem Aussagebezug. Je Person und Aussage hoechstens einmal. Gemeinsame Zustimmung kann mehreren Personen zugerechnet werden; Personensummen sind nicht additiv. Keine Glaubwuerdigkeitsnote.
 
-Regulaer einer Person zugeordnete Tatsachen: 0 von 9. Ohne verlaessliche Personenzuordnung: 9.
+Regulaer einer Person zugeordnete Tatsachen: 0 von 12. Ohne verlaessliche Personenzuordnung: 12.
 
-Tatsachen mit unsicherer Sprecherzuordnung: 9; mit unsicherem eigenem Aussagebezug: 9. Diese Mengen koennen sich ueberschneiden.
+Tatsachen mit unsicherer Sprecherzuordnung: 12; mit unsicherem eigenem Aussagebezug: 12. Diese Mengen koennen sich ueberschneiden.
 
 - Bestätigt: Sprecherzuordnung 0, Aussagebezug 0 Vorkommen.
-- Plausibel: Sprecherzuordnung 9, Aussagebezug 9 Vorkommen.
+- Plausibel: Sprecherzuordnung 12, Aussagebezug 12 Vorkommen.
 - Ungeklärt: Sprecherzuordnung 0, Aussagebezug 0 Vorkommen.
 
 | Person | Zugeordnete Tatsachen | Abgeschlossen | Offen | In Bearbeitung | Nicht ueberpruefbar | Prozentnenner |
@@ -72,6 +72,7 @@ Null zugeordnete Tatsachen bedeutet keine bestaetigte Zurechnung in dieser Auswa
 - [Kapitel 6](berichte/kapitel-06.md)
 - [Kapitel 7](berichte/kapitel-07.md)
 - [Kapitel 8](berichte/kapitel-08.md)
+- [Kapitel 9](berichte/kapitel-09.md)
 - [Kapitel 10](berichte/kapitel-10.md)
 - [Vorher/Nachher und vollstaendige eigene Alttexte](migration.md)
 - [Zentrale JSON-Daten](aussagen.json) · [Maschinenlesbare Statistik](statistik.json)

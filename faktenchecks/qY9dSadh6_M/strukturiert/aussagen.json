@@ -10,7 +10,7 @@
     "selectedLegacyIds": [],
     "totalLegacyPoints": 0,
     "unmigratedLegacyPoints": 0,
-    "researchNote": "[Kai] YouTube-Metadaten gegen den Originalton des Herausgebers abgeglichen. Die ausgewählten Stellen wurden mit lokaler deutscher Whisper-Transkription (Modell base) erschlossen. Sprechrollen aus dem Gesprächskontext; keine personenbezogene Stimmerkennung. Betreiberchronik, Bibeltext, zeitgenössische Lokalberichte und Eigendarstellung nach ihrem jeweiligen Beweiswert getrennt. Wissenssuche im Ungeskriptet-Projekt zu Strandcafé Wanner, Jakobsweg und Children Smile ohne unmittelbar übertragbaren Treffer. [Andy] Nürnberger Originalakten zum Eigentumswechsel und eine abweichende Verlagsangabe zu Children Smile ergänzt. [Andy] Drei überprüfbare Aussagen aus der lokalen automatischen Transkription der Herausgeber-Podcastspur ergänzt; YouTube-Ton und Bild an diesen Stellen nicht abgeglichen.",
+    "researchNote": "[Kai] YouTube-Metadaten gegen den Originalton des Herausgebers abgeglichen. Die ausgewählten Stellen wurden mit lokaler deutscher Whisper-Transkription (Modell base) erschlossen. Sprechrollen aus dem Gesprächskontext; keine personenbezogene Stimmerkennung. Betreiberchronik, Bibeltext, zeitgenössische Lokalberichte und Eigendarstellung nach ihrem jeweiligen Beweiswert getrennt. Wissenssuche im Ungeskriptet-Projekt zu Strandcafé Wanner, Jakobsweg und Children Smile ohne unmittelbar übertragbaren Treffer. [Andy] Nürnberger Originalakten zum Eigentumswechsel und eine abweichende Verlagsangabe zu Children Smile ergänzt. [Andy] Drei überprüfbare Aussagen aus der lokalen automatischen Transkription der Herausgeber-Podcastspur ergänzt; YouTube-Ton und Bild an diesen Stellen nicht abgeglichen. [Andy] Die Herausgeber-Podcastspur wurde bis zum Ausklang anhand der automatischen Transkription gesichtet; der Bericht enthält ausgewählte überprüfbare Aussagen. Für den Lithium-Suchanker liegt ein zweiter Kurzabgleich mit lokaler Spracherkennung vor. Kein durchgehender Hör-/Bildabgleich der YouTube-Fassung.",
     "coverageNote": "Selektiver Teilbestand, keine vollständige Prüfung der Folge. Die Verteilungsleiste zählt nur die erfassten Aussagen. Persönliche Erinnerungen und Glaubenserfahrungen werden nicht als objektiv bewiesene Tatsachen oder als Falschaussagen gewertet."
   },
   "legacyPoints": [],
@@ -134,6 +134,46 @@
       "details": "Ausgewiesene Religionszugehörigkeit: Hindu 81,19 % und buddhistisch 8,21 % im Zensus 2021. Im Zensus 2011 waren es 81,34 % und 9,04 %.",
       "accessedOn": "2026-12-03",
       "accessBasis": "[Andy] Originaltabelle geprüft. Zugehörigkeit, nicht Bedeutung einzelner religiöser Traditionen."
+    },
+    {
+      "id": "S016",
+      "title": "NICE CG185: Absetzen von Lithium in der Behandlung bipolarer Störungen",
+      "url": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations#stopping-lithium",
+      "details": "Empfehlungen 1.10.25 und 1.10.26 beschreiben, wie ein medizinisch begleitetes Absetzen und die anschließende Überwachung erfolgen können.",
+      "accessedOn": "2026-12-03",
+      "accessBasis": "[Andy] Originalquelle gelesen; kein Beleg für Privatvorgänge."
+    },
+    {
+      "id": "S017",
+      "title": "Nationale VersorgungsLeitlinie Unipolare Depression, Version 3.2",
+      "url": "https://register.awmf.org/assets/guidelines/nvl-005l_S3_Unipolare-Depression_2023-07.pdf#page=134",
+      "details": "Empfehlung 7-8 behandelt das Absetzen von Lithium, wenn die Ergänzungsbehandlung trotz wirksamer Spiegel keinen Nutzen zeigt. Dies betrifft eine bestimmte Indikation, nicht die persönliche Behandlung des Gasts.",
+      "accessedOn": "2026-12-03",
+      "accessBasis": "[Andy] Originalquelle gelesen; kein Beleg für Privatvorgänge."
+    },
+    {
+      "id": "S018",
+      "title": "NHS: Hinweise zur Einnahme von Lithium",
+      "url": "https://www.nhs.uk/medicines/lithium/how-and-when-to-take-lithium/",
+      "details": "Bei laufender Behandlung kein plötzliches Absetzen ohne ärztliche Rücksprache; Korrektur der allgemeinen Aussage ist keine Absetzempfehlung.",
+      "accessedOn": "2026-12-03",
+      "accessBasis": "[Andy] Originalquelle gelesen; kein Beleg für Privatvorgänge."
+    },
+    {
+      "id": "S019",
+      "title": "Griechisches Parlament: Verfassung, Art. 105 Abs. 2",
+      "url": "https://www.hellenicparliament.gr/Vouli-ton-Ellinon/To-Politevma/Syntagma/article-109/",
+      "details": "Art. 105 regelt die Verwaltung des Athos durch zwanzig Klöster. Keine Aussage über die Zahl der Mönche.",
+      "accessedOn": "2026-12-03",
+      "accessBasis": "[Andy] Originalquelle gelesen; kein Beleg für Privatvorgänge."
+    },
+    {
+      "id": "S020",
+      "title": "Turismo de Galicia: Camino de Fisterra e Muxía",
+      "url": "https://www.turismo.gal/osdam/filestore/8/0/4/1/4_cb1cd35150a0496/80414_25184c5e30a373d.pdf#page=2",
+      "details": "Die öffentliche Routenkarte nennt den markierten Kilometer null am Cap Fisterra als Ziel einer Weiterführung des Jakobswegs über Santiago hinaus.",
+      "accessedOn": "2026-12-03",
+      "accessBasis": "[Andy] Originalquelle gelesen; kein Beleg für Privatvorgänge."
     }
   ],
   "speakers": [
@@ -708,6 +748,186 @@
       ],
       "relations": [],
       "shortReason": "Nepals Volkszählung 2021 zählt 81,19 % Hindus und 8,21 % Buddhisten."
+    },
+    {
+      "id": "qY9dSadh6_M-A0010",
+      "videoId": "qY9dSadh6_M",
+      "chapter": 10,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Fusaro behauptet, nach zehn Tagen Einnahme sei Lithium zwingend lebenslang nötig.",
+      "status": "Abgeschlossen",
+      "verdict": "Widerlegt",
+      "reason": "Eine solche Zehn-Tage-Regel gibt es in den geprüften Leitlinien nicht. Sowohl die Leitlinie zu bipolaren Störungen als auch die deutsche Leitlinie zur unipolaren Depression sehen Situationen vor, in denen eine Behandlung beendet werden kann. Daraus folgt keine Empfehlung für einzelne Personen: Änderungen gehören in ärztliche Begleitung; insbesondere nicht eigenständig oder abrupt absetzen.",
+      "assessmentBasis": "[Andy] Automatisch transkribierte Herausgeber-Podcastspur und unabhängig veröffentlichte Sachquelle geprüft. Kein durchgehender Hör-/Bildabgleich der YouTube-Fassung; die Zeitmarke ist ein Suchanker.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase aus ausgewählter Passage der Herausgeber-Podcastspur.",
+        "assessmentChange": "[Andy] 03.12.2026: Chronologische Weiterprüfung; Fundstelle nach Herausgeber-Audio."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Suchfenster in der lokal automatisch transkribierten Herausgeber-Audiofassung; kein sicherer YouTube-Timecode."
+        },
+        {
+          "sourceId": "S016",
+          "note": "Leitlinie behandelt begleitetes Absetzen und Überwachung."
+        },
+        {
+          "sourceId": "S017",
+          "note": "Konkretes Gegenbeispiel zur pauschalen Dauerregel."
+        },
+        {
+          "sourceId": "S018",
+          "note": "Sicherheitshinweis zur laufenden Behandlung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "qY9dSadh6_M-O0010",
+          "startSeconds": 10042,
+          "endSeconds": 10056,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Autobiografische Antwort im Gesprächskontext; kein personenbezogener Stimm- oder Bildabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Schilderung des Gasts laut Fragen und Antwortkontext.",
+          "note": "Ungefähres Suchfenster; abweichende Einblendungen und Schnitte nicht geprüft.",
+          "timeBasis": "Herausgeber-Podcastspur, lokale automatische deutsche Transkription. Abgleich mit der YouTube-Fassung offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Giuseppe Pino Fusaro",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Plausible Zuordnung aus dem Gesprächskontext; keine inhaltliche Übernahme durch Moderation unterstellt.",
+        "assessedBy": "Andy",
+        "assessedOn": "2026-12-03"
+      },
+      "shortReason": "Leitlinien sehen ärztlich begleitetes Absetzen vor; keine Pflicht zur lebenslangen Einnahme nach zehn Tagen."
+    },
+    {
+      "id": "qY9dSadh6_M-A0011",
+      "videoId": "qY9dSadh6_M",
+      "chapter": 9,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Fusaro sagt, auf der griechischen Halbinsel Athos gebe es 20 Klöster.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die griechische Verfassung nennt zwanzig Klöster, die das Gebiet verwalten. Geprüft ist nur die Zahl der Klöster, nicht die daneben geschätzte Einwohner- oder Mönchszahl.",
+      "assessmentBasis": "[Andy] Automatisch transkribierte Herausgeber-Podcastspur und unabhängig veröffentlichte Sachquelle geprüft. Kein durchgehender Hör-/Bildabgleich der YouTube-Fassung; die Zeitmarke ist ein Suchanker.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase aus ausgewählter Passage der Herausgeber-Podcastspur.",
+        "assessmentChange": "[Andy] 03.12.2026: Chronologische Weiterprüfung; Fundstelle nach Herausgeber-Audio."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Suchfenster in der lokal automatisch transkribierten Herausgeber-Audiofassung; kein sicherer YouTube-Timecode."
+        },
+        {
+          "sourceId": "S019",
+          "note": "Verfassungsrechtlich festgelegte Zahl der Klöster."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "qY9dSadh6_M-O0011",
+          "startSeconds": 8407,
+          "endSeconds": 8423,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Autobiografische Antwort im Gesprächskontext; kein personenbezogener Stimm- oder Bildabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Schilderung des Gasts laut Fragen und Antwortkontext.",
+          "note": "Ungefähres Suchfenster; abweichende Einblendungen und Schnitte nicht geprüft.",
+          "timeBasis": "Herausgeber-Podcastspur, lokale automatische deutsche Transkription. Abgleich mit der YouTube-Fassung offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Giuseppe Pino Fusaro",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Plausible Zuordnung aus dem Gesprächskontext; keine inhaltliche Übernahme durch Moderation unterstellt.",
+        "assessedBy": "Andy",
+        "assessedOn": "2026-12-03"
+      }
+    },
+    {
+      "id": "qY9dSadh6_M-A0012",
+      "videoId": "qY9dSadh6_M",
+      "chapter": 10,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Fusaro beschreibt einen Kilometer-null-Marker des Jakobswegs in Fisterra.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die offizielle Karte von Turismo de Galicia weist den Kilometer null am Cap Fisterra aus. Das ist der markierte Endpunkt dieser Weiterführung hinter Santiago, nicht der einzige Endpunkt aller Jakobswege. Es verifiziert nicht Fusaros persönliche Strecke.",
+      "assessmentBasis": "[Andy] Automatisch transkribierte Herausgeber-Podcastspur und unabhängig veröffentlichte Sachquelle geprüft. Kein durchgehender Hör-/Bildabgleich der YouTube-Fassung; die Zeitmarke ist ein Suchanker.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase aus ausgewählter Passage der Herausgeber-Podcastspur.",
+        "assessmentChange": "[Andy] 03.12.2026: Chronologische Weiterprüfung; Fundstelle nach Herausgeber-Audio."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Suchfenster in der lokal automatisch transkribierten Herausgeber-Audiofassung; kein sicherer YouTube-Timecode."
+        },
+        {
+          "sourceId": "S020",
+          "note": "Tourismusbehörde dokumentiert den Marker am Kap."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "qY9dSadh6_M-O0012",
+          "startSeconds": 10101,
+          "endSeconds": 10114,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Autobiografische Antwort im Gesprächskontext; kein personenbezogener Stimm- oder Bildabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigene Schilderung des Gasts laut Fragen und Antwortkontext.",
+          "note": "Ungefähres Suchfenster; abweichende Einblendungen und Schnitte nicht geprüft.",
+          "timeBasis": "Herausgeber-Podcastspur, lokale automatische deutsche Transkription. Abgleich mit der YouTube-Fassung offen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Giuseppe Pino Fusaro",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Plausible Zuordnung aus dem Gesprächskontext; keine inhaltliche Übernahme durch Moderation unterstellt.",
+        "assessedBy": "Andy",
+        "assessedOn": "2026-12-03"
+      }
     }
   ]
 }
