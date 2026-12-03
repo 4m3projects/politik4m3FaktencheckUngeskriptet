@@ -487,7 +487,7 @@ function thumbImg(videoId, url, cls = 'thumb') {
 function thumbPrompt() {
   if (thumbChoice()) return '';
   return `<div class="notice thumb-ask" role="region" aria-label="Vorschaubilder von YouTube">
-    <p><strong>Vorschaubilder von YouTube anzeigen?</strong> Dann lädt dein Browser die Bilder direkt von YouTube (i.ytimg.com, Google); dabei werden mindestens deine IP-Adresse und technische Gerätedaten übertragen. Vorschaubilder werden nur mit deiner Zustimmung geladen. Die Wahl wird nur in deinem Browser gespeichert und lässt sich unten mit „YT an / aus“ ändern. Den Player erlaubst du separat in der Videoansicht.</p>
+    <p><strong>Vorschaubilder von YouTube anzeigen?</strong> Dann lädt dein Browser die Bilder direkt von YouTube (i.ytimg.com, Google); dabei werden mindestens deine IP-Adresse und technische Gerätedaten übertragen. Vorschaubilder werden nur mit deiner Zustimmung geladen. Die Wahl wird nur in deinem Browser gespeichert und lässt sich unten mit „YouTube an / aus“ ändern. Den Player erlaubst du separat in der Videoansicht.</p>
     <div class="btn-row"><button type="button" class="btn" data-thumbs="ja">Vorschaubilder anzeigen</button><button type="button" class="btn ghost" data-thumbs="nein">Nein, danke</button></div>
   </div>`;
 }
@@ -500,7 +500,7 @@ function updateThumbSetting() {
   const on = youtubeActive();
   const label = on ? 'YouTube aus: Vorschaubilder und eingebetteten Player deaktivieren' : 'YouTube an: nur Vorschaubilder einschalten';
   const status = b.querySelector('[data-thumb-state]');
-  if (status) status.textContent = on ? 'YT an' : 'YT aus'; else b.textContent = label;
+  if (status) status.textContent = on ? 'YouTube an' : 'YouTube aus'; else b.textContent = label;
   b.setAttribute('aria-label', label);
   b.title = label;
   b.setAttribute('aria-pressed', on ? 'true' : 'false');
