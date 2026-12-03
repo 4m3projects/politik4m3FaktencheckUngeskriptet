@@ -27,7 +27,7 @@ const STATUS = [
 ];
 const VKEY = Object.fromEntries(VERDICTS.map(v => [v.name, v.key]));
 
-const state = { index: null, videos: new Map(), md: new Map(), tip: null, cleanup: null, relations: { relations: [] }, rel: null, claimBodies: new Map() };
+const state = { index: null, videos: new Map(), md: new Map(), tip: null, cleanup: null, youtubeEmbedActive: false, relations: { relations: [] }, rel: null, claimBodies: new Map() };
 
 /* ---------- Hilfsfunktionen ---------- */
 
@@ -458,9 +458,22 @@ function thumbChoice() {
 }
 function setThumbChoice(v) {
   state.thumbChoice = v;
+  if (v !== 'ja') hideLinkThumb();
   try { localStorage.setItem(THUMB_KEY, v); } catch (e) { /* ohne Speicher gilt die Wahl nur für diesen Aufruf */ }
   updateThumbSetting();
-  route();
+  // Beim Neuzeichnen der Playeransicht wegen der Vorschaubilder dieselben Listenfilter behalten.
+  const filters = [...document.querySelectorAll('#vc-q, #vc-v, #vc-c')].map(el => [el.id, el.value]);
+  const hash = location.hash;
+  route().then(() => {
+    if (location.hash !== hash) return;
+    for (const [id, value] of filters) {
+      const field = document.getElementById(id);
+      if (field && field.value !== value) {
+        field.value = value;
+        field.dispatchEvent(new Event('input', { bubbles: true }));
+      }
+    }
+  });
 }
 function ytIdOf(videoId, url) {
   const fromUrl = FactSync.youtubeId(url);
@@ -478,11 +491,14 @@ function thumbPrompt() {
     <div class="btn-row"><button type="button" class="btn" data-thumbs="ja">Vorschaubilder anzeigen</button><button type="button" class="btn ghost" data-thumbs="nein">Nein, danke</button></div>
   </div>`;
 }
+function youtubeActive() {
+  return thumbChoice() === 'ja' || state.youtubeEmbedActive;
+}
 function updateThumbSetting() {
   const b = document.getElementById('thumb-setting');
   if (!b) return;
-  const on = thumbChoice() === 'ja';
-  const label = on ? 'YouTube-Vorschaubilder: an (ausschalten)' : 'YouTube-Vorschaubilder: aus (einschalten)';
+  const on = youtubeActive();
+  const label = on ? 'YouTube aus: Vorschaubilder und eingebetteten Player deaktivieren' : 'YouTube an: nur Vorschaubilder einschalten';
   const status = b.querySelector('[data-thumb-state]');
   if (status) status.textContent = on ? 'YT an' : 'YT aus'; else b.textContent = label;
   b.setAttribute('aria-label', label);
@@ -492,7 +508,7 @@ function updateThumbSetting() {
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-thumbs]');
   if (b) { setThumbChoice(b.dataset.thumbs); return; }
-  if (e.target.closest('#thumb-setting')) setThumbChoice(thumbChoice() === 'ja' ? 'nein' : 'ja');
+  if (e.target.closest('#thumb-setting')) setThumbChoice(youtubeActive() ? 'nein' : 'ja');
 });
 
 /* ---------- Vorschaubild unter Videolinks ---------- */

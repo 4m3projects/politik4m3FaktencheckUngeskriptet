@@ -32,7 +32,7 @@
     "title": "Video mit Faktencheck und YouTube-Freigabe",
     "paragraphs": [
       "Öffne „Video mit Faktencheck“. Die Liste der Aussagen ist auch ohne Player lesbar. Erst wenn du das Video ausdrücklich hier lädst oder abspielst, baut dein Browser eine Verbindung zu YouTube auf. Zeitmarken helfen, die passende Stelle zu finden.",
-      "„YT an / aus“ unten erlaubt oder sperrt nur Vorschaubilder von YouTube. Es startet kein Video und erteilt keine Einwilligung für den Player. Wenn der Player nicht lädt, bleiben der Faktencheck und der Link zum Original verfügbar."
+      "Der Schalter unten zeigt „YT an“, wenn Vorschaubilder erlaubt sind oder der Player geladen wird bzw. geöffnet ist. Mit „YT aus“ werden Vorschaubilder deaktiviert und der Player geschlossen. Erneutes Einschalten erlaubt nur Vorschaubilder; für den Player klickst du erneut auf „Video laden“. Wenn der Player nicht lädt, bleiben der Faktencheck und der Link zum Original verfügbar."
     ]
   }
 }
