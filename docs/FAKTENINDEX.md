@@ -1,6 +1,6 @@
 # Faktenindex – gemeinsame Regel für alle Politik4M3-Faktenchecks
 
-Erstellt von: Claude, auf Auftrag von Jens (20.11.2026). Regelstand 1.3 (Verlauf in Abschnitt 7).
+Erstellt von: Claude, auf Auftrag von Jens (20.11.2026). Regelstand 1.4 (Verlauf in Abschnitt 7).
 
 **Diese Datei ist in allen drei Repositories gleich** (`politik4m3Facktencheck` maßgeblich, `politik4m3FaktencheckUngeskriptet`, `politik4m3FaktencheckKlima`). Sie ist Pflichtlektüre für alle KI-Agenten (Claude, Codex, ChatGPT), die Aussagen bewerten, Bedeutungsfaktoren vergeben oder kontrollieren. Sie ergänzt die bestehenden Regeln; die sechs Bewertungskategorien, die vier Prüfstatus und ihre Begründungen bleiben unverändert.
 
@@ -22,7 +22,7 @@ Der Index wird **nie gespeichert**. Er wird bei jedem Seitenaufruf aus `struktur
 
 Für jede Aussage: p = belegter, f = widerlegter, u = ungeklärter Anteil (p + f + u = 1), R = Bedeutungsfaktor.
 
-**I = Σ(R·p) / Σ[R·(p + 5·f + u)]**, Anzeige mit drei Nachkommastellen (z. B. 0,742). Die Ampel vergleicht den auf drei Stellen gerundeten Wert, damit Anzeige und Farbe nie auseinanderfallen.
+**I = Σ(R·p) / Σ[R·(p + 5·f + u)]**, Anzeige mit drei Nachkommastellen (z. B. 0,742). Die Ampel vergleicht den auf drei Stellen gerundeten Wert, damit Anzeige und Farbe nie auseinanderfallen. Werte unter 1 dürfen dabei nie auf 1,000 aufgerundet werden (höchstens 0,999 in der Anzeige).
 
 Beispiele (R = 1): 10 belegt/0 widerlegt → 1,000; 10/1 → 0,667; 20/1 → 0,800; 100/1 → 0,952; 0/10 → 0,000. 30 belegt (R = 1) und 1 widerlegt (R = 3) → 0,667.
 
@@ -42,7 +42,8 @@ Beispiele (R = 1): 10 belegt/0 widerlegt → 1,000; 10/1 → 0,667; 20/1 → 0,8
 | Nur erwähnt, nachgefragt oder zurückgewiesen (alle Vorkommen `Rückfrage`, `Fremdbezug`, `Zurückweisung` oder Rolle ungeklärt) | – | – | – | nein | nicht gezählt |
 | Wiederholung (`factIndex.duplicateOf`) | – | – | – | nein | nicht gezählt |
 | Aussage einer zitierten Person, die das Video nur wiedergibt oder zurückweist; Gastaussage, der das Video deutlich widerspricht (`attribution`, Abschnitt 4a) | – | – | – | nein | nicht gezählt |
-| Aussage einer anderen Person, Haltung des Videos ungeklärt (`attribution.creatorStance: "Ungeklärt"`) | – | – | – | nein | ausstehend |
+| Zitierte Person, Übernahme durch das Video ungeklärt | – | – | – | nein | ausstehend |
+| Bewertete eigene Tatsachenbehauptung eines Gastes, Haltung des Videos ungeklärt | nach Urteil | nach Urteil | nach Urteil | ja, vorläufig | Zurechnung ausstehend |
 
 Begründung der Abbildung:
 
@@ -55,14 +56,14 @@ Begründung der Abbildung:
 
 ## 3. Prüfabdeckung, Ampel und Bewertbarkeit
 
-**Prüfabdeckung** = geprüfte ÷ (geprüfte + Prüfung begonnen + noch nicht geprüft) relevante Tatsachenbehauptungen, gezählt ohne Gewichtung und unabhängig vom Index. Angezeigt wird sie abgerundet, damit nie mehr Abdeckung erscheint als erreicht.
+**Prüfabdeckung** = vollständig geprüfte ÷ (geprüfte + Prüfung begonnen + noch nicht geprüft) relevante Tatsachenbehauptungen, gezählt ohne Gewichtung und unabhängig vom Index. Eine noch offene Zurechnung bleibt hier ausstehend, auch wenn ein Faktenurteil bereits vorläufig in den Index eingeht. Angezeigt wird sie abgerundet, damit nie mehr Abdeckung erscheint als erreicht.
 
 **Ampel** – ausschließlich aus Index und Bewertbarkeit, nie von Hand oder von einem Agenten gesetzt:
 
 - Grün: Index ≥ 0,800 · Gelb: 0,400 bis unter 0,800 · Rot: unter 0,400
 - **Grau – nicht bewertbar**, wenn kein Index berechenbar ist, weniger als 10 Aussagen eingehen (Shorts und Musikvideos: 3, weil vollständig erfasst), die Prüfabdeckung unter **80 %** liegt oder weniger als 20 Tatsachenbehauptungen je Stunde erfasst sind (eine Auswahl, kein Querschnitt).
 - **Grau – Prüfung läuft**, wenn `video.json` „In Bearbeitung“ sagt oder eine der Bedingungen fehlt und noch Prüfungen ausstehen. Ist das Video als „Abgeschlossen“ geführt, steht nie „Prüfung läuft“.
-- Ein schon berechneter Index wird bei grauer Ampel als **vorläufig** angezeigt.
+- Bewertete eigene Gastaussagen fließen bei offener Zurechnung in den vorläufigen Index ein; die Ampel bleibt dann grau. Ein schon berechneter Index wird bei grauer Ampel als **vorläufig** angezeigt.
 
 **Mindestabdeckung 80 %: vorläufiger, bewusst vorsichtiger Standard** (`CONFIG.minCoverageProvisional`). Er soll verhindern, dass eine Ampel ein Gesamtbild suggeriert, solange ein Fünftel der prüfbaren Aussagen fehlt. Kalibrieren, sobald genug abgeschlossene Videos vorliegen; Änderung nur nach Rücksprache mit Jens.
 
@@ -124,14 +125,14 @@ Wirkung im Faktenindex:
 | Wer | Übernommen | Nur wiedergegeben | Distanziert | Ungeklärt |
 | --- | --- | --- | --- | --- |
 | Zitierte Person | zählt | zählt nicht | zählt nicht | nicht im Index, Abdeckung ausstehend |
-| Gast | zählt | zählt (das Video lässt die Aussage stehen) | zählt nicht | nicht im Index, Abdeckung ausstehend |
+| Gast | zählt | zählt (das Video lässt die Aussage stehen) | zählt nicht | eigenes abgeschlossenes Tatsachenurteil zählt vorläufig, Abdeckung ausstehend |
 
 So wird entschieden:
 
 - **Übernommen**: Das Video stimmt zu, nutzt das Zitat als Beleg oder Stütze der eigenen These oder stellt es als zutreffend dar. Auch ein unkommentiert eingesetzter Ausschnitt, der erkennbar die eigene Argumentation tragen soll, ist übernommen.
 - **Nur wiedergegeben**: Das Zitat ist Gegenstand, nicht Teil der eigenen Argumentation, z. B. „X behauptet …“ in einer Dokumentation der Positionen, eine Gegenposition, der Anlass einer Reaktion, ohne dass das Video es bestätigt.
 - **Distanziert**: Das Video widerspricht, korrigiert, ordnet das Zitat erkennbar als falsch oder zweifelhaft ein oder grenzt sich deutlich ab.
-- **Ungeklärt**: nur, solange die Stelle nicht im Zusammenhang geprüft wurde. Nicht raten.
+- **Ungeklärt**: nur, solange die Stelle nicht im Zusammenhang geprüft wurde. Nicht raten. Bei eigenen Tatsachenbehauptungen von Gesprächsgästen zählt dann jedes abgeschlossene Urteil vorläufig, nicht nur belegte. Ungeklärte externe Zitate bleiben bis zur bestätigten Übernahme ausgeschlossen. Die vorläufige Zählung behauptet weder die Identität eines Sprechers noch eine Übernahme durch den Kanal.
 - Bei Reaktionsvideos ist das gezeigte Originalvideo eine zitierte Person; die Reaktion des Kanals ist die Aussage des Videos.
 - Die Rollen der einzelnen Fundstellen (`occurrences[].role`: `Fremdbezug`, `Zurückweisung` …) gelten weiter. `attribution` ergänzt sie um die Frage, **wessen** Aussage es ist, wenn eine andere Person sie im Video selbst ausspricht oder sie eingeblendet wird.
 - Der Faktenstatus (`verdict`, `reason`) der zitierten Aussage wird unabhängig davon geprüft und bleibt sichtbar. `attribution` ist nie eine Neubewertung.
@@ -191,6 +192,7 @@ Jede Änderung von `weight` oder `shares` erhält einen Eintrag in `history` (Da
 | --- | --- | --- | --- |
 | 1.0 | 20.11.2026 | Einführung mit Widerlegungsfaktor 10 | Auftrag Jens |
 | 1.1 | 20.11.2026 | Widerlegungsfaktor 10 → 5 | Mit 10 begann Rot schon bei etwa 13 % widerlegter Aussagen und Grün verlangte höchstens etwa 2,5 %. Das war gegenüber der früheren Ampel (Grün unter 10 %, Rot ab 25 % Fehleranteil) deutlich zu streng. Mit 5 liegt Rot bei etwa 23 %, Grün bei höchstens etwa 4,8 %. Freigabe durch Jens. |
+| 1.4 | 04.12.2026 | Bereits bewertete eigene Gastaussagen bei ungeklärter Haltung vorläufig einbeziehen; keine Aufrundung von Werten unter 1 auf 1,000 | Der ÖRR-Teilcheck zeigte trotz einer Widerlegung 1,000, weil 46 bewertete Gastaussagen aus dem Index fielen. Auftrag Jens. |
 | 1.3 | 20.11.2026 | Wer sagt es? (`attribution`, Abschnitt 4a): Aussagen zitierter Personen zählen nur, wenn das Video sie übernimmt; Gastaussagen nicht, wenn das Video ihnen widerspricht | Falsche Zitate wurden bisher dem Video angelastet, obwohl es sie nur zeigte oder richtigstellte. Regel von Jens. |
 | 1.2 | 20.11.2026 | Standardanteile: Teilweise belegt 0,5/0/0,5 → 0,75/0/0,25; Irreführend / Kontext fehlt 0,5/0,5/0 → 0,75/0,25/0 | Beide Kategorien bedeuten in der Prüfpraxis meist „Kern stimmt, Details oder Kontext fehlen“. Die halbe Wertung als ungeklärt bzw. widerlegt zog Erklärvideos mit vielen Verallgemeinerungen unverhältnismäßig nach unten (Beispiel MrWissen2go Frankreich: nur 2 Widerlegungen, Index 0,417). Freigabe durch Jens. |
 

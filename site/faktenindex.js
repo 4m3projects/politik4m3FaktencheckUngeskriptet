@@ -16,7 +16,8 @@
  * Nur abgeschlossen bewertete Tatsachenbehauptungen gehen ein. Meinungen/Prognosen, noch nicht geprüfte, laufende
  * und nicht überprüfbare Aussagen zählen nicht (ungeprüft ist nicht falsch und nicht ungeklärt).
  * Wer sagt es (claims[].attribution, seit Regelstand 1.3): Aussagen zitierter Dritter zählen nur, wenn das Video sie
- * sich zu eigen macht; Aussagen von Gesprächsgästen zählen nicht, wenn das Video ihnen deutlich widerspricht.
+ * sich zu eigen macht. Geprüfte eigene Behauptungen von Gesprächsgästen zählen vorläufig bei ungeklärter Haltung,
+ * aber nicht bei deutlichem Widerspruch des Videos.
  */
 (function (root, factory) {
   const api = factory();
@@ -29,8 +30,8 @@
 
   /* Zentrale Konfiguration. Schwellen und Mindestabdeckung gelten für alle Seiten gleich. */
   const CONFIG = deepFreeze({
-    version: '1.3',
-    since: '2026-11-20',
+    version: '1.4',
+    since: '2026-12-04',
     refutedFactor: 5,                  // widerlegter Anteil zählt fünffach (bis 20.11.2026: 10)
     decimals: 3,                       // Anzeige und Ampelvergleich auf drei Nachkommastellen
     thresholds: { green: 0.8, yellow: 0.4 },   // Grün ab 0,800; Gelb ab 0,400; darunter Rot
@@ -67,7 +68,8 @@
     foreignRoles: ['Rückfrage', 'Fremdbezug', 'Zurückweisung'],
     /* Wer sagt es? (claims[].attribution, docs/FAKTENINDEX.md Abschnitt 4a). Ohne Feld: Aussage des Videos selbst
        (Ersteller, Moderation, Kanalfigur). Mit Feld: Aussage einer anderen Person; sie zählt nur bei den hier
-       genannten Haltungen des Videos zur Aussage. „Ungeklärt“ zählt nicht im Index, aber als ausstehend in der Prüfabdeckung. */
+       genannten Haltungen. Geprüfte eigene Aussagen von Gästen zählen bei „Ungeklärt“ vorläufig im Index,
+       aber weiter als ausstehend in der Prüfabdeckung. */
     attribution: {
       statementBy: ['Zitierte Person', 'Gast'],
       presentations: ['Einspieler', 'Vorgelesenes Zitat', 'Einblendung', 'Sinngemäße Wiedergabe', 'Gespräch'],
@@ -94,11 +96,14 @@
     meinung: { label: 'Meinung, Prognose oder Werturteil', indexed: false, coverage: null },
     fremdbezug: { label: 'Nur erwähnt oder zurückgewiesen', indexed: false, coverage: null },
     zitat: { label: 'Aussage einer anderen Person, nicht dem Video angerechnet', indexed: false, coverage: null },
+    gast_vorlaeufig: { label: 'Geprüft, Gastaussage zählt vorläufig', indexed: true, coverage: 'pending' },
     zuordnung_offen: { label: 'Haltung des Videos zur zitierten Aussage ungeklärt', indexed: false, coverage: 'pending' },
     duplikat: { label: 'Wiederholung einer anderen Aussage', indexed: false, coverage: null }
   });
 
   const round = (x, d = CONFIG.decimals) => (x == null ? null : Math.round(x * 10 ** d) / 10 ** d);
+  // Ein rechnerisch unvollkommener Index darf nicht auf 1,000 gerundet werden.
+  const roundIndex = x => x != null && x < 1 ? Math.min(round(x), 1 - 10 ** -CONFIG.decimals) : round(x);
   const isNum = x => typeof x === 'number' && Number.isFinite(x);
   const onStep = (x, step) => Math.abs(x / step - Math.round(x / step)) < 1e-9;
   const fi = c => (c && c.factIndex && typeof c.factIndex === 'object' ? c.factIndex : null);
@@ -132,7 +137,13 @@
   function classify(c) {
     if (!c || c.kind !== 'Tatsachenbehauptung' || c.verdict === 'Meinung / Prognose') return 'meinung';
     const a = attributionOf(c);
-    if (a && a.unresolved) return 'zuordnung_offen';
+    if (a?.unresolved) {
+      // Unklare Haltung ist weder Übernahme noch Entlastung. Nur tatsächlich
+      // bewertete eigene Gastaussagen zählen bis zum Kontextabgleich vorläufig.
+      if (a.statementBy === 'Gast' && a.presentation === 'Gespräch' && !fi(c)?.duplicateOf && ownStatement(c) &&
+          c.status === 'Abgeschlossen' && Object.hasOwn(CONFIG.shares, c.verdict)) return 'gast_vorlaeufig';
+      return 'zuordnung_offen';
+    }
     if (a && !a.counted) return 'zitat';
     if (!ownStatement(c)) return 'fremdbezug';
     if (fi(c)?.duplicateOf) return 'duplikat';
@@ -178,16 +189,17 @@
     const index = den > 0 ? clamp(num / den) : null;
     const unweighted = den1 > 0 ? clamp(num1 / den1) : null;
     const done = counts.belastbar + counts.ungeklaert;
-    const pending = counts.ungeprueft + counts.in_pruefung + counts.zuordnung_offen;
+    const provisionalGuests = counts.gast_vorlaeufig;
+    const pending = counts.ungeprueft + counts.in_pruefung + counts.zuordnung_offen + provisionalGuests;
     const coverage = done + pending > 0 ? done / (done + pending) : null;
     /* Erfasste Tatsachenbehauptungen (für die Erfassungsdichte je Stunde): auch nicht überprüfbare, ohne Zitate. */
     const facts = done + pending - counts.zuordnung_offen + counts.nicht_pruefbar;
     const weighted = parts.filter(x => x.R !== CONFIG.weight.default).length;
     return {
-      index, indexRounded: round(index), unweighted, unweightedRounded: round(unweighted),
-      difference: index == null ? null : round(round(index) - round(unweighted)),
+      index, indexRounded: roundIndex(index), unweighted, unweightedRounded: roundIndex(unweighted),
+      difference: index == null ? null : round(roundIndex(index) - roundIndex(unweighted)),
       sums: { weightedNumerator: num, weightedDenominator: den, numerator: num1, denominator: den1 },
-      coverage, counts, indexed: parts.length, done, pending, facts, weightedClaims: weighted, contributions: parts
+      coverage, counts, indexed: parts.length, done, pending, provisionalGuests, facts, weightedClaims: weighted, contributions: parts
     };
   }
 
@@ -230,6 +242,9 @@
     const rest = finished && r.pending ? ` Die Analyse ist abgeschlossen; ${r.pending} Aussagen bleiben als noch nicht geprüft vermerkt.` : '';
 
     if (!claims) return out('nicht_bewertbar', 'Für dieses Video liegen keine strukturierten Prüfdaten vor.');
+    if (r.provisionalGuests) {
+      return out(finished ? 'nicht_bewertbar' : 'vorlaeufig', `${r.provisionalGuests} bewertete Gastaussagen zählen vorläufig im Index, bis die Haltung des Videos an diesen Stellen geklärt ist.`);
+    }
     if (video?.workStatus === 'In Bearbeitung') return out('vorlaeufig', `Die Analyse läuft noch; ${r.done} von ${r.done + r.pending} relevanten Tatsachenbehauptungen sind geprüft.`);
     if (r.index == null) return out(waiting ? 'vorlaeufig' : 'nicht_bewertbar', waiting ? `Noch keine Tatsachenbehauptung fertig geprüft; ${r.pending} stehen aus.` : 'Keine bewertbaren Tatsachenbehauptungen (nur Meinungen, Prognosen oder nicht überprüfbare Aussagen).');
     if (r.indexed < minIndexed) {
@@ -345,5 +360,5 @@
     return errors;
   }
 
-  return { CONFIG, LEVELS, CLASSES, attributionOf, classify, sharesOf, weightOf, weightLabel, contribution, compute, withoutClaim, levelFor, reviewStatus, rate, validateClaim, validateData, format: fmt, percent: pctText, round };
+  return { CONFIG, LEVELS, CLASSES, attributionOf, classify, sharesOf, weightOf, weightLabel, contribution, compute, withoutClaim, levelFor, reviewStatus, rate, validateClaim, validateData, format: fmt, percent: pctText, round, roundIndex };
 });

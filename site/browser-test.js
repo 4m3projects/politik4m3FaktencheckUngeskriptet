@@ -126,7 +126,7 @@ async function assertVerdictJump(page, dropdown, selector, key) {
       const text = await row(v.id).textContent();
       for (const b of FactProgress.audit(data, v.video).blockers) { assert.ok(text.includes(b.text), v.id + ': ' + b.text); checked++; }
       if (data) {
-        const pending = data.claims.filter(c => (!c.verdict && ['Offen', 'In Bearbeitung'].includes(c.status)) || FactIndex.classify(c) === 'zuordnung_offen').length;
+        const pending = data.claims.filter(c => (!c.verdict && ['Offen', 'In Bearbeitung'].includes(c.status)) || ['zuordnung_offen', 'gast_vorlaeufig'].includes(FactIndex.classify(c))).length;
         if (pending) assert.ok(text.includes(`${pending} offene Prüfaufgaben`), v.id + ': ' + pending + ' offen');
         if (!most || pending > most.pending) most = { id: v.id, pending };
       }
