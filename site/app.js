@@ -797,7 +797,7 @@ function progressOverview(videos) {
 function pendingSection(v) {
   const pending = pendingClaims(v);
   const item = c => {
-    const attribution = FactIndex.classify(c) === 'zuordnung_offen';
+    const attribution = FactProgress.attributionPending(c);
     return `<li><a href="#/video/${esc(v.id)}/aussage/${esc(c.id)}">${esc(c.description)}</a><p class="small">${esc(attribution ? 'Zurechnung zum Video ungeklärt' : c.status === 'Offen' ? 'Noch nicht geprüft' : c.status)} · ${esc(c.id)}</p>${attribution ? '<p>Originalstelle im Zusammenhang prüfen: Übernimmt das Video die fremde Aussage, gibt es sie nur wieder oder widerspricht es?</p>' : ''}${c.openQuestions?.length ? `<ul>${c.openQuestions.map(q => `<li>${esc(q)}</li>`).join('')}</ul>` : `<p>${esc(c.reason)}</p>`}</li>`;
   };
   return `<section class="section" id="pruefaufgaben" aria-labelledby="h-pruefaufgaben"><h2 id="h-pruefaufgaben">Umfang und nächste Prüfschritte</h2><p>${esc(v.data.scope.coverageNote)}</p>${ampelTasks(v)}${pending.length ? `<details><summary>${pending.length} offene Prüfaufgaben (Sachprüfung oder Zurechnung)</summary><ol>${pending.map(item).join('')}</ol></details>` : '<p>Keine offenen erfassten Aussagen. Das bestätigt keine Vollerfassung sämtlicher Aussagen oder eine vollständige Hör- und Sichtprüfung.</p>'}<p class="small">„Nicht überprüfbar“ ist eine abgeschlossene Einordnung ohne Wahr/Falsch-Urteil. „Nicht ausreichend belegbar“ ist ein Rechercheergebnis. Beide werden hier nicht als unbearbeitete Aussagen gezählt. Eine ungeklärte Zurechnung bleibt unabhängig vom Faktenurteil eine Prüfaufgabe. Konkrete Grenzen und weitere Fragen stehen bei den Einzelprüfungen.</p></section>`;

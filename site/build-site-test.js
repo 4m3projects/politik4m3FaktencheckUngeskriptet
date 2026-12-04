@@ -123,6 +123,39 @@ test('Übersichtsdaten ergeben dieselben Kennzahlen wie die vollständigen Daten
   }
 });
 
+test('Vorläufiger Index enthält die geprüfte Widerlegung in der kompakten und vollständigen Ansicht', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'p4m3-index-regression-'));
+  const id = 'TESTVIDEO01';
+  const video = { workStatus: 'In Bearbeitung' };
+  const mkClaim = (n, verdict, extra = {}) => ({
+    id: `${id}-A000${n}`, kind: 'Tatsachenbehauptung', status: 'Abgeschlossen', verdict,
+    occurrences: [{ role: 'Behauptung', roleStatus: 'Bestätigt' }], ...extra
+  });
+  const full = { schemaVersion: 1, scope: { durationSeconds: 1800 }, claims: [
+    mkClaim(1, 'Belegt'),
+    mkClaim(2, 'Belegt'),
+    mkClaim(3, 'Widerlegt', { attribution: { statementBy: 'Gast', presentation: 'Gespräch', creatorStance: 'Ungeklärt' } }),
+    mkClaim(4, null, { status: 'Offen' })
+  ] };
+  try {
+    const dataDir = path.join(dir, 'daten');
+    const claimsDir = path.join(dataDir, id, 'strukturiert');
+    fs.mkdirSync(claimsDir, { recursive: true });
+    fs.writeFileSync(path.join(dataDir, 'index.json'), JSON.stringify({ videos: [{ id, video, title: 'Test', structured: true }] }));
+    fs.writeFileSync(path.join(claimsDir, 'aussagen.json'), JSON.stringify(full));
+    const [overview] = B.writeOverview(dir);
+    const fullResult = FactIndex.rate(full, video);
+    assert.deepEqual(FactIndex.rate(overview.data, video), fullResult);
+    assert.equal(fullResult.indexRounded, 0.286);
+    assert.equal(fullResult.indexed, 3);
+    assert.equal(fullResult.key, 'vorlaeufig');
+    B.writeSharePages(dir);
+    const share = fs.readFileSync(path.join(dir, 'video', id, 'index.html'), 'utf8');
+    assert.match(share, /Faktenindex 0,286 \(vorläufig\)/);
+    assert.doesNotMatch(share, /Faktenindex 1,000/);
+  } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+});
+
 test('Übersichtsdaten sind deutlich kleiner als die vollständigen Daten', () => {
   const full = json('daten/index.json').videos.filter(v => v.structured)
     .reduce((n, v) => n + fs.statSync(path.join(OUT, 'daten', v.id, 'strukturiert', 'aussagen.json')).size, 0);

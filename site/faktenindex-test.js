@@ -42,6 +42,14 @@ test('Eine Widerlegung führt bei endlich vielen belegten Aussagen nie zu exakt 
   for (const n of [1, 10, 1000, 100000]) assert.ok(FI.compute([...many(n, 'Belegt'), claim('Widerlegt')]).index < 1);
 });
 
+test('Fast perfekter Index wird auch mit großer Stichprobe nie als 1,000 angezeigt', () => {
+  const r = FI.compute([...many(5500, 'Belegt', weighted(3)), claim('Widerlegt', weighted(0.5))]);
+  assert.ok(r.index > 0.9995 && r.index < 1);
+  assert.equal(FI.format(r.indexRounded), '0,999');
+  assert.equal(FI.format(r.unweightedRounded), '0,999');
+  assert.equal(FI.roundIndex(1), 1);
+});
+
 test('Keine bewertbaren Aussagen → kein Zahlenwert, sondern „Nicht bewertbar“', () => {
   const claims = [...many(5, 'Meinung / Prognose'), claim(null, { status: 'Nicht überprüfbar', verdict: null })];
   assert.equal(FI.compute(claims).index, null);
@@ -97,6 +105,32 @@ test('Wer sagt es: Zitate zählen nur, wenn das Video sie übernimmt; Gäste, au
   assert.equal(r.pending, 1, 'ungeklärte Haltung senkt die Prüfabdeckung');
   assert.equal(r.facts, 10, 'Zitate zählen nicht zur Erfassungsdichte');
   assert.equal(FI.classify(claim('Meinung / Prognose', said('Zitierte Person', 'Distanziert'))), 'meinung');
+});
+
+test('Teilcheck: eigene bewertete Gastaussagen zählen vollständig, trotz offener Zurechnung', () => {
+  const guest = said('Gast', 'Ungeklärt');
+  const claims = [
+    ...many(2, 'Belegt'), ...many(24, 'Belegt', guest),
+    ...many(12, 'Teilweise belegt', guest), ...many(9, 'Irreführend / Kontext fehlt', guest),
+    claim('Widerlegt', guest), ...open(14)
+  ];
+  const r = FI.rate(data(claims, 3600), { workStatus: 'Teilbestand geprüft' });
+  assert.equal(r.indexRounded, 0.684);
+  assert.equal(r.indexed, 48);
+  assert.equal(r.provisionalGuests, 46);
+  assert.equal(r.pending, 60);
+  assert.equal(r.coverage, 2 / 62);
+  assert.equal(r.key, 'vorlaeufig');
+  assert.equal(r.contributions.filter(c => c.f === 1).length, 1);
+
+  const full = [...many(100, 'Belegt'), claim('Widerlegt', guest)];
+  assert.equal(FI.rate(data(full), {}).key, 'vorlaeufig', 'auch bei hoher Abdeckung bleibt die Ampel grau');
+  assert.equal(FI.rate(data(full), { workStatus: 'Abgeschlossen' }).key, 'nicht_bewertbar');
+  assert.equal(FI.classify(claim('Widerlegt', { ...guest, occurrences: [{ role: 'Zurückweisung' }] })), 'zuordnung_offen');
+  assert.equal(FI.classify(claim(null, { ...guest, status: 'Offen' })), 'zuordnung_offen');
+  assert.equal(FI.classify(claim('Widerlegt', { ...guest, factIndex: { duplicateOf: claims[0].id } })), 'zuordnung_offen');
+  assert.equal(FI.classify(claim('Widerlegt', said('Zitierte Person', 'Ungeklärt'))), 'zuordnung_offen');
+  assert.equal(FI.classify(claim('Widerlegt', said('Gast', 'Distanziert'))), 'zitat');
 });
 
 test('Wer sagt es: Feldprüfung', () => {
@@ -284,6 +318,18 @@ test('Anzeige: Index, Ampel und Prüfabdeckung; Rechnung aufklappbar; graue Ampe
   assert.match(card, /Prüfabdeckung 50 %/);
 });
 
+test('Anzeige: Hauptwert und Rechnung zeigen die Widerlegung vorläufig, ohne die Zurechnung zu behaupten', () => {
+  const ctx = ui();
+  ctx.g = claim('Widerlegt', said('Gast', 'Ungeklärt'));
+  ctx.v = { id: 'X', data: data([...many(10, 'Belegt'), ctx.g, ...open(10)]) };
+  assert.match(vm.runInContext('fiAmpelView(v)', ctx), /Faktenindex 0,667 \(vorläufig\) · Grau/);
+  const header = vm.runInContext('fiHeader(v)', ctx);
+  assert.match(header, /Faktenindex<\/dt><dd>0,667/);
+  assert.match(header, /11 Tatsachenurteile im Index; davon 1 mit noch offener Zurechnung/);
+  assert.match(header, /Widerlegt<\/th><td>1/);
+  assert.match(vm.runInContext('fiAttributionNotice(g)', ctx), /Faktenurteil zählt vorläufig/);
+});
+
 test('Anzeige je Aussage: Faktor, Begründung, Anteile, Kontrollen, Agenten; Ungeprüftes ohne Indexwirkung', () => {
   const ctx = ui();
   const c = claim('Widerlegt', { factIndex: { ...weighted(2.5, 'Die Aussage ist für die zentrale Argumentation des Videos entscheidend.').factIndex, reviews: [{ agent: 'ChatGPT', date: '2026-11-21', result: 'Abweichend', proposedWeight: 2, reason: 'Wichtig, aber nicht allein tragend.' }], weightStatus: 'Strittig' } });
@@ -365,6 +411,10 @@ for (const id of fs.existsSync(BASE) ? fs.readdirSync(BASE).sort() : []) {
     assert.deepEqual(FI.validateData(d), []);
     const r = FI.rate(d, video);
     if (r.index != null) assert.ok(r.index >= 0 && r.index <= 1);
+    if (r.contributions.some(c => c.f > 0 || c.u > 0)) {
+      assert.ok(r.indexRounded < 1);
+      assert.ok(r.unweightedRounded < 1);
+    }
     if (r.reliable) {
       assert.equal(r.key, FI.levelFor(r.indexRounded));
       assert.ok(r.coverage >= FI.CONFIG.minCoverage);

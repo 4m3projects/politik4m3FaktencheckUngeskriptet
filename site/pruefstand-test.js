@@ -57,6 +57,20 @@ test('Fertiges Faktenurteil mit ungeklärter Haltung bleibt eine Prüfaufgabe', 
   assert.equal(audit(data, {}).pending.length, 0);
 });
 
+test('Vorläufig angerechnete Gastaussage bleibt selbst bei hoher Abdeckung eine offene Zurechnung', () => {
+  const data = { claims: claims(10) };
+  data.claims[0].verdict = 'Widerlegt';
+  data.claims[0].attribution = { statementBy: 'Gast', presentation: 'Gespräch', creatorStance: 'Ungeklärt' };
+  const a = audit(data, { workStatus: 'Abgeschlossen' });
+  assert.equal(assessment(data).attributionOpen, 1);
+  assert.deepEqual(a.pending.map(c => c.id), ['A0']);
+  assert.equal(a.rating.indexed, 10);
+  assert.equal(a.rating.indexRounded, 0.643);
+  assert.equal(a.rating.coverage, 0.9);
+  assert.equal(a.rating.key, 'nicht_bewertbar');
+  assert.deepEqual(a.blockers.map(b => b.code), ['zurechnung']);
+});
+
 test('Audit beachtet die gemeinsame Mindestzahl für Kurzformate und erfindet keine Laufzeit', () => {
   const data = { claims: claims(3) };
   assert.equal(audit(data, { format: 'short', workStatus: 'Abgeschlossen' }).blockers.length, 0);

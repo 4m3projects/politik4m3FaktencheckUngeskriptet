@@ -88,14 +88,15 @@ function fiDetails(v, r = fiRate(v)) {
       <li>Geprüft, Ergebnis ungeklärt (nicht ausreichend belegbar): <b>${cnt.ungeklaert}</b></li>
       <li>Prüfung begonnen: <b>${cnt.in_pruefung}</b></li>
       <li>Noch nicht geprüft: <b>${cnt.ungeprueft}</b></li>
-      ${cnt.zuordnung_offen ? `<li>Zitat, Haltung des Videos noch ungeklärt: <b>${cnt.zuordnung_offen}</b></li>` : ''}
+      ${cnt.gast_vorlaeufig ? `<li>Gastaussagen mit Urteil, Zurechnung noch ungeklärt (vorläufig im Index): <b>${cnt.gast_vorlaeufig}</b></li>` : ''}
+      ${cnt.zuordnung_offen ? `<li>Weitere Aussagen, Haltung des Videos noch ungeklärt: <b>${cnt.zuordnung_offen}</b></li>` : ''}
     </ul>
-    <p class="small">Prüfabdeckung = geprüfte ÷ alle relevanten Tatsachenbehauptungen = ${r.done} ÷ ${r.done + r.pending}${r.coverage == null ? '' : ' = ' + FactIndex.percent(r.coverage)}. Sie ist unabhängig vom Index: Eine hohe Abdeckung heißt nicht, dass viel belegt ist. Nicht mitgezählt, weil keine bewertbare Tatsachenbehauptung: ${cnt.nicht_pruefbar} nicht überprüfbar, ${cnt.meinung} Meinungen oder Prognosen${cnt.fremdbezug ? `, ${cnt.fremdbezug} nur erwähnt oder zurückgewiesen` : ''}${cnt.zitat ? `, ${cnt.zitat} Aussagen anderer Personen, die das Video sich nicht zu eigen macht` : ''}${cnt.duplikat ? `, ${cnt.duplikat} Wiederholungen` : ''}.</p>`;
+    <p class="small">Prüfabdeckung = vollständig geprüfte ÷ alle relevanten Tatsachenbehauptungen = ${r.done} ÷ ${r.done + r.pending}${r.coverage == null ? '' : ' = ' + FactIndex.percent(r.coverage)}. Sie ist unabhängig vom Index: Eine hohe Abdeckung heißt nicht, dass viel belegt ist. Nicht mitgezählt, weil keine bewertbare Tatsachenbehauptung: ${cnt.nicht_pruefbar} nicht überprüfbar, ${cnt.meinung} Meinungen oder Prognosen${cnt.fremdbezug ? `, ${cnt.fremdbezug} nur erwähnt oder zurückgewiesen` : ''}${cnt.zitat ? `, ${cnt.zitat} Aussagen anderer Personen, die das Video sich nicht zu eigen macht` : ''}${cnt.duplikat ? `, ${cnt.duplikat} Wiederholungen` : ''}.</p>`;
   const weighted = r.contributions.filter(x => x.R !== FactIndex.CONFIG.weight.default);
   const infl = weighted.slice().sort((a, b) => Math.abs(b.R - 1) - Math.abs(a.R - 1)).slice(0, 8).map(x => {
     const c = byId.get(x.id);
     const without = FactIndex.withoutClaim(claims, x.id);
-    return `<li><a href="#/video/${fiEsc(v.id)}/aussage/${fiEsc(x.id)}">${fiEsc(String(x.id).replace(v.id + '-', ''))}</a>: Faktor ${fiNum(x.R, 2)} · ${fiEsc(c.verdict)}${without == null ? '' : ` · ohne diese Aussage ${fiEsc(FactIndex.format(FactIndex.round(without)))}`}</li>`;
+    return `<li><a href="#/video/${fiEsc(v.id)}/aussage/${fiEsc(x.id)}">${fiEsc(String(x.id).replace(v.id + '-', ''))}</a>: Faktor ${fiNum(x.R, 2)} · ${fiEsc(c.verdict)}${without == null ? '' : ` · ohne diese Aussage ${fiEsc(FactIndex.format(FactIndex.roundIndex(without)))}`}</li>`;
   }).join('');
   const cmp = r.index == null ? '' : `<h4>Vergleich ohne Bedeutungsfaktoren</h4>
     <p>Ungewichteter Index: <b>${fiEsc(FactIndex.format(r.unweightedRounded))}</b> · gewichteter Index: <b>${fiEsc(FactIndex.format(r.indexRounded))}</b> · Differenz: <b>${fiEsc(fiSigned(r.difference))}</b></p>
@@ -107,7 +108,7 @@ function fiDetails(v, r = fiRate(v)) {
       <p>Jede bewertete Tatsachenbehauptung hat einen belegten Anteil p, einen widerlegten Anteil f und einen ungeklärten Anteil u (zusammen 1) sowie einen Bedeutungsfaktor R (Standard 1,0). Widerlegte Anteile zählen ${k}-fach.</p>
       ${formula}
       ${rows ? `<div class="fi-table-wrap"><table class="fi-table"><caption>Beiträge je Bewertung</caption><thead><tr><th scope="col">Bewertung</th><th scope="col">Aussagen</th><th scope="col">p / f / u</th><th scope="col">Σ R</th><th scope="col">Σ R·p</th><th scope="col">Σ R·(p+${k}f+u)</th></tr></thead><tbody>${rows}</tbody></table></div>` : ''}
-      <h4>Prüfabdeckung</h4>${cov}
+      <h4>Prüfabdeckung</h4>${r.provisionalGuests ? `<p>${r.indexed} Tatsachenurteile im Index; davon ${r.provisionalGuests} mit noch offener Zurechnung.</p>` : ''}${cov}
       <h4>Ampel</h4><p>${fiEsc(r.reason)}</p>
       <p class="small">Grün ab ${FactIndex.format(FactIndex.CONFIG.thresholds.green)}, Gelb ab ${FactIndex.format(FactIndex.CONFIG.thresholds.yellow)}, darunter Rot. Grau, solange die Grundlage nicht reicht, unter anderem bei einer Prüfabdeckung unter ${FactIndex.percent(FactIndex.CONFIG.minCoverage)}${FactIndex.CONFIG.minCoverageProvisional ? ' (vorläufiger Standard, wird kalibriert, sobald genug Daten vorliegen)' : ''}.</p>
       ${cmp}
@@ -129,7 +130,7 @@ function fiSpeakerText(c) {
   const who = a.statementBy === 'Gast' ? `Gast im Video: ${a.person}` : `Zitierte Person: ${a.person} (${a.presentation})`;
   const stance = a.statementBy === 'Gast' && a.creatorStance === 'Nur wiedergegeben' ? 'Das Video lässt die Aussage des Gastes unwidersprochen stehen' : FI_STANCE[a.creatorStance] || a.creatorStance;
   const fact = c.kind === 'Tatsachenbehauptung' && c.verdict !== 'Meinung / Prognose';
-  const effect = !fact ? '' : a.unresolved ? ' Bis das geklärt ist, zählt sie nicht im Faktenindex.' : a.counted ? ' Sie zählt deshalb wie eine eigene Aussage des Videos.' : ' Sie wird dem Video deshalb nicht als Fehler oder Beleg angerechnet.';
+  const effect = !fact ? '' : a.unresolved ? (FactIndex.classify(c) === 'gast_vorlaeufig' ? ' Sie zählt vorläufig im Faktenindex.' : ' Bis das geklärt ist, zählt sie nicht im Faktenindex.') : a.counted ? ' Sie zählt deshalb wie eine eigene Aussage des Videos.' : ' Sie wird dem Video deshalb nicht als Fehler oder Beleg angerechnet.';
   return `${who}. ${stance}: ${a.basis}${/[.!?]$/.test(String(a.basis).trim()) ? '' : '.'}${effect}`;
 }
 
@@ -147,6 +148,9 @@ function fiSpeakerBadge(c) {
    bei ungeklärter Haltung KEINE Entlastung behaupten. */
 function fiAttributionNotice(c) {
   const cls = FactIndex.classify(c);
+  if (cls === 'gast_vorlaeufig') {
+    return '<aside class="fi-attribution-note fi-attribution-pending" aria-label="Zurechnung ungeklärt"><strong>⌛ Zurechnung noch ungeklärt</strong><p>Das Faktenurteil zählt vorläufig im Index. Ob das Video an dieser Stelle widerspricht, wird getrennt geprüft.</p></aside>';
+  }
   if (cls === 'zuordnung_offen') {
     return '<aside class="fi-attribution-note fi-attribution-pending" aria-label="Zurechnung ungeklärt"><strong>⌛ Zurechnung noch ungeklärt</strong><p>Ob das Video diese Aussage übernimmt oder zurückweist, ist noch nicht geprüft. Daraus lässt sich keine Entlastung ableiten.</p></aside>';
   }
@@ -209,7 +213,7 @@ function fiClaimBlock(c, v) {
     } else {
       rows.push(`<dt>Bedeutungsfaktor</dt><dd><b>1,0</b> – Standardwert, noch nicht einzeln eingeschätzt</dd>`);
     }
-    rows.push(`<dt>Einfluss</dt><dd>Zähler R·p = ${fiNum(con.num, 2)}, Nenner R·(p + ${FactIndex.CONFIG.refutedFactor}·f + u) = ${fiNum(con.den, 2)}${without == null || all == null ? '' : `; Index mit dieser Aussage ${fiEsc(FactIndex.format(FactIndex.round(all)))}, ohne sie ${fiEsc(FactIndex.format(FactIndex.round(without)))}`}</dd>`);
+    rows.push(`<dt>Einfluss</dt><dd>Zähler R·p = ${fiNum(con.num, 2)}, Nenner R·(p + ${FactIndex.CONFIG.refutedFactor}·f + u) = ${fiNum(con.den, 2)}${without == null || all == null ? '' : `; Index mit dieser Aussage ${fiEsc(FactIndex.format(FactIndex.roundIndex(all)))}, ohne sie ${fiEsc(FactIndex.format(FactIndex.roundIndex(without)))}`}</dd>`);
   }
   const reviews = (x.reviews || []).map(r => `<li>${fiEsc(r.date)} · ${fiEsc(r.agent)}: ${fiEsc(r.result)}${r.result === 'Abweichend' ? ` (vorgeschlagen ${fiNum(r.proposedWeight, 2)})` : ''} – ${fiEsc(r.reason)}</li>`).join('');
   if (reviews) rows.push(`<dt>Kontrollen und abweichende Einschätzungen</dt><dd><ul class="questions">${reviews}</ul></dd>`);
@@ -231,7 +235,7 @@ function fiMethod(demo) {
   const map = Object.entries(C.shares).map(([k, s]) => `<tr><th scope="row">${fiEsc(k)}</th><td>${fiShare(s.p)}</td><td>${fiShare(s.f)}</td><td>${fiShare(s.u)}</td></tr>`).join('');
   const scale = C.weightScale.map(s => `<li><b>${fiNum(s.value, 1)}</b> – ${fiEsc(s.label)}</li>`).join('');
   return `<section class="section prose-plain" id="faktenindex"><h2>Faktenindex und Ampel: das Video auf einen Blick</h2>
-      <p>Jedes Video erhält einen berechneten <strong>Faktenindex</strong> zwischen 0 und 1. 1,000 heißt: Alle bewerteten Tatsachenbehauptungen sind belegt. 0,000 heißt: Alle sind widerlegt. ${fiEsc(FI_TEXT)} ${fiEsc(FI_SCOPE)}</p>
+      <p>Jedes Video erhält einen berechneten <strong>Faktenindex</strong> zwischen 0 und 1. 1,000 heißt: Alle bewerteten Tatsachenbehauptungen sind belegt. Bei 0,000 ist kein geprüfter Anteil belegt. ${fiEsc(FI_TEXT)} ${fiEsc(FI_SCOPE)}</p>
       <p>Der Index ist eine offengelegte Rechnung aus den Einzelbewertungen oben. Er wird nirgends gespeichert und von niemandem gesetzt, auch nicht von einer KI: Er wird bei jedem Aufruf nach derselben Regel berechnet, auf allen drei Politik4M3-Faktencheckseiten gleich. Ändert sich eine Bewertung, eine Aussage oder ein Bedeutungsfaktor, ändern sich Index und Ampel überall sofort mit.</p>
       <h3>Rechnung</h3>
       <p class="fi-formula">Faktenindex = Σ(R·p) ÷ Σ[R·(p + ${C.refutedFactor}·f + u)]</p>
@@ -247,8 +251,9 @@ function fiMethod(demo) {
       <p>Nicht jede Aussage ist für ein Video gleich wichtig. Die KI-Prüfer können deshalb einen Bedeutungsfaktor vergeben; Standard ist 1,0. Zwischenwerte in Viertelschritten sind erlaubt.</p>
       <ul class="fi-list">${scale}</ul>
       <p>Maßstab ist allein, wie zentral die Aussage für die Hauptthese und Argumentation des Videos ist, welche Folgen eine falsche Darstellung hätte, ob sie besonders hervorgehoben wird und ob sie eigenständig ist. <strong>Nicht</strong> maßgeblich ist, ob sie stimmt: Eine zentrale belegte Aussage bekommt denselben Faktor wie eine zentrale widerlegte; die Bedeutung soll möglichst vor dem Faktenurteil eingeschätzt werden. Jeder Faktor ungleich 1,0 hat eine öffentliche Begründung und wird von einem anderen KI-Prüfer kontrolliert; ohne begründeten Konsens bleibt er „vorläufig“ oder „strittig“. Ein höherer Faktor ändert nie das Faktenurteil selbst. Zum Vergleich zeigt jede Videoseite aufgeklappt auch den Index ohne Bedeutungsfaktoren und die Differenz.</p>
+      <p>Alle abgeschlossenen Tatsachenurteile, die dem Video zugerechnet werden, zählen auch bei einer Teilprüfung. Bewertete eigene Aussagen von Gästen zählen bei ungeklärter Haltung des Videos vorläufig; die Ampel bleibt dann grau. Nicht übernommene Fremdzitate zählen nicht. Nur ein rechnerisch perfekter Index wird als 1,000 angezeigt.</p>
       <h3>Prüfabdeckung</h3>
-      <p>Die Prüfabdeckung zeigt getrennt vom Index, welcher Anteil der relevanten Tatsachenbehauptungen schon fertig geprüft ist (belastbares oder ungeklärtes Ergebnis) – gemessen an allen, die geprüft, gerade in Prüfung oder noch nicht geprüft sind. Eine hohe Prüfabdeckung heißt nicht, dass viel belegt ist; ein Index bei geringer Abdeckung ist nur vorläufig.</p>
+      <p>Die Prüfabdeckung zeigt getrennt vom Index, welcher Anteil der relevanten Tatsachenbehauptungen schon fertig geprüft ist (belastbares oder ungeklärtes Ergebnis) – gemessen an allen, die geprüft, gerade in Prüfung oder noch nicht geprüft sind. Offene Zurechnungen bleiben hier ausstehend. Eine hohe Prüfabdeckung heißt nicht, dass viel belegt ist; ein Index bei geringer Abdeckung ist nur vorläufig.</p>
       <h3>Ampel</h3>
       <p>Die Ampel ergibt sich ausschließlich aus dem Index und der Bewertbarkeit. Niemand kann sie von Hand oder per KI anders setzen.</p>
       <ul class="verdict-list">

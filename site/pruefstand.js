@@ -7,9 +7,12 @@
   'use strict';
   /* Bearbeitungsstand aller erfassten Einträge, einschließlich Meinungen und
      fremder Aussagen. Die engere Index-Abdeckung bleibt in FactIndex. */
+  function attributionPending(c) {
+    return ['zuordnung_offen', 'gast_vorlaeufig'].includes(FactIndex.classify(c));
+  }
   function pendingClaims(data) {
     return (data?.claims || []).filter(c => !['Abgeschlossen', 'Nicht überprüfbar'].includes(c.status)
-      || FactIndex.classify(c) === 'zuordnung_offen');
+      || attributionPending(c));
   }
   function assessment(data) {
     const claims = Array.isArray(data?.claims) ? data.claims : [];
@@ -22,7 +25,7 @@
       unverifiable: claims.filter(c => c.status === 'Nicht überprüfbar').length,
       unchecked: claims.filter(c => c.status === 'Offen').length,
       inProgress: claims.filter(c => c.status === 'In Bearbeitung').length,
-      attributionOpen: claims.filter(c => FactIndex.classify(c) === 'zuordnung_offen').length
+      attributionOpen: claims.filter(attributionPending).length
     };
   }
   function audit(data, video) {
@@ -36,6 +39,7 @@
       return { rating, blockers, pending, progress };
     }
     if (video?.workStatus === 'In Bearbeitung') add('arbeitsstand', 'Die Analyse läuft noch. Erfassung und Quellenprüfung abschließen; den Arbeitsstand erst danach aktualisieren.');
+    if (rating.provisionalGuests) add('zurechnung', `${rating.provisionalGuests} bereits bewertete Gastaussagen zählen vorläufig. Zuerst klären, wie das Video zu ihnen Stellung nimmt.`);
     if (rating.index == null) add('kein_index', 'Noch keine bewertbare Tatsachenbehauptung im Faktenindex.');
     if (rating.indexed < rating.minIndexed) add('mindestzahl', `${rating.indexed} bewertete Tatsachenbehauptungen im Index; mindestens ${rating.minIndexed} erforderlich.`);
     if (rating.coverage != null && rating.coverage < FactIndex.CONFIG.minCoverage) add('abdeckung', `Prüfabdeckung ${FactIndex.percent(rating.coverage)}; mindestens ${FactIndex.percent(FactIndex.CONFIG.minCoverage)} erforderlich. Offene Sachprüfungen und ungeklärte Zurechnungen bearbeiten.`);
@@ -44,5 +48,5 @@
     if (minimum != null && rating.facts < minimum) add('erfassungsdichte', `${rating.facts} Tatsachenbehauptungen erfasst; bei dieser Laufzeit mindestens ${minimum} erforderlich. Mindestens ${minimum - rating.facts} weitere eigenständige Tatsachen aus dem gesamten Video erfassen und prüfen. Keine Wiederholungen zum Auffüllen zählen.`);
     return { rating, blockers, pending, progress };
   }
-  return { audit, assessment, pendingClaims };
+  return { audit, assessment, pendingClaims, attributionPending };
 });
