@@ -1,0 +1,3651 @@
+{
+  "schemaVersion": 2,
+  "scope": {
+    "kind": "Teilbestand",
+    "videoId": "d5gOStU_gQ8",
+    "videoUrl": "https://www.youtube.com/watch?v=d5gOStU_gQ8",
+    "durationSeconds": 9758,
+    "asOf": "2026-12-11",
+    "baselineCommit": null,
+    "selectedLegacyIds": [],
+    "totalLegacyPoints": 0,
+    "unmigratedLegacyPoints": 0,
+    "researchNote": "[Claude] Grundlage ist die Herausgeber-MP3 der Folge #361 aus dem offiziellen Podcast-Feed, lokal mit Whisper (Modelle small und base) transkribiert und vollständig gesichtet; das Transkript liegt nicht im Repository. Zwei nur im Podcast eingefügte Werbespots (zusammen ca. 45 s) wurden aus den Zeitmarken herausgerechnet. Die YouTube-Laufzeit und die Zeitmarken wurden nicht am Originalplayer kontrolliert. Sprecherzuordnung aus Gesprächsrolle und Ich-Bezügen, keine Stimmerkennung. Sachquellen am 11.12.2026 abgerufen.",
+    "coverageNote": "Teilbestand: alle beim Durchgang erkannten überprüfbaren Sachaussagen der Folge, ohne Werbeblöcke, persönliche Erlebnisse nur soweit prüfbar. Zeitmarken ungefähr (Abweichung bis etwa eine Minute möglich)."
+  },
+  "legacyPoints": [],
+  "sources": [
+    {
+      "id": "S001",
+      "title": "Euronews: Missbrauch einer 13-Jährigen in Schweinfurt – sechs Beschuldigte auf freiem Fuß",
+      "url": "https://de.euronews.com/2026/11/26/missbrauch-13-jahrigen-schweinfurt-sechs-beschuldigte-auf-freiem-fuss",
+      "details": "26.11.2026; Angaben der Staatsanwaltschaft Schweinfurt zu Tatvorwürfen, Tatzeitraum Januar und April 2025 und Haftstatus.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S002",
+      "title": "Euronews: Germany Gen Z protests turn violent as shops looted",
+      "url": "https://www.euronews.com/2026/11/01/germany-gen-z-protests-turn-violent-as-shops-looted",
+      "details": "01.11.2026; Proteste in Frankfurt, Köln, Hamburg und Berlin, Festnahmen, Hinweis auf Proteste in Frankreich.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S003",
+      "title": "NewsBytes: Youth protests sweep across Europe",
+      "url": "https://www.newsbytesapp.com/news/world/youth-protests-sweep-across-europe/story",
+      "details": "Anfang November 2026; Gen-Z-Proteste in Frankreich, Deutschland, Italien, Schweiz u. a., Forderungen zu Bildung, Wohnen, Lebenshaltungskosten.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S004",
+      "title": "Statistisches Bundesamt: Wohnsituation privater Haushalte 2022",
+      "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Wohnen/ergebnisse_zusatzprogramm.html",
+      "details": "Mikrozensus-Zusatzprogramm Wohnen; durchschnittliche Mietbelastungsquote der Mieterhaushalte 2022: 27,9 %.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S005",
+      "title": "DIW Wochenbericht 41/2024: Mietbelastung in Deutschland",
+      "url": "https://www.diw.de/de/diw_01.c.916094.de/publikationen/wochenberichte/2024_41_1/.html",
+      "details": "Durchschnittliche Mietbelastung aller Mieterhaushalte 2021 rund 27 % des Nettoeinkommens.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S006",
+      "title": "Bundesagentur für Arbeit, Presseinfo 44/2026: Arbeitsmarkt für Akademiker",
+      "url": "https://www.arbeitsagentur.de/presse/2026-44-arbeitsmarkt-fuer-akademikerinnen-hoehere-arbeitslosigkeit-aber-weiterhin-gute-beschaeftigungschancen",
+      "details": "11.11.2026; Arbeitslosenquote Akademiker 2025: 3,3 %; arbeitslose Akademiker unter 30 von 23.000 (2021) auf 46.000 (2026); fast 700.000 Arbeitsaufnahmen unter 30 im Jahr 2025.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S007",
+      "title": "DAWUM: Infratest-dimap-Sonntagsfrage vom 05.11.2026",
+      "url": "https://dawum.de/Bundestag/Infratest_dimap/2026-11-05/",
+      "details": "AfD 27 %, Union 20 %, Grüne 16 %, SPD 13 %, Linke 11 %, BSW 3 %, FDP 3 %.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S008",
+      "title": "beck-aktuell: BVerfG verwirft Wahlprüfungsbeschwerde des BSW",
+      "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bverfg-2bvc426-bsw-bundestagswahl-wahlpr%C3%BCfung-beschwerde-2026-11-18",
+      "details": "18.11.2026; BSW 4,981 %, 9.529 Stimmen unter 5 %; Bundestag lehnte Neuauszählung ab; BVerfG 2 BvC 4/26: keine konkreten mandatsrelevanten Wahlfehler.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S009",
+      "title": "Tagesspiegel: Noch einmal Exportweltmeister",
+      "url": "https://www.tagesspiegel.de/wirtschaft/noch-einmal-exportweltmeister-1678639.html",
+      "details": "30.07.2008; Deutschland bleibt 2008 Exportweltmeister.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S010",
+      "title": "dpa/VerkehrsRundschau: China löst Deutschland als Exportweltmeister ab",
+      "url": "https://www.verkehrsrundschau.de/nachrichten/transport-logistik/china-loest-deutschland-als-exportweltmeister-ab-3015223",
+      "details": "09.02.2010; China überholt Deutschland 2009 bei den Warenexporten.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S011",
+      "title": "Statista: Produktionsindex des Produzierenden Gewerbes",
+      "url": "https://de.statista.com/infografik/28510/produktionsindex-des-produzierenden-gewerbes-in-deutschland",
+      "details": "Index stieg bis 2018 (Juni 2018: 110,0) und fiel seitdem (Juni 2024: 93,2).",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S012",
+      "title": "Deutsche Handwerks Zeitung: Abgasnorm Euro 6c – Partikelfilter für Benziner",
+      "url": "https://www.deutsche-handwerks-zeitung.de/?p=147429",
+      "details": "Euro 6c ab September 2017 für neue Typen, 2018 für alle Neuzulassungen; strengere Partikelanzahl macht Ottopartikelfilter nahezu unvermeidbar.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S013",
+      "title": "Euronews: Rolle rückwärts – EU-Parlament lockert Klimaziele für Autoindustrie",
+      "url": "https://de.euronews.com/2026/11/05/rolle-ruckwarts-eu-parlament-lockert-klimaziele-fur-auto-industrie",
+      "details": "05.11.2026; geltende Regel von 2023 (100 % ab 2035), Kommissionsvorschlag 90 %, Ausschussvotum 87,5 %, noch nicht in Kraft.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S014",
+      "title": "Bundesregierung: Start des E-Auto-Förderprogramms",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/e-auto-foerderprogramm-2403088",
+      "details": "Kaufförderung für E-Autos rückwirkend ab 1. Januar 2026, Portal seit Mai 2026, 1.500 bis 6.000 Euro je nach Einkommen und Kindern.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S015",
+      "title": "auto motor und sport: Über 100 chinesische Autobauer vor dem Aus",
+      "url": "https://www.auto-motor-und-sport.de/verkehr/ueber-100-chinesische-autobauer-vor-dem-aus-15-starke-china-marken-draengen-nach-europa/",
+      "details": "09.07.2025; AlixPartners zählt 129 Anbieter im chinesischen NEV-Segment.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S016",
+      "title": "AUTOHAUS: Schluss nach 24 Jahren – Gläserne Manufaktur stellt Produktion ein",
+      "url": "https://www.autohaus.de/nachrichten/autohandel/nach-24-jahren-letzter-vw-rollt-in-dresden-vom-band-3749576",
+      "details": "15.12.2025; letzter VW läuft in Dresden vom Band, Umbau ab Januar 2026.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S017",
+      "title": "Elektroauto-News: Nächster Hersteller überholt VW in China",
+      "url": "https://www.elektroauto-news.net/news/absatz-china-2025-byd-geely-vw",
+      "details": "14.01.2026; nach CPCA-Daten (Reuters) VW-Gemeinschaftsunternehmen 2025 mit 10,9 % Marktanteil auf Platz drei.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S018",
+      "title": "Sachverständigenrat für Integration und Migration: Kurz und bündig – Asyl 2024",
+      "url": "https://migrant-integration.ec.europa.eu/system/files/2024-08/SVR-Kurz_buendig_Asyl_2024.pdf",
+      "details": "Von rund 329.000 Asylerstantragstellenden 2023 waren 71,5 % Männer.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S019",
+      "title": "bpb: Demografie von Asylsuchenden in Deutschland",
+      "url": "https://www.bpb.de/themen/migration-integration/zahlen-zu-asyl/265710/demografie-von-asylsuchenden-in-deutschland/",
+      "details": "Männeranteil an den Asylantragstellenden im ersten Halbjahr 2026: 57,2 %.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S020",
+      "title": "Bundestag, hib 573/2026: Antwort der Bundesregierung zu Gruppenvergewaltigungen",
+      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1194510",
+      "details": "09.07.2026; PKS-Sonderauswertung: 751 Fälle 2025, 53 % nichtdeutsche Tatverdächtige.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S021",
+      "title": "Infratest dimap: ARD-DeutschlandTrend November 2026",
+      "url": "https://www.infratest-dimap.de/umfragen-analysen/bundesweit/ard-deutschlandtrend/2026/november/",
+      "details": "Feldzeit 02.–04.11.2026; 11 % zufrieden mit der Arbeit der Bundesregierung.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S022",
+      "title": "ZDFheute: Union und SPD einigen sich auf Sondervermögen",
+      "url": "https://www.zdfheute.de/politik/deutschland/sondierung-cdu-spd-sondervermoegen-100.html",
+      "details": "04.03.2025; Einigung auf Ausnahme von Verteidigungsausgaben und 500-Milliarden-Sondervermögen.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S023",
+      "title": "ZDFheute: Merz weist Vorwurf der Wählertäuschung zurück",
+      "url": "https://www.zdfheute.de/politik/deutschland/merz-schuldenbremse-vorwurf-wahlversprechen-100.html",
+      "details": "16.03.2025; Merz hatte Gespräche über eine Grundgesetzänderung vor der Wahl nicht ausgeschlossen.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S024",
+      "title": "TUM: PISA-Ergebnisse auf neuem Tiefstand",
+      "url": "https://www.tum.de/aktuelles/alle-meldungen/pressemitteilungen/details/pisa-ergebnisse-auf-neuem-tiefstand",
+      "details": "08.09.2026; PISA 2025: Mathematik 464, Lesen 465, Naturwissenschaften 486 Punkte, alle unter 2022; Leistungen sinken seit rund zehn Jahren.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S025",
+      "title": "Bundeswahlleiterin: Bundestagswahl 1976",
+      "url": "https://bundeswahlleiterin.de/en/bundestagswahlen/1976.html",
+      "details": "FDP 7,9 % der Zweitstimmen.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S026",
+      "title": "Bundeswahlleiterin: Bundestagswahl 1980",
+      "url": "https://bundeswahlleiterin.de/en/bundestagswahlen/1980.html",
+      "details": "FDP 10,6 % der Zweitstimmen.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S027",
+      "title": "Bundeswahlleiterin: Bundestagswahl 1983",
+      "url": "https://bundeswahlleiterin.de/en/bundestagswahlen/1983.html",
+      "details": "FDP 7,0 % der Zweitstimmen.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S028",
+      "title": "bpb: Etappen der Parteigeschichte der FDP",
+      "url": "https://www.bpb.de/themen/parteien/parteien-in-deutschland/fdp/273478/etappen-der-parteigeschichte-der-fdp",
+      "details": "Genscher folgte 1974 Scheel als Parteivorsitzender.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S029",
+      "title": "Encyclopaedia Britannica: Soviet coup attempt of 1991",
+      "url": "https://www.britannica.com/topic/Soviet-Coup-of-1991",
+      "details": "Gorbatschow in Foros festgesetzt, Panzer in Moskau, Jelzin auf einem Panzer, Putsch scheitert 19.–21.08.1991; Auflösung der UdSSR im Dezember 1991.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S030",
+      "title": "bpb: Kurz und bündig – die CSU",
+      "url": "https://www.bpb.de/themen/parteien/parteien-in-deutschland/csu/42170/kurz-und-buendig-die-csu/",
+      "details": "Die CSU tritt als Regionalpartei bei Wahlen nur in Bayern an und bildet im Bundestag eine Fraktionsgemeinschaft mit der CDU.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S031",
+      "title": "bpb: Regelung der Vermittlung türkischer Arbeitnehmer (Anwerbeabkommen 1961)",
+      "url": "https://www.bpb.de/themen/migration-integration/anwerbeabkommen/43264/regelung-der-vermittlung-tuerkischer-arbeitnehmer-nach-der-bundesrepublik-deutschland/",
+      "details": "Notenwechsel vom 30.10.1961; Verbindungsstelle in der Türkei mit ärztlicher Untersuchung der Bewerber.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S032",
+      "title": "LTO: Wie Dobrindt Asylbewerber schneller in Arbeit bringen will",
+      "url": "https://www.lto.de/recht/nachrichten/n/asylbewerber-arbeitsmarkt-dobrindt-sofort-in-arbeit-plan",
+      "details": "23.02.2026; geltende Arbeitsverbote (3 bzw. faktisch 6 Monate bei Wohnpflicht in Aufnahmeeinrichtung) und Ausnahmen.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S033",
+      "title": "Smithsonian Magazine: How Germany’s Spaghetti Ice Cream Came to Be",
+      "url": "https://www.smithsonianmag.com/travel/how-germanys-spaghetti-ice-cream-came-to-be-180982461/",
+      "details": "Dario Fontanella entwickelte Spaghettieis 1969 in Mannheim.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S034",
+      "title": "evangelisch.de: Nun ist es amtlich – Guttenberg hat abgeschrieben",
+      "url": "https://www.evangelisch.de/inhalte/104745/06-05-2011/nun-ist-es-amtlich-guttenberg-hat-abgeschrieben",
+      "details": "06.05.2011; Aberkennung des Doktorgrads am 23.02.2011, vorsätzliche Täuschung laut Universität Bayreuth, Rücktritt 01.03.2011.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S035",
+      "title": "ZDFheute: Christian Lindner hat einen neuen Job – in der Autobranche",
+      "url": "https://www.zdfheute.de/wirtschaft/christian-lindner-neuer-job-autoland-100.html",
+      "details": "11.11.2025; Lindner wird ab Januar 2026 stellvertretender Vorstandsvorsitzender der Autoland AG.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S036",
+      "title": "Euronews: Ulrich Siegmund – from CDU member to AfD lead candidate",
+      "url": "https://www.euronews.com/2026/09/07/ulrich-siegmund-from-cdu-member-to-afd-lead-candidate",
+      "details": "07.09.2026; Siegmund war vor dem Wechsel zur AfD CDU-Mitglied.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S037",
+      "title": "Statistisches Bundesamt: Öffentliche Schulden im 2. Quartal 2026",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/09/PD26_341_713.html",
+      "details": "Schulden des Öffentlichen Gesamthaushalts Ende Q2 2026: 2.753,5 Mrd. Euro.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S038",
+      "title": "t-online: Geldscheine während der Hyperinflation",
+      "url": "https://www.t-online.de/finanzen/boerse/news/id_58585466/si_6/geldscheine-waehrend-der-hyperinflation-als-wir-alle-milliardaere-waren.html",
+      "details": "Reichsbanknoten 1923 u. a. über 1 Million, 10 Millionen und 10 Milliarden Mark.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S039",
+      "title": "Al Jazeera: At least 3,117 people killed during Iran protests",
+      "url": "https://www.aljazeera.com/news/2026/1/21/at-least-3117-people-killed-during-iran-protests-state-media-reports",
+      "details": "21.01.2026; landesweite Proteste seit Ende Dezember 2025; Staatsmedien 3.117 Tote, HRANA 4.519.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S040",
+      "title": "Bundestag: Grundgesetzänderung zur Schuldenregel am 18.03.2025",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw12-de-grundgesetz-1056916",
+      "details": "Abgewählter 20. Bundestag beschließt Änderung der Art. 109, 115, 143h GG mit 512 zu 206 Stimmen.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S041",
+      "title": "ZDFheute: Bundestag setzt Corona-Enquete-Kommission ein",
+      "url": "https://www.zdfheute.de/politik/deutschland/corona-pandemie-aufarbeitung-enquete-kommission-bundestag-100.html",
+      "details": "10.07.2025; Enquete-Kommission auf Antrag von Union und SPD, AfD-Antrag auf Untersuchungsausschuss ohne Mehrheit.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S042",
+      "title": "Bundestag: AfD-Antrag auf Nord-Stream-Untersuchungsausschuss",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw21-de-ua-nord-stream-1174724",
+      "details": "21.05.2026; Antrag 21/6025 an den Geschäftsordnungsausschuss überwiesen, kein Ausschuss eingesetzt.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S043",
+      "title": "Bundesregierung: So unterstützt Deutschland die Ukraine",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/deutschland-hilft-der-ukraine-2160274",
+      "details": "Stand 30.09.2026; über 45,7 Mrd. Euro zivile und rund 57,8 Mrd. Euro militärische Unterstützung seit Februar 2022.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S044",
+      "title": "Encyclopaedia Britannica: Watergate scandal",
+      "url": "https://britannica.com/event/Watergate-Scandal",
+      "details": "Einbruch in die Zentrale der Demokraten 1972, politische Spionage, Rücktritt Nixons am 09.08.1974.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S045",
+      "title": "ORF: Einstufung von AfD als Verdachtsfall rechtskräftig",
+      "url": "https://orf.at/stories/3400437/",
+      "details": "22.07.2025; BVerwG weist Nichtzulassungsbeschwerde ab, Beobachtung als Verdachtsfall mit nachrichtendienstlichen Mitteln zulässig.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S046",
+      "title": "evangelisch.de: Verfassungsschutz darf AfD vorerst nicht als rechtsextrem einstufen",
+      "url": "https://www.evangelisch.de/inhalte/253176/26-02-2026/verfassungsschutz-darf-afd-vorerst-nicht-als-rechtsextrem-einstufen",
+      "details": "26.02.2026; VG Köln stoppt im Eilverfahren die Hochstufung zur gesichert rechtsextremistischen Bestrebung.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S047",
+      "title": "Bundestag: Bundestag stimmt für neues Wehrdienstgesetz",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw49-de-wehrdienst-1128220",
+      "details": "05.12.2025; Wehrdienst grundsätzlich freiwillig, Fragebogen ab 2026 (Pflicht für Männer), Musterungspflicht für Männer ab Jahrgang 2008; Bedarfswehrpflicht nur nach neuem Gesetzgebungsverfahren.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S048",
+      "title": "fussballdaten.de: Die vier WM-Titel Deutschlands",
+      "url": "https://www.fussballdaten.de/news/wm-auftakt-deutschlands-vier-titel-jagd-fuenften-stern/",
+      "details": "Deutschland wurde 1954, 1974, 1990 und 2014 Weltmeister.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S049",
+      "title": "fussball-wm.pro: Endrunde 2006 in Deutschland",
+      "url": "https://www.fussball-wm.pro/wm-geschichte/endrunde-2006-deutschland/",
+      "details": "Italien schlug Deutschland im Halbfinale 2:0 n. V. und gewann das Finale gegen Frankreich im Elfmeterschießen.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S050",
+      "title": "LeMO (Haus der Geschichte): Biografie Hans-Dietrich Genscher",
+      "url": "https://www.hdg.de/lemo/biografie/hans-dietrich-genscher.html",
+      "details": "Außenminister und Vizekanzler 1974–1982 unter Schmidt und 1982–1992 unter Kohl.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S051",
+      "title": "Verbraucherzentrale NRW: Tethered Caps",
+      "url": "https://www.verbraucherzentrale.nrw/wissen/umwelt-haushalt/nachhaltigkeit/tethered-caps-warum-geht-der-verschluss-an-der-flasche-nicht-mehr-ab-78264",
+      "details": "Seit 03.07.2024 müssen Verschlüsse an Einweg-Getränkeverpackungen aus Kunststoff bis 3 Liter fest verbunden sein (EU-Richtlinie).",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S052",
+      "title": "EU-Kommission: Neue Vorschriften für neue Kraftfahrzeuge ab 7. Juli 2024",
+      "url": "https://germany.representation.ec.europa.eu/news/weniger-tote-und-verletzte-im-strassenverkehr-neue-vorschriften-fur-neue-kraftfahrzeuge-ab-7-juli-2024-07-05_de",
+      "details": "Pflicht für alle Neufahrzeuge u. a. intelligente Geschwindigkeitsassistenz, Müdigkeitswarner, Notbrems- und Spurhaltesysteme.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S053",
+      "title": "Volkswagen AG, Geschäftsbericht 2019: Volkswagen Group China",
+      "url": "https://annualreport2019.volkswagenag.com/divisions/volkswagen-group-china.html",
+      "details": "Anteiliges operatives Ergebnis der chinesischen Gemeinschaftsunternehmen 2019: 4,4 Mrd. Euro; 4,2 Mio. ausgelieferte Fahrzeuge.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S054",
+      "title": "electrive: VW macht Hefei mit Milliarden-Invest zum Hotspot der E-Auto-Entwicklung",
+      "url": "https://www.electrive.net/2024/04/12/china-vw-macht-hefei-mit-milliarden-invest-zu-hotspot-der-e-auto-entwicklung/",
+      "details": "12.04.2024; weitere 2,5 Mrd. Euro für Hefei, zuvor rund 1 Mrd. Euro für das Entwicklungszentrum.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S055",
+      "title": "FRANKLIN Mannheim: Geschichte des Quartiers",
+      "url": "https://franklin-mannheim.de/quartier/geschichte/",
+      "details": "US-Garnison Mannheim von März 1945 bis zum Abzug der letzten Soldaten 2015; Benjamin Franklin Village 1951–1957 gebaut.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S056",
+      "title": "hpd: Ethikunterricht künftig ab Klasse 5 in Baden-Württemberg",
+      "url": "https://hpd.de/artikel/ethikunterricht-kuenftig-ab-klasse-5-baden-wuerttemberg-15600",
+      "details": "16.05.2018; Ethik als Ersatzfach bisher ab Klasse 7 (Gymnasium) bzw. 8, Ausweitung auf Klasse 5 ab 2019; Grundschulen ausgenommen.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S057",
+      "title": "efms Universität Bamberg: Kriegsflüchtlinge aus dem ehemaligen Jugoslawien",
+      "url": "https://www.efms.uni-bamberg.de/ds27_2_d.htm",
+      "details": "Nach UNHCR (März 1995) rund 350.000 Kriegsflüchtlinge aus Ex-Jugoslawien in Deutschland, mehr als in jedem anderen Staat.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S058",
+      "title": "bpb: Kompakter Überblick – die FDP",
+      "url": "https://www.bpb.de/themen/parteien/parteien-in-deutschland/kleinparteien/fdp/42106/kompakter-ueberblick-die-fdp/",
+      "details": "FDP bis 2013 mit 47 Jahren länger an Bundesregierungen beteiligt als Union (44) und SPD (27).",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S059",
+      "title": "bpb: Arbeitslose und Arbeitslosenquote 1991–2025",
+      "url": "https://www.bpb.de/kurz-knapp/zahlen-und-fakten/soziale-situation-in-deutschland/61718/arbeitslose-und-arbeitslosenquote/?zahlenfakten=detail",
+      "details": "2005 Höchststand mit 4,86 Mio. Arbeitslosen (11,7 %), 2019 2,27 Mio. (5,0 %); 2005 teils Hartz-IV-Effekt.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S060",
+      "title": "Statistisches Bundesamt: Erwerbstätigkeit im 3. Quartal 2019",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2019/11/PD19_442_13321.html",
+      "details": "45,4 Mio. Erwerbstätige, höchster Stand seit der Wiedervereinigung.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S061",
+      "title": "bpb, APuZ: Vietdeutschland und die Realität der Migration",
+      "url": "https://www.bpb.de/shop/zeitschriften/apuz/312269/vietdeutschland-und-die-realitaet-der-migration-im-vereinten-deutschland/",
+      "details": "Bundesrepublik nahm Boat People als Kontingentflüchtlinge auf (bis in die 1990er rund 45.800 Menschen aus Vietnam); DDR-Abkommen von 1980 erlaubte Anwerbung von rund 70.000 Vertragsarbeitern.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S062",
+      "title": "bpb: Der 9. November 1989",
+      "url": "https://www.bpb.de/themen/deutsche-einheit/deutsche-teilung-deutsche-einheit/43731/der-9-november-1989/",
+      "details": "Schabowski verkündet gegen 19 Uhr die Reiseregelung, Tagesschau meldet um 20 Uhr die Grenzöffnung; Bornholmer Straße gegen 23:30 Uhr geöffnet, kurz nach Mitternacht alle Berliner Übergänge offen.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S063",
+      "title": "Mediendienst Integration: Iraner in Deutschland",
+      "url": "https://mediendienst-integration.de/news/iraner-in-deutschland/",
+      "details": "Nach BAMF-Studie „Muslimisches Leben in Deutschland 2020“ gehören 44 % der Menschen aus Iran keiner Religion an, 29 % sind Muslime, 27 % gehören einer anderen Religion an.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S064",
+      "title": "kanalcharts.de: {ungeskriptet} by Ben – YouTube-Statistik",
+      "url": "https://kanalcharts.de/youtuber-profile/ungeskriptet-by-ben/",
+      "details": "Stand Dezember 2026: rund 1,4 Mio. Abonnenten.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    }
+  ],
+  "speakers": [
+    {
+      "id": "SP01",
+      "name": "Ben Berndt",
+      "videoRole": "Host",
+      "identityBasis": "Herausgeber und Moderator des Kanals; Gesprächsrolle."
+    },
+    {
+      "id": "SP02",
+      "name": "Omid Mouazzen",
+      "videoRole": "Interviewgast",
+      "identityBasis": "Im Folgentitel des Herausgeber-Feeds als Gast genannt; Zuordnung einzelner Passagen nach Gesprächsrolle und Ich-Bezügen."
+    }
+  ],
+  "claims": [
+    {
+      "id": "d5gOStU_gQ8-A0001",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "In Schweinfurt hätten sechs Syrer zwischen 16 und 18 Jahren ein 13-jähriges Mädchen über ein Jahr hinweg vergewaltigt und missbraucht.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Laut Staatsanwaltschaft Schweinfurt wird gegen sechs syrische Jugendliche von 16 bis 18 Jahren ermittelt; die Schülerin war zur Tatzeit 13. Es geht um zwei Vorfälle im Januar und April 2025: zwei Beschuldigte sollen sexuellen Kontakt gehabt haben, den das Mädchen als einvernehmlich schilderte (wegen ihres Alters strafbar als Kindesmissbrauch), vier weitere sollen sie unter Gewaltandrohung gezwungen haben. Alle sechs wurden nach vorläufiger Festnahme wieder freigelassen, weil die Staatsanwaltschaft derzeit keinen dringenden Tatverdacht sieht. Der Gast stellt die Taten als feststehend dar und spricht von einem Zeitraum über ein Jahr; die Quelle nennt zwei Vorfälle innerhalb von vier Monaten und ein laufendes Verfahren.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0001",
+          "startSeconds": 324,
+          "endSeconds": 342,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        },
+        {
+          "id": "d5gOStU_gQ8-O0002",
+          "startSeconds": 3110,
+          "endSeconds": 3130,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Es handelt sich um Ermittlungen; laut Staatsanwaltschaft fehlt derzeit ein dringender Tatverdacht, alle sechs sind auf freiem Fuß.",
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0002",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Derzeit gebe es Gen-Z-Proteste in Frankreich, Italien und vielen deutschen Städten.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Ende Oktober und Anfang November 2026 gab es Gen-Z-Proteste in Frankreich, Deutschland (unter anderem Frankfurt, Köln, Hamburg, Berlin), Italien und weiteren Ländern; in mehreren deutschen Städten kam es abends zu Plünderungen. Einzelne Städte wie Paris oder Mailand nennen die gelesenen Quellen nicht ausdrücklich.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Beleg und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0003",
+          "startSeconds": 400,
+          "endSeconds": 415,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0003",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Über 50 Prozent der Lebenshaltungskosten gingen allein für die Miete drauf.",
+      "status": "Abgeschlossen",
+      "verdict": "Widerlegt",
+      "reason": "Laut Mikrozensus 2022 gaben Mieterhaushalte im Schnitt 27,9 Prozent ihres Nettoeinkommens für die Bruttokaltmiete aus; das DIW kommt für 2021 auf rund 27 Prozent. Einzelne Haushalte, vor allem mit niedrigem Einkommen, sind deutlich höher belastet, aber als allgemeine Aussage über die Lebenshaltungskosten ist der Wert von über 50 Prozent nicht gedeckt.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S004",
+          "note": "Beleg und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S005",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0004",
+          "startSeconds": 564,
+          "endSeconds": 574,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Die durchschnittliche Mietbelastung liegt bei rund 28 Prozent des Haushaltsnettoeinkommens, nicht über 50 Prozent.",
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0004",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Studierende seien nach dem Studium arbeitslos und hätten keine Jobchancen.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die Bundesagentur für Arbeit meldet steigende Arbeitslosigkeit unter jungen Hochschulabsolventen: Die Zahl arbeitsloser Akademiker unter 30 hat sich seit 2021 auf rund 46.000 verdoppelt. Die Arbeitslosenquote der Akademiker lag 2025 aber bei 3,3 Prozent und damit unter der anderer Qualifikationsgruppen; fast 700.000 unter 30-Jährige mit Hochschulabschluss nahmen 2025 eine Arbeit auf. Die Verschlechterung ist belegt, die pauschale Aussage fehlender Jobchancen nicht.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S006",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0005",
+          "startSeconds": 545,
+          "endSeconds": 552,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        },
+        {
+          "id": "d5gOStU_gQ8-O0006",
+          "startSeconds": 1975,
+          "endSeconds": 1980,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Die Akademiker-Arbeitslosigkeit steigt, liegt aber bei 3,3 Prozent; 2025 nahmen fast 700.000 junge Akademiker eine Arbeit auf.",
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0005",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "In Deutschland würden 40 bis 50 Prozent (an anderer Stelle 30 bis 40 Prozent) der Wählerstimmen ignoriert.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Aus dem Zusammenhang geht es um Parteien, mit denen nicht koaliert wird, vor allem die AfD. Infratest dimap maß Anfang November 2026 für die AfD 27 Prozent und für das BSW 3 Prozent; bei der Bundestagswahl 2025 erhielt die AfD 20,8 Prozent. Auch zusammengenommen liegt das deutlich unter 40 bis 50 Prozent. Ob Stimmen „ignoriert“ werden, ist zudem eine Wertung; Stimmen für nicht koalierende Parteien fließen regulär in die Sitzverteilung ein.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S007",
+          "note": "Beleg und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S008",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0007",
+          "startSeconds": 317,
+          "endSeconds": 324,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        },
+        {
+          "id": "d5gOStU_gQ8-O0008",
+          "startSeconds": 4356,
+          "endSeconds": 4364,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Gemeint ist offenbar die AfD; sie lag zuletzt bei rund 27 Prozent in Umfragen, das BSW bei 3 Prozent.",
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0006",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Fußball-Weltmeisterschaft 2006 fand in Deutschland statt; damals galt Deutschland als Exportweltmeister mehrere Jahre in Folge.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die WM 2006 wurde in Deutschland ausgetragen. Deutschland war in den 2000er Jahren mehrere Jahre hintereinander Exportweltmeister bei Waren, auch noch 2008, und wurde erst 2009 von China überholt.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S009",
+          "note": "Beleg und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S010",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0009",
+          "startSeconds": 920,
+          "endSeconds": 935,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0007",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Seit 2018 gehe es laut Wirtschaftsstatistiken bergab; 2018 sei der Kipppunkt gewesen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Produktionsindex des Produzierenden Gewerbes stieg bis 2018 (Juni 2018: 110,0) und liegt seitdem niedriger (Juni 2024: 93,2); nach der Pandemie setzte sich der Rückgang fort. Für die Industrie trifft der genannte Wendepunkt zu. Die Bewertung als gesamtgesellschaftlicher Kipppunkt ist eine Meinung und hier nicht geprüft.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S011",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0010",
+          "startSeconds": 1250,
+          "endSeconds": 1270,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0008",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Der Ottopartikelfilter wurde um 2018/2019 wegen EU-Abgasregulierung in neue Benziner eingebaut.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Mit der Abgasstufe Euro 6c galten ab September 2017 für neue Typen und ab 2018 für alle Neuzulassungen strengere Partikelanzahl-Grenzen für Benzin-Direkteinspritzer; das machte Ottopartikelfilter nahezu unvermeidbar. Die Einschätzung, die Autos klängen dadurch schlechter, ist eine persönliche Wertung.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S012",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0011",
+          "startSeconds": 1360,
+          "endSeconds": 1430,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Moderationsrolle: Frage oder Einwurf des Hosts im Gesprächskontext; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "d5gOStU_gQ8-A0009",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Für die Autohersteller gelte ab 2035 ein Verbrennerverbot.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die 2023 beschlossene EU-Regel verlangt ab 2035 null CO2-Ausstoß bei neuen Pkw und gilt weiter. Die Kommission schlug im Dezember 2025 eine Lockerung auf 90 Prozent vor, der Umweltausschuss des Parlaments stimmte im November 2026 für 87,5 Prozent; beschlossen ist das noch nicht.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S013",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0012",
+          "startSeconds": 1495,
+          "endSeconds": 1510,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0010",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Eine E-Auto-Prämie gebe es inzwischen nicht mehr.",
+      "status": "Abgeschlossen",
+      "verdict": "Widerlegt",
+      "reason": "Der frühere Umweltbonus endete im Dezember 2023. Seit dem 1. Januar 2026 gilt aber rückwirkend ein neues Förderprogramm für E-Autos und Plug-in-Hybride; Anträge sind seit Mai 2026 möglich, die Förderung beträgt je nach Einkommen und Kinderzahl 1.500 bis 6.000 Euro. Zum Zeitpunkt des Gesprächs Ende 2026 gab es also wieder eine Prämie.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S014",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0013",
+          "startSeconds": 1580,
+          "endSeconds": 1595,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Seit 2026 gibt es wieder eine staatliche Kaufförderung für E-Autos mit 1.500 bis 6.000 Euro, beantragbar seit Mai 2026.",
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0011",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Mittlerweile seien rund 120 chinesische E-Auto-Hersteller am Markt.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "AlixPartners zählte 2025 129 Anbieter im chinesischen Segment der Elektro- und Hybridfahrzeuge. Die genannte Größenordnung von etwa 120 trifft zu; der Gast schränkt selbst ein („ich glaube“).",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S015",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0014",
+          "startSeconds": 1685,
+          "endSeconds": 1695,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0012",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "In Deutschland würden traditionsreiche Autowerke geschlossen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Volkswagen beendete am 15. Dezember 2025 nach 24 Jahren die Fahrzeugproduktion in der Gläsernen Manufaktur in Dresden; der Standort wird umgebaut. Damit ist mindestens eine Werksschließung belegt; eine vollständige Liste weiterer Schließungen wurde nicht geprüft.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S016",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0015",
+          "startSeconds": 1695,
+          "endSeconds": 1705,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0013",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Marktanteile der deutschen Hersteller in China seien nur noch marginal.",
+      "status": "Abgeschlossen",
+      "verdict": "Widerlegt",
+      "reason": "Laut Daten des chinesischen Pkw-Verbands CPCA kamen die beiden Volkswagen-Gemeinschaftsunternehmen 2025 auf 10,9 Prozent Marktanteil, 1,3 Punkte weniger als im Vorjahr, und lagen hinter BYD und Geely auf Platz drei. Deutsche Hersteller verlieren in China deutlich, ihr Anteil ist aber nicht marginal.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S017",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0016",
+          "startSeconds": 1745,
+          "endSeconds": 1760,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Allein die VW-Gemeinschaftsunternehmen hatten 2025 in China 10,9 Prozent Marktanteil und lagen auf Platz drei.",
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0014",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Unter den nach den ersten Fluchtbewegungen gekommenen Migranten seien 70 Prozent männlich.",
+      "status": "Abgeschlossen",
+      "verdict": "Teilweise belegt",
+      "reason": "Für Asylsuchende ist ein Männeranteil um 70 Prozent für einzelne Jahre belegt: 2023 waren 71,5 Prozent der rund 329.000 Erstantragsteller Männer. Im ersten Halbjahr 2026 lag der Anteil dagegen bei 57,2 Prozent. Die Aussage verallgemeinert einen Wert einzelner Jahre auf alle späteren Zuwanderer.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S018",
+          "note": "Beleg und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S019",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0017",
+          "startSeconds": 2071,
+          "endSeconds": 2080,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "2023 waren 71,5 Prozent der Asylerstantragsteller Männer, im ersten Halbjahr 2026 aber 57,2 Prozent; der Anteil schwankt stark.",
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0015",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Eine nicht straffällige Tunesierin in Pflegeausbildung aus dem Umfeld des Gasts sei nachts abgeschoben worden.",
+      "status": "Nicht überprüfbar",
+      "verdict": null,
+      "reason": "Nicht überprüfbar – persönlicher Einzelfall aus dem privaten Umfeld ohne Namen, Ort oder Datum; es gibt keine öffentliche Prüfgrundlage. Die allgemeine Kritik an der Abschiebepraxis ist eine Wertung.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [],
+      "openQuestions": [
+        "Nur bei öffentlicher Dokumentation des Einzelfalls (Behörde, Gericht, Bericht) erneut prüfen."
+      ],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0018",
+          "startSeconds": 2285,
+          "endSeconds": 2320,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "research": {
+        "gap": "Derzeit nicht überprüfbar",
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-12-11",
+            "agent": "Claude",
+            "strategy": "Suche nach Berichten über Abschiebungen von Pflegeauszubildenden aus Tunesien in Baden-Württemberg 2026.",
+            "sourceIds": [],
+            "result": "Kein zuordenbarer öffentlicher Bericht; der Fall ist anonymisiert."
+          }
+        ],
+        "missingInformation": "Öffentliche Dokumentation des persönlich geschilderten Vorgangs.",
+        "conflicts": null
+      },
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0016",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Statistisch gebe es in Deutschland ungefähr zwei Gruppenvergewaltigungen pro Tag.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Nach einer Sonderauswertung der Polizeilichen Kriminalstatistik gab es 2025 751 Fälle von Vergewaltigung durch mehrere Tatverdächtige, im Schnitt gut zwei pro Tag. Es handelt sich um polizeilich registrierte Fälle, nicht um Verurteilungen.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S020",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0019",
+          "startSeconds": 3105,
+          "endSeconds": 3115,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0017",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Laut Umfragen seien rund 90 Prozent mit der Bundesregierung unzufrieden.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Im ARD-DeutschlandTrend vom November 2026 waren nur 11 Prozent mit der Arbeit der Bundesregierung zufrieden. Die Größenordnung von rund 90 Prozent Unzufriedenen trifft zu, wobei ein kleiner Teil keine Angabe macht.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S021",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0020",
+          "startSeconds": 3232,
+          "endSeconds": 3240,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Moderationsrolle: Frage oder Einwurf des Hosts im Gesprächskontext; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        },
+        {
+          "id": "d5gOStU_gQ8-O0021",
+          "startSeconds": 8725,
+          "endSeconds": 8735,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Moderationsrolle: Frage oder Einwurf des Hosts im Gesprächskontext; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "d5gOStU_gQ8-A0018",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Merz habe bis zum Wahlabend neue Schulden ausgeschlossen und ein bis zwei Tage später neue Schulden angekündigt.",
+      "status": "Abgeschlossen",
+      "verdict": "Teilweise belegt",
+      "reason": "Die Einigung von Union und SPD auf ein 500-Milliarden-Sondervermögen und die Ausnahme von Verteidigungsausgaben von der Schuldenbremse wurde am 4. März 2025 bekannt, neun Tage nach der Bundestagswahl. Merz hatte im Wahlkampf an der Schuldenbremse festgehalten, Gespräche über eine Grundgesetzänderung aber nicht vollständig ausgeschlossen. Die Kehrtwende ist belegt, der Zeitraum von ein bis zwei Tagen nicht.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S022",
+          "note": "Beleg und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S023",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0022",
+          "startSeconds": 3241,
+          "endSeconds": 3255,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Moderationsrolle: Frage oder Einwurf des Hosts im Gesprächskontext; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        },
+        {
+          "id": "d5gOStU_gQ8-O0023",
+          "startSeconds": 6796,
+          "endSeconds": 6810,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Moderationsrolle: Frage oder Einwurf des Hosts im Gesprächskontext; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Die Kehrtwende kam neun Tage nach der Wahl; Merz hatte eine Grundgesetzänderung zuvor nicht ausgeschlossen."
+    },
+    {
+      "id": "d5gOStU_gQ8-A0019",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Laut PISA-Studien würden die deutschen Schüler immer schlechter.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Bei PISA 2025 erreichten die deutschen 15-Jährigen in Mathematik, Lesen und Naturwissenschaften niedrigere Werte als 2022 und als bei der ersten PISA-Studie; die Leistungen sinken seit rund zehn Jahren.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S024",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0024",
+          "startSeconds": 3535,
+          "endSeconds": 3550,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0020",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die FDP habe unter Genscher nur knapp über 10 Prozent erreicht und dennoch mit der CDU regiert.",
+      "status": "Abgeschlossen",
+      "verdict": "Teilweise belegt",
+      "reason": "Genscher war von 1974 bis 1985 FDP-Vorsitzender. Bei den Bundestagswahlen erreichte die FDP 1976 7,9, 1980 10,6 und 1983 7,0 Prozent. Knapp über 10 Prozent lag sie nur 1980, damals in Koalition mit der SPD; mit der Union regierte sie ab 1982 bei 7,0 Prozent (1983). Der Kern einer kleinen mitregierenden Partei stimmt, die Zahlen und die Zuordnung nur teilweise.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S025",
+          "note": "Beleg und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S026",
+          "note": "Beleg und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S027",
+          "note": "Beleg und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S028",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0025",
+          "startSeconds": 3655,
+          "endSeconds": 3666,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Unter Genscher erreichte die FDP 7,9, 10,6 und 7,0 Prozent; nur 1980 lag sie knapp über 10 Prozent, damals in Koalition mit der SPD.",
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0021",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Beim Putschversuch in der Sowjetunion wurde Gorbatschow auf der Krim festgesetzt, Panzer fuhren durch Moskau, Jelzin stellte sich auf einen Panzer und der Putsch scheiterte.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Beim Augustputsch 1991 wurde Gorbatschow in seiner Datscha in Foros auf der Krim festgesetzt, Panzer standen in Moskau, Jelzin rief am 19. August auf einem Panzer vor dem Weißen Haus zum Widerstand auf, und der Putsch brach bis zum 21. August zusammen. Die Auflösung der Sowjetunion folgte erst im Dezember 1991.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S029",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0026",
+          "startSeconds": 4063,
+          "endSeconds": 4138,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Moderationsrolle: Frage oder Einwurf des Hosts im Gesprächskontext; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "d5gOStU_gQ8-A0022",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Das BSW sei mit 4,99 Prozent knapp gescheitert, und die Stimmen seien nicht neu ausgezählt worden.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das BSW erhielt 4,981 Prozent, 9.529 Stimmen unter der Fünfprozenthürde. Der Bundestag lehnte eine Neuauszählung ab, das Bundesverfassungsgericht verwarf die Wahlprüfungsbeschwerde 2026. Die Vermutung des Hosts, das BSW sei „mit guter Wahrscheinlichkeit“ mit 5 Prozent gewählt worden, ist durch diese Quellen nicht gedeckt und hier nicht Teil der Bewertung.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S008",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0027",
+          "startSeconds": 4258,
+          "endSeconds": 4278,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Moderationsrolle: Frage oder Einwurf des Hosts im Gesprächskontext; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "d5gOStU_gQ8-A0023",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die BSW-Stimmen seien bei der Bundestagswahl nicht richtig ausgezählt worden.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Das Bundesverfassungsgericht verwarf die Wahlprüfungsbeschwerde des BSW einstimmig, weil keine konkreten Wahlfehler dargelegt waren, die die Sitzverteilung beeinflusst haben könnten; zuvor hatte der Bundestag eine Neuauszählung abgelehnt. Die Aussage stellt eine fehlerhafte Auszählung als Tatsache dar, die die Prüfverfahren nicht bestätigt haben.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S008",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0028",
+          "startSeconds": 6365,
+          "endSeconds": 6380,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Moderationsrolle: Frage oder Einwurf des Hosts im Gesprächskontext; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        },
+        {
+          "id": "d5gOStU_gQ8-O0029",
+          "startSeconds": 8890,
+          "endSeconds": 8900,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Moderationsrolle: Frage oder Einwurf des Hosts im Gesprächskontext; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Das Bundesverfassungsgericht fand keine konkreten Wahlfehler, die die Sitzverteilung beeinflusst haben könnten."
+    },
+    {
+      "id": "d5gOStU_gQ8-A0024",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Als Wähler in Baden-Württemberg könne er die CSU nicht wählen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die CSU ist eine Regionalpartei, die bei Wahlen ausschließlich in Bayern antritt; in Baden-Württemberg steht sie nicht auf dem Stimmzettel.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S030",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0030",
+          "startSeconds": 3620,
+          "endSeconds": 3640,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0025",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Türkische Gastarbeiter wurden in den 1960er Jahren gezielt angeworben und vorher in der Türkei ausgewählt und untersucht.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das deutsch-türkische Anwerbeabkommen wurde am 30. Oktober 1961 geschlossen. Eine Verbindungsstelle der Bundesanstalt für Arbeitsvermittlung in der Türkei prüfte die Bewerber, auch ärztlich. Den Standort Istanbul nennt der gelesene Abkommenstext nur als üblichen Abreiseort.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S031",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0031",
+          "startSeconds": 5545,
+          "endSeconds": 5575,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Moderationsrolle: Frage oder Einwurf des Hosts im Gesprächskontext; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "d5gOStU_gQ8-A0026",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die später gekommenen Schutzsuchenden dürften gar nicht arbeiten, bekämen aber Geld fürs Nichtstun.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Nach geltendem Recht dürfen Asylbewerber in den ersten drei Monaten nicht arbeiten; wer in einer Aufnahmeeinrichtung wohnen muss, faktisch meist sechs Monate. Danach ist eine Beschäftigung mit Erlaubnis möglich, anerkannte Schutzberechtigte dürfen arbeiten. Ein allgemeines Arbeitsverbot besteht also nicht. Für Personen aus sicheren Herkunftsstaaten gelten längere Verbote.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S032",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0032",
+          "startSeconds": 5740,
+          "endSeconds": 5760,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Moderationsrolle: Frage oder Einwurf des Hosts im Gesprächskontext; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Asylbewerber haben nur in den ersten drei bzw. bei Wohnpflicht in Aufnahmeeinrichtungen meist sechs Monaten ein Arbeitsverbot; danach ist Arbeit mit Erlaubnis möglich."
+    },
+    {
+      "id": "d5gOStU_gQ8-A0027",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Spaghettieis sei nicht italienisch, sondern deutsch.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Spaghettieis wurde 1969 von dem italienischstämmigen Eismacher Dario Fontanella in Mannheim entwickelt und ist vor allem in Deutschland verbreitet.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S033",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0033",
+          "startSeconds": 5995,
+          "endSeconds": 6010,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0028",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Karl-Theodor zu Guttenberg wurde wegen Mogelns bei der Doktorarbeit der Doktortitel aberkannt.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Universität Bayreuth erkannte Guttenberg am 23. Februar 2011 den Doktorgrad ab; die Kommission stellte später vorsätzliche Täuschung fest. Guttenberg trat am 1. März 2011 als Verteidigungsminister zurück.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S034",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0034",
+          "startSeconds": 6620,
+          "endSeconds": 6655,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0029",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Christian Lindner arbeite inzwischen in der Automobilbranche.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Lindner wechselte im Januar 2026 als stellvertretender Vorstandsvorsitzender zur Autoland AG, einem großen markenunabhängigen Autohändler.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S035",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0035",
+          "startSeconds": 6730,
+          "endSeconds": 6745,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0030",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Ulrich Siegmund sei früher in der Union gewesen und dann gegangen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Siegmund war vor seinem Wechsel zur AfD Mitglied der CDU.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S036",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0036",
+          "startSeconds": 7465,
+          "endSeconds": 7480,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Moderationsrolle: Frage oder Einwurf des Hosts im Gesprächskontext; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "d5gOStU_gQ8-A0031",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Deutschland habe Schulden in Billionenhöhe.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Öffentliche Gesamthaushalt war Ende des zweiten Quartals 2026 mit 2.753,5 Milliarden Euro verschuldet.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S037",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0037",
+          "startSeconds": 7925,
+          "endSeconds": 7940,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0032",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "In der deutschen Hyperinflation gab es Geldscheine über eine Million Mark.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "1923 gab die Reichsbank Banknoten über eine Million Mark und noch weit höhere Nennwerte aus.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S038",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0038",
+          "startSeconds": 8056,
+          "endSeconds": 8090,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0033",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Vor einigen Monaten seien im Iran viele junge Menschen gegen das Regime aufgestanden und getötet worden.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Von Ende Dezember 2025 bis Januar 2026 gab es landesweite Proteste gegen die Regierung; iranische Staatsmedien nannten 3.117 Tote, die Menschenrechtsorganisation HRANA 4.519, darunter über 4.000 Protestierende. Dass „alle“ getötet wurden, ist eine Zuspitzung; der Kern ist belegt.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S039",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0039",
+          "startSeconds": 8195,
+          "endSeconds": 8235,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0034",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Der bereits abgewählte Bundestag habe Verfassungsänderungen beschlossen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Am 18. März 2025 beschloss der abgewählte 20. Bundestag die Änderungen der Artikel 109, 115 und 143h des Grundgesetzes zur Schuldenregel und zum Sondervermögen, eine Woche vor der Konstituierung des neuen Bundestags.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S040",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0040",
+          "startSeconds": 8895,
+          "endSeconds": 8905,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Moderationsrolle: Frage oder Einwurf des Hosts im Gesprächskontext; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "d5gOStU_gQ8-A0035",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Es gebe keinen Corona-Untersuchungsausschuss.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Bundestag setzte im Juli 2025 eine Enquete-Kommission zur Corona-Aufarbeitung ein; ein von der AfD beantragter Untersuchungsausschuss erhielt keine Mehrheit.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S041",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0041",
+          "startSeconds": 8907,
+          "endSeconds": 8915,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Moderationsrolle: Frage oder Einwurf des Hosts im Gesprächskontext; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "d5gOStU_gQ8-A0036",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Es gebe keinen Untersuchungsausschuss zu Nord Stream.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Ein AfD-Antrag auf einen Nord-Stream-Untersuchungsausschuss wurde im Mai 2026 an den Geschäftsordnungsausschuss überwiesen; ein Ausschuss ist nicht eingesetzt.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S042",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0042",
+          "startSeconds": 8915,
+          "endSeconds": 8921,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Moderationsrolle: Frage oder Einwurf des Hosts im Gesprächskontext; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "d5gOStU_gQ8-A0037",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Deutschland gebe Milliarden für die Ukraine aus.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Laut Bundesregierung leistete Deutschland seit Februar 2022 bis Ende September 2026 mehr als 45,7 Milliarden Euro zivile und rund 57,8 Milliarden Euro militärische Unterstützung (geleistet oder zugesagt).",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S043",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0043",
+          "startSeconds": 8921,
+          "endSeconds": 8927,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Moderationsrolle: Frage oder Einwurf des Hosts im Gesprächskontext; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "d5gOStU_gQ8-A0038",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "In den USA habe ein Präsident wegen eines Skandals um die Ausspähung der Opposition zurücktreten müssen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Im Watergate-Skandal ging es um den Einbruch in die Zentrale der Demokraten und eine Kampagne politischer Spionage; Präsident Nixon trat am 9. August 1974 zurück.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S044",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0044",
+          "startSeconds": 9505,
+          "endSeconds": 9520,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Moderationsrolle: Frage oder Einwurf des Hosts im Gesprächskontext; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "d5gOStU_gQ8-A0039",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Der Verfassungsschutz beobachte die Opposition.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das Bundesamt für Verfassungsschutz beobachtet die AfD, die größte Oppositionspartei im Bundestag, als rechtsextremistischen Verdachtsfall; das ist seit Juli 2025 rechtskräftig bestätigt. Die Hochstufung zur gesichert rechtsextremistischen Bestrebung ist vorerst gestoppt. Die Bewertung als „missbrauchtes Instrument“ ist eine Meinung.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S045",
+          "note": "Beleg und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S046",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0045",
+          "startSeconds": 9497,
+          "endSeconds": 9507,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Moderationsrolle: Frage oder Einwurf des Hosts im Gesprächskontext; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "d5gOStU_gQ8-A0040",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Meinung",
+      "description": "Die Schuld am Erstarken der AfD durch Protestwähler trügen vor allem CDU und FDP.",
+      "status": "Abgeschlossen",
+      "verdict": "Meinung / Prognose",
+      "reason": "Politische Bewertung des Gasts; kein überprüfbarer Tatsachenkern.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0046",
+          "startSeconds": 4388,
+          "endSeconds": 4448,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0041",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Meinung",
+      "description": "Islamisten hätten in Deutschland keinen Platz; Religionen sollten aber nebeneinander bestehen.",
+      "status": "Abgeschlossen",
+      "verdict": "Meinung / Prognose",
+      "reason": "Wertung und politische Forderung; kein überprüfbarer Tatsachenkern.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0047",
+          "startSeconds": 2530,
+          "endSeconds": 2600,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0042",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Prognose",
+      "description": "Deutschland werde in zehn Jahren nicht mehr wiederzuerkennen sein.",
+      "status": "Abgeschlossen",
+      "verdict": "Meinung / Prognose",
+      "reason": "Prognose über künftige Entwicklungen; nicht als Tatsache prüfbar.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0048",
+          "startSeconds": 277,
+          "endSeconds": 300,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0043",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Im Jahr 2026 würden junge Leute gegen ihren Willen zum Militär eingezogen; 18-Jährige würden mit Gewalt eingezogen.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Das im Dezember 2025 beschlossene Wehrdienstgesetz setzt auf Freiwilligkeit: Ab 2026 erhalten 18-Jährige einen Fragebogen, den Männer beantworten müssen, und Männer ab Jahrgang 2008 werden wieder verpflichtend gemustert. Eine Bedarfswehrpflicht ist möglich, müsste aber vom Bundestag in einem neuen Gesetzgebungsverfahren beschlossen werden. Zum Zeitpunkt des Gesprächs wurde niemand gegen seinen Willen eingezogen.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S047",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0049",
+          "startSeconds": 600,
+          "endSeconds": 625,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Der neue Wehrdienst ist freiwillig; Pflicht sind nur Fragebogen und ab 2027 Musterung für Männer. Eine Wehrpflicht bräuchte ein neues Gesetz.",
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0044",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Deutschland wurde 1954, 1974 und 1990 Fußball-Weltmeister, später auch 2014.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Deutschland gewann die Fußball-Weltmeisterschaft 1954, 1974, 1990 und 2014.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S048",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0050",
+          "startSeconds": 1105,
+          "endSeconds": 1120,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0045",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Bei der WM 2006 kam Italien bis ins Finale.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Italien schlug Deutschland im Halbfinale 2:0 nach Verlängerung und gewann das Finale gegen Frankreich im Elfmeterschießen.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S049",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0051",
+          "startSeconds": 1094,
+          "endSeconds": 1102,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0046",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Kanzler seiner Kindheit sei Helmut Kohl gewesen, mit Genscher an seiner Seite.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Helmut Kohl war von 1982 bis 1998 Bundeskanzler; Hans-Dietrich Genscher war unter ihm bis 1992 Außenminister und Vizekanzler. Der Gast nennt Genscher irrtümlich „Friedrich“; die Zuordnung ist dennoch eindeutig.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S050",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0052",
+          "startSeconds": 1178,
+          "endSeconds": 1192,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0047",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Heute hingen wegen EU-Vorgaben die Deckel an den Flaschen fest.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Seit dem 3. Juli 2024 müssen Verschlüsse von Einweg-Getränkeverpackungen aus Kunststoff bis drei Liter nach einer EU-Richtlinie fest mit dem Behälter verbunden sein.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S051",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0053",
+          "startSeconds": 1471,
+          "endSeconds": 1480,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Moderationsrolle: Frage oder Einwurf des Hosts im Gesprächskontext; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "d5gOStU_gQ8-A0048",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Neue Autos piepten wegen EU-Regulierung häufig, etwa bei Geschwindigkeitsüberschreitungen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Seit dem 7. Juli 2024 müssen alle neu zugelassenen Fahrzeuge in der EU unter anderem einen intelligenten Geschwindigkeitsassistenten und weitere Warnsysteme haben; der Geschwindigkeitsassistent warnt bei Überschreitung, etwa akustisch. Wie oft ein Auto warnt, hängt vom Fahrzeug ab.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S052",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0054",
+          "startSeconds": 1473,
+          "endSeconds": 1485,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Moderationsrolle: Frage oder Einwurf des Hosts im Gesprächskontext; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "d5gOStU_gQ8-A0049",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Volkswagen habe viele Jahre in China Milliarden verdient und dort Milliarden investiert.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Allein 2019 lag das anteilige operative Ergebnis der chinesischen VW-Gemeinschaftsunternehmen bei 4,4 Milliarden Euro. 2024 kündigte VW weitere 2,5 Milliarden Euro für den Standort Hefei an, zusätzlich zu rund einer Milliarde für das dortige Entwicklungszentrum.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S053",
+          "note": "Beleg und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S054",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0055",
+          "startSeconds": 1670,
+          "endSeconds": 1680,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        },
+        {
+          "id": "d5gOStU_gQ8-O0056",
+          "startSeconds": 1725,
+          "endSeconds": 1735,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0050",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "In Mannheim habe es früher US-Kasernen gegeben.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Mannheim war von 1945 bis 2015 Standort einer US-Garnison, unter anderem mit dem Benjamin Franklin Village.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S055",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0057",
+          "startSeconds": 2115,
+          "endSeconds": 2125,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0051",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "In seiner Schulzeit in Baden-Württemberg hätten nicht christliche Kinder statt Religionsunterricht Freistunde gehabt, bis in der 5. oder 6. Klasse Ethik kam.",
+      "status": "Abgeschlossen",
+      "verdict": "Teilweise belegt",
+      "reason": "In Baden-Württemberg wurde Ethik als Ersatzfach für den Religionsunterricht bis 2019 erst ab Klasse 7 am Gymnasium und ab Klasse 8 an anderen Schulen angeboten; davor gab es kein Ersatzfach. Dass Kinder ohne Religionsunterricht in den unteren Klassen keinen Ersatzunterricht hatten, passt dazu. Der Beginn mit Klasse 5 oder 6 trifft für seine Schulzeit nicht zu; der persönliche Ablauf an seiner Schule ist nicht prüfbar.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S056",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0058",
+          "startSeconds": 2870,
+          "endSeconds": 2905,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Ein Ethik-Ersatzfach gab es in Baden-Württemberg lange erst ab Klasse 7 am Gymnasium; die Klassenangabe ist daher ungenau.",
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0052",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "In seiner Grundschulzeit sei Krieg in Jugoslawien gewesen, und viele Kinder aus dem ehemaligen Jugoslawien seien nach Deutschland gekommen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Kriege im ehemaligen Jugoslawien dauerten in der ersten Hälfte der 1990er Jahre an. Deutschland nahm nach UNHCR-Angaben bis März 1995 rund 350.000 Kriegsflüchtlinge von dort auf, mehr als jedes andere Land.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S057",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0059",
+          "startSeconds": 2978,
+          "endSeconds": 2995,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0053",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die FDP habe als Koalitionspartner mit die längsten Regierungszeiten auf Bundesebene gehabt.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die FDP war bis 2013 insgesamt 47 Jahre an Bundesregierungen beteiligt, länger als die Union (44 Jahre) und die SPD (27 Jahre).",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S058",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0060",
+          "startSeconds": 3983,
+          "endSeconds": 3996,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0054",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Deutschland sei wirtschaftlich gegen Ende der Amtszeit Schröders und zu Beginn der Amtszeit Merkels auf seinem Höhepunkt gewesen; danach sei es bergab gegangen.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Zum Ende der Regierung Schröder 2005 erreichte die Arbeitslosigkeit mit 4,86 Millionen (11,7 Prozent) ihren Höchststand seit der Wiedervereinigung. Danach sank sie bis 2019 auf 2,27 Millionen, die Zahl der Erwerbstätigen erreichte 2019 einen Rekord, und die Industrieproduktion stieg bis 2018. Ein wirtschaftlicher Höhepunkt um 2005/2006 mit anschließendem Abstieg lässt sich mit diesen Daten nicht belegen; der Gast nennt an anderer Stelle selbst 2018 als Wendepunkt.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S059",
+          "note": "Beleg und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S060",
+          "note": "Beleg und Grenzen siehe Begründung."
+        },
+        {
+          "sourceId": "S011",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0061",
+          "startSeconds": 4002,
+          "endSeconds": 4038,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "2005 hatte Deutschland mit 4,86 Millionen die meisten Arbeitslosen seit der Einheit; Beschäftigung und Produktion stiegen danach bis 2018/2019.",
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0055",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Auch Vietnamesen seien nach Deutschland geholt worden oder gekommen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Bundesrepublik nahm ab Ende der 1970er Jahre vietnamesische Boat People als Kontingentflüchtlinge auf, bis in die 1990er rund 45.800 Menschen. Die DDR warb nach einem Abkommen von 1980 rund 70.000 vietnamesische Vertragsarbeiter an.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S061",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0062",
+          "startSeconds": 5940,
+          "endSeconds": 5955,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0056",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Berliner Mauer sei am 9. November 1989 gegen 21 oder 21:30 Uhr gefallen; um 20 Uhr habe das noch niemand gewusst.",
+      "status": "Abgeschlossen",
+      "verdict": "Teilweise belegt",
+      "reason": "Günter Schabowski verkündete gegen 19 Uhr die neue Reiseregelung; Agenturen meldeten „DDR öffnet Grenzen“, die Tagesschau um 20 Uhr ebenso. An der Bornholmer Straße wurden später erste Menschen durchgelassen, gegen 23:30 Uhr öffnete der Übergang ganz, kurz nach Mitternacht alle Berliner Übergänge. Der schnelle, unerwartete Umbruch ist belegt, die Aussage, um 20 Uhr habe es noch niemand gewusst, nicht.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S062",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0063",
+          "startSeconds": 8009,
+          "endSeconds": 8027,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Die Öffnung kam überraschend am späten Abend, aber die Tagesschau meldete schon um 20 Uhr die Öffnung der Grenzen.",
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0057",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Viele Iraner, vor allem Exil-Iraner, lebten nicht streng nach dem Islam.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Nach der BAMF-Studie „Muslimisches Leben in Deutschland 2020“ gehören 44 Prozent der Menschen aus Iran in Deutschland keiner Religion an und nur 29 Prozent sind Muslime; im Vergleich zu anderen Herkunftsgruppen aus muslimisch geprägten Ländern sind sie wenig religiös.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S063",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0064",
+          "startSeconds": 2843,
+          "endSeconds": 2855,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "d5gOStU_gQ8-A0058",
+      "videoId": "d5gOStU_gQ8",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Der Kanal {ungeskriptet} habe knapp 1,4 Millionen Abonnenten.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Laut der Statistikseite kanalcharts.de hatte {ungeskriptet} by Ben im Dezember 2026 rund 1,4 Millionen Abonnenten. Die genannte Zuschauerzahl von zehn Millionen ist nicht näher bestimmt und hier nicht geprüft.",
+      "assessmentBasis": "[Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S064",
+          "note": "Beleg und Grenzen siehe Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "d5gOStU_gQ8-O0065",
+          "startSeconds": 8365,
+          "endSeconds": 8375,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-Spracherkennung; zwei nur im Podcast eingefügte Werbespots (je ca. 22 s) herausgerechnet. Zuordnung zur YouTube-Zeitachse nicht am Originalplayer kontrolliert.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Omid Mouazzen",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    }
+  ]
+}
