@@ -2,7 +2,7 @@
 
 Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erweiterter Teilbestand: 59 Prüfgegenstände an ausgewählten Gesprächsstellen. Neu geprüft sind Bundestagsbeschluss und Vergleichsrechnung zum Sondervermögen sowie eine Zahlenangabe zum täglichen Hilfsbedarf in Gaza. Keine lückenlose Erhebung; Zeitfenster stammen aus der Audiofassung.
 
-[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln.
+[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln. [Claude] Nachrecherche am 11. Dezember 2026: die 17 bis dahin offenen Aussagen wurden in einem zweiten dokumentierten Durchgang mit zusätzlichen Quellen geprüft und eingestuft; eine unsichere Textstelle wurde mit einer genaueren lokalen Spracherkennung der Herausgeberfassung kontrolliert. Kein Hör- oder Bildabgleich der YouTube-Fassung.
 
 ## Ro-IDk_Zrns-A0001
 
@@ -10,7 +10,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Das als „Where’s Daddy?“ bezeichnete Ortungswerkzeug des israelischen Militärs arbeitete mit künstlicher Intelligenz.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Teilweise belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -29,13 +29,13 @@ Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleich
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Offen nach Recherche: Die auf befragte Geheimdienstangehörige gestützte Originalrecherche nennt das Werkzeug und beschreibt eine automatisierte Ortungsfunktion. HRW bestätigte ausdrücklich den Einsatz eines Werkzeugs mit dieser Ortungsfunktion, konnte aber keine weiteren technischen Details verifizieren. Ob dieses Werkzeug selbst KI einsetzte, bleibt damit offen. Lavender ist ein getrenntes System.
+Die Originalrecherche von +972/Local Call beschreibt „Where’s Daddy?“ als automatisiertes Ortungssystem, mit dem Zielpersonen bis zu ihren Wohnhäusern verfolgt worden sein sollen; Human Rights Watch bestätigt den Einsatz eines Werkzeugs mit dieser Funktion, ohne weitere technische Details verifizieren zu können. Fachliche Zusammenfassungen (CSET, MIT AI Risk Repository) führen es als automatisiertes beziehungsweise KI-gestütztes System. Das israelische Militär bezeichnet solche Werkzeuge als Hilfsdatenbanken für menschliche Auswertung. Dass das System selbst künstliche Intelligenz einsetzte, ist damit plausibel beschrieben, aber nicht unabhängig belegt; Lavender ist ein eigenes System.
 
-Grundlage der Bewertung: [Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.
+Grundlage der Bewertung: [Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.
 
 Uebernahme: Erstprüfung ohne Altpunkte.
 
-Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
+Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt.
 
 ### Zugeordnete Quellen
 
@@ -51,9 +51,23 @@ Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
 - [Human Rights Watch: Fragen und Antworten zu digitalen Werkzeugen des israelischen Militärs](https://www.hrw.org/news/2024/09/10/questions-and-answers-israeli-militarys-use-of-digital-tools-in-gaza) · 10. September 2024; Frage 9: HRW bestätigte den Einsatz eines Werkzeugs mit der beschriebenen Ortungsfunktion, nicht weitere technische Einzelheiten.
   Quellenzugriff am 2026-11-28. Relevante Passagen der Untersuchung gelesen; HRW unterscheidet zwischen eigener Bestätigung der Funktion und nicht unabhängig bestätigten technischen Details. Einordnung und Beleggrenzen; keine zweite unabhängige Bestätigung für alle Details.
 
+- [CSET (Georgetown): Zusammenfassung der Berichte über Lavender und „Where’s Daddy?“](https://cset.georgetown.edu/newsletter/april-11-2024/) · 11.04.2024; nennt „Where’s Daddy?“ als weiteres automatisiertes System, mit dem Zielpersonen bis zu ihren Wohnhäusern verfolgt worden sein sollen; Grundlage sind sechs anonyme israelische Geheimdienstangehörige, keine unabhängige Bestätigung, das Militär widerspricht.
+  Quellenzugriff am 2026-12-11. [Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen. Automatisierte Ortungsfunktion und Beleggrenzen.
+
+- [MIT AI Risk Repository: Vorfallseintrag zu Lavender, The Gospel und „Where’s Daddy?“](https://airisk.mit.edu/ai-incidents/672-lavender-and-the-gospel-ai-systems-reportedly-used) · Beschreibt „Where’s Daddy?“ als Ortungssoftware beziehungsweise KI-System, das Echtzeitpositionen und das Betreten der Wohnhäuser erfasst haben soll; kein Hinweis auf das Abhören von Telefonen der Kinder; Militärangabe: Hilfsdatenbanken für menschliche Auswertung.
+  Quellenzugriff am 2026-12-11. [Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen. Einordnung als Ortungs- beziehungsweise KI-System, Militärposition.
+
 ### Offene Fragen und Unsicherheiten
 
-- Den eigenständigen Beleg für Art, Einsatz und technische Funktionsweise des genannten Werkzeugs von Berichten über Lavender trennen.
+- Technische Beschreibung des Werkzeugs aus einer zweiten, unabhängigen Primärquelle belegen.
+
+### Recherchedokumentation
+
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Mittel.
+
+- Durchgang 1 am 2026-11-29 (Kai): Originalrecherche und Menschenrechtsbericht zum genannten Werkzeug gelesen und von Lavender getrennt. Gepruefte Quellen: S001, S002, S003, S004. Ergebnis: Funktionsbeschreibung vorhanden, technische Details nicht unabhängig bestätigt.
+
+- Durchgang 2 am 2026-12-11 (Claude): Fachliche Zusammenfassungen der Recherche gesucht und auf die Beschreibung der Technik geprüft. Gepruefte Quellen: S099, S100. Ergebnis: Beide führen das Werkzeug als automatisiertes beziehungsweise KI-gestütztes Ortungssystem; Grundlage bleibt dieselbe Recherche mit anonymen Quellen.
 
 ## Ro-IDk_Zrns-A0002
 
@@ -61,7 +75,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Bei „Where’s Daddy?“ seien Handys von Kindern abgehört worden, um die Heimkehr der Väter festzustellen.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Nicht ausreichend belegbar** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -93,13 +107,13 @@ Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleich
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Offen nach Recherche: Die Originalrecherche und HRW beschreiben die Ortung von Zielpersonen beziehungsweise Mobilfunksignalen. Das belegt nicht, dass ausgerechnet Telefone von Kindern akustisch abgehört wurden. Die Quellenlücke allein widerlegt den behaupteten Vorgang nicht. In der Hauptpassage wiederholt Baé laut Audio-Textfassung ausdrücklich die Behauptung zum Abhören der Telefone der Kinder. Der zusätzliche Gesprächskontext löst die technische Quellenlücke nicht.
+Die Originalrecherche und Human Rights Watch beschreiben die Ortung von Zielpersonen und ihren Mobilfunksignalen sowie das Markieren von Wohnhäusern. Auch die ausgewerteten fachlichen Zusammenfassungen nennen Echtzeitortung und das Betreten der Wohnhäuser, nicht aber das Erfassen von Gesprächsinhalten und nicht die Telefone der Kinder. Nach zwei dokumentierten Durchgängen bleibt der geschilderte Ablauf ohne Beleg; die Quellenlücke widerlegt ihn nicht.
 
-Grundlage der Bewertung: [Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.
+Grundlage der Bewertung: [Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.
 
 Uebernahme: Erstprüfung ohne Altpunkte.
 
-Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
+Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt.
 
 ### Zugeordnete Quellen
 
@@ -115,9 +129,22 @@ Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
 - [Human Rights Watch: Fragen und Antworten zu digitalen Werkzeugen des israelischen Militärs](https://www.hrw.org/news/2024/09/10/questions-and-answers-israeli-militarys-use-of-digital-tools-in-gaza) · 10. September 2024; Frage 9: HRW bestätigte den Einsatz eines Werkzeugs mit der beschriebenen Ortungsfunktion, nicht weitere technische Einzelheiten.
   Quellenzugriff am 2026-11-28. Relevante Passagen der Untersuchung gelesen; HRW unterscheidet zwischen eigener Bestätigung der Funktion und nicht unabhängig bestätigten technischen Details. Ortung und Kontext; keine unabhängige Bestätigung des behaupteten Abhörens.
 
+- [MIT AI Risk Repository: Vorfallseintrag zu Lavender, The Gospel und „Where’s Daddy?“](https://airisk.mit.edu/ai-incidents/672-lavender-and-the-gospel-ai-systems-reportedly-used) · Beschreibt „Where’s Daddy?“ als Ortungssoftware beziehungsweise KI-System, das Echtzeitpositionen und das Betreten der Wohnhäuser erfasst haben soll; kein Hinweis auf das Abhören von Telefonen der Kinder; Militärangabe: Hilfsdatenbanken für menschliche Auswertung.
+  Quellenzugriff am 2026-12-11. [Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen. Beschreibt Echtzeitortung, kein Abhören von Kindertelefonen.
+
 ### Offene Fragen und Unsicherheiten
 
-- Konkreten Quellenbericht für die behauptete Erfassung von Gesprächsinhalten, die Bezugspersonen und den geschilderten Ablauf identifizieren.
+- Zeitnahen Primärbericht oder Zeugenaussage zum Erfassen von Gesprächsinhalten und zu den genannten Bezugspersonen suchen.
+
+### Recherchedokumentation
+
+Einordnung: Recherche ohne ausreichendes Ergebnis. Sicherheit der Einordnung: Mittel.
+
+Fehlende Information: Beleg dafür, dass Gesprächsinhalte erfasst und dafür gezielt Telefone von Kindern genutzt wurden.
+
+- Durchgang 1 am 2026-11-29 (Kai): Originalrecherche und Menschenrechtsbericht auf den geschilderten Ablauf geprüft. Gepruefte Quellen: S001, S002, S003, S004. Ergebnis: Nur Ortung beschrieben, kein Abhören von Gesprächen.
+
+- Durchgang 2 am 2026-12-11 (Claude): Fachliche Auswertungen der Recherche nach einer Beschreibung abgehörter Telefone von Angehörigen durchsucht. Gepruefte Quellen: S100. Ergebnis: Kein Treffer; die Auswertung nennt Echtzeitortung und ausdrücklich Grenzen der Technik, nicht das Abhören von Kindertelefonen.
 
 ## Ro-IDk_Zrns-A0003
 
@@ -125,7 +152,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** EU-Sanktionen gegen Israel seien allein am Widerstand Deutschlands gescheitert.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -157,13 +184,13 @@ Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleich
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Offen hinsichtlich der ausschließlichen Zuschreibung: Im Hauptgespräch nennt Baé drei verschiedene Vorgänge. Die Prüfung von Artikel 2 fand statt. Die Bundesregierung unterstützte den Vorstoß zur Aussetzung im April 2026 nicht, der Rat meldete fehlende Einstimmigkeit. Der EU-Kommissionsvorschlag zu Handelsbestimmungen nach Art. 207 Abs. 4 Unterabs. 1 AEUV hat kein deutsches Einzelveto. Das schließt eine politisch entscheidende deutsche Rolle nicht aus. Die personalisierten Sanktionen folgen einem anderen Verfahren; für die behauptete Alleinursache fehlen nach Vorgang getrennte Belege.
+Die deutsche Zurückhaltung ist dokumentiert: Die Bundesregierung unterstützte den Vorstoß zur Aussetzung des Assoziierungsabkommens im April 2026 nicht, und der Rat meldete fehlende Einstimmigkeit. Beim Außenministerrat in Luxemburg verweigerte neben Bundesaußenminister Wadephul aber auch der italienische Außenminister Tajani die Zustimmung, weitere Staaten gelten als skeptisch, und für Zölle auf Siedlungswaren fehlte die qualifizierte Mehrheit; die Einstimmigkeit bei Siedlersanktionen hatte zuvor Ungarn blockiert. Der Handelsvorschlag der Kommission folgt ohnehin einem Verfahren ohne deutsches Einzelveto. Die Zuschreibung allein an Deutschland trifft daher nicht zu.
 
-Grundlage der Bewertung: [Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.
+Grundlage der Bewertung: [Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.
 
 Uebernahme: Erstprüfung ohne Altpunkte.
 
-Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
+Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt.
 
 ### Zugeordnete Quellen
 
@@ -191,8 +218,19 @@ Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
 - [EU-Kommission: Antwort zu den Vorschlägen gegen Israel](https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-000951-ASW/E-10-2026-000951-ASW_en.pdf) · 8. Mai 2026, E-000951/2026.
   Quellenzugriff am 2026-11-28. Kommission unterscheidet Handelsaussetzung und gezielte Sanktionen; nicht genügend Unterstützung im Rat für Handelsvorschlag. EU-Kommission nennt fehlende Unterstützung; keine Aussage zur Alleinursache.
 
+- [Jüdische Allgemeine: Erneut keine Mehrheit für Strafmaßnahmen gegen Israel](https://www.juedische-allgemeine.de/politik/erneut-keine-mehrheit-fuer-strafmassnahmen-gegen-israel/) · Bericht vom 22. April 2026 zum Außenministerrat in Luxemburg: Deutschland (Wadephul) und Italien (Tajani) verweigerten die Zustimmung zur Aussetzung des Assoziierungsabkommens, weitere Staaten seien skeptisch; für Zölle auf Siedlungswaren fehlte die qualifizierte Mehrheit; Ungarn blockierte zuvor die Einstimmigkeit bei Siedlersanktionen.
+  Quellenzugriff am 2026-12-11. [Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen. Deutschland und Italien verweigerten die Zustimmung; Ungarn blockierte Siedlersanktionen.
+
 ### Offene Fragen und Unsicherheiten
 
-- Weitere dokumentierte Länderpositionen und konkrete Verfahrensstände je Maßnahme prüfen; formales Veto und politischen Einfluss unterscheiden.
+- Ratsunterlagen mit dokumentierten Positionen aller Mitgliedstaaten zum jeweiligen Rechtsakt auswerten.
+
+### Recherchedokumentation
+
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Mittel.
+
+- Durchgang 1 am 2026-11-29 (Kai): Verfahrensstände und deutsche Positionen zu den drei im Gespräch genannten Vorgängen geprüft. Gepruefte Quellen: S001, S002, S010, S022, S025, S024, S026, S027. Ergebnis: Deutsche Nichtunterstützung dokumentiert, Alleinursache nicht belegt.
+
+- Durchgang 2 am 2026-12-11 (Claude): Nach namentlich dokumentierten Positionen weiterer Mitgliedstaaten zum Rat im April 2026 gesucht. Gepruefte Quellen: S101. Ergebnis: Italien verweigerte die Zustimmung ebenfalls, weitere Staaten sind skeptisch; die Exklusivität der Aussage ist damit widerlegt.
 
 [Uebersicht und Statistik](../README.md) · [Migrationsvergleich](../migration.md)

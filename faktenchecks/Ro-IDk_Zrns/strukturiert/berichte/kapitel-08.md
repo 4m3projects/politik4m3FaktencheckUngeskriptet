@@ -2,7 +2,7 @@
 
 Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erweiterter Teilbestand: 59 Prüfgegenstände an ausgewählten Gesprächsstellen. Neu geprüft sind Bundestagsbeschluss und Vergleichsrechnung zum Sondervermögen sowie eine Zahlenangabe zum täglichen Hilfsbedarf in Gaza. Keine lückenlose Erhebung; Zeitfenster stammen aus der Audiofassung.
 
-[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln.
+[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln. [Claude] Nachrecherche am 11. Dezember 2026: die 17 bis dahin offenen Aussagen wurden in einem zweiten dokumentierten Durchgang mit zusätzlichen Quellen geprüft und eingestuft; eine unsichere Textstelle wurde mit einer genaueren lokalen Spracherkennung der Herausgeberfassung kontrolliert. Kein Hör- oder Bildabgleich der YouTube-Fassung.
 
 ## Ro-IDk_Zrns-A0018
 
@@ -115,7 +115,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Deutschland habe die vorgeschlagenen EU-Sanktionen gegen Ben-Gvir und Smotrich blockiert.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -134,13 +134,13 @@ Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleich
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Im September 2025 erklärte die Bundesregierung, sie habe sich den Sanktionsforderungen gegen die beiden Minister bis dahin nicht angeschlossen. Im Juni 2026 sagte Kaja Kallas zu Ben-Gvir, es fehle an Einstimmigkeit, ohne Deutschland zu nennen. Im August bestritt die Bundesregierung in diesem Zusammenhang, Deutschland habe die Sanktionen verhindert. Am 7. Oktober teilte sie auf eine Frage zu beiden Ministern mit, eine Abstimmung über einen konkreten Rechtsakt stehe aktuell nicht auf der Tagesordnung. Die frühere deutsche Nichtunterstützung ist dokumentiert; ob eine deutsche Position den späteren Beschluss entscheidend verhinderte, geht aus diesen Quellen nicht hervor. Nationale Einreiseverbote und der getrennte EU-Handelsvorschlag beantworten diese Frage nicht.
+Belegt ist, dass die Bundesregierung sich den Sanktionsforderungen gegen Ben-Gvir und Smotrich im September 2025 nicht angeschlossen hatte und dass im Juni 2026 die EU-Außenbeauftragte fehlende Einstimmigkeit nannte, ohne Deutschland zu nennen; im August 2026 bestritt die Bundesregierung, die Sanktionen verhindert zu haben, und im Oktober teilte sie mit, eine Abstimmung über einen konkreten Rechtsakt stehe nicht auf der Tagesordnung. Für Siedlersanktionen ist dokumentiert, dass die nötige Einstimmigkeit an der ungarischen Regierung scheiterte. Dass eine deutsche Position den Beschluss gegen die beiden Minister entscheidend verhinderte, geht aus den Quellen nicht hervor; die Aussage stellt eine nicht belegte Alleinverantwortung als Tatsache dar.
 
-Grundlage der Bewertung: [Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.
+Grundlage der Bewertung: [Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.
 
 Uebernahme: Erstprüfung ohne Altpunkte.
 
-Bewertungsuebergang: [Kai] 29.11.2026: Öffentliche deutsche Position und Ratsverfahren nachrecherchiert; kein neues Urteil.
+Bewertungsuebergang: [Kai] 29.11.2026: Öffentliche deutsche Position und Ratsverfahren nachrecherchiert; kein neues Urteil. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt.
 
 ### Zugeordnete Quellen
 
@@ -174,9 +174,20 @@ Bewertungsuebergang: [Kai] 29.11.2026: Öffentliche deutsche Position und Ratsve
 - [Rat der Europäischen Union: Annahme und Überprüfung von Sanktionen](https://www.consilium.europa.eu/en/policies/sanctions-adoption-review-procedure/) · Verfahren für restriktive Maßnahmen im Rahmen der Gemeinsamen Außen- und Sicherheitspolitik.
   Quellenzugriff am 2026-11-29. Offizielle Darstellung zur einstimmigen Beschlussfassung gelesen. Verfahrensmaßstab für EU-Sanktionen, nicht für den separaten Handelsvorschlag.
 
+- [Jüdische Allgemeine: Erneut keine Mehrheit für Strafmaßnahmen gegen Israel](https://www.juedische-allgemeine.de/politik/erneut-keine-mehrheit-fuer-strafmassnahmen-gegen-israel/) · Bericht vom 22. April 2026 zum Außenministerrat in Luxemburg: Deutschland (Wadephul) und Italien (Tajani) verweigerten die Zustimmung zur Aussetzung des Assoziierungsabkommens, weitere Staaten seien skeptisch; für Zölle auf Siedlungswaren fehlte die qualifizierte Mehrheit; Ungarn blockierte zuvor die Einstimmigkeit bei Siedlersanktionen.
+  Quellenzugriff am 2026-12-11. [Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen. Blockade der Einstimmigkeit bei Siedlersanktionen durch Ungarn; deutsche und italienische Zurückhaltung beim Assoziierungsabkommen.
+
 ### Offene Fragen und Unsicherheiten
 
-- Für welche konkrete Initiative und welchen Zeitpunkt war die deutsche Position nachweislich entscheidend? Öffentlich belegte Positionen anderer Mitgliedstaaten oder Ratsunterlagen zum konkreten Rechtsakt fehlen weiterhin.
+- Ratsunterlagen oder dokumentierte Positionen aller Mitgliedstaaten zu einem konkreten Rechtsakt gegen die beiden Minister auswerten.
+
+### Recherchedokumentation
+
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Mittel.
+
+- Durchgang 1 am 2026-11-29 (Kai): Deutsche Stellungnahmen, EU-Erklärungen und Sanktionsverfahren geprüft. Gepruefte Quellen: S001, S002, S027, S028, S029, S065, S066, S067, S068, S069. Ergebnis: Nichtunterstützung dokumentiert, entscheidende Blockade nicht belegt.
+
+- Durchgang 2 am 2026-12-11 (Claude): Nach Berichten gesucht, die die blockierenden Staaten bei israelbezogenen EU-Sanktionen namentlich nennen. Gepruefte Quellen: S101. Ergebnis: Für Siedlersanktionen wird Ungarn als Blockierer genannt, beim Assoziierungsabkommen Deutschland und Italien; eine deutsche Alleinblockade gegen die beiden Minister ist nicht belegt.
 
 ## Ro-IDk_Zrns-A0021
 
@@ -284,9 +295,9 @@ Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen ste
 
 Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
-**Eigene Beschreibung:** Die 80-Prozent-Angabe zu deutschen Umfragen über die Einschätzung des Kriegs in Gaza (genauer Wortlaut und Umfrage offen).
+**Eigene Beschreibung:** Laut Umfragen wüssten über 80 Prozent der Menschen in Deutschland, dass in Gaza ein Genozid stattfinde.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -305,13 +316,13 @@ Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleich
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-An dieser Stelle fallen im Zusammenhang mit Umfragen in Deutschland mehr als 80 Prozent. Die tatsächlich gemeinte Erhebung ist nicht genannt; ein Wort in der automatischen Mitschrift ist unsicher. YouGov ermittelte im September 2025 bei deutschen Wahlberechtigten 62 Prozent, die das Vorgehen als Völkermord bezeichnen würden. In der Forsa-Umfrage für Plan International hielten 57 Prozent den Vorwurf für gerechtfertigt und 80 Prozent wollten einen Lieferstopp. Die 82 Prozent bei YouGov gelten für eine britische Teilgruppe. Die Werte beantworten unterschiedliche Fragen und besagen nichts über die rechtliche Beurteilung des Kriegs. Ein konkreter Zahlenfehler im Interview wird noch nicht gewertet.
+Der Wortlaut ließ sich am 11. Dezember 2026 mit einer zweiten, genaueren lokalen Spracherkennung der Herausgeberfassung klären: Baé spricht von Umfragen, nach denen über 80 Prozent der Menschen wüssten, dass es in Gaza ein Genozid sei. YouGov ermittelte im September 2025 bei deutschen Wahlberechtigten 62 Prozent, die das Vorgehen als Völkermord bezeichnen würden; in der Forsa-Umfrage für Plan International hielten 57 Prozent den Vorwurf für gerechtfertigt, und 80 Prozent forderten einen Stopp der Waffenlieferungen. Ein Umfragewert von über 80 Prozent für die Einschätzung als Völkermord ist nicht belegt; die genannte Zahl überträgt einen Wert zu einer anderen Frage. Dass eine Mehrheit den Vorwurf teilt, ist dagegen belegt. Über die rechtliche Beurteilung sagen Umfragen nichts.
 
-Grundlage der Bewertung: [Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.
+Grundlage der Bewertung: [Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.
 
 Uebernahme: Erstprüfung ohne Altpunkte.
 
-Bewertungsuebergang: [Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen.
+Bewertungsuebergang: [Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt.
 
 ### Zugeordnete Quellen
 
@@ -329,6 +340,14 @@ Bewertungsuebergang: [Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenomme
 
 ### Offene Fragen und Unsicherheiten
 
-- Den genauen Wortlaut in der Videospur kontrollieren und die gemeinte Umfrage mit Frageformulierung, Grundgesamtheit und Erhebungsdatum identifizieren.
+- Falls eine andere Erhebung gemeint ist, deren Frageformulierung, Grundgesamtheit und Feldzeit identifizieren.
+
+### Recherchedokumentation
+
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Mittel.
+
+- Durchgang 1 am 2026-11-29 (Kai): Umfragen zu Einschätzungen in Deutschland gesucht und mit der unsicheren Textfundstelle verglichen. Gepruefte Quellen: S001, S002, S074, S075. Ergebnis: Werte von 57, 62 und 80 Prozent zu verschiedenen Fragen; gemeinte Erhebung und Wortlaut unklar.
+
+- Durchgang 2 am 2026-12-11 (Claude): Wortlaut der Passage mit einer zweiten, genaueren lokalen Spracherkennung der Herausgeberfassung kontrolliert und mit den gefundenen Umfragewerten abgeglichen. Gepruefte Quellen: S002, S074, S075. Ergebnis: Der Wortlaut nennt über 80 Prozent für die Einschätzung als Genozid; dieser Wert gehört in den Umfragen zur Forderung nach einem Lieferstopp, der Völkermordvorwurf liegt bei 57 bis 62 Prozent.
 
 [Uebersicht und Statistik](../README.md) · [Migrationsvergleich](../migration.md)

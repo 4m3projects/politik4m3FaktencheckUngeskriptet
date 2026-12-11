@@ -1,0 +1,464 @@
+{
+  "schemaVersion": 1,
+  "videoId": "d5gOStU_gQ8",
+  "basis": "[Claude] Ausschließlich aus den 58 erfassten Originalstellen; keine Ableitung aus Titel oder Thumbnail.",
+  "topics": [
+    {
+      "topic": "migration",
+      "relevance": "Behandelt",
+      "basis": "In den erfassten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    },
+    {
+      "topic": "recht",
+      "relevance": "Behandelt",
+      "basis": "In den erfassten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    },
+    {
+      "topic": "demokratie",
+      "relevance": "Behandelt",
+      "basis": "In den erfassten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    },
+    {
+      "topic": "wirtschaft",
+      "relevance": "Behandelt",
+      "basis": "In den erfassten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    },
+    {
+      "topic": "geschichte",
+      "relevance": "Behandelt",
+      "basis": "In den erfassten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    },
+    {
+      "topic": "umwelt",
+      "relevance": "Erwähnt",
+      "basis": "In den erfassten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    },
+    {
+      "topic": "klima",
+      "relevance": "Erwähnt",
+      "basis": "In den erfassten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    },
+    {
+      "topic": "asyl",
+      "relevance": "Behandelt",
+      "basis": "In den erfassten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    },
+    {
+      "topic": "staatsfinanzen",
+      "relevance": "Behandelt",
+      "basis": "In den erfassten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    },
+    {
+      "topic": "geld/inflation",
+      "relevance": "Erwähnt",
+      "basis": "In den erfassten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    },
+    {
+      "topic": "corona",
+      "relevance": "Erwähnt",
+      "basis": "In den erfassten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    },
+    {
+      "topic": "energie",
+      "relevance": "Erwähnt",
+      "basis": "In den erfassten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    },
+    {
+      "topic": "ukraine",
+      "relevance": "Erwähnt",
+      "basis": "In den erfassten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    },
+    {
+      "topic": "geheimdienste",
+      "relevance": "Erwähnt",
+      "basis": "In den erfassten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    },
+    {
+      "topic": "religion",
+      "relevance": "Behandelt",
+      "basis": "In den erfassten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    }
+  ],
+  "claims": [
+    {
+      "claimId": "d5gOStU_gQ8-A0001",
+      "topics": [
+        "migration",
+        "recht"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0002",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0003",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0004",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0005",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0006",
+      "topics": [
+        "wirtschaft",
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0007",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0008",
+      "topics": [
+        "umwelt"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0009",
+      "topics": [
+        "wirtschaft",
+        "klima"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0010",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0011",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0012",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0013",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0014",
+      "topics": [
+        "migration",
+        "asyl"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0015",
+      "topics": [
+        "migration",
+        "asyl"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0016",
+      "topics": [
+        "recht"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0017",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0018",
+      "topics": [
+        "staatsfinanzen",
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0020",
+      "topics": [
+        "demokratie",
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0021",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0022",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0023",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0024",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0025",
+      "topics": [
+        "migration",
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0026",
+      "topics": [
+        "asyl",
+        "recht"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0027",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0028",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0029",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0030",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0031",
+      "topics": [
+        "staatsfinanzen"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0032",
+      "topics": [
+        "geld/inflation",
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0033",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0034",
+      "topics": [
+        "staatsfinanzen",
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0035",
+      "topics": [
+        "corona",
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0036",
+      "topics": [
+        "energie",
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0037",
+      "topics": [
+        "ukraine",
+        "staatsfinanzen"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0038",
+      "topics": [
+        "geschichte",
+        "geheimdienste"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0039",
+      "topics": [
+        "geheimdienste",
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0040",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0041",
+      "topics": [
+        "religion",
+        "migration"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0042",
+      "topics": [
+        "migration"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0043",
+      "topics": [
+        "recht"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0044",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0045",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0046",
+      "topics": [
+        "geschichte",
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0047",
+      "topics": [
+        "umwelt"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0048",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0049",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0050",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0051",
+      "topics": [
+        "religion"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0052",
+      "topics": [
+        "migration",
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0053",
+      "topics": [
+        "demokratie",
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0054",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0055",
+      "topics": [
+        "migration",
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0056",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "d5gOStU_gQ8-A0057",
+      "topics": [
+        "religion",
+        "migration"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-11",
+      "agent": "Claude",
+      "change": "Erste inhaltliche Zuordnung der strukturierten Prüfung."
+    }
+  ]
+}

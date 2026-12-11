@@ -15,47 +15,47 @@
   "referenceOccurrences": 2,
   "unresolvedRoleOccurrences": 0,
   "statusCounts": {
-    "Offen": 16,
+    "Offen": 0,
     "In Bearbeitung": 0,
     "Nicht überprüfbar": 0,
-    "Abgeschlossen": 42
+    "Abgeschlossen": 58
   },
   "kindCounts": {
     "Tatsachenbehauptung": 58,
     "Meinung": 0,
     "Prognose": 0
   },
-  "completedFacts": 42,
-  "openFacts": 16,
+  "completedFacts": 58,
+  "openFacts": 0,
   "inProgressFacts": 0,
   "unverifiableFacts": 0,
-  "percentageDenominator": 42,
+  "percentageDenominator": 58,
   "percentageDenominatorDefinition": "Einmalig gezaehlte abgeschlossene Tatsachenbehauptungen mit mindestens einem eigenen Behauptungs-, Zustimmungs- oder Selbstkorrekturvorkommen (Bezug bestaetigt oder plausibel). Sprecheridentitaet unabhaengig davon; Unsicherheit separat ausgewiesen. Meinungen, Prognosen, offene/laufende, nicht ueberpruefbare und nur erwaehnte Aussagen ausgeschlossen; abgeschlossen nicht ausreichend belegbar eingeschlossen.",
   "categories": [
     {
       "category": "Belegt",
       "completedCount": 23,
-      "completedFactPercent": 54.8
+      "completedFactPercent": 39.7
     },
     {
       "category": "Teilweise belegt",
-      "completedCount": 0,
-      "completedFactPercent": 0.0
+      "completedCount": 6,
+      "completedFactPercent": 10.3
     },
     {
       "category": "Irreführend / Kontext fehlt",
-      "completedCount": 9,
-      "completedFactPercent": 21.4
+      "completedCount": 15,
+      "completedFactPercent": 25.9
     },
     {
       "category": "Widerlegt",
-      "completedCount": 10,
-      "completedFactPercent": 23.8
+      "completedCount": 11,
+      "completedFactPercent": 19.0
     },
     {
       "category": "Nicht ausreichend belegbar",
-      "completedCount": 0,
-      "completedFactPercent": 0.0
+      "completedCount": 3,
+      "completedFactPercent": 5.2
     },
     {
       "category": "Meinung / Prognose",

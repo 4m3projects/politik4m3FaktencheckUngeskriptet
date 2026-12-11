@@ -2,7 +2,7 @@
 
 Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erweiterter Teilbestand: 59 Prüfgegenstände an ausgewählten Gesprächsstellen. Neu geprüft sind Bundestagsbeschluss und Vergleichsrechnung zum Sondervermögen sowie eine Zahlenangabe zum täglichen Hilfsbedarf in Gaza. Keine lückenlose Erhebung; Zeitfenster stammen aus der Audiofassung.
 
-[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln.
+[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln. [Claude] Nachrecherche am 11. Dezember 2026: die 17 bis dahin offenen Aussagen wurden in einem zweiten dokumentierten Durchgang mit zusätzlichen Quellen geprüft und eingestuft; eine unsichere Textstelle wurde mit einer genaueren lokalen Spracherkennung der Herausgeberfassung kontrolliert. Kein Hör- oder Bildabgleich der YouTube-Fassung.
 
 ## Ro-IDk_Zrns-A0011
 
@@ -61,7 +61,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Die israelische Regierung habe am 7. oder 8. Oktober 2023 bereits eindeutig öffentlich einen Genozidvorsatz erklärt.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -80,13 +80,13 @@ Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleich
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Die Kommission wertet öffentliche Aussagen als direkte Hinweise auf Vorsatz und stützt ihre Gesamtfolgerung zusätzlich auf Verhaltensmuster. Sie dokumentiert scharfe Aussagen Netanjahus am 7. Oktober; die anschließend im Gespräch angeführten Aussagen über eine vollständige Abriegelung und die Aussage Herzogs fallen auf den 9. bzw. 13. Oktober. Das stützt die Analyse der Kommission, beantwortet aber die zugespitzte Aussage zur eindeutig erklärten Absicht gerade am 7./8. Oktober nicht abschließend.
+Die UN-Untersuchungskommission wertet öffentliche Äußerungen israelischer Stellen als direkten Hinweis auf Völkermordabsicht und nennt Herzog, Netanjahu und Gallant; Daten einzelner Äußerungen nennt ihre Mitteilung nicht. Die im Gespräch angeführten Aussagen über die vollständige Abriegelung und die Äußerung Herzogs fallen auf den 9. beziehungsweise 13. Oktober 2023. Für den 7. oder 8. Oktober ist eine eindeutige öffentliche Erklärung eines Genozidvorsatzes nicht belegt; zudem ist die rechtliche Bewertung der Absicht umstritten und vor dem Internationalen Gerichtshof nicht entschieden.
 
-Grundlage der Bewertung: [Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.
+Grundlage der Bewertung: [Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.
 
 Uebernahme: Erstprüfung ohne Altpunkte.
 
-Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
+Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt.
 
 ### Zugeordnete Quellen
 
@@ -99,9 +99,20 @@ Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
 - [UN-Untersuchungskommission: Rechtliche Analyse zum Genozidvorwurf in Gaza](https://www.un.org/unispal/wp-content/uploads/2025/09/a-hrc-60-crp-3.pdf) · A/HRC/60/CRP.3, September 2025, insbesondere Abs. 168–170, 226–230 und 252–255.
   Quellenzugriff am 2026-11-28. Feststellungen, Evidenzmaßstab und Datierung der von der Kommission ausgewerteten Äußerungen gelesen. Datierungen, zugrunde liegende Aussagen und kumulative Begründung.
 
+- [Vereinte Nationen: Mitteilung zum Bericht der Untersuchungskommission vom 16. September 2025](https://www.un.org/unispal/document/israel-has-committed-genocide-in-the-gaza-strip-un-commission-finds-16sep25/) · Die Kommission wertet Äußerungen israelischer Stellen als direkten Hinweis auf Völkermordabsicht und nennt Herzog, Netanjahu und Gallant; die Mitteilung nennt dazu keine Daten einzelner Äußerungen. Berichtszeitraum 7. Oktober 2023 bis 31. Juli 2025.
+  Quellenzugriff am 2026-12-11. [Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen. Benannte Personen und Berichtszeitraum, keine Datierung einzelner Äußerungen.
+
 ### Offene Fragen und Unsicherheiten
 
-- Welche Äußerung vom 7. oder 8. Oktober meint der Gast konkret, und was belegt sie im vollständigen Kontext?
+- Welche Äußerung vom 7. oder 8. Oktober 2023 ist konkret gemeint, und wie lautet sie im vollständigen Kontext?
+
+### Recherchedokumentation
+
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Mittel.
+
+- Durchgang 1 am 2026-11-29 (Kai): Rechtliche Analyse der Kommission auf datierte Äußerungen geprüft. Gepruefte Quellen: S001, S002, S013. Ergebnis: Scharfe Äußerungen dokumentiert, die im Gespräch genannten fallen auf den 9. und 13. Oktober.
+
+- Durchgang 2 am 2026-12-11 (Claude): Mitteilung der Vereinten Nationen zum Kommissionsbericht nach datierten Äußerungen vom 7. und 8. Oktober durchsucht. Gepruefte Quellen: S104. Ergebnis: Die Mitteilung nennt Personen, aber keine Daten; eine Erklärung am 7. oder 8. Oktober ist damit nicht belegt.
 
 ## Ro-IDk_Zrns-A0013
 
@@ -109,7 +120,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Daniel Hagari habe im Oktober 2023 erklärt, es gehe um Zerstörung statt Präzision.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Teilweise belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -128,13 +139,13 @@ Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleich
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Die institutionelle Klarstellung bestreitet die verbreitete Lesart und nennt einen längeren Kontext. Das separate veröffentlichte Briefing spricht von Schadenswirkung gegen bezeichnete Ziele. Beide Quellen stammen vom israelischen Militär. Ohne unabhängigen Abgleich des vollständigen mündlichen Wortlauts ist eine exakte Wiedergabe weder bestätigt noch widerlegt.
+Mehrere Medien geben nach einem Haaretz-Bericht aus dem Briefing vom 9./10. Oktober 2023 die Hagari zugeschriebene Aussage wieder, der Schwerpunkt liege auf Schaden und nicht auf Genauigkeit. Das israelische Militär erklärte später ausdrücklich, Hagari habe diesen Satz weder auf Hebräisch noch auf Englisch gesagt; es sei um maximalen Schaden am militärischen Apparat der Hamas gegangen, nicht um Gaza insgesamt. Die Äußerung ist damit als Zitat gut dokumentiert, ihr Wortlaut und ihre Deutung bleiben bestritten.
 
-Grundlage der Bewertung: [Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.
+Grundlage der Bewertung: [Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.
 
 Uebernahme: Erstprüfung ohne Altpunkte.
 
-Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
+Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt.
 
 ### Zugeordnete Quellen
 
@@ -150,9 +161,20 @@ Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
 - [Israelische Streitkräfte: eigenes Briefing von Daniel Hagari](https://www.idf.il/en/mini-sites/israel-at-war/briefings-by-idf-spokesperson-bg-effie-defrin/october-press-briefings/press-briefing-by-idf-spokesperson-rear-admiral-daniel-hagari-october-10th-morning/) · 10. Oktober 2023, morgens, englischsprachige Veröffentlichung.
   Quellenzugriff am 2026-11-28. Veröffentlichte Darstellung zu anvisierten Zielen und großer Schadenswirkung; kein vollständiger hebräischer Mitschnitt der Pressefragen. Eigene veröffentlichte Fassung; kein vollständiger Mitschnitt der Pressefragen.
 
+- [Common Dreams: Israeli Army Official Admits Gaza Bombing Campaign Is Focused on „Damage and Not on Accuracy“](https://www.commondreams.org/news/israel-gaza-bombing) · 10.10.2023; gibt nach Haaretz die Hagari zugeschriebene Äußerung aus dem Briefing vom 9./10. Oktober 2023 wieder.
+  Quellenzugriff am 2026-12-11. [Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen. Wiedergabe des Zitats mit Datum und Kontext.
+
 ### Offene Fragen und Unsicherheiten
 
-- Vollständiges hebräisches Briefing oder zeitnahe wörtliche Dokumentation einschließlich Frage und Antwort abgleichen.
+- Originalaufnahme oder Protokoll des Briefings vom 9. Oktober 2023 beschaffen und den Wortlaut prüfen.
+
+### Recherchedokumentation
+
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Mittel.
+
+- Durchgang 1 am 2026-11-29 (Kai): Militärische Stellungnahmen und das eigene Briefing geprüft. Gepruefte Quellen: S001, S002, S015, S016. Ergebnis: Militär widerspricht dem Zitat; eigenes Briefing bestätigt es nicht.
+
+- Durchgang 2 am 2026-12-11 (Claude): Zeitgenössische Berichterstattung zum Zitat mit Datum und Quelle gesucht. Gepruefte Quellen: S105. Ergebnis: Zitat am 10. Oktober 2023 nach Haaretz mehrfach wiedergegeben; Widerspruch des Militärs bleibt bestehen.
 
 ## Ro-IDk_Zrns-A0014
 
@@ -409,7 +431,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Hamas habe in den ersten Tagen nach dem 7. Oktober angeboten, alle von ihr gehaltenen zivilen Geiseln freizulassen, wenn Israel nicht in den Gazastreifen einmarschiert.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Nicht ausreichend belegbar** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -428,13 +450,13 @@ Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleich
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Rubinstein berichtet das rückblickend, ohne seine Informationsquelle oder einen Verhandlungsbeleg offenzulegen. Die englische Fassung ist dieselbe Quelle. Katars Bekanntmachung dokumentiert eine andere Vereinbarung im November. Ob der konkrete frühe Vorschlag so übermittelt wurde, bleibt damit offen.
+Haim Rubinstein berichtet den frühen Vorschlag rückblickend, ohne seine Informationsquelle oder einen Verhandlungsbeleg offenzulegen; die englische Fassung ist dieselbe Quelle. Zeitgenössisch dokumentiert ist für Ende Oktober 2023 ein öffentlich erklärtes Austauschangebot der Hamas „alle gegen alle“ sowie die im November vermittelte Vereinbarung über eine Feuerpause und Freilassungen, nicht aber das geschilderte frühe Angebot zum Verzicht auf die Bodenoffensive. Nach zwei dokumentierten Durchgängen bleibt der konkrete Vorschlag ohne belastbaren Beleg.
 
-Grundlage der Bewertung: [Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.
+Grundlage der Bewertung: [Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.
 
 Uebernahme: Erstprüfung ohne Altpunkte.
 
-Bewertungsuebergang: [Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen.
+Bewertungsuebergang: [Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt.
 
 ### Zugeordnete Quellen
 
@@ -450,9 +472,22 @@ Bewertungsuebergang: [Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenomme
 - [Katar: Bekanntgabe der Feuerpause und Geiselfreilassungen im November 2023](https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/1445/05/09/official-spokesperson-for-ministry-of-foreign-affairs-humanitarian-pause-in-gaza-starts-on-friday-morning) · Offizieller Bericht über die im November vereinbarte Feuerpause.
   Quellenzugriff am 2026-11-29. Zeitgenössische Mitteilung des Vermittlers; sie betrifft eine andere Vereinbarung als den behaupteten Oktobervorschlag. Davon getrennte, später bestätigte Vereinbarung.
 
+- [Übersichtsartikel zu den Waffenruhe-Verhandlungen im Gaza-Krieg 2023](https://en.wikipedia.org/wiki/2023_Gaza_war_ceasefire) · Sammelt die berichteten Angebote; dokumentiert für Ende Oktober 2023 einen von Hamas öffentlich erklärten Austausch „alle gegen alle“ (CNN 29.10.2023, Ynetnews 28.10.2023), nicht das im Gespräch geschilderte frühe Angebot zur Freilassung aller zivilen Geiseln gegen einen Verzicht auf die Bodenoffensive. Übersichtsdarstellung, kein Primärbeleg.
+  Quellenzugriff am 2026-12-11. [Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen. Übersicht der berichteten Angebote; dokumentiert für Ende Oktober ein anderes Austauschangebot.
+
 ### Offene Fragen und Unsicherheiten
 
-- Gibt es eine zeitgenössische Dokumentation des konkreten Vorschlags oder eine Bestätigung aus dem Vermittlerkreis?
+- Zeitgenössische Dokumentation oder eine Bestätigung aus dem Vermittlerkreis zu genau diesem Vorschlag suchen.
+
+### Recherchedokumentation
+
+Einordnung: Recherche ohne ausreichendes Ergebnis. Sicherheit der Einordnung: Mittel.
+
+Fehlende Information: Zeitgenössischer Beleg oder Bestätigung aus dem Vermittlerkreis für das behauptete frühe Angebot.
+
+- Durchgang 1 am 2026-11-29 (Kai): Interview und Vermittlerbekanntmachung geprüft. Gepruefte Quellen: S001, S002, S088, S089. Ergebnis: Nur rückblickende Darstellung; andere Vereinbarung im November dokumentiert.
+
+- Durchgang 2 am 2026-12-11 (Claude): Zusammenstellung der berichteten Verhandlungsangebote aus Oktober 2023 auf den geschilderten Vorschlag geprüft. Gepruefte Quellen: S111. Ergebnis: Dokumentiert ist für Ende Oktober ein Angebot „alle gegen alle“; der geschilderte frühe Vorschlag ist dort nicht belegt.
 
 ## Ro-IDk_Zrns-A0055
 
@@ -460,7 +495,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Die israelische Regierung habe den berichteten frühen Vorschlag abgelehnt.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Nicht ausreichend belegbar** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -479,13 +514,13 @@ Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleich
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Rubinstein behauptet auch die Ablehnung, legt dafür aber in diesem Interview keine Unterlagen oder unabhängige Bestätigung vor. Weder die Existenz des konkreten Angebots noch eine Entscheidung darüber ist durch die Veröffentlichung dieses Berichts allein nachgewiesen.
+Rubinstein behauptet auch die Ablehnung, legt dafür aber keine Unterlagen oder unabhängige Bestätigung vor. Da schon das behauptete Angebot in den zeitgenössischen Zusammenstellungen der Verhandlungsangebote nicht auftaucht, ist eine Entscheidung darüber mit den vorliegenden Quellen nicht nachweisbar. Nach zwei dokumentierten Durchgängen bleibt die Aussage ohne belastbaren Beleg.
 
-Grundlage der Bewertung: [Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.
+Grundlage der Bewertung: [Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.
 
 Uebernahme: Erstprüfung ohne Altpunkte.
 
-Bewertungsuebergang: [Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen.
+Bewertungsuebergang: [Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt.
 
 ### Zugeordnete Quellen
 
@@ -498,9 +533,22 @@ Bewertungsuebergang: [Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenomme
 - [Times of Israel: Englische Fassung des Rubinstein-Interviews](https://www.timesofisrael.com/no-doubt-netanyahu-preventing-hostage-deal-charges-ex-spokesman-of-families-forum/) · Englischsprachige Fassung vom 26. April 2024; keine zweite unabhängige Quelle.
   Quellenzugriff am 2026-11-29. Passage zum Zeitpunkt, zur Bedingung, zur Gruppe der Geiseln und zum berichteten Umgang Israels gelesen. Aussage über die angebliche Ablehnung; kein Entscheidungsprotokoll.
 
+- [Übersichtsartikel zu den Waffenruhe-Verhandlungen im Gaza-Krieg 2023](https://en.wikipedia.org/wiki/2023_Gaza_war_ceasefire) · Sammelt die berichteten Angebote; dokumentiert für Ende Oktober 2023 einen von Hamas öffentlich erklärten Austausch „alle gegen alle“ (CNN 29.10.2023, Ynetnews 28.10.2023), nicht das im Gespräch geschilderte frühe Angebot zur Freilassung aller zivilen Geiseln gegen einen Verzicht auf die Bodenoffensive. Übersichtsdarstellung, kein Primärbeleg.
+  Quellenzugriff am 2026-12-11. [Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen. Keine Dokumentation des Vorschlags und damit auch keiner Entscheidung darüber.
+
 ### Offene Fragen und Unsicherheiten
 
-- Lässt sich eine Entscheidung zu genau diesem Vorschlag unabhängig belegen?
+- Entscheidung zu genau diesem Vorschlag unabhängig belegen, etwa durch Protokolle, Vermittlerangaben oder weitere Beteiligte.
+
+### Recherchedokumentation
+
+Einordnung: Recherche ohne ausreichendes Ergebnis. Sicherheit der Einordnung: Mittel.
+
+Fehlende Information: Unabhängiger Beleg für eine Entscheidung der israelischen Regierung über genau diesen Vorschlag.
+
+- Durchgang 1 am 2026-11-29 (Kai): Interviewveröffentlichung auf Belege für eine Entscheidung geprüft. Gepruefte Quellen: S001, S002, S088. Ergebnis: Keine Unterlagen und keine unabhängige Bestätigung.
+
+- Durchgang 2 am 2026-12-11 (Claude): Zeitgenössische Zusammenstellung der Verhandlungsangebote auf eine Entscheidung zu diesem Vorschlag geprüft. Gepruefte Quellen: S111. Ergebnis: Weder Angebot noch Entscheidung dokumentiert.
 
 ## Ro-IDk_Zrns-A0056
 

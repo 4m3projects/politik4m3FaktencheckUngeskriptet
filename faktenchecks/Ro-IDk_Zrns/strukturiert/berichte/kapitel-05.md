@@ -2,7 +2,7 @@
 
 Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erweiterter Teilbestand: 59 Prüfgegenstände an ausgewählten Gesprächsstellen. Neu geprüft sind Bundestagsbeschluss und Vergleichsrechnung zum Sondervermögen sowie eine Zahlenangabe zum täglichen Hilfsbedarf in Gaza. Keine lückenlose Erhebung; Zeitfenster stammen aus der Audiofassung.
 
-[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln.
+[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln. [Claude] Nachrecherche am 11. Dezember 2026: die 17 bis dahin offenen Aussagen wurden in einem zweiten dokumentierten Durchgang mit zusätzlichen Quellen geprüft und eingestuft; eine unsichere Textstelle wurde mit einer genaueren lokalen Spracherkennung der Herausgeberfassung kontrolliert. Kein Hör- oder Bildabgleich der YouTube-Fassung.
 
 ## Ro-IDk_Zrns-A0010
 
@@ -10,7 +10,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Ein israelischer Militärsprecher habe Tarek Baé öffentlich auf eine Feindesliste gesetzt.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Teilweise belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -29,13 +29,13 @@ Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleich
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Baés eigenes Medium berichtet dazu über Arye Sharuz Shalicar. Eine öffentliche persönliche Nennung, ihre Einordnung und ein amtlicher Listeneintrag sind verschiedene Dinge. Die vorliegenden Belege erlauben insbesondere nicht, eine amtliche IDF-Liste oder eine behördliche Folge zu bestätigen.
+Belegt ist, dass Arye Sharuz Shalicar, Major der Reserve und früherer offizieller Sprecher der israelischen Armee, über seinen privaten Account eine Liste deutscher Journalisten als „Top-10-Verbreiter von Judenhass“ veröffentlichte und die Genannten herabsetzte. Baés eigenes Medium berichtet, dass er dabei auch Baé nannte; der unabhängige Bericht, der die Liste belegt, führt Baé nicht auf. Eine amtliche Liste des Militärs oder eine behördliche Folge ist durch keine der Quellen belegt; öffentliche Nennung durch eine Person mit dieser Funktion und ein amtlicher Listeneintrag sind verschiedene Dinge.
 
-Grundlage der Bewertung: [Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.
+Grundlage der Bewertung: [Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.
 
 Uebernahme: Erstprüfung ohne Altpunkte.
 
-Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
+Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt.
 
 ### Zugeordnete Quellen
 
@@ -48,9 +48,20 @@ Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
 - [Itidal: Eigene Darstellung zur öffentlichen Nennung Baés durch Shalicar](https://itidal.de/israels-militar-setzt-tarek-bae-auf-feindesliste/) · Darstellung des von Baé geleiteten Mediums.
   Quellenzugriff am 2026-11-28. Quellenhinweis zur öffentlichen Zuschreibung; keine unabhängige Bestätigung einer amtlichen Liste. Eigendarstellung und Spur zum Originalbeleg.
 
+- [nd: Militärsprecher Shalicar erstellt mediale Feindesliste](https://www.nd-aktuell.de/artikel/1189386.naher-osten-militaersprecher-shalicar-erstellt-mediale-feindesliste.html) · Shalicar, Major der Reserve und früherer offizieller Armeesprecher, veröffentlichte über seinen privaten Account eine Liste deutscher Journalisten als „Top-10-Verbreiter von Judenhass“; Tarek Baé wird in diesem Bericht nicht genannt.
+  Quellenzugriff am 2026-12-11. [Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen. Unabhängiger Bericht über die veröffentlichte Liste und Shalicars Funktion.
+
 ### Offene Fragen und Unsicherheiten
 
-- Originalveröffentlichung mit Namensnennung und damalige Funktion prüfen; amtliche Liste und öffentliche Zuschreibung nicht gleichsetzen.
+- Archivierte Originalveröffentlichung mit Namensnennung Baés und die damalige Funktion Shalicars belegen.
+
+### Recherchedokumentation
+
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Mittel.
+
+- Durchgang 1 am 2026-11-29 (Kai): Eigendarstellung des betroffenen Mediums ausgewertet und nach dem Originalbeleg gesucht. Gepruefte Quellen: S001, S002, S032. Ergebnis: Nur Eigendarstellung; amtliche Liste nicht belegt.
+
+- Durchgang 2 am 2026-12-11 (Claude): Nach unabhängiger Berichterstattung über die Liste und die Funktion des Verfassers gesucht. Gepruefte Quellen: S103. Ergebnis: Liste und Funktion unabhängig belegt, Baé dort nicht genannt; kein Hinweis auf eine amtliche Liste.
 
 ## Ro-IDk_Zrns-A0024
 
@@ -58,7 +69,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Laut Umfragen vertraue eine Mehrheit der Deutschen der deutschen Berichterstattung über den Gaza-Krieg nicht mehr.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -77,13 +88,13 @@ Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleich
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Die repräsentative NDR-Erhebung 2024 ergab 48 Prozent wenig oder kein Vertrauen. Der 2026 veröffentlichte LMU/CIVIS-Bericht über den Herbst 2025 ergab 43 Prozent ausdrückliches Misstrauen gegenüber der Nahost-Berichterstattung etablierter Medien, 30 Prozent gemischte Antworten und 23 Prozent Vertrauen. Auf eine andere Frage berichteten 30 Prozent, durch die Nahost-Berichterstattung sei ihr Vertrauen in zuvor genutzte Medien gesunken. Kein einschlägiger Mehrheitswert und kein kausaler Nachweis durch diese Erhebungen. Baé benennt seine Statistik nicht.
+Die NDR-Erhebung von Juli 2024 ergab 48 Prozent mit wenig oder keinem Vertrauen. Die Befragung der LMU von Ende Oktober bis Anfang November 2025 (N = 1.981) ergab 43 Prozent, die der Nahost-Berichterstattung etablierter Medien eher nicht oder überhaupt nicht vertrauen, 34 Prozent teils/teils und 23 Prozent Vertrauen; 30 Prozent berichten ein seit dem 7. Oktober 2023 gesunkenes Vertrauen. Keine der Erhebungen weist eine Mehrheit ohne Vertrauen aus, und der Trend zeigt nach unten statt nach oben. Baé benennt seine Statistik nicht.
 
-Grundlage der Bewertung: [Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.
+Grundlage der Bewertung: [Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.
 
 Uebernahme: Erstprüfung ohne Altpunkte.
 
-Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
+Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt.
 
 ### Zugeordnete Quellen
 
@@ -99,9 +110,20 @@ Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
 - [LMU/CIVIS: Nahost-Berichterstattung und Medienvertrauen](https://www.civismedia.eu/wp-content/uploads/2026/08/Bericht-Nahost-Medienvertrauen-Reinemann-LMU-2026_final.pdf) · Erhebung im Herbst 2025, veröffentlicht 2026; Abb. 18 und Abschnitt zur subjektiven Veränderung des Vertrauens.
   Quellenzugriff am 2026-11-28. Originalbericht: 43 Prozent ausdrückliches Misstrauen gegen etablierte Medien zum Thema; 30 Prozent berichteten einen Rückgang des eigenen Vertrauens. 43 Prozent ausdrückliches Misstrauen, 30 Prozent subjektiver Rückgang; zwei unterschiedliche Fragen.
 
+- [LMU/CIVIS: Erste Befunde zum Medienvertrauen in der Nahost-Berichterstattung II](https://www.civismedia.eu/wp-content/uploads/2025/11/Erste-Befunde-Medienvertrauen-Nahost-II-Reinemann-LMU_.pdf) · Befragung vom 28. Oktober bis 6. November 2025, N = 1.981: 43 Prozent vertrauen der Nahost-Berichterstattung etablierter Medien eher nicht oder überhaupt nicht, 34 Prozent teils/teils, 23 Prozent vertrauen ihr; die Zapp-Studie von Juli 2024 ergab 48 Prozent Misstrauen; 30 Prozent berichten gesunkenes Vertrauen seit dem 7. Oktober 2023.
+  Quellenzugriff am 2026-12-11. [Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen. Vertrauenswerte zur Nahost-Berichterstattung mit Feldzeit und Stichprobe.
+
 ### Offene Fragen und Unsicherheiten
 
-- Erhebung, Frage, Feldzeit und frühere Vergleichswerte identifizieren; keine Kausalität aus einer Einzelbefragung ableiten.
+- Falls eine andere Erhebung gemeint ist, Frageformulierung, Grundgesamtheit und Feldzeit identifizieren.
+
+### Recherchedokumentation
+
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Mittel.
+
+- Durchgang 1 am 2026-11-29 (Kai): Vorliegende Erhebungen zum Medienvertrauen in der Nahost-Berichterstattung ausgewertet. Gepruefte Quellen: S001, S002, S038, S056. Ergebnis: Werte von 43 und 48 Prozent, keine Mehrheit.
+
+- Durchgang 2 am 2026-12-11 (Claude): Nach den Erstbefunden der Erhebung von Ende 2025 mit ausgewiesener Stichprobe gesucht. Gepruefte Quellen: S107. Ergebnis: Bestätigt 43 Prozent Misstrauen gegenüber 48 Prozent im Jahr 2024; keine Mehrheit ohne Vertrauen.
 
 ## Ro-IDk_Zrns-A0031
 
@@ -160,7 +182,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Itidal habe die internen ARD-Sprachhinweise als erstes Medium öffentlich gemacht.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -179,13 +201,13 @@ Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleich
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Die auffindbare Itidal-Seite ist auf den 28. Oktober 2023 datiert. Die NachDenkSeiten veröffentlichten am 27. Oktober einen Beitrag mit einem Glossar und mindestens zwei Auszügen, die auch Itidal zeigt. Unter diesen beiden Artikeln erschien jener der NachDenkSeiten früher. Das bestimmt noch nicht, wer welches Dokument oder welche E-Mail zuerst veröffentlichte, etwa als Beitrag in sozialen Medien. Die Dokumente einzelner Mails müssen nicht identisch sein.
+Die auffindbare Itidal-Seite ist auf den 28. Oktober 2023 datiert. Die NachDenkSeiten veröffentlichten bereits am 27. Oktober 2023 einen Beitrag mit einem Glossar und mindestens zwei Auszügen, die auch Itidal zeigt; weitere Beiträge folgten am 30. Oktober. Eine Erstveröffentlichung durch Itidal ist damit nicht belegt und für das Glossar durch die frühere Veröffentlichung widerlegt. Offen bleibt, wer welche einzelne E-Mail-Fassung zuerst zeigte, etwa in sozialen Medien.
 
-Grundlage der Bewertung: [Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.
+Grundlage der Bewertung: [Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.
 
 Uebernahme: Erstprüfung ohne Altpunkte.
 
-Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
+Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt.
 
 ### Zugeordnete Quellen
 
@@ -207,9 +229,20 @@ Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
 - [Veröffentlichte Glossarkopie: E-Mail vom 11. Oktober 2023](https://www.nachdenkseiten.de/upload/pdf/231027-Glossar_Berichterstattun-gNahostkonflikt.pdf#page=7) · PDF-Seite 7; Abschnitt „Formulierungen vom 11.10.23“.
   Quellenzugriff am 2026-11-28. Der Auszug auf PDF-Seite 7 enthält denselben Text über militärische Ziele wie das Itidal-Bild. Beide später bei Itidal abgebildeten Passagen stehen bereits in der früher verlinkten Kopie.
 
+- [nachrichten.plus: ARD-Leaks – internes Papier „Glossar Berichterstattung Nahostkonflikt“](https://nachrichten.plus/ard-leaks-internes-papier-glossar-berichterstattung-nahostkonflikt/) · Beitrag vom 30. Oktober 2023 über das interne Glossar; nennt keine Erstveröffentlichung.
+  Quellenzugriff am 2026-12-11. [Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen. Weitere Veröffentlichung des Glossars am 30. Oktober 2023 ohne Angabe einer Erstveröffentlichung.
+
 ### Offene Fragen und Unsicherheiten
 
-- Zeitlich archivierte Originalposts und Überschneidungen zwischen den beiden veröffentlichten Dokumentfassungen prüfen.
+- Archivierte Originalbeiträge beider Seiten mit Zeitstempel vergleichen und die veröffentlichten Dokumentfassungen gegenüberstellen.
+
+### Recherchedokumentation
+
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Mittel.
+
+- Durchgang 1 am 2026-11-29 (Kai): Veröffentlichungsdaten und Dokumentauszüge beider Seiten verglichen. Gepruefte Quellen: S001, S002, S052, S053, S054, S057. Ergebnis: NachDenkSeiten einen Tag früher; Dokumentidentität nicht geklärt.
+
+- Durchgang 2 am 2026-12-11 (Claude): Nach weiteren frühen Veröffentlichungen des Glossars und nach Angaben zur Erstveröffentlichung gesucht. Gepruefte Quellen: S108. Ergebnis: Weitere Veröffentlichung am 30. Oktober 2023; keine Quelle nennt Itidal als erste Veröffentlichung.
 
 ## Ro-IDk_Zrns-A0033
 
