@@ -1,8 +1,8 @@
 # Kapitel 07: strukturierte Faktenprüfung
 
-Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erweiterter Teilbestand: 59 Prüfgegenstände an ausgewählten Gesprächsstellen. Neu geprüft sind Bundestagsbeschluss und Vergleichsrechnung zum Sondervermögen sowie eine Zahlenangabe zum täglichen Hilfsbedarf in Gaza. Keine lückenlose Erhebung; Zeitfenster stammen aus der Audiofassung.
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erweiterter Teilbestand: 83 Pruefgegenstaende an ausgewaehlten Gespraechsstellen. Neu erfasst sind 24 weitere eigenstaendige Tatsachenbehauptungen aus bis dahin nicht abgedeckten Gespraechsabschnitten (Geschichte des Antisemitismus, Kriminalstatistik, Voelkerrecht, Besatzung und zwei Werbeaussagen). Keine lueckenlose Erhebung; Zeitfenster stammen aus der Audiofassung und sind auf die YouTube-Achse umgerechnet.
 
-[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln. [Claude] Nachrecherche am 11. Dezember 2026: die 17 bis dahin offenen Aussagen wurden in einem zweiten dokumentierten Durchgang mit zusätzlichen Quellen geprüft und eingestuft; eine unsichere Textstelle wurde mit einer genaueren lokalen Spracherkennung der Herausgeberfassung kontrolliert. Kein Hör- oder Bildabgleich der YouTube-Fassung.
+[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln. [Claude] Nachrecherche am 11. Dezember 2026: die 17 bis dahin offenen Aussagen wurden in einem zweiten dokumentierten Durchgang mit zusätzlichen Quellen geprüft und eingestuft; eine unsichere Textstelle wurde mit einer genaueren lokalen Spracherkennung der Herausgeberfassung kontrolliert. Kein Hör- oder Bildabgleich der YouTube-Fassung. [Claude] Zweite Erfassungsrunde am 11. Dezember 2026: aus bis dahin nicht abgedeckten Gespraechsabschnitten wurden 24 weitere eigenstaendige Tatsachenbehauptungen erfasst und mit Sachquellen geprueft. Die Zeitmarken dieser Runde stammen aus der Podcastfassung und wurden anhand der fuenf dynamisch eingefuegten Werbebloecke auf die YouTube-Zeitachse umgerechnet; Kontrollrechnung an einer bereits geprueften Fundstelle mit zwei Sekunden Abweichung.
 
 ## Ro-IDk_Zrns-A0017
 
@@ -334,5 +334,47 @@ Einordnung: kein offener Fall. Sicherheit der Einordnung: Mittel.
 - Durchgang 1 am 2026-11-29 (Kai): Reichweitenangaben von WFP und OCHA ausgewertet. Gepruefte Quellen: S001, S002, S096, S097, S098. Ergebnis: Monatliche Reichweiten und andere Bezugsgrößen, keine Bestätigung der genannten Zahl.
 
 - Durchgang 2 am 2026-12-11 (Claude): Planungsgrundlage der UN für 2026 nach der Zahl der Hilfebedürftigen durchsucht. Gepruefte Quellen: S106. Ergebnis: 2,10 Millionen Menschen in Gaza gelten als hilfebedürftig; die genannten 1,7 Millionen liegen darunter.
+
+## Ro-IDk_Zrns-A0083
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Das Voelkerrecht unterscheidet zwischen Kombattanten und Nichtkombattanten und verbietet Angriffe auf Zivilpersonen.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [01:55:56–01:56:15](https://www.youtube.com/watch?v=Ro-IDk_Zrns&t=6956s) · nicht bestaetigt; Kandidat: Tarek Baé · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.
+
+Grundlage des Aussagebezugs: Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.
+
+Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Artikel 48 des Ersten Zusatzprotokolls von 1977 schreibt als Grundregel vor, jederzeit zwischen Zivilpersonen und Kombattanten sowie zwischen zivilen Objekten und militaerischen Zielen zu unterscheiden und Angriffe nur gegen militaerische Ziele zu richten.
+
+Grundlage der Bewertung: [Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.
+
+Uebernahme: Eigene Paraphrase der Originalpassage.
+
+Bewertungsuebergang: [Claude] 11.12.2026: Ersterfassung und Quellenprüfung.
+
+### Zugeordnete Quellen
+
+- [Erstes Zusatzprotokoll von 1977, Artikel 48 (Datenbank des Internationalen Komitees vom Roten Kreuz)](https://ihl-databases.icrc.org/en/ihl-treaties/api-1977/article-48) · Grundregel der Unterscheidung zwischen Zivilpersonen und Kombattanten sowie zwischen zivilen Objekten und militaerischen Zielen.
+  Quellenzugriff am 2026-12-11. [Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen. Grundregel der Unterscheidung.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
 
 [Uebersicht und Statistik](../README.md) · [Migrationsvergleich](../migration.md)

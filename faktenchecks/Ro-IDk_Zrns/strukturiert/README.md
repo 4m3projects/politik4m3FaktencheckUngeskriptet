@@ -2,22 +2,22 @@
 
 Automatisch aus aussagen.json erzeugt. Nicht separat bearbeiten.
 
-**Abdeckung: Teilbestand.** Erweiterter Teilbestand: 59 Prüfgegenstände an ausgewählten Gesprächsstellen. Neu geprüft sind Bundestagsbeschluss und Vergleichsrechnung zum Sondervermögen sowie eine Zahlenangabe zum täglichen Hilfsbedarf in Gaza. Keine lückenlose Erhebung; Zeitfenster stammen aus der Audiofassung.
+**Abdeckung: Teilbestand.** Erweiterter Teilbestand: 83 Pruefgegenstaende an ausgewaehlten Gespraechsstellen. Neu erfasst sind 24 weitere eigenstaendige Tatsachenbehauptungen aus bis dahin nicht abgedeckten Gespraechsabschnitten (Geschichte des Antisemitismus, Kriminalstatistik, Voelkerrecht, Besatzung und zwei Werbeaussagen). Keine lueckenlose Erhebung; Zeitfenster stammen aus der Audiofassung und sind auf die YouTube-Achse umgerechnet.
 
 Stand: 2026-12-11 · Video: Ro-IDk_Zrns
 
-[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln. [Claude] Nachrecherche am 11. Dezember 2026: die 17 bis dahin offenen Aussagen wurden in einem zweiten dokumentierten Durchgang mit zusätzlichen Quellen geprüft und eingestuft; eine unsichere Textstelle wurde mit einer genaueren lokalen Spracherkennung der Herausgeberfassung kontrolliert. Kein Hör- oder Bildabgleich der YouTube-Fassung.
+[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln. [Claude] Nachrecherche am 11. Dezember 2026: die 17 bis dahin offenen Aussagen wurden in einem zweiten dokumentierten Durchgang mit zusätzlichen Quellen geprüft und eingestuft; eine unsichere Textstelle wurde mit einer genaueren lokalen Spracherkennung der Herausgeberfassung kontrolliert. Kein Hör- oder Bildabgleich der YouTube-Fassung. [Claude] Zweite Erfassungsrunde am 11. Dezember 2026: aus bis dahin nicht abgedeckten Gespraechsabschnitten wurden 24 weitere eigenstaendige Tatsachenbehauptungen erfasst und mit Sachquellen geprueft. Die Zeitmarken dieser Runde stammen aus der Podcastfassung und wurden anhand der fuenf dynamisch eingefuegten Werbebloecke auf die YouTube-Zeitachse umgerechnet; Kontrollrechnung an einer bereits geprueften Fundstelle mit zwei Sekunden Abweichung.
 
 ## Umfang und Bearbeitungsstand
 
 - Ausgewaehlte bisherige Pruefpunkte: 0 von 0
 - Uebrige bisherige Pruefpunkte bleiben unveraendert: 0
-- Eigenstaendige Aussagen mit mindestens einer eigenen Behauptung: 58
-- Abgeschlossen: 58
+- Eigenstaendige Aussagen mit mindestens einer eigenen Behauptung: 82
+- Abgeschlossen: 82
 - Offen (noch nicht geprueft): 0
 - In Bearbeitung: 0
 - Nicht ueberpruefbar (abschliessend ohne Urteil): 0
-- Erfasste Behauptungsvorkommen: 61
+- Erfasste Behauptungsvorkommen: 85
 - Zusaetzliche eigene Aussagevorkommen nach dem ersten je Aussage: 3
 - Davon bestaetigte Wiederholungen derselben Person: 0
 - Rueckfragen/Fremdbezuege/Zurueckweisungen: 2
@@ -30,17 +30,17 @@ Zusaetzliche Vorkommen umfassen auch ausdrueckliche Zustimmung anderer Personen.
 
 ## Bewertungen und Prozentnenner
 
-Nenner der folgenden Tatsachenprozente: 58 abgeschlossene eigenstaendige Tatsachenpruefungen.
+Nenner der folgenden Tatsachenprozente: 82 abgeschlossene eigenstaendige Tatsachenpruefungen.
 
 Einmalig gezaehlte abgeschlossene Tatsachenbehauptungen mit mindestens einem eigenen Behauptungs-, Zustimmungs- oder Selbstkorrekturvorkommen (Bezug bestaetigt oder plausibel). Sprecheridentitaet unabhaengig davon; Unsicherheit separat ausgewiesen. Meinungen, Prognosen, offene/laufende, nicht ueberpruefbare und nur erwaehnte Aussagen ausgeschlossen; abgeschlossen nicht ausreichend belegbar eingeschlossen.
 
 | Bewertung | Abgeschlossene Aussagen | Anteil am Tatsachen-Nenner |
 | --- | ---: | ---: |
-| Belegt | 23 | 39.7 % |
-| Teilweise belegt | 6 | 10.3 % |
-| Irreführend / Kontext fehlt | 15 | 25.9 % |
-| Widerlegt | 11 | 19.0 % |
-| Nicht ausreichend belegbar | 3 | 5.2 % |
+| Belegt | 38 | 46.3 % |
+| Teilweise belegt | 11 | 13.4 % |
+| Irreführend / Kontext fehlt | 18 | 22.0 % |
+| Widerlegt | 11 | 13.4 % |
+| Nicht ausreichend belegbar | 4 | 4.9 % |
 | Meinung / Prognose | 0 | nicht anwendbar |
 
 Keine Endbewertung fuer offene, laufende und nicht ueberpruefbare Aussagen. Bei Nenner null sind Tatsachenprozente nicht anwendbar. Rundungsdifferenzen sind moeglich. Keine Gesamtnote und keine Hochrechnung auf das Video.
@@ -52,12 +52,12 @@ Keine Endbewertung fuer offene, laufende und nicht ueberpruefbare Aussagen. Bei 
 
 Nur eigenstaendige Tatsachen mit bestaetigter Personenzuordnung und bestaetigtem eigenem Aussagebezug. Je Person und Aussage hoechstens einmal. Gemeinsame Zustimmung kann mehreren Personen zugerechnet werden; Personensummen sind nicht additiv. Keine Glaubwuerdigkeitsnote.
 
-Regulaer einer Person zugeordnete Tatsachen: 0 von 58. Ohne verlaessliche Personenzuordnung: 58.
+Regulaer einer Person zugeordnete Tatsachen: 0 von 82. Ohne verlaessliche Personenzuordnung: 82.
 
-Tatsachen mit unsicherer Sprecherzuordnung: 58; mit unsicherem eigenem Aussagebezug: 58. Diese Mengen koennen sich ueberschneiden.
+Tatsachen mit unsicherer Sprecherzuordnung: 82; mit unsicherem eigenem Aussagebezug: 82. Diese Mengen koennen sich ueberschneiden.
 
 - Bestätigt: Sprecherzuordnung 0, Aussagebezug 0 Vorkommen.
-- Plausibel: Sprecherzuordnung 57, Aussagebezug 63 Vorkommen.
+- Plausibel: Sprecherzuordnung 81, Aussagebezug 87 Vorkommen.
 - Ungeklärt: Sprecherzuordnung 6, Aussagebezug 0 Vorkommen.
 
 | Person | Zugeordnete Tatsachen | Abgeschlossen | Offen | In Bearbeitung | Nicht ueberpruefbar | Prozentnenner |

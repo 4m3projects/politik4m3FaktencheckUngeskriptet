@@ -10,8 +10,8 @@
     "selectedLegacyIds": [],
     "totalLegacyPoints": 0,
     "unmigratedLegacyPoints": 0,
-    "researchNote": "[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln. [Claude] Nachrecherche am 11. Dezember 2026: die 17 bis dahin offenen Aussagen wurden in einem zweiten dokumentierten Durchgang mit zusätzlichen Quellen geprüft und eingestuft; eine unsichere Textstelle wurde mit einer genaueren lokalen Spracherkennung der Herausgeberfassung kontrolliert. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
-    "coverageNote": "Erweiterter Teilbestand: 59 Prüfgegenstände an ausgewählten Gesprächsstellen. Neu geprüft sind Bundestagsbeschluss und Vergleichsrechnung zum Sondervermögen sowie eine Zahlenangabe zum täglichen Hilfsbedarf in Gaza. Keine lückenlose Erhebung; Zeitfenster stammen aus der Audiofassung."
+    "researchNote": "[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln. [Claude] Nachrecherche am 11. Dezember 2026: die 17 bis dahin offenen Aussagen wurden in einem zweiten dokumentierten Durchgang mit zusätzlichen Quellen geprüft und eingestuft; eine unsichere Textstelle wurde mit einer genaueren lokalen Spracherkennung der Herausgeberfassung kontrolliert. Kein Hör- oder Bildabgleich der YouTube-Fassung. [Claude] Zweite Erfassungsrunde am 11. Dezember 2026: aus bis dahin nicht abgedeckten Gespraechsabschnitten wurden 24 weitere eigenstaendige Tatsachenbehauptungen erfasst und mit Sachquellen geprueft. Die Zeitmarken dieser Runde stammen aus der Podcastfassung und wurden anhand der fuenf dynamisch eingefuegten Werbebloecke auf die YouTube-Zeitachse umgerechnet; Kontrollrechnung an einer bereits geprueften Fundstelle mit zwei Sekunden Abweichung.",
+    "coverageNote": "Erweiterter Teilbestand: 83 Pruefgegenstaende an ausgewaehlten Gespraechsstellen. Neu erfasst sind 24 weitere eigenstaendige Tatsachenbehauptungen aus bis dahin nicht abgedeckten Gespraechsabschnitten (Geschichte des Antisemitismus, Kriminalstatistik, Voelkerrecht, Besatzung und zwei Werbeaussagen). Keine lueckenlose Erhebung; Zeitfenster stammen aus der Audiofassung und sind auf die YouTube-Achse umgerechnet."
   },
   "legacyPoints": [],
   "sources": [
@@ -900,6 +900,222 @@
       "title": "Übersichtsartikel zu den Waffenruhe-Verhandlungen im Gaza-Krieg 2023",
       "url": "https://en.wikipedia.org/wiki/2023_Gaza_war_ceasefire",
       "details": "Sammelt die berichteten Angebote; dokumentiert für Ende Oktober 2023 einen von Hamas öffentlich erklärten Austausch „alle gegen alle“ (CNN 29.10.2023, Ynetnews 28.10.2023), nicht das im Gespräch geschilderte frühe Angebot zur Freilassung aller zivilen Geiseln gegen einen Verzicht auf die Bodenoffensive. Übersichtsdarstellung, kein Primärbeleg.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S112",
+      "title": "Judenverfolgung zur Zeit des Ersten Kreuzzugs (Uebersichtsartikel)",
+      "url": "https://de.wikipedia.org/wiki/Judenverfolgung_zur_Zeit_des_Ersten_Kreuzzugs",
+      "details": "Abschnitte zu den Pogromen von 1096 im Rheinland, unter anderem Koeln, Mainz, Worms und Speyer.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S113",
+      "title": "Vierter Kreuzzug (Uebersichtsartikel)",
+      "url": "https://de.wikipedia.org/wiki/Vierter_Kreuzzug",
+      "details": "Abschnitte zur Eroberung und Pluenderung Konstantinopels 1204 und zu den Gewalttaten gegen die orthodoxe Bevoelkerung.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S114",
+      "title": "Deutsch-Daenischer Krieg 1864 (Uebersichtsartikel)",
+      "url": "https://de.wikipedia.org/wiki/Deutsch-D%C3%A4nischer_Krieg",
+      "details": "Abschnitte zum gemeinsamen Vorgehen Preussens und Oesterreichs gegen Daenemark.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S115",
+      "title": "Deutsches Kaiserreich (Uebersichtsartikel)",
+      "url": "https://de.wikipedia.org/wiki/Deutsches_Kaiserreich",
+      "details": "Abschnitte zu den nationalen Minderheiten und ihren Sprachen, unter anderem Polnisch, Daenisch, Franzoesisch und Sorbisch.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S116",
+      "title": "Frankfurter Judengasse (Uebersichtsartikel)",
+      "url": "https://de.wikipedia.org/wiki/Frankfurter_Judengasse",
+      "details": "Abschnitte zur Zwangsansiedlung ab 1462 und zur Aufhebung des Gettozwangs 1811.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S117",
+      "title": "Scheunenviertel in Berlin (Uebersichtsartikel)",
+      "url": "https://de.wikipedia.org/wiki/Scheunenviertel",
+      "details": "Abschnitte zur Zuwanderung osteuropaeischer Juden und zum Charakter des Viertels; kein staatlich vorgeschriebenes Judenviertel.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S118",
+      "title": "Edikt von Thessaloniki (Uebersichtsartikel)",
+      "url": "https://de.wikipedia.org/wiki/Edikt_von_Thessaloniki",
+      "details": "Abschnitte zum Jahr 380 und zur Stellung des Christentums als Reichsreligion.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S119",
+      "title": "Gijur, der Uebertritt zum Judentum (Uebersichtsartikel)",
+      "url": "https://de.wikipedia.org/wiki/Gijur",
+      "details": "Abschnitte zum Aufnahmeverfahren, zur zurueckhaltenden Praxis und zum Fehlen einer Missionierung.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S120",
+      "title": "Ritualmordlegende (Uebersichtsartikel)",
+      "url": "https://de.wikipedia.org/wiki/Ritualmordlegende",
+      "details": "Abschnitte zur Verbreitung des Vorwurfs im mittelalterlichen und neuzeitlichen Europa.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S121",
+      "title": "Damaskusaffaere 1840 (Uebersichtsartikel)",
+      "url": "https://de.wikipedia.org/wiki/Damaskusaff%C3%A4re",
+      "details": "Abschnitte zum Ritualmordvorwurf in Damaskus, zur Rolle der Behoerden und zur spaeteren Aufnahme des Vorwurfs in der Region.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S122",
+      "title": "Deutscher Bundestag, Drucksache 21/1105: Antwort der Bundesregierung zu antisemitischen Straftaten",
+      "url": "https://dserver.bundestag.de/btd/21/011/2101105.pdf",
+      "details": "Uebersichtstabelle fuer das erste Quartal 2025 (Stand 30. Juni 2025, vorlaeufig): 27 Gewalttaten mit Oberthema antisemitisch, davon 11 rechts, 0 links, 6 auslaendische Ideologie, 5 religioese Ideologie, 5 sonstige Zuordnung; bei 1.047 sonstigen Straftaten 554 rechts, 15 links, 267 auslaendische Ideologie, 145 religioese Ideologie, 66 sonstige Zuordnung.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S123",
+      "title": "Bundeszentrale fuer politische Bildung: Politisch motivierte Kriminalitaet 2024",
+      "url": "https://www.bpb.de/themen/innere-sicherheit/dossier-innere-sicherheit/577004/politisch-motivierte-kriminalitaet-2024/",
+      "details": "Abschnitt zu antisemitischen Straftaten: 6.236 Faelle 2024, davon 48 Prozent im Bereich rechts, 31 Prozent auslaendische Ideologie und 11 Prozent religioese Ideologie.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S124",
+      "title": "Bertelsmann Stiftung, Religionsmonitor 2019: Vielfalt und Demokratie",
+      "url": "https://www.bertelsmann-stiftung.de/fileadmin/files/BSt/Bibliothek/Doi_Publikationen/Religionsmonitor_Vielfalt_und_Demokratie_7_2019.pdf",
+      "details": "Befunde zu Demokratiezustimmung, Minderheitenschutz, Wunsch nach einer starken Hand und traditionellen Wertvorstellungen im Vergleich von Christen, Muslimen und Konfessionslosen.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S125",
+      "title": "Mediendienst Integration: Auslaenderkriminalitaet, eine Datenanalyse (Expertise von Praetor, Krieg und Baier)",
+      "url": "https://mediendienst-integration.de/fileadmin/user_upload/Expertisen/Auslaenderkriminalitaet_-_Eine_Datenanalyse_-_Expertise_Mediendienst_Integration_Praetor_Krieg_Baier.pdf",
+      "details": "Abschnitt zur Anzeigebereitschaft: im Niedersachsensurvey 2024 Anzeigerate 20,2 Prozent bei nichtdeutschen und 9,8 Prozent bei deutschen Tatpersonen, also 2,1-mal so hoch; aehnliche Befunde bei Dreissigacker et al. 2023 und Krieg et al. 2020.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S126",
+      "title": "Forschungszulagengesetz im Volltext mit Fassungsnachweisen",
+      "url": "https://www.buzer.de/Forschungszulagengesetz.htm",
+      "details": "Paragraf 3 Absatz 5 (Hoechstbetraege der Bemessungsgrundlage: 4 Mio. Euro bis 27.3.2024, 10 Mio. Euro bis 31.12.2025, 12 Mio. Euro danach) und Paragraf 4 Absatz 1 (25 Prozent, fuer kleine und mittlere Unternehmen zusaetzlich 10 Prozentpunkte).",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S127",
+      "title": "Antisemitenpetition 1880/81 (Uebersichtsartikel)",
+      "url": "https://de.wikipedia.org/wiki/Antisemitenpetition",
+      "details": "Abschnitte zu den vier Forderungen, darunter die Beschraenkung der Einwanderung und Forderungen gegen die Gleichstellung.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S128",
+      "title": "Berichterstattung ueber eine propalaestinensische Grossdemonstration in Berlin",
+      "url": "https://www.tagesspiegel.de/berlin/nach-grossdemo-fur-gaza-in-berlin-unser-protest-wird-weitergehen-so-lange-es-notig-ist-14408243.html",
+      "details": "Angaben zum Veranstalterbuendnis und zu beteiligten Gruppen.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S129",
+      "title": "Analyse zu juedischen propalaestinensischen Gruppen in Deutschland",
+      "url": "https://www.newarab.com/analysis/how-pro-palestine-jews-are-resisting-germanys-mccarthyism",
+      "details": "Darstellung einzelner Gruppen und ihrer Rolle bei Protesten; keine Uebersicht ueber Anmelder aller Versammlungen.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S130",
+      "title": "UN-Menschenrechtsbuero: Mitteilung von sechs unabhaengigen Sachverstaendigen zu Deutschland, 16. Oktober 2025",
+      "url": "https://www.un.org/unispal/document/un-experts-16oct25",
+      "details": "Mitteilung zu Versammlungsfreiheit und Polizeieinsaetzen bei propalaestinensischen Versammlungen in Deutschland; ausdruecklicher Hinweis, Gewalt und Kriminalisierung duerften nicht unnoetig oder unverhaeltnismaessig sein.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S131",
+      "title": "Education in Israel (Uebersichtsartikel)",
+      "url": "https://en.wikipedia.org/wiki/Education_in_Israel",
+      "details": "Abschnitte zu den getrennten staatlichen Schulzweigen in hebraeischer und arabischer Unterrichtssprache.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S132",
+      "title": "Bundeszentrale fuer politische Bildung: Israels Siedlungspolitik",
+      "url": "https://www.bpb.de/themen/naher-mittlerer-osten/israel/israel-2026/573963/israels-siedlungspolitik/",
+      "details": "Beitrag von Stephan Stetter, Stand 7. November 2025: rund 500.000 Siedler im Westjordanland, rund 200.000 in Ost-Jerusalem, nach EU-Angaben mehr als 700.000 in den besetzten und annektierten Gebieten insgesamt.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S133",
+      "title": "Israelische Besetzung des Westjordanlands (Uebersichtsartikel)",
+      "url": "https://de.wikipedia.org/wiki/Israelische_Besetzung_des_Westjordanlands",
+      "details": "Abschnitte zum Beginn der Besetzung 1967 und zur voelkerrechtlichen Einordnung.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S134",
+      "title": "Sechstagekrieg 1967 (Uebersichtsartikel)",
+      "url": "https://de.wikipedia.org/wiki/Sechstagekrieg",
+      "details": "Abschnitte zum Kriegsverlauf und zur Einnahme von Westjordanland, Gazastreifen, Golan und Sinai.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S135",
+      "title": "Bericht ueber die Pressekonferenz des israelischen Praesidenten Izchak Herzog vom 13. Oktober 2023",
+      "url": "https://www.rawstory.com/israeli-president-isaac-herzog-says-entire-nation-of-palestine-responsible-for-hamas-a/",
+      "details": "Wiedergabe der Aeusserung, es sei eine ganze Nation, die verantwortlich sei, samt seiner Einordnung im selben Auftritt.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S136",
+      "title": "Bericht ueber palaestinensische Gefangene in israelischer Administrativhaft, 18. Maerz 2026",
+      "url": "https://www.aljazeera.com/news/2026/3/18/israel-holding-more-than-half-of-palestinian-child-detainees-without-charge",
+      "details": "Angaben von Defense for Children International-Palestine zum 31. Dezember 2025 (351 inhaftierte Kinder, davon 51 Prozent in Administrativhaft, nach Statistiken des israelischen Gefaengnisdienstes) und von Addameer zum 11. Maerz 2026 (mehr als ein Drittel von 9.500 Gefangenen in Administrativhaft).",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S137",
+      "title": "Vierte Genfer Konvention, Artikel 55 (Datenbank des Internationalen Komitees vom Roten Kreuz)",
+      "url": "https://ihl-databases.icrc.org/en/ihl-treaties/gciv-1949/article-55",
+      "details": "Pflicht der Besatzungsmacht, die Versorgung der Bevoelkerung mit Lebensmitteln und medizinischem Material sicherzustellen.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S138",
+      "title": "Erstes Zusatzprotokoll von 1977, Artikel 48 (Datenbank des Internationalen Komitees vom Roten Kreuz)",
+      "url": "https://ihl-databases.icrc.org/en/ihl-treaties/api-1977/article-48",
+      "details": "Grundregel der Unterscheidung zwischen Zivilpersonen und Kombattanten sowie zwischen zivilen Objekten und militaerischen Zielen.",
       "accessedOn": "2026-12-11",
       "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
     }
@@ -5359,6 +5575,1317 @@
         ],
         "missingInformation": null,
         "conflicts": null
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0060",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Im Zuge der Kreuzzuege kam es in Koeln und Umgebung zu Massakern an Juden.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Im Rheinland verfolgten Kreuzfahrerhaufen 1096 juedische Gemeinden; betroffen waren unter anderem Koeln mit seinen Vororten sowie Mainz, Worms und Speyer. Die Pogrome kosteten Tausende Menschen das Leben.",
+      "assessmentBasis": "[Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S112",
+          "note": "Pogrome von 1096 im Rheinland, darunter Koeln und die umliegenden Orte."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0064",
+          "startSeconds": 735,
+          "endSeconds": 748,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0061",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Kreuzfahrer fielen in das Byzantinische Reich ein und verruebten dort Massaker an orthodoxen Christen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Vierte Kreuzzug endete 1204 mit der Eroberung und Pluenderung Konstantinopels; die Kreuzfahrer veruebten dabei schwere Gewalt gegen die orthodoxe Bevoelkerung und zerstoerten Kirchen.",
+      "assessmentBasis": "[Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S113",
+          "note": "Eroberung und Pluenderung Konstantinopels 1204."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0065",
+          "startSeconds": 748,
+          "endSeconds": 760,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0062",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Preussen verbuendete sich mit den Habsburgern und ging gemeinsam mit ihnen militaerisch gegen Daenemark vor.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Preussen und Oesterreich fuehrten 1864 gemeinsam Krieg gegen Daenemark; Daenemark musste Schleswig, Holstein und Lauenburg abtreten, die zunaechst gemeinsam verwaltet wurden.",
+      "assessmentBasis": "[Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S114",
+          "note": "Gemeinsames Vorgehen Preussens und Oesterreichs 1864."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0066",
+          "startSeconds": 804,
+          "endSeconds": 815,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0063",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Zur Zeit der Reichsgruendung sprach ein Teil der Bevoelkerung des Deutschen Reichs kein Deutsch.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das Kaiserreich umfasste grosse Sprachminderheiten, darunter Polnisch, Daenisch, Franzoesisch, Litauisch, Sorbisch und Masurisch. Deutsch war Amts- und Mehrheitssprache, aber nicht die Sprache aller Einwohner.",
+      "assessmentBasis": "[Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S115",
+          "note": "Nationale Minderheiten und ihre Sprachen im Kaiserreich."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0067",
+          "startSeconds": 826,
+          "endSeconds": 834,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0064",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "In Berlin und Frankfurt lebten Juden in bestimmten, abgegrenzten Stadtvierteln.",
+      "status": "Abgeschlossen",
+      "verdict": "Teilweise belegt",
+      "reason": "Fuer Frankfurt trifft das zu: Juden mussten ab 1462 in der Judengasse wohnen, der Gettozwang endete erst 1811. In Berlin gab es kein staatlich vorgeschriebenes Judenviertel; die spaetere Konzentration im Scheunenviertel entstand durch Zuwanderung vor allem osteuropaeischer Juden und war keine angeordnete Absonderung.",
+      "assessmentBasis": "[Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S116",
+          "note": "Zwangsansiedlung ab 1462 und Aufhebung 1811."
+        },
+        {
+          "sourceId": "S117",
+          "note": "Entstehung des Viertels durch Zuwanderung, keine vorgeschriebene Absonderung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0068",
+          "startSeconds": 928,
+          "endSeconds": 938,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Fuer Frankfurt belegt, in Berlin gab es kein vorgeschriebenes Judenviertel.",
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0065",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Das Christentum wurde im Roemischen Reich zur Staatsreligion.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Mit dem Edikt von Thessaloniki von 380 erhob Kaiser Theodosius I. das nizaenische Christentum zur verbindlichen Reichsreligion; zuvor war es seit 313 bereits erlaubt und gefoerdert worden.",
+      "assessmentBasis": "[Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S118",
+          "note": "Edikt von 380 und Stellung des Christentums im Reich."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0069",
+          "startSeconds": 958,
+          "endSeconds": 970,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0066",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Das Judentum wirbt nicht um Uebertritte; ein Beitritt ist moeglich, aber vergleichsweise schwer.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das Judentum kennt keine Mission. Der Uebertritt (Gijur) ist moeglich, verlangt aber ein langes Lernverfahren, die Pruefung durch ein Rabbinatsgericht und traditionell die mehrfache Zurueckweisung der Bewerbung.",
+      "assessmentBasis": "[Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S119",
+          "note": "Aufnahmeverfahren und zurueckhaltende Praxis."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0070",
+          "startSeconds": 1020,
+          "endSeconds": 1034,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0067",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "In Europa war der Vorwurf verbreitet, Juden entfuehrten und toeteten Kinder fuer rituelle Zwecke.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Ritualmordlegende ist seit dem 12. Jahrhundert in Europa belegt und fuehrte wiederholt zu Prozessen, Hinrichtungen und Pogromen; sie blieb bis ins 20. Jahrhundert wirksam.",
+      "assessmentBasis": "[Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S120",
+          "note": "Verbreitung des Vorwurfs in Europa."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0071",
+          "startSeconds": 1550,
+          "endSeconds": 1568,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0068",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Ritualmordvorwuerfe gegen Juden habe es in der muslimischen Welt historisch nicht gegeben.",
+      "status": "Abgeschlossen",
+      "verdict": "Teilweise belegt",
+      "reason": "Fuer die Zeit vor dem 19. Jahrhundert ist der Vorwurf in islamisch gepraegten Gesellschaften nicht belegt. Mit der Damaskusaffaere von 1840 trat er dort jedoch auf: Erhoben wurde er von Kapuzinern und dem franzoesischen Konsul, doch der Gouverneur liess Beschuldigte foltern und nahm 63 juedische Kinder als Geiseln, vier Hauptangeklagte starben in Haft. Spaeter griffen Autoren in der Region den Vorwurf erneut auf, etwa der syrische Verteidigungsminister 1984.",
+      "assessmentBasis": "[Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S121",
+          "note": "Verlauf 1840, Rolle der Behoerden und spaetere Aufnahme des Vorwurfs."
+        },
+        {
+          "sourceId": "S120",
+          "note": "Europaeische Herkunft des Vorwurfs."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0072",
+          "startSeconds": 1573,
+          "endSeconds": 1592,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Vor 1840 nicht belegt, danach trat der Vorwurf auch dort auf.",
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0069",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Linke sowie auslandsbezogene und islamistische Taeter machten bei antisemitischen Gewalttaten nur sehr kleine Anteile aus.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Fuer den Bereich links trifft das zu. Fuer die uebrigen Bereiche nicht: Im ersten Quartal 2025 zaehlte die Bundesregierung 27 antisemitische Gewalttaten, davon 11 im Bereich rechts, 0 links, 6 auslaendische Ideologie, 5 religioese Ideologie und 5 sonstige Zuordnung. Auslaendische und religioese Ideologie zusammen erreichten damit so viele Gewalttaten wie der rechte Bereich. Bei allen antisemitischen Straftaten 2024 entfielen 48 Prozent auf rechts, 31 Prozent auf auslaendische und 11 Prozent auf religioese Ideologie.",
+      "assessmentBasis": "[Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S122",
+          "note": "Aufteilung der antisemitischen Gewalttaten im ersten Quartal 2025."
+        },
+        {
+          "sourceId": "S123",
+          "note": "Aufteilung aller antisemitischen Straftaten 2024."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0073",
+          "startSeconds": 1808,
+          "endSeconds": 1818,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Links ist sehr klein, auslaendische und religioese Ideologie zusammen aber so gross wie rechts.",
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0070",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Der Anteil der antisemitischen Straftaten, die keinem Phaenomenbereich zugeordnet werden koennen, sei klein.",
+      "status": "Abgeschlossen",
+      "verdict": "Teilweise belegt",
+      "reason": "Im ersten Quartal 2025 fielen 66 von 1.047 sonstigen antisemitischen Straftaten in die sonstige Zuordnung, also rund 6 Prozent. Bei den Gewalttaten waren es 5 von 27, also rund 19 Prozent und damit fast so viele wie im Bereich auslaendische Ideologie. Fuer Gewalttaten ist der Anteil also nicht klein.",
+      "assessmentBasis": "[Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S122",
+          "note": "Zahlen zur sonstigen Zuordnung im ersten Quartal 2025."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0074",
+          "startSeconds": 1825,
+          "endSeconds": 1845,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Bei sonstigen Straftaten rund 6 Prozent, bei Gewalttaten rund 19 Prozent.",
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0071",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Studien zeigten, dass Muslime in Deutschland nicht uebermaessig fremdenfeindlich und ueberdurchschnittlich oft demokratisch eingestellt seien.",
+      "status": "Abgeschlossen",
+      "verdict": "Teilweise belegt",
+      "reason": "Der Religionsmonitor findet eine breite Zustimmung zur Demokratie bei Christen, Muslimen und Konfessionslosen und bei Muslimen eine hoehere Bedeutung des Minderheitenschutzes; umgekehrt sind 52 Prozent der Gesamtbevoelkerung dem Islam gegenueber ablehnend eingestellt. Von einer ueberdurchschnittlich demokratischen Einstellung spricht die Studie aber nicht: Bis zu zwei Drittel der Christen und Muslime wuenschen sich eine starke Hand in der Politik gegenueber 49 Prozent der Konfessionslosen, und traditionelle Geschlechterrollen befuerwortet etwa die Haelfte der Muslime gegenueber 35 Prozent der Christen.",
+      "assessmentBasis": "[Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S124",
+          "note": "Werte zu Demokratie, Minderheitenschutz, starker Hand und Geschlechterrollen."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0075",
+          "startSeconds": 1853,
+          "endSeconds": 1870,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Demokratiezustimmung aehnlich hoch, bei anderen Einstellungen jedoch autoritaerere Werte.",
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0072",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Bei gleicher Tat werde eine als auslaendisch oder migrantisch wahrgenommene Person etwa doppelt so wahrscheinlich angezeigt wie eine deutsche.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Im Niedersachsensurvey 2024 lag die Anzeigerate bei nichtdeutschen Tatpersonen bei 20,2 Prozent und bei deutschen bei 9,8 Prozent, also 2,1-mal so hoch; frueher Befragungen von 2020 und 2023 kommen zu demselben Verhaeltnis. Das Muster zeigt sich bei allen betrachteten Gewaltdelikten.",
+      "assessmentBasis": "[Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S125",
+          "note": "Anzeigeraten im Niedersachsensurvey 2024 und Vergleichsstudien."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0076",
+          "startSeconds": 3448,
+          "endSeconds": 3470,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0073",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Ueber ein Innovationsfoerderprogramm liessen sich bis zu 4,2 Millionen Euro pro Jahr und Unternehmen foerdern, sogar rueckwirkend bis 2022.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die Forschungszulage betraegt 25 Prozent der Bemessungsgrundlage, fuer kleine und mittlere Unternehmen auf Antrag 35 Prozent. Der Hoechstbetrag der Bemessungsgrundlage liegt erst fuer Aufwendungen nach dem 31. Dezember 2025 bei 12 Millionen Euro, woraus sich die genannten 4,2 Millionen nur fuer kleine und mittlere Unternehmen ergeben. Fuer 2022 galten 4 Millionen Euro Bemessungsgrundlage und 25 Prozent, also hoechstens 1 Million Euro. Die Hoechstsumme gilt damit nicht rueckwirkend.",
+      "assessmentBasis": "[Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S126",
+          "note": "Paragraf 3 Absatz 5 und Paragraf 4 Absatz 1 mit Fassungsdaten."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0077",
+          "startSeconds": 3600,
+          "endSeconds": 3625,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "4,2 Mio. Euro gelten erst ab 2026 und nur fuer kleine und mittlere Unternehmen."
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0074",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Vor etwa 150 Jahren wurde in Deutschland gefordert, eingebuergerte Juden wieder auszubuergern.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Antisemitenpetition von 1880/81, die mehr als 250.000 Unterschriften erhielt, forderte unter anderem, die Einwanderung von Juden zu beenden und sie aus staatlichen Aemtern zurueckzudraengen; im Umfeld der Bewegung wurde auch die Rueckgaengigmachung der Gleichstellung und der Einbuergerungen verlangt.",
+      "assessmentBasis": "[Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S127",
+          "note": "Forderungen der Petition von 1880/81 und ihr Umfeld."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0078",
+          "startSeconds": 3790,
+          "endSeconds": 3808,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0075",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Fast jede propalaestinensische Demonstration in Berlin werde von juedischen Gruppen mitorganisiert.",
+      "status": "Abgeschlossen",
+      "verdict": "Nicht ausreichend belegbar",
+      "reason": "Juedische propalaestinensische Gruppen treten bei Berliner Protesten auf und gehoeren bei Grossdemonstrationen zu den Buendnissen. Eine Grundlage fuer die Aussage, dies gelte fuer fast alle Versammlungen, liess sich nicht finden: Es gibt keine oeffentliche Uebersicht der Anmelder oder Veranstalterbuendnisse aller propalaestinensischen Versammlungen in Berlin.",
+      "assessmentBasis": "[Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S128",
+          "note": "Veranstalterbuendnis einer Grossdemonstration."
+        },
+        {
+          "sourceId": "S129",
+          "note": "Darstellung einzelner juedischer Gruppen ohne Anteilsangabe."
+        }
+      ],
+      "openQuestions": [
+        "Gibt es eine behoerdliche oder wissenschaftliche Auswertung der Anmelder propalaestinensischer Versammlungen in Berlin?"
+      ],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0079",
+          "startSeconds": 3915,
+          "endSeconds": 3935,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Keine Uebersicht ueber Veranstalter aller Berliner Versammlungen auffindbar.",
+      "research": {
+        "gap": "Recherche ohne ausreichendes Ergebnis",
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-12-11",
+            "agent": "Claude",
+            "strategy": "Suche nach Berichten ueber Veranstalterbuendnisse propalaestinensischer Grossdemonstrationen in Berlin und nach genannten juedischen Gruppen.",
+            "sourceIds": [
+              "S128"
+            ],
+            "result": "Beteiligung juedischer Gruppen an einzelnen Grossdemonstrationen bestaetigt, keine Angabe zum Anteil aller Versammlungen."
+          },
+          {
+            "date": "2026-12-11",
+            "agent": "Claude",
+            "strategy": "Suche nach einer Uebersicht oder Statistik der Anmelder beziehungsweise Veranstalter propalaestinensischer Versammlungen in Berlin seit Oktober 2023.",
+            "sourceIds": [
+              "S129"
+            ],
+            "result": "Nur Darstellungen einzelner Gruppen gefunden; keine Daten zu Anmeldern aller Versammlungen."
+          }
+        ],
+        "missingInformation": "Oeffentliche Uebersicht der Anmelder oder Veranstalterbuendnisse der propalaestinensischen Versammlungen in Berlin.",
+        "conflicts": null
+      },
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0076",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "UN-Sachverstaendige hielten das Vorgehen der Polizei bei propalaestinensischen Demonstrationen in Deutschland fuer unverhaeltnismaessig.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "In einer Mitteilung vom 16. Oktober 2025 aeussern sich sechs unabhaengige UN-Sachverstaendige alarmiert ueber ein anhaltendes Muster von Polizeigewalt in Deutschland, berichten von willkuerlichen Festnahmen und Schlaegen gegen friedliche Teilnehmende und halten fest, Gewalt und Kriminalisierung duerften nicht unnoetig oder unverhaeltnismaessig sein.",
+      "assessmentBasis": "[Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S130",
+          "note": "Mitteilung vom 16. Oktober 2025 mit den Feststellungen zu Polizeieinsaetzen."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0080",
+          "startSeconds": 4032,
+          "endSeconds": 4050,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0077",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "In Israel gibt es getrennte Schulen fuer juedische und arabische Kinder.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das staatliche Schulsystem ist in Zweige geteilt: staatliche und staatlich-religioese Schulen mit hebraeischer Unterrichtssprache sowie arabische Schulen mit arabischer Unterrichtssprache. Gemeinsame zweisprachige Schulen sind Einzelfaelle.",
+      "assessmentBasis": "[Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S131",
+          "note": "Getrennte Schulzweige nach Unterrichtssprache."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0081",
+          "startSeconds": 4223,
+          "endSeconds": 4235,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0078",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Im besetzten Westjordanland lebten 800.000 israelische Siedler.",
+      "status": "Abgeschlossen",
+      "verdict": "Teilweise belegt",
+      "reason": "Im Westjordanland leben nach dem Stand von November 2025 rund 500.000 israelische Siedler, in Ost-Jerusalem rund 200.000. Nach EU-Angaben sind es in allen besetzten und annektierten Gebieten zusammen mehr als 700.000. Die genannte Zahl liegt damit auch bei weitester Zaehlung zu hoch.",
+      "assessmentBasis": "[Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S132",
+          "note": "Siedlerzahlen mit Stand November 2025."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0082",
+          "startSeconds": 4235,
+          "endSeconds": 4248,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Rund 500.000 im Westjordanland, mit Ost-Jerusalem rund 700.000.",
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0079",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Israel sei seit 1948 Besatzungsmacht in den palaestinensischen Gebieten.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Westjordanland und Gazastreifen besetzte Israel erst im Sechstagekrieg 1967; zuvor standen sie unter jordanischer beziehungsweise aegyptischer Kontrolle. 1948 entstand der Staat Israel, verbunden mit Krieg und der Flucht und Vertreibung von rund 700.000 Palaestinensern. Die voelkerrechtliche Besatzung, auf die sich der Begriff bezieht, datiert auf 1967.",
+      "assessmentBasis": "[Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S133",
+          "note": "Beginn der Besetzung 1967."
+        },
+        {
+          "sourceId": "S134",
+          "note": "Einnahme von Westjordanland und Gazastreifen 1967."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0083",
+          "startSeconds": 6525,
+          "endSeconds": 6545,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Die Besetzung von Westjordanland und Gazastreifen begann 1967, nicht 1948.",
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0080",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Der israelische Praesident Izchak Herzog erklaerte oeffentlich, es sei eine ganze Nation, die verantwortlich sei.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Auf einer Pressekonferenz am 13. Oktober 2023 sagte Herzog wortwoertlich, es sei eine ganze Nation dort draussen, die verantwortlich sei, und bezog das auf die Bevoelkerung des Gazastreifens. Im selben Auftritt erklaerte er, man kaempfe gegen die Hamas und halte sich an das Kriegsrecht.",
+      "assessmentBasis": "[Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S135",
+          "note": "Wiedergabe der Aeusserung und ihres Zusammenhangs."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0084",
+          "startSeconds": 6606,
+          "endSeconds": 6630,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0081",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Israel halte tausende Palaestinenser ohne Anklage in Administrativhaft, darunter Kinder.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Nach Angaben der Gefangenenorganisation Addameer sass am 11. Maerz 2026 mehr als ein Drittel der 9.500 palaestinensischen Gefangenen in Administrativhaft, also mehrere tausend Menschen. Von 351 inhaftierten Kindern waren zum 31. Dezember 2025 nach Auswertung der Statistiken des israelischen Gefaengnisdienstes 51 Prozent ohne Anklage oder Verfahren in Haft.",
+      "assessmentBasis": "[Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S136",
+          "note": "Zahlen zu Administrativhaft bei Erwachsenen und Kindern."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0085",
+          "startSeconds": 6635,
+          "endSeconds": 6660,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0082",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Voelkerrechtlich sei die Besatzungsmacht fuer die Versorgung der besetzten Bevoelkerung verantwortlich.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Artikel 55 der Vierten Genfer Konvention verpflichtet die Besatzungsmacht, die Versorgung der Bevoelkerung mit Lebensmitteln und medizinischem Material im hoechstmoeglichen Umfang sicherzustellen und noetigenfalls einzufuehren.",
+      "assessmentBasis": "[Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S137",
+          "note": "Versorgungspflicht der Besatzungsmacht."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0086",
+          "startSeconds": 6693,
+          "endSeconds": 6710,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "Ro-IDk_Zrns-A0083",
+      "videoId": "Ro-IDk_Zrns",
+      "chapter": 7,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Das Voelkerrecht unterscheidet zwischen Kombattanten und Nichtkombattanten und verbietet Angriffe auf Zivilpersonen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Artikel 48 des Ersten Zusatzprotokolls von 1977 schreibt als Grundregel vor, jederzeit zwischen Zivilpersonen und Kombattanten sowie zwischen zivilen Objekten und militaerischen Zielen zu unterscheiden und Angriffe nur gegen militaerische Ziele zu richten.",
+      "assessmentBasis": "[Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Paraphrase der Originalpassage.",
+        "assessmentChange": "[Claude] 11.12.2026: Ersterfassung und Quellenprüfung."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S138",
+          "note": "Grundregel der Unterscheidung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "Ro-IDk_Zrns-O0087",
+          "startSeconds": 6956,
+          "endSeconds": 6975,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.",
+          "note": "Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.",
+          "timeBasis": "Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Tarek Baé",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "[Claude] Eigene Aussage des Interviewgasts im Gespräch; im Kontext keine deutliche Zurückweisung durch den Host erkennbar.",
+        "assessedBy": "Claude",
+        "assessedOn": "2026-12-11"
       }
     }
   ]
