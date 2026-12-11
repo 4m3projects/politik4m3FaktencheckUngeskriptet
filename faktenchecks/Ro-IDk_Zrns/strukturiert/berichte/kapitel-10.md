@@ -2,7 +2,7 @@
 
 Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erweiterter Teilbestand: 59 Prüfgegenstände an ausgewählten Gesprächsstellen. Neu geprüft sind Bundestagsbeschluss und Vergleichsrechnung zum Sondervermögen sowie eine Zahlenangabe zum täglichen Hilfsbedarf in Gaza. Keine lückenlose Erhebung; Zeitfenster stammen aus der Audiofassung.
 
-[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln.
+[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln. [Claude] Nachrecherche am 11. Dezember 2026: die 17 bis dahin offenen Aussagen wurden in einem zweiten dokumentierten Durchgang mit zusätzlichen Quellen geprüft und eingestuft; eine unsichere Textstelle wurde mit einer genaueren lokalen Spracherkennung der Herausgeberfassung kontrolliert. Kein Hör- oder Bildabgleich der YouTube-Fassung.
 
 ## Ro-IDk_Zrns-A0030
 
@@ -272,7 +272,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Die AfD sei die einzige Partei, aus deren Reihen eine parlamentarische Frage über Tarek Baé gestellt wurde.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Teilweise belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -291,13 +291,13 @@ Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleich
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Eine einschlägige Frage des AfD-Abgeordneten Gottfried Curio ist belegt. Die Drucksache deckt jedoch nicht sämtliche Fragen anderer Parteien und Wahlperioden ab und beweist keine Ausschließlichkeit.
+Eine einschlägige Frage des AfD-Abgeordneten Gottfried Curio ist belegt. Eine Suche in der Parlamentsdokumentation des Bundestages nach Baés Namen führt ebenfalls nur zu diesem einen Vorgang zur Rolle Baés bei der Jury des Hamza-Kurtović-Preises. Das stützt die Aussage, beweist aber keine Ausschließlichkeit: nicht jede parlamentarische Frage nennt den Namen im Titel, und Namensvarianten oder andere Wahlperioden sind damit nicht ausgeschlossen.
 
-Grundlage der Bewertung: [Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.
+Grundlage der Bewertung: [Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.
 
 Uebernahme: Erstprüfung ohne Altpunkte.
 
-Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
+Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt.
 
 ### Zugeordnete Quellen
 
@@ -312,7 +312,15 @@ Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
 
 ### Offene Fragen und Unsicherheiten
 
-- Alle parlamentarischen Drucksachen und Namensvarianten für den gemeinten Zeitraum prüfen; die Existenz einer anderen einschlägigen Frage ist nicht nachgewiesen.
+- Parlamentsdokumentation mit Namensvarianten und über alle Wahlperioden systematisch durchsuchen, auch im Volltext.
+
+### Recherchedokumentation
+
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Mittel.
+
+- Durchgang 1 am 2026-11-29 (Kai): Belegte Drucksache zur AfD-Frage geprüft. Gepruefte Quellen: S001, S002, S063. Ergebnis: Frage belegt, Ausschließlichkeit nicht.
+
+- Durchgang 2 am 2026-12-11 (Claude): Parlamentsdokumentation und offene Netzsuche nach weiteren parlamentarischen Fragen zu Baé durchsucht. Gepruefte Quellen: S063. Ergebnis: Nur der bekannte Vorgang auffindbar; keine Frage einer anderen Fraktion gefunden, Vollständigkeit der Suche nicht gesichert.
 
 ## Ro-IDk_Zrns-A0041
 

@@ -2,7 +2,7 @@
 
 Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erweiterter Teilbestand: 59 Prüfgegenstände an ausgewählten Gesprächsstellen. Neu geprüft sind Bundestagsbeschluss und Vergleichsrechnung zum Sondervermögen sowie eine Zahlenangabe zum täglichen Hilfsbedarf in Gaza. Keine lückenlose Erhebung; Zeitfenster stammen aus der Audiofassung.
 
-[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln.
+[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln. [Claude] Nachrecherche am 11. Dezember 2026: die 17 bis dahin offenen Aussagen wurden in einem zweiten dokumentierten Durchgang mit zusätzlichen Quellen geprüft und eingestuft; eine unsichere Textstelle wurde mit einer genaueren lokalen Spracherkennung der Herausgeberfassung kontrolliert. Kein Hör- oder Bildabgleich der YouTube-Fassung.
 
 ## Ro-IDk_Zrns-A0017
 
@@ -10,7 +10,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Baé beziffert die Zahl der in Gaza Vertriebenen auf 1,8 Millionen.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Teilweise belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -29,13 +29,13 @@ Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleich
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Die Größenordnung ist mit älteren UN-Schätzungen vereinbar: OCHA nannte im November 2024 etwa 1,9 Millionen. Der Bericht vom 8. November 2026 sagt, die meisten Menschen blieben vertrieben, beziffert aber die Teilgruppe in Zelten oder Behelfsunterkünften auf etwa 1,4 Millionen. Das ist keine neue Gesamtzahl. Baé selbst schränkt ein, er wisse nicht, wie aktuell seine Zahl sei.
+OCHA nannte im November 2024 etwa 1,9 Millionen Vertriebene. Im Flash Appeal für 2026 heißt es, Stand 31. Oktober 2025 seien nahezu alle 2,1 Millionen Menschen in Gaza mehrfach vertrieben worden; eine exakte Gesamtzahl der aktuell Vertriebenen nennen die UN nicht, der Lagebericht vom 8. November 2026 bezieht sich auf etwa 1,4 Millionen Menschen in Zelten oder Behelfsunterkünften. Die genannten 1,8 Millionen liegen damit in der belegten Größenordnung, treffen aber keine zeitlich bestimmte amtliche Zahl. Baé schränkt selbst ein, er wisse nicht, wie aktuell seine Zahl sei.
 
-Grundlage der Bewertung: [Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.
+Grundlage der Bewertung: [Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.
 
 Uebernahme: Erstprüfung ohne Altpunkte.
 
-Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
+Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt.
 
 ### Zugeordnete Quellen
 
@@ -51,9 +51,20 @@ Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
 - [UN-Nothilfekoordination: Lagebericht zu Starkregen und Unterkünften in Gaza](https://container.ochaopt.org/content/humanitarian-situation-report-heavy-rains-gaza-strip-8-november-2026) · 8. November 2026, fünf Tage nach Gesprächsaufzeichnung.
   Quellenzugriff am 2026-11-28. Unterscheidet Vertriebene allgemein von 1,4 Mio. Menschen in Zelten oder Behelfsunterkünften. Neuere Lagebeschreibung mit abweichender Messgröße.
 
+- [UN OCHA: Flash Appeal 2026 für das besetzte palästinensische Gebiet](https://www.ochaopt.org/sites/default/files/OPT_Flash_Appeal_2026_EN_FINAL.pdf) · Dezember 2025; für Gaza 2,10 Millionen Menschen in Not und 2,1 Millionen Menschen als Zielgruppe der Hilfe; Stand 31. Oktober 2025 waren nahezu alle 2,1 Millionen Menschen in Gaza mehrfach vertrieben, eine exakte Vertriebenenzahl nennt der Appell nicht.
+  Quellenzugriff am 2026-12-11. [Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen. Nahezu alle 2,1 Millionen Menschen mehrfach vertrieben; keine exakte Vertriebenenzahl.
+
 ### Offene Fragen und Unsicherheiten
 
-- Zeitnahe Gesamtzahl zur Vertreibung suchen und von wiederholter Vertreibung und Unterkunftsart unterscheiden.
+- Zeitnahe amtliche Gesamtzahl der Vertriebenen suchen und von Unterkunftsart und mehrfacher Vertreibung trennen.
+
+### Recherchedokumentation
+
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Mittel.
+
+- Durchgang 1 am 2026-11-29 (Kai): UN-Lageberichte zu Vertreibung und Unterkünften ausgewertet. Gepruefte Quellen: S001, S002, S034, S033. Ergebnis: Ältere Schätzung 1,9 Millionen, neuere Berichte nennen nur Teilgruppen.
+
+- Durchgang 2 am 2026-12-11 (Claude): Nach einer aktuellen Gesamtzahl in der UN-Planungsgrundlage für 2026 gesucht. Gepruefte Quellen: S106. Ergebnis: Die UN beziffern 2,1 Millionen Menschen in Not und sprechen von nahezu allen als mehrfach vertrieben; eine Gesamtzahl der Vertriebenen wird nicht genannt.
 
 ## Ro-IDk_Zrns-A0026
 
@@ -265,7 +276,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Rund 1,7 Millionen Menschen in Gaza seien auf tägliche Hilfslieferungen angewiesen.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Teilweise belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -284,13 +295,13 @@ Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleich
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Das WFP nennt etwa 1,6 Millionen im Monat erreichte Menschen. OCHA dokumentiert rund 1,3 Millionen im September erreichte Personen der Partner im Bereich Ernährungssicherheit; die regionale Haushaltsbefragung fragt unter anderem nach der wichtigsten Lebensmittelquelle. Das sind andere Bezugsgrößen. Weder eine monatliche Reichweitenzahl noch die Befragung bestätigt oder widerlegt, dass genau rund 1,7 Millionen Menschen Hilfe täglich benötigen.
+Der Hilfebedarf ist dokumentiert, aber anders bemessen: Im Flash Appeal für 2026 nennen die UN 2,10 Millionen Menschen in Gaza als hilfebedürftig und als Zielgruppe der Hilfe. Das WFP erreichte etwa 1,6 Millionen Menschen im Monat, OCHA dokumentiert rund 1,3 Millionen im September erreichte Personen im Bereich Ernährungssicherheit. Die genannten 1,7 Millionen liegen damit unter der ausgewiesenen Zahl der Hilfebedürftigen und entsprechen eher den tatsächlich erreichten Menschen; eine Erhebung eines täglichen Bedarfs in dieser Form gibt es nicht. Die Größenordnung einer fast vollständig von Hilfe abhängigen Bevölkerung ist belegt.
 
-Grundlage der Bewertung: [Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.
+Grundlage der Bewertung: [Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.
 
 Uebernahme: Erstprüfung ohne Altpunkte.
 
-Bewertungsuebergang: [Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen.
+Bewertungsuebergang: [Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt.
 
 ### Zugeordnete Quellen
 
@@ -309,8 +320,19 @@ Bewertungsuebergang: [Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenomme
 - [UN OCHA: Übersicht Gaza vom 28. Oktober 2026](https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_28_October_2026.pdf) · Angaben befragter Haushalte in unterschiedlichen Gebietsgruppen.
   Quellenzugriff am 2026-11-29. Stichprobenumfang und Unterschied zwischen Haupternährungsquelle und täglichem Hilfsbedarf berücksichtigt. Regionale Befragung nach hauptsächlicher Lebensmittelquelle, kein täglicher Bevölkerungswert.
 
+- [UN OCHA: Flash Appeal 2026 für das besetzte palästinensische Gebiet](https://www.ochaopt.org/sites/default/files/OPT_Flash_Appeal_2026_EN_FINAL.pdf) · Dezember 2025; für Gaza 2,10 Millionen Menschen in Not und 2,1 Millionen Menschen als Zielgruppe der Hilfe; Stand 31. Oktober 2025 waren nahezu alle 2,1 Millionen Menschen in Gaza mehrfach vertrieben, eine exakte Vertriebenenzahl nennt der Appell nicht.
+  Quellenzugriff am 2026-12-11. [Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen. Hilfebedürftige und Zielgruppe der Hilfe in Gaza für 2026.
+
 ### Offene Fragen und Unsicherheiten
 
-- Welche zeitgenössische Quelle benennt einen täglichen Hilfsbedarf dieser Größenordnung und wie wird er erhoben?
+- Falls eine Quelle einen ausdrücklich täglichen Hilfebedarf beziffert, deren Erhebungsmethode prüfen.
+
+### Recherchedokumentation
+
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Mittel.
+
+- Durchgang 1 am 2026-11-29 (Kai): Reichweitenangaben von WFP und OCHA ausgewertet. Gepruefte Quellen: S001, S002, S096, S097, S098. Ergebnis: Monatliche Reichweiten und andere Bezugsgrößen, keine Bestätigung der genannten Zahl.
+
+- Durchgang 2 am 2026-12-11 (Claude): Planungsgrundlage der UN für 2026 nach der Zahl der Hilfebedürftigen durchsucht. Gepruefte Quellen: S106. Ergebnis: 2,10 Millionen Menschen in Gaza gelten als hilfebedürftig; die genannten 1,7 Millionen liegen darunter.
 
 [Uebersicht und Statistik](../README.md) · [Migrationsvergleich](../migration.md)

@@ -5,12 +5,12 @@
     "videoId": "Ro-IDk_Zrns",
     "videoUrl": "https://www.youtube.com/watch?v=Ro-IDk_Zrns",
     "durationSeconds": 14155,
-    "asOf": "2026-11-29",
+    "asOf": "2026-12-11",
     "baselineCommit": null,
     "selectedLegacyIds": [],
     "totalLegacyPoints": 0,
     "unmigratedLegacyPoints": 0,
-    "researchNote": "[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln.",
+    "researchNote": "[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln. [Claude] Nachrecherche am 11. Dezember 2026: die 17 bis dahin offenen Aussagen wurden in einem zweiten dokumentierten Durchgang mit zusätzlichen Quellen geprüft und eingestuft; eine unsichere Textstelle wurde mit einer genaueren lokalen Spracherkennung der Herausgeberfassung kontrolliert. Kein Hör- oder Bildabgleich der YouTube-Fassung.",
     "coverageNote": "Erweiterter Teilbestand: 59 Prüfgegenstände an ausgewählten Gesprächsstellen. Neu geprüft sind Bundestagsbeschluss und Vergleichsrechnung zum Sondervermögen sowie eine Zahlenangabe zum täglichen Hilfsbedarf in Gaza. Keine lückenlose Erhebung; Zeitfenster stammen aus der Audiofassung."
   },
   "legacyPoints": [],
@@ -798,6 +798,110 @@
       "details": "Angaben befragter Haushalte in unterschiedlichen Gebietsgruppen.",
       "accessedOn": "2026-11-29",
       "accessBasis": "Stichprobenumfang und Unterschied zwischen Haupternährungsquelle und täglichem Hilfsbedarf berücksichtigt."
+    },
+    {
+      "id": "S099",
+      "title": "CSET (Georgetown): Zusammenfassung der Berichte über Lavender und „Where’s Daddy?“",
+      "url": "https://cset.georgetown.edu/newsletter/april-11-2024/",
+      "details": "11.04.2024; nennt „Where’s Daddy?“ als weiteres automatisiertes System, mit dem Zielpersonen bis zu ihren Wohnhäusern verfolgt worden sein sollen; Grundlage sind sechs anonyme israelische Geheimdienstangehörige, keine unabhängige Bestätigung, das Militär widerspricht.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S100",
+      "title": "MIT AI Risk Repository: Vorfallseintrag zu Lavender, The Gospel und „Where’s Daddy?“",
+      "url": "https://airisk.mit.edu/ai-incidents/672-lavender-and-the-gospel-ai-systems-reportedly-used",
+      "details": "Beschreibt „Where’s Daddy?“ als Ortungssoftware beziehungsweise KI-System, das Echtzeitpositionen und das Betreten der Wohnhäuser erfasst haben soll; kein Hinweis auf das Abhören von Telefonen der Kinder; Militärangabe: Hilfsdatenbanken für menschliche Auswertung.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S101",
+      "title": "Jüdische Allgemeine: Erneut keine Mehrheit für Strafmaßnahmen gegen Israel",
+      "url": "https://www.juedische-allgemeine.de/politik/erneut-keine-mehrheit-fuer-strafmassnahmen-gegen-israel/",
+      "details": "Bericht vom 22. April 2026 zum Außenministerrat in Luxemburg: Deutschland (Wadephul) und Italien (Tajani) verweigerten die Zustimmung zur Aussetzung des Assoziierungsabkommens, weitere Staaten seien skeptisch; für Zölle auf Siedlungswaren fehlte die qualifizierte Mehrheit; Ungarn blockierte zuvor die Einstimmigkeit bei Siedlersanktionen.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S102",
+      "title": "MOTRA-Monitor 2023/24, Kapitel zu antisemitischen und muslimfeindlichen Haltungen",
+      "url": "https://www.motra.info/wp-content/uploads/2025/03/Motra_Monitor_23_24_K3_Antisemitische-und-muslimfeindliche-Haltungen-in-Deutschland.pdf",
+      "details": "Onlinebefragung „Menschen in Deutschland: International“ (Universität Hamburg/GIGA), drei Items zum klassischen Antisemitismus: manifest antisemitische Haltungen bei 23,6 Prozent (2023) und 22,0 Prozent (2024) der Befragten, die sich dem Islam zuordnen, gegenüber 6,2 Prozent (2023) und 8,3 Prozent (2024) in der Gesamtbevölkerung.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S103",
+      "title": "nd: Militärsprecher Shalicar erstellt mediale Feindesliste",
+      "url": "https://www.nd-aktuell.de/artikel/1189386.naher-osten-militaersprecher-shalicar-erstellt-mediale-feindesliste.html",
+      "details": "Shalicar, Major der Reserve und früherer offizieller Armeesprecher, veröffentlichte über seinen privaten Account eine Liste deutscher Journalisten als „Top-10-Verbreiter von Judenhass“; Tarek Baé wird in diesem Bericht nicht genannt.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S104",
+      "title": "Vereinte Nationen: Mitteilung zum Bericht der Untersuchungskommission vom 16. September 2025",
+      "url": "https://www.un.org/unispal/document/israel-has-committed-genocide-in-the-gaza-strip-un-commission-finds-16sep25/",
+      "details": "Die Kommission wertet Äußerungen israelischer Stellen als direkten Hinweis auf Völkermordabsicht und nennt Herzog, Netanjahu und Gallant; die Mitteilung nennt dazu keine Daten einzelner Äußerungen. Berichtszeitraum 7. Oktober 2023 bis 31. Juli 2025.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S105",
+      "title": "Common Dreams: Israeli Army Official Admits Gaza Bombing Campaign Is Focused on „Damage and Not on Accuracy“",
+      "url": "https://www.commondreams.org/news/israel-gaza-bombing",
+      "details": "10.10.2023; gibt nach Haaretz die Hagari zugeschriebene Äußerung aus dem Briefing vom 9./10. Oktober 2023 wieder.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S106",
+      "title": "UN OCHA: Flash Appeal 2026 für das besetzte palästinensische Gebiet",
+      "url": "https://www.ochaopt.org/sites/default/files/OPT_Flash_Appeal_2026_EN_FINAL.pdf",
+      "details": "Dezember 2025; für Gaza 2,10 Millionen Menschen in Not und 2,1 Millionen Menschen als Zielgruppe der Hilfe; Stand 31. Oktober 2025 waren nahezu alle 2,1 Millionen Menschen in Gaza mehrfach vertrieben, eine exakte Vertriebenenzahl nennt der Appell nicht.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S107",
+      "title": "LMU/CIVIS: Erste Befunde zum Medienvertrauen in der Nahost-Berichterstattung II",
+      "url": "https://www.civismedia.eu/wp-content/uploads/2025/11/Erste-Befunde-Medienvertrauen-Nahost-II-Reinemann-LMU_.pdf",
+      "details": "Befragung vom 28. Oktober bis 6. November 2025, N = 1.981: 43 Prozent vertrauen der Nahost-Berichterstattung etablierter Medien eher nicht oder überhaupt nicht, 34 Prozent teils/teils, 23 Prozent vertrauen ihr; die Zapp-Studie von Juli 2024 ergab 48 Prozent Misstrauen; 30 Prozent berichten gesunkenes Vertrauen seit dem 7. Oktober 2023.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S108",
+      "title": "nachrichten.plus: ARD-Leaks – internes Papier „Glossar Berichterstattung Nahostkonflikt“",
+      "url": "https://nachrichten.plus/ard-leaks-internes-papier-glossar-berichterstattung-nahostkonflikt/",
+      "details": "Beitrag vom 30. Oktober 2023 über das interne Glossar; nennt keine Erstveröffentlichung.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S109",
+      "title": "Ummatics: The „Constitution“ of Medina – Translation, Commentary, and Meaning Today",
+      "url": "https://ummatics.org/research-papers/the-constitution-of-medina-translation-commentary-and-meaning-today",
+      "details": "Muslimisch-wissenschaftlicher Kommentar: die Umma des Dokuments sei die Gemeinschaft der Gläubigen, die Juden eine eigene Gruppe; nennt abweichende Lesarten (Hamidullah, al-Ghannouchi, Konföderationslesart) und unterschiedliche Textvarianten zu Art. 25 ausdrücklich als strittig.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S110",
+      "title": "Uri Rubin: The „Constitution of Medina“ – Some Notes",
+      "url": "https://www.urirubin.com/downloads/articles/constitution.pdf",
+      "details": "Forschungsüberblick mit ausdrücklich gegensätzlichen Lesarten des Begriffs Umma und der Stellung der Juden Medinas (Wellhausen, Serjeant, Gil, Denny, Watt gegenüber Rubins religiöser Lesart von Art. 25).",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
+    },
+    {
+      "id": "S111",
+      "title": "Übersichtsartikel zu den Waffenruhe-Verhandlungen im Gaza-Krieg 2023",
+      "url": "https://en.wikipedia.org/wiki/2023_Gaza_war_ceasefire",
+      "details": "Sammelt die berichteten Angebote; dokumentiert für Ende Oktober 2023 einen von Hamas öffentlich erklärten Austausch „alle gegen alle“ (CNN 29.10.2023, Ynetnews 28.10.2023), nicht das im Gespräch geschilderte frühe Angebot zur Freilassung aller zivilen Geiseln gegen einen Verzicht auf die Bodenoffensive. Übersichtsdarstellung, kein Primärbeleg.",
+      "accessedOn": "2026-12-11",
+      "accessBasis": "[Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen."
     }
   ],
   "speakers": [
@@ -822,14 +926,14 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Das als „Where’s Daddy?“ bezeichnete Ortungswerkzeug des israelischen Militärs arbeitete mit künstlicher Intelligenz.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Offen nach Recherche: Die auf befragte Geheimdienstangehörige gestützte Originalrecherche nennt das Werkzeug und beschreibt eine automatisierte Ortungsfunktion. HRW bestätigte ausdrücklich den Einsatz eines Werkzeugs mit dieser Ortungsfunktion, konnte aber keine weiteren technischen Details verifizieren. Ob dieses Werkzeug selbst KI einsetzte, bleibt damit offen. Lavender ist ein getrenntes System.",
-      "assessmentBasis": "[Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.",
+      "status": "Abgeschlossen",
+      "verdict": "Teilweise belegt",
+      "reason": "Die Originalrecherche von +972/Local Call beschreibt „Where’s Daddy?“ als automatisiertes Ortungssystem, mit dem Zielpersonen bis zu ihren Wohnhäusern verfolgt worden sein sollen; Human Rights Watch bestätigt den Einsatz eines Werkzeugs mit dieser Funktion, ohne weitere technische Details verifizieren zu können. Fachliche Zusammenfassungen (CSET, MIT AI Risk Repository) führen es als automatisiertes beziehungsweise KI-gestütztes System. Das israelische Militär bezeichnet solche Werkzeuge als Hilfsdatenbanken für menschliche Auswertung. Dass das System selbst künstliche Intelligenz einsetzte, ist damit plausibel beschrieben, aber nicht unabhängig belegt; Lavender ist ein eigenes System.",
+      "assessmentBasis": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Erstprüfung ohne Altpunkte.",
-        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft."
+        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt."
       },
       "sourceRefs": [
         {
@@ -847,10 +951,18 @@
         {
           "sourceId": "S004",
           "note": "Einordnung und Beleggrenzen; keine zweite unabhängige Bestätigung für alle Details."
+        },
+        {
+          "sourceId": "S099",
+          "note": "Automatisierte Ortungsfunktion und Beleggrenzen."
+        },
+        {
+          "sourceId": "S100",
+          "note": "Einordnung als Ortungs- beziehungsweise KI-System, Militärposition."
         }
       ],
       "openQuestions": [
-        "Den eigenständigen Beleg für Art, Einsatz und technische Funktionsweise des genannten Werkzeugs von Berichten über Lavender trennen."
+        "Technische Beschreibung des Werkzeugs aus einer zweiten, unabhängigen Primärquelle belegen."
       ],
       "occurrences": [
         {
@@ -880,6 +992,37 @@
         "basis": "Im Ausschnitt keine ausdrückliche Übernahme oder Korrektur durch den Moderator festgestellt.",
         "assessedBy": "Kai",
         "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Das Werkzeug ist nur aus einer Recherche mit anonymen Quellen bekannt und wird dort als automatisiert beschrieben; das Militär widerspricht.",
+      "research": {
+        "gap": null,
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Kai",
+            "strategy": "Originalrecherche und Menschenrechtsbericht zum genannten Werkzeug gelesen und von Lavender getrennt.",
+            "sourceIds": [
+              "S001",
+              "S002",
+              "S003",
+              "S004"
+            ],
+            "result": "Funktionsbeschreibung vorhanden, technische Details nicht unabhängig bestätigt."
+          },
+          {
+            "date": "2026-12-11",
+            "agent": "Claude",
+            "strategy": "Fachliche Zusammenfassungen der Recherche gesucht und auf die Beschreibung der Technik geprüft.",
+            "sourceIds": [
+              "S099",
+              "S100"
+            ],
+            "result": "Beide führen das Werkzeug als automatisiertes beziehungsweise KI-gestütztes Ortungssystem; Grundlage bleibt dieselbe Recherche mit anonymen Quellen."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -889,14 +1032,14 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Bei „Where’s Daddy?“ seien Handys von Kindern abgehört worden, um die Heimkehr der Väter festzustellen.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Offen nach Recherche: Die Originalrecherche und HRW beschreiben die Ortung von Zielpersonen beziehungsweise Mobilfunksignalen. Das belegt nicht, dass ausgerechnet Telefone von Kindern akustisch abgehört wurden. Die Quellenlücke allein widerlegt den behaupteten Vorgang nicht. In der Hauptpassage wiederholt Baé laut Audio-Textfassung ausdrücklich die Behauptung zum Abhören der Telefone der Kinder. Der zusätzliche Gesprächskontext löst die technische Quellenlücke nicht.",
-      "assessmentBasis": "[Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.",
+      "status": "Abgeschlossen",
+      "verdict": "Nicht ausreichend belegbar",
+      "reason": "Die Originalrecherche und Human Rights Watch beschreiben die Ortung von Zielpersonen und ihren Mobilfunksignalen sowie das Markieren von Wohnhäusern. Auch die ausgewerteten fachlichen Zusammenfassungen nennen Echtzeitortung und das Betreten der Wohnhäuser, nicht aber das Erfassen von Gesprächsinhalten und nicht die Telefone der Kinder. Nach zwei dokumentierten Durchgängen bleibt der geschilderte Ablauf ohne Beleg; die Quellenlücke widerlegt ihn nicht.",
+      "assessmentBasis": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Erstprüfung ohne Altpunkte.",
-        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft."
+        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt."
       },
       "sourceRefs": [
         {
@@ -914,10 +1057,14 @@
         {
           "sourceId": "S004",
           "note": "Ortung und Kontext; keine unabhängige Bestätigung des behaupteten Abhörens."
+        },
+        {
+          "sourceId": "S100",
+          "note": "Beschreibt Echtzeitortung, kein Abhören von Kindertelefonen."
         }
       ],
       "openQuestions": [
-        "Konkreten Quellenbericht für die behauptete Erfassung von Gesprächsinhalten, die Bezugspersonen und den geschilderten Ablauf identifizieren."
+        "Zeitnahen Primärbericht oder Zeugenaussage zum Erfassen von Gesprächsinhalten und zu den genannten Bezugspersonen suchen."
       ],
       "occurrences": [
         {
@@ -964,6 +1111,36 @@
         "basis": "Im Ausschnitt keine ausdrückliche Übernahme oder Korrektur durch den Moderator festgestellt.",
         "assessedBy": "Kai",
         "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Die Berichte beschreiben Ortung von Mobilfunksignalen; ein Abhören von Telefonen der Kinder ist in keiner Quelle belegt.",
+      "research": {
+        "gap": "Recherche ohne ausreichendes Ergebnis",
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Kai",
+            "strategy": "Originalrecherche und Menschenrechtsbericht auf den geschilderten Ablauf geprüft.",
+            "sourceIds": [
+              "S001",
+              "S002",
+              "S003",
+              "S004"
+            ],
+            "result": "Nur Ortung beschrieben, kein Abhören von Gesprächen."
+          },
+          {
+            "date": "2026-12-11",
+            "agent": "Claude",
+            "strategy": "Fachliche Auswertungen der Recherche nach einer Beschreibung abgehörter Telefone von Angehörigen durchsucht.",
+            "sourceIds": [
+              "S100"
+            ],
+            "result": "Kein Treffer; die Auswertung nennt Echtzeitortung und ausdrücklich Grenzen der Technik, nicht das Abhören von Kindertelefonen."
+          }
+        ],
+        "missingInformation": "Beleg dafür, dass Gesprächsinhalte erfasst und dafür gezielt Telefone von Kindern genutzt wurden.",
+        "conflicts": null
       }
     },
     {
@@ -973,14 +1150,14 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "EU-Sanktionen gegen Israel seien allein am Widerstand Deutschlands gescheitert.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Offen hinsichtlich der ausschließlichen Zuschreibung: Im Hauptgespräch nennt Baé drei verschiedene Vorgänge. Die Prüfung von Artikel 2 fand statt. Die Bundesregierung unterstützte den Vorstoß zur Aussetzung im April 2026 nicht, der Rat meldete fehlende Einstimmigkeit. Der EU-Kommissionsvorschlag zu Handelsbestimmungen nach Art. 207 Abs. 4 Unterabs. 1 AEUV hat kein deutsches Einzelveto. Das schließt eine politisch entscheidende deutsche Rolle nicht aus. Die personalisierten Sanktionen folgen einem anderen Verfahren; für die behauptete Alleinursache fehlen nach Vorgang getrennte Belege.",
-      "assessmentBasis": "[Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die deutsche Zurückhaltung ist dokumentiert: Die Bundesregierung unterstützte den Vorstoß zur Aussetzung des Assoziierungsabkommens im April 2026 nicht, und der Rat meldete fehlende Einstimmigkeit. Beim Außenministerrat in Luxemburg verweigerte neben Bundesaußenminister Wadephul aber auch der italienische Außenminister Tajani die Zustimmung, weitere Staaten gelten als skeptisch, und für Zölle auf Siedlungswaren fehlte die qualifizierte Mehrheit; die Einstimmigkeit bei Siedlersanktionen hatte zuvor Ungarn blockiert. Der Handelsvorschlag der Kommission folgt ohnehin einem Verfahren ohne deutsches Einzelveto. Die Zuschreibung allein an Deutschland trifft daher nicht zu.",
+      "assessmentBasis": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Erstprüfung ohne Altpunkte.",
-        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft."
+        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt."
       },
       "sourceRefs": [
         {
@@ -1014,10 +1191,14 @@
         {
           "sourceId": "S027",
           "note": "EU-Kommission nennt fehlende Unterstützung; keine Aussage zur Alleinursache."
+        },
+        {
+          "sourceId": "S101",
+          "note": "Deutschland und Italien verweigerten die Zustimmung; Ungarn blockierte Siedlersanktionen."
         }
       ],
       "openQuestions": [
-        "Weitere dokumentierte Länderpositionen und konkrete Verfahrensstände je Maßnahme prüfen; formales Veto und politischen Einfluss unterscheiden."
+        "Ratsunterlagen mit dokumentierten Positionen aller Mitgliedstaaten zum jeweiligen Rechtsakt auswerten."
       ],
       "occurrences": [
         {
@@ -1064,6 +1245,40 @@
         "basis": "Im Ausschnitt keine ausdrückliche Übernahme oder Korrektur durch den Moderator festgestellt.",
         "assessedBy": "Kai",
         "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Beim Außenministerrat im April 2026 verweigerte neben Deutschland auch Italien die Zustimmung; Siedlersanktionen blockierte zuvor Ungarn.",
+      "research": {
+        "gap": null,
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Kai",
+            "strategy": "Verfahrensstände und deutsche Positionen zu den drei im Gespräch genannten Vorgängen geprüft.",
+            "sourceIds": [
+              "S001",
+              "S002",
+              "S010",
+              "S022",
+              "S025",
+              "S024",
+              "S026",
+              "S027"
+            ],
+            "result": "Deutsche Nichtunterstützung dokumentiert, Alleinursache nicht belegt."
+          },
+          {
+            "date": "2026-12-11",
+            "agent": "Claude",
+            "strategy": "Nach namentlich dokumentierten Positionen weiterer Mitgliedstaaten zum Rat im April 2026 gesucht.",
+            "sourceIds": [
+              "S101"
+            ],
+            "result": "Italien verweigerte die Zustimmung ebenfalls, weitere Staaten sind skeptisch; die Exklusivität der Aussage ist damit widerlegt."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -1073,14 +1288,14 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Die Hälfte der Muslime in Deutschland sei antisemitisch (im Gespräch als Angabe eines früheren Gasts zur Prüfung gestellt).",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Offen nach Recherche: Die Zahl ist von einer Definition und Messmethode abhängig. Allensbach/AJC fand 54 Prozent Zustimmung zu einem bestimmten Item unter den muslimischen Befragten, aber keine aus diesem Item ableitbare allgemeine Quote. Die Fachliteratur berichtet je nach Dimension und Messung verschiedene Werte. Ben fragt nach der Plausibilität und übernimmt die Zahl hier nicht.",
-      "assessmentBasis": "[Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die Zahl hängt von Definition und Messung ab. Im MOTRA-Monitor, einer repräsentativ angelegten Befragung mit drei Items zum klassischen Antisemitismus, hatten 23,6 Prozent (2023) und 22,0 Prozent (2024) der Befragten, die sich dem Islam zuordnen, manifest antisemitische Haltungen, gegenüber 6,2 beziehungsweise 8,3 Prozent in der Gesamtbevölkerung. Die Allensbach/AJC-Erhebung fand 54 Prozent Zustimmung zu einem einzelnen Item; daraus folgt keine allgemeine Quote. Die im Gespräch zur Prüfung gestellte Angabe, die Hälfte der Muslime in Deutschland sei antisemitisch, überzeichnet damit die vorliegenden Messungen deutlich, bei gleichzeitig klar erhöhten Werten gegenüber der Gesamtbevölkerung. Ben fragt nach der Plausibilität und übernimmt die Zahl nicht.",
+      "assessmentBasis": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Erstprüfung ohne Altpunkte.",
-        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft."
+        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt."
       },
       "sourceRefs": [
         {
@@ -1098,10 +1313,14 @@
         {
           "sourceId": "S006",
           "note": "Zeigt die Abhängigkeit von Definition und Messinstrument."
+        },
+        {
+          "sourceId": "S102",
+          "note": "Repräsentative Werte für manifeste antisemitische Haltungen nach Religionszuordnung."
         }
       ],
       "openQuestions": [
-        "Die frühere Aussage und ihre konkrete Studie oder Skala identifizieren; späteren Gesprächskontext mitprüfen."
+        "Die im früheren Gespräch gemeinte Studie und Skala identifizieren."
       ],
       "occurrences": [
         {
@@ -1131,6 +1350,36 @@
         "basis": "Ben schreibt die Zahl einem früheren Gast zu und fragt ausdrücklich nach ihrer Plausibilität.",
         "assessedBy": "Kai",
         "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Repräsentative Messungen ergeben manifest antisemitische Haltungen bei etwa 22 bis 24 Prozent der Muslime; die Hälfte folgt nur aus einzelnen Items.",
+      "research": {
+        "gap": null,
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Kai",
+            "strategy": "Vorliegende Erhebungen und Fachliteratur zur Messung antisemitischer Einstellungen geprüft.",
+            "sourceIds": [
+              "S001",
+              "S002",
+              "S005",
+              "S006"
+            ],
+            "result": "Werte je Item und Dimension sehr unterschiedlich, keine allgemeine Quote von 50 Prozent."
+          },
+          {
+            "date": "2026-12-11",
+            "agent": "Claude",
+            "strategy": "Nach einer aktuellen repräsentativen Messung mit ausgewiesener Skala und Vergleichswert für die Gesamtbevölkerung gesucht.",
+            "sourceIds": [
+              "S102"
+            ],
+            "result": "MOTRA-Monitor nennt 22 bis 24 Prozent manifest antisemitische Haltungen unter muslimischen Befragten gegenüber 6 bis 8 Prozent in der Gesamtbevölkerung."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -1449,14 +1698,14 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Ein israelischer Militärsprecher habe Tarek Baé öffentlich auf eine Feindesliste gesetzt.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Baés eigenes Medium berichtet dazu über Arye Sharuz Shalicar. Eine öffentliche persönliche Nennung, ihre Einordnung und ein amtlicher Listeneintrag sind verschiedene Dinge. Die vorliegenden Belege erlauben insbesondere nicht, eine amtliche IDF-Liste oder eine behördliche Folge zu bestätigen.",
-      "assessmentBasis": "[Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.",
+      "status": "Abgeschlossen",
+      "verdict": "Teilweise belegt",
+      "reason": "Belegt ist, dass Arye Sharuz Shalicar, Major der Reserve und früherer offizieller Sprecher der israelischen Armee, über seinen privaten Account eine Liste deutscher Journalisten als „Top-10-Verbreiter von Judenhass“ veröffentlichte und die Genannten herabsetzte. Baés eigenes Medium berichtet, dass er dabei auch Baé nannte; der unabhängige Bericht, der die Liste belegt, führt Baé nicht auf. Eine amtliche Liste des Militärs oder eine behördliche Folge ist durch keine der Quellen belegt; öffentliche Nennung durch eine Person mit dieser Funktion und ein amtlicher Listeneintrag sind verschiedene Dinge.",
+      "assessmentBasis": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Erstprüfung ohne Altpunkte.",
-        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft."
+        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt."
       },
       "sourceRefs": [
         {
@@ -1470,10 +1719,14 @@
         {
           "sourceId": "S032",
           "note": "Eigendarstellung und Spur zum Originalbeleg."
+        },
+        {
+          "sourceId": "S103",
+          "note": "Unabhängiger Bericht über die veröffentlichte Liste und Shalicars Funktion."
         }
       ],
       "openQuestions": [
-        "Originalveröffentlichung mit Namensnennung und damalige Funktion prüfen; amtliche Liste und öffentliche Zuschreibung nicht gleichsetzen."
+        "Archivierte Originalveröffentlichung mit Namensnennung Baés und die damalige Funktion Shalicars belegen."
       ],
       "occurrences": [
         {
@@ -1503,6 +1756,35 @@
         "basis": "Im Ausschnitt keine ausdrückliche Übernahme oder Korrektur durch den Moderator festgestellt.",
         "assessedBy": "Kai",
         "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Ein früherer Armeesprecher veröffentlichte privat eine Liste deutscher Journalisten; eine amtliche Feindesliste des Militärs ist nicht belegt.",
+      "research": {
+        "gap": null,
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Kai",
+            "strategy": "Eigendarstellung des betroffenen Mediums ausgewertet und nach dem Originalbeleg gesucht.",
+            "sourceIds": [
+              "S001",
+              "S002",
+              "S032"
+            ],
+            "result": "Nur Eigendarstellung; amtliche Liste nicht belegt."
+          },
+          {
+            "date": "2026-12-11",
+            "agent": "Claude",
+            "strategy": "Nach unabhängiger Berichterstattung über die Liste und die Funktion des Verfassers gesucht.",
+            "sourceIds": [
+              "S103"
+            ],
+            "result": "Liste und Funktion unabhängig belegt, Baé dort nicht genannt; kein Hinweis auf eine amtliche Liste."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -1577,14 +1859,14 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Die israelische Regierung habe am 7. oder 8. Oktober 2023 bereits eindeutig öffentlich einen Genozidvorsatz erklärt.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Die Kommission wertet öffentliche Aussagen als direkte Hinweise auf Vorsatz und stützt ihre Gesamtfolgerung zusätzlich auf Verhaltensmuster. Sie dokumentiert scharfe Aussagen Netanjahus am 7. Oktober; die anschließend im Gespräch angeführten Aussagen über eine vollständige Abriegelung und die Aussage Herzogs fallen auf den 9. bzw. 13. Oktober. Das stützt die Analyse der Kommission, beantwortet aber die zugespitzte Aussage zur eindeutig erklärten Absicht gerade am 7./8. Oktober nicht abschließend.",
-      "assessmentBasis": "[Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die UN-Untersuchungskommission wertet öffentliche Äußerungen israelischer Stellen als direkten Hinweis auf Völkermordabsicht und nennt Herzog, Netanjahu und Gallant; Daten einzelner Äußerungen nennt ihre Mitteilung nicht. Die im Gespräch angeführten Aussagen über die vollständige Abriegelung und die Äußerung Herzogs fallen auf den 9. beziehungsweise 13. Oktober 2023. Für den 7. oder 8. Oktober ist eine eindeutige öffentliche Erklärung eines Genozidvorsatzes nicht belegt; zudem ist die rechtliche Bewertung der Absicht umstritten und vor dem Internationalen Gerichtshof nicht entschieden.",
+      "assessmentBasis": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Erstprüfung ohne Altpunkte.",
-        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft."
+        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt."
       },
       "sourceRefs": [
         {
@@ -1598,10 +1880,14 @@
         {
           "sourceId": "S013",
           "note": "Datierungen, zugrunde liegende Aussagen und kumulative Begründung."
+        },
+        {
+          "sourceId": "S104",
+          "note": "Benannte Personen und Berichtszeitraum, keine Datierung einzelner Äußerungen."
         }
       ],
       "openQuestions": [
-        "Welche Äußerung vom 7. oder 8. Oktober meint der Gast konkret, und was belegt sie im vollständigen Kontext?"
+        "Welche Äußerung vom 7. oder 8. Oktober 2023 ist konkret gemeint, und wie lautet sie im vollständigen Kontext?"
       ],
       "occurrences": [
         {
@@ -1631,6 +1917,35 @@
         "basis": "Im Ausschnitt keine ausdrückliche Übernahme oder Korrektur durch den Moderator festgestellt.",
         "assessedBy": "Kai",
         "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Die von der UN-Kommission als Vorsatzhinweis gewerteten Äußerungen fallen überwiegend auf den 9. Oktober und später; der 7./8. Oktober ist dafür nicht belegt.",
+      "research": {
+        "gap": null,
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Kai",
+            "strategy": "Rechtliche Analyse der Kommission auf datierte Äußerungen geprüft.",
+            "sourceIds": [
+              "S001",
+              "S002",
+              "S013"
+            ],
+            "result": "Scharfe Äußerungen dokumentiert, die im Gespräch genannten fallen auf den 9. und 13. Oktober."
+          },
+          {
+            "date": "2026-12-11",
+            "agent": "Claude",
+            "strategy": "Mitteilung der Vereinten Nationen zum Kommissionsbericht nach datierten Äußerungen vom 7. und 8. Oktober durchsucht.",
+            "sourceIds": [
+              "S104"
+            ],
+            "result": "Die Mitteilung nennt Personen, aber keine Daten; eine Erklärung am 7. oder 8. Oktober ist damit nicht belegt."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -1640,14 +1955,14 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Daniel Hagari habe im Oktober 2023 erklärt, es gehe um Zerstörung statt Präzision.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Die institutionelle Klarstellung bestreitet die verbreitete Lesart und nennt einen längeren Kontext. Das separate veröffentlichte Briefing spricht von Schadenswirkung gegen bezeichnete Ziele. Beide Quellen stammen vom israelischen Militär. Ohne unabhängigen Abgleich des vollständigen mündlichen Wortlauts ist eine exakte Wiedergabe weder bestätigt noch widerlegt.",
-      "assessmentBasis": "[Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.",
+      "status": "Abgeschlossen",
+      "verdict": "Teilweise belegt",
+      "reason": "Mehrere Medien geben nach einem Haaretz-Bericht aus dem Briefing vom 9./10. Oktober 2023 die Hagari zugeschriebene Aussage wieder, der Schwerpunkt liege auf Schaden und nicht auf Genauigkeit. Das israelische Militär erklärte später ausdrücklich, Hagari habe diesen Satz weder auf Hebräisch noch auf Englisch gesagt; es sei um maximalen Schaden am militärischen Apparat der Hamas gegangen, nicht um Gaza insgesamt. Die Äußerung ist damit als Zitat gut dokumentiert, ihr Wortlaut und ihre Deutung bleiben bestritten.",
+      "assessmentBasis": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Erstprüfung ohne Altpunkte.",
-        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft."
+        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt."
       },
       "sourceRefs": [
         {
@@ -1665,10 +1980,14 @@
         {
           "sourceId": "S016",
           "note": "Eigene veröffentlichte Fassung; kein vollständiger Mitschnitt der Pressefragen."
+        },
+        {
+          "sourceId": "S105",
+          "note": "Wiedergabe des Zitats mit Datum und Kontext."
         }
       ],
       "openQuestions": [
-        "Vollständiges hebräisches Briefing oder zeitnahe wörtliche Dokumentation einschließlich Frage und Antwort abgleichen."
+        "Originalaufnahme oder Protokoll des Briefings vom 9. Oktober 2023 beschaffen und den Wortlaut prüfen."
       ],
       "occurrences": [
         {
@@ -1698,6 +2017,36 @@
         "basis": "Im Ausschnitt keine ausdrückliche Übernahme oder Korrektur durch den Moderator festgestellt.",
         "assessedBy": "Kai",
         "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Die Äußerung ist mehrfach nach Haaretz dokumentiert, das israelische Militär bestreitet den Wortlaut und spricht von maximalem Schaden am Hamas-Apparat.",
+      "research": {
+        "gap": null,
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Kai",
+            "strategy": "Militärische Stellungnahmen und das eigene Briefing geprüft.",
+            "sourceIds": [
+              "S001",
+              "S002",
+              "S015",
+              "S016"
+            ],
+            "result": "Militär widerspricht dem Zitat; eigenes Briefing bestätigt es nicht."
+          },
+          {
+            "date": "2026-12-11",
+            "agent": "Claude",
+            "strategy": "Zeitgenössische Berichterstattung zum Zitat mit Datum und Quelle gesucht.",
+            "sourceIds": [
+              "S105"
+            ],
+            "result": "Zitat am 10. Oktober 2023 nach Haaretz mehrfach wiedergegeben; Widerspruch des Militärs bleibt bestehen."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -1894,14 +2243,14 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Baé beziffert die Zahl der in Gaza Vertriebenen auf 1,8 Millionen.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Die Größenordnung ist mit älteren UN-Schätzungen vereinbar: OCHA nannte im November 2024 etwa 1,9 Millionen. Der Bericht vom 8. November 2026 sagt, die meisten Menschen blieben vertrieben, beziffert aber die Teilgruppe in Zelten oder Behelfsunterkünften auf etwa 1,4 Millionen. Das ist keine neue Gesamtzahl. Baé selbst schränkt ein, er wisse nicht, wie aktuell seine Zahl sei.",
-      "assessmentBasis": "[Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.",
+      "status": "Abgeschlossen",
+      "verdict": "Teilweise belegt",
+      "reason": "OCHA nannte im November 2024 etwa 1,9 Millionen Vertriebene. Im Flash Appeal für 2026 heißt es, Stand 31. Oktober 2025 seien nahezu alle 2,1 Millionen Menschen in Gaza mehrfach vertrieben worden; eine exakte Gesamtzahl der aktuell Vertriebenen nennen die UN nicht, der Lagebericht vom 8. November 2026 bezieht sich auf etwa 1,4 Millionen Menschen in Zelten oder Behelfsunterkünften. Die genannten 1,8 Millionen liegen damit in der belegten Größenordnung, treffen aber keine zeitlich bestimmte amtliche Zahl. Baé schränkt selbst ein, er wisse nicht, wie aktuell seine Zahl sei.",
+      "assessmentBasis": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Erstprüfung ohne Altpunkte.",
-        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft."
+        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt."
       },
       "sourceRefs": [
         {
@@ -1919,10 +2268,14 @@
         {
           "sourceId": "S033",
           "note": "Neuere Lagebeschreibung mit abweichender Messgröße."
+        },
+        {
+          "sourceId": "S106",
+          "note": "Nahezu alle 2,1 Millionen Menschen mehrfach vertrieben; keine exakte Vertriebenenzahl."
         }
       ],
       "openQuestions": [
-        "Zeitnahe Gesamtzahl zur Vertreibung suchen und von wiederholter Vertreibung und Unterkunftsart unterscheiden."
+        "Zeitnahe amtliche Gesamtzahl der Vertriebenen suchen und von Unterkunftsart und mehrfacher Vertreibung trennen."
       ],
       "occurrences": [
         {
@@ -1952,6 +2305,36 @@
         "basis": "Im Ausschnitt keine ausdrückliche Übernahme oder Korrektur durch den Moderator festgestellt.",
         "assessedBy": "Kai",
         "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Die Größenordnung passt zu UN-Schätzungen; die Vereinten Nationen sprechen zuletzt davon, dass nahezu alle 2,1 Millionen Menschen mehrfach vertrieben wurden.",
+      "research": {
+        "gap": null,
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Kai",
+            "strategy": "UN-Lageberichte zu Vertreibung und Unterkünften ausgewertet.",
+            "sourceIds": [
+              "S001",
+              "S002",
+              "S034",
+              "S033"
+            ],
+            "result": "Ältere Schätzung 1,9 Millionen, neuere Berichte nennen nur Teilgruppen."
+          },
+          {
+            "date": "2026-12-11",
+            "agent": "Claude",
+            "strategy": "Nach einer aktuellen Gesamtzahl in der UN-Planungsgrundlage für 2026 gesucht.",
+            "sourceIds": [
+              "S106"
+            ],
+            "result": "Die UN beziffern 2,1 Millionen Menschen in Not und sprechen von nahezu allen als mehrfach vertrieben; eine Gesamtzahl der Vertriebenen wird nicht genannt."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -2096,14 +2479,14 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Deutschland habe die vorgeschlagenen EU-Sanktionen gegen Ben-Gvir und Smotrich blockiert.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Im September 2025 erklärte die Bundesregierung, sie habe sich den Sanktionsforderungen gegen die beiden Minister bis dahin nicht angeschlossen. Im Juni 2026 sagte Kaja Kallas zu Ben-Gvir, es fehle an Einstimmigkeit, ohne Deutschland zu nennen. Im August bestritt die Bundesregierung in diesem Zusammenhang, Deutschland habe die Sanktionen verhindert. Am 7. Oktober teilte sie auf eine Frage zu beiden Ministern mit, eine Abstimmung über einen konkreten Rechtsakt stehe aktuell nicht auf der Tagesordnung. Die frühere deutsche Nichtunterstützung ist dokumentiert; ob eine deutsche Position den späteren Beschluss entscheidend verhinderte, geht aus diesen Quellen nicht hervor. Nationale Einreiseverbote und der getrennte EU-Handelsvorschlag beantworten diese Frage nicht.",
-      "assessmentBasis": "[Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Belegt ist, dass die Bundesregierung sich den Sanktionsforderungen gegen Ben-Gvir und Smotrich im September 2025 nicht angeschlossen hatte und dass im Juni 2026 die EU-Außenbeauftragte fehlende Einstimmigkeit nannte, ohne Deutschland zu nennen; im August 2026 bestritt die Bundesregierung, die Sanktionen verhindert zu haben, und im Oktober teilte sie mit, eine Abstimmung über einen konkreten Rechtsakt stehe nicht auf der Tagesordnung. Für Siedlersanktionen ist dokumentiert, dass die nötige Einstimmigkeit an der ungarischen Regierung scheiterte. Dass eine deutsche Position den Beschluss gegen die beiden Minister entscheidend verhinderte, geht aus den Quellen nicht hervor; die Aussage stellt eine nicht belegte Alleinverantwortung als Tatsache dar.",
+      "assessmentBasis": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Erstprüfung ohne Altpunkte.",
-        "assessmentChange": "[Kai] 29.11.2026: Öffentliche deutsche Position und Ratsverfahren nachrecherchiert; kein neues Urteil."
+        "assessmentChange": "[Kai] 29.11.2026: Öffentliche deutsche Position und Ratsverfahren nachrecherchiert; kein neues Urteil. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt."
       },
       "sourceRefs": [
         {
@@ -2145,10 +2528,14 @@
         {
           "sourceId": "S069",
           "note": "Verfahrensmaßstab für EU-Sanktionen, nicht für den separaten Handelsvorschlag."
+        },
+        {
+          "sourceId": "S101",
+          "note": "Blockade der Einstimmigkeit bei Siedlersanktionen durch Ungarn; deutsche und italienische Zurückhaltung beim Assoziierungsabkommen."
         }
       ],
       "openQuestions": [
-        "Für welche konkrete Initiative und welchen Zeitpunkt war die deutsche Position nachweislich entscheidend? Öffentlich belegte Positionen anderer Mitgliedstaaten oder Ratsunterlagen zum konkreten Rechtsakt fehlen weiterhin."
+        "Ratsunterlagen oder dokumentierte Positionen aller Mitgliedstaaten zu einem konkreten Rechtsakt gegen die beiden Minister auswerten."
       ],
       "occurrences": [
         {
@@ -2178,6 +2565,42 @@
         "basis": "Im Ausschnitt keine ausdrückliche Übernahme oder Korrektur durch den Moderator festgestellt.",
         "assessedBy": "Kai",
         "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Deutschland schloss sich den Sanktionsforderungen nicht an; die fehlende Einstimmigkeit ging bei Siedlersanktionen zuvor auf Ungarn zurück.",
+      "research": {
+        "gap": null,
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Kai",
+            "strategy": "Deutsche Stellungnahmen, EU-Erklärungen und Sanktionsverfahren geprüft.",
+            "sourceIds": [
+              "S001",
+              "S002",
+              "S027",
+              "S028",
+              "S029",
+              "S065",
+              "S066",
+              "S067",
+              "S068",
+              "S069"
+            ],
+            "result": "Nichtunterstützung dokumentiert, entscheidende Blockade nicht belegt."
+          },
+          {
+            "date": "2026-12-11",
+            "agent": "Claude",
+            "strategy": "Nach Berichten gesucht, die die blockierenden Staaten bei israelbezogenen EU-Sanktionen namentlich nennen.",
+            "sourceIds": [
+              "S101"
+            ],
+            "result": "Für Siedlersanktionen wird Ungarn als Blockierer genannt, beim Assoziierungsabkommen Deutschland und Italien; eine deutsche Alleinblockade gegen die beiden Minister ist nicht belegt."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -2388,14 +2811,14 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Laut Umfragen vertraue eine Mehrheit der Deutschen der deutschen Berichterstattung über den Gaza-Krieg nicht mehr.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Die repräsentative NDR-Erhebung 2024 ergab 48 Prozent wenig oder kein Vertrauen. Der 2026 veröffentlichte LMU/CIVIS-Bericht über den Herbst 2025 ergab 43 Prozent ausdrückliches Misstrauen gegenüber der Nahost-Berichterstattung etablierter Medien, 30 Prozent gemischte Antworten und 23 Prozent Vertrauen. Auf eine andere Frage berichteten 30 Prozent, durch die Nahost-Berichterstattung sei ihr Vertrauen in zuvor genutzte Medien gesunken. Kein einschlägiger Mehrheitswert und kein kausaler Nachweis durch diese Erhebungen. Baé benennt seine Statistik nicht.",
-      "assessmentBasis": "[Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die NDR-Erhebung von Juli 2024 ergab 48 Prozent mit wenig oder keinem Vertrauen. Die Befragung der LMU von Ende Oktober bis Anfang November 2025 (N = 1.981) ergab 43 Prozent, die der Nahost-Berichterstattung etablierter Medien eher nicht oder überhaupt nicht vertrauen, 34 Prozent teils/teils und 23 Prozent Vertrauen; 30 Prozent berichten ein seit dem 7. Oktober 2023 gesunkenes Vertrauen. Keine der Erhebungen weist eine Mehrheit ohne Vertrauen aus, und der Trend zeigt nach unten statt nach oben. Baé benennt seine Statistik nicht.",
+      "assessmentBasis": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Erstprüfung ohne Altpunkte.",
-        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft."
+        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt."
       },
       "sourceRefs": [
         {
@@ -2413,10 +2836,14 @@
         {
           "sourceId": "S056",
           "note": "43 Prozent ausdrückliches Misstrauen, 30 Prozent subjektiver Rückgang; zwei unterschiedliche Fragen."
+        },
+        {
+          "sourceId": "S107",
+          "note": "Vertrauenswerte zur Nahost-Berichterstattung mit Feldzeit und Stichprobe."
         }
       ],
       "openQuestions": [
-        "Erhebung, Frage, Feldzeit und frühere Vergleichswerte identifizieren; keine Kausalität aus einer Einzelbefragung ableiten."
+        "Falls eine andere Erhebung gemeint ist, Frageformulierung, Grundgesamtheit und Feldzeit identifizieren."
       ],
       "occurrences": [
         {
@@ -2446,6 +2873,36 @@
         "basis": "Im Ausschnitt keine ausdrückliche Übernahme oder Korrektur durch den Moderator festgestellt.",
         "assessedBy": "Kai",
         "assessedOn": "2026-11-28"
+      },
+      "shortReason": "In den vorliegenden Erhebungen misstrauen 43 bis 48 Prozent der Nahost-Berichterstattung, also keine Mehrheit.",
+      "research": {
+        "gap": null,
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Kai",
+            "strategy": "Vorliegende Erhebungen zum Medienvertrauen in der Nahost-Berichterstattung ausgewertet.",
+            "sourceIds": [
+              "S001",
+              "S002",
+              "S038",
+              "S056"
+            ],
+            "result": "Werte von 43 und 48 Prozent, keine Mehrheit."
+          },
+          {
+            "date": "2026-12-11",
+            "agent": "Claude",
+            "strategy": "Nach den Erstbefunden der Erhebung von Ende 2025 mit ausgewiesener Stichprobe gesucht.",
+            "sourceIds": [
+              "S107"
+            ],
+            "result": "Bestätigt 43 Prozent Misstrauen gegenüber 48 Prozent im Jahr 2024; keine Mehrheit ohne Vertrauen."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -2909,14 +3366,14 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Itidal habe die internen ARD-Sprachhinweise als erstes Medium öffentlich gemacht.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Die auffindbare Itidal-Seite ist auf den 28. Oktober 2023 datiert. Die NachDenkSeiten veröffentlichten am 27. Oktober einen Beitrag mit einem Glossar und mindestens zwei Auszügen, die auch Itidal zeigt. Unter diesen beiden Artikeln erschien jener der NachDenkSeiten früher. Das bestimmt noch nicht, wer welches Dokument oder welche E-Mail zuerst veröffentlichte, etwa als Beitrag in sozialen Medien. Die Dokumente einzelner Mails müssen nicht identisch sein.",
-      "assessmentBasis": "[Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die auffindbare Itidal-Seite ist auf den 28. Oktober 2023 datiert. Die NachDenkSeiten veröffentlichten bereits am 27. Oktober 2023 einen Beitrag mit einem Glossar und mindestens zwei Auszügen, die auch Itidal zeigt; weitere Beiträge folgten am 30. Oktober. Eine Erstveröffentlichung durch Itidal ist damit nicht belegt und für das Glossar durch die frühere Veröffentlichung widerlegt. Offen bleibt, wer welche einzelne E-Mail-Fassung zuerst zeigte, etwa in sozialen Medien.",
+      "assessmentBasis": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Erstprüfung ohne Altpunkte.",
-        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft."
+        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt."
       },
       "sourceRefs": [
         {
@@ -2942,10 +3399,14 @@
         {
           "sourceId": "S057",
           "note": "Beide später bei Itidal abgebildeten Passagen stehen bereits in der früher verlinkten Kopie."
+        },
+        {
+          "sourceId": "S108",
+          "note": "Weitere Veröffentlichung des Glossars am 30. Oktober 2023 ohne Angabe einer Erstveröffentlichung."
         }
       ],
       "openQuestions": [
-        "Zeitlich archivierte Originalposts und Überschneidungen zwischen den beiden veröffentlichten Dokumentfassungen prüfen."
+        "Archivierte Originalbeiträge beider Seiten mit Zeitstempel vergleichen und die veröffentlichten Dokumentfassungen gegenüberstellen."
       ],
       "occurrences": [
         {
@@ -2975,6 +3436,38 @@
         "basis": "Im Ausschnitt keine ausdrückliche Übernahme oder Korrektur durch den Moderator festgestellt.",
         "assessedBy": "Kai",
         "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Das Glossar war schon einen Tag vor der Itidal-Seite anderswo veröffentlicht.",
+      "research": {
+        "gap": null,
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Kai",
+            "strategy": "Veröffentlichungsdaten und Dokumentauszüge beider Seiten verglichen.",
+            "sourceIds": [
+              "S001",
+              "S002",
+              "S052",
+              "S053",
+              "S054",
+              "S057"
+            ],
+            "result": "NachDenkSeiten einen Tag früher; Dokumentidentität nicht geklärt."
+          },
+          {
+            "date": "2026-12-11",
+            "agent": "Claude",
+            "strategy": "Nach weiteren frühen Veröffentlichungen des Glossars und nach Angaben zur Erstveröffentlichung gesucht.",
+            "sourceIds": [
+              "S108"
+            ],
+            "result": "Weitere Veröffentlichung am 30. Oktober 2023; keine Quelle nennt Itidal als erste Veröffentlichung."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -3407,14 +3900,14 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Die AfD sei die einzige Partei, aus deren Reihen eine parlamentarische Frage über Tarek Baé gestellt wurde.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Eine einschlägige Frage des AfD-Abgeordneten Gottfried Curio ist belegt. Die Drucksache deckt jedoch nicht sämtliche Fragen anderer Parteien und Wahlperioden ab und beweist keine Ausschließlichkeit.",
-      "assessmentBasis": "[Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.",
+      "status": "Abgeschlossen",
+      "verdict": "Teilweise belegt",
+      "reason": "Eine einschlägige Frage des AfD-Abgeordneten Gottfried Curio ist belegt. Eine Suche in der Parlamentsdokumentation des Bundestages nach Baés Namen führt ebenfalls nur zu diesem einen Vorgang zur Rolle Baés bei der Jury des Hamza-Kurtović-Preises. Das stützt die Aussage, beweist aber keine Ausschließlichkeit: nicht jede parlamentarische Frage nennt den Namen im Titel, und Namensvarianten oder andere Wahlperioden sind damit nicht ausgeschlossen.",
+      "assessmentBasis": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Erstprüfung ohne Altpunkte.",
-        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft."
+        "assessmentChange": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt."
       },
       "sourceRefs": [
         {
@@ -3431,7 +3924,7 @@
         }
       ],
       "openQuestions": [
-        "Alle parlamentarischen Drucksachen und Namensvarianten für den gemeinten Zeitraum prüfen; die Existenz einer anderen einschlägigen Frage ist nicht nachgewiesen."
+        "Parlamentsdokumentation mit Namensvarianten und über alle Wahlperioden systematisch durchsuchen, auch im Volltext."
       ],
       "occurrences": [
         {
@@ -3452,7 +3945,36 @@
           "timeHistory": []
         }
       ],
-      "relations": []
+      "relations": [],
+      "shortReason": "In der Parlamentsdokumentation ist nur die AfD-Frage auffindbar; Vollständigkeit lässt sich daraus nicht belegen.",
+      "research": {
+        "gap": null,
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Kai",
+            "strategy": "Belegte Drucksache zur AfD-Frage geprüft.",
+            "sourceIds": [
+              "S001",
+              "S002",
+              "S063"
+            ],
+            "result": "Frage belegt, Ausschließlichkeit nicht."
+          },
+          {
+            "date": "2026-12-11",
+            "agent": "Claude",
+            "strategy": "Parlamentsdokumentation und offene Netzsuche nach weiteren parlamentarischen Fragen zu Baé durchsucht.",
+            "sourceIds": [
+              "S063"
+            ],
+            "result": "Nur der bekannte Vorgang auffindbar; keine Frage einer anderen Fraktion gefunden, Vollständigkeit der Suche nicht gesichert."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
+      }
     },
     {
       "id": "Ro-IDk_Zrns-A0041",
@@ -3665,15 +4187,15 @@
       "chapter": 8,
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
-      "description": "Die 80-Prozent-Angabe zu deutschen Umfragen über die Einschätzung des Kriegs in Gaza (genauer Wortlaut und Umfrage offen).",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "An dieser Stelle fallen im Zusammenhang mit Umfragen in Deutschland mehr als 80 Prozent. Die tatsächlich gemeinte Erhebung ist nicht genannt; ein Wort in der automatischen Mitschrift ist unsicher. YouGov ermittelte im September 2025 bei deutschen Wahlberechtigten 62 Prozent, die das Vorgehen als Völkermord bezeichnen würden. In der Forsa-Umfrage für Plan International hielten 57 Prozent den Vorwurf für gerechtfertigt und 80 Prozent wollten einen Lieferstopp. Die 82 Prozent bei YouGov gelten für eine britische Teilgruppe. Die Werte beantworten unterschiedliche Fragen und besagen nichts über die rechtliche Beurteilung des Kriegs. Ein konkreter Zahlenfehler im Interview wird noch nicht gewertet.",
-      "assessmentBasis": "[Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.",
+      "description": "Laut Umfragen wüssten über 80 Prozent der Menschen in Deutschland, dass in Gaza ein Genozid stattfinde.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Der Wortlaut ließ sich am 11. Dezember 2026 mit einer zweiten, genaueren lokalen Spracherkennung der Herausgeberfassung klären: Baé spricht von Umfragen, nach denen über 80 Prozent der Menschen wüssten, dass es in Gaza ein Genozid sei. YouGov ermittelte im September 2025 bei deutschen Wahlberechtigten 62 Prozent, die das Vorgehen als Völkermord bezeichnen würden; in der Forsa-Umfrage für Plan International hielten 57 Prozent den Vorwurf für gerechtfertigt, und 80 Prozent forderten einen Stopp der Waffenlieferungen. Ein Umfragewert von über 80 Prozent für die Einschätzung als Völkermord ist nicht belegt; die genannte Zahl überträgt einen Wert zu einer anderen Frage. Dass eine Mehrheit den Vorwurf teilt, ist dagegen belegt. Über die rechtliche Beurteilung sagen Umfragen nichts.",
+      "assessmentBasis": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Erstprüfung ohne Altpunkte.",
-        "assessmentChange": "[Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen."
+        "assessmentChange": "[Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt."
       },
       "sourceRefs": [
         {
@@ -3694,7 +4216,7 @@
         }
       ],
       "openQuestions": [
-        "Den genauen Wortlaut in der Videospur kontrollieren und die gemeinte Umfrage mit Frageformulierung, Grundgesamtheit und Erhebungsdatum identifizieren."
+        "Falls eine andere Erhebung gemeint ist, deren Frageformulierung, Grundgesamtheit und Feldzeit identifizieren."
       ],
       "occurrences": [
         {
@@ -3724,6 +4246,38 @@
         "basis": "Sprecherzuordnung anhand des Frage-Antwort-Verlaufs plausibel; keine akustische Identitätskontrolle.",
         "assessedBy": "Kai",
         "assessedOn": "2026-11-29"
+      },
+      "shortReason": "Die Umfragen zum Völkermordvorwurf liegen bei 57 bis 62 Prozent; 80 Prozent betreffen die Forderung nach einem Lieferstopp.",
+      "research": {
+        "gap": null,
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Kai",
+            "strategy": "Umfragen zu Einschätzungen in Deutschland gesucht und mit der unsicheren Textfundstelle verglichen.",
+            "sourceIds": [
+              "S001",
+              "S002",
+              "S074",
+              "S075"
+            ],
+            "result": "Werte von 57, 62 und 80 Prozent zu verschiedenen Fragen; gemeinte Erhebung und Wortlaut unklar."
+          },
+          {
+            "date": "2026-12-11",
+            "agent": "Claude",
+            "strategy": "Wortlaut der Passage mit einer zweiten, genaueren lokalen Spracherkennung der Herausgeberfassung kontrolliert und mit den gefundenen Umfragewerten abgeglichen.",
+            "sourceIds": [
+              "S002",
+              "S074",
+              "S075"
+            ],
+            "result": "Der Wortlaut nennt über 80 Prozent für die Einschätzung als Genozid; dieser Wert gehört in den Umfragen zur Forderung nach einem Lieferstopp, der Völkermordvorwurf liegt bei 57 bis 62 Prozent."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -3991,14 +4545,14 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Unter muslimischen Historikern bestehe Einigkeit über die Zugehörigkeit aller Einwohner Medinas zur Umma.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Die Literatur legt unterschiedliche Lesarten des Teilnehmerkreises und der einschlägigen Begriffe dar. Daraus lässt sich keine verlässliche allgemeine Aussage über die Ansichten einer nicht näher bestimmten Gruppe von Historikern ableiten.",
-      "assessmentBasis": "[Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.",
+      "status": "Abgeschlossen",
+      "verdict": "Widerlegt",
+      "reason": "Ein muslimisch-wissenschaftlicher Kommentar zur Verfassung von Medina vertritt ausdrücklich, die Umma des Dokuments sei die Gemeinschaft der Gläubigen und die Juden Medinas eine eigene Gruppe, und benennt dabei abweichende Lesarten, darunter die pluralistische Deutung al-Ghannouchis und die Konföderationslesart, die er zurückweist. Auch die Textvarianten zu Artikel 25 sind strittig. Ein Forschungsüberblick dokumentiert ebenso gegensätzliche Deutungen. Eine Einigkeit über die Zugehörigkeit aller Einwohner Medinas zur Umma besteht demnach nicht.",
+      "assessmentBasis": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Erstprüfung ohne Altpunkte.",
-        "assessmentChange": "[Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen."
+        "assessmentChange": "[Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt."
       },
       "sourceRefs": [
         {
@@ -4016,10 +4570,18 @@
         {
           "sourceId": "S080",
           "note": "Auseinandersetzung mit verschiedenen Lesarten."
+        },
+        {
+          "sourceId": "S109",
+          "note": "Muslimisch-wissenschaftlicher Kommentar mit ausdrücklich strittigen Lesarten."
+        },
+        {
+          "sourceId": "S110",
+          "note": "Forschungsüberblick mit gegensätzlichen Deutungen."
         }
       ],
       "openQuestions": [
-        "Wen meint die Aussage als Historiker und auf welche konkrete Forschungsliteratur stützt sie sich?"
+        "Falls eine bestimmte Forschungstradition gemeint ist, deren Vertreter und Belegstellen benennen."
       ],
       "occurrences": [
         {
@@ -4049,6 +4611,37 @@
         "basis": "Sprecherzuordnung anhand des Frage-Antwort-Verlaufs plausibel; keine akustische Identitätskontrolle.",
         "assessedBy": "Kai",
         "assessedOn": "2026-11-29"
+      },
+      "shortReason": "Die muslimische Fachliteratur legt den Begriff Umma ausdrücklich unterschiedlich aus; eine Einigkeit gibt es nicht.",
+      "research": {
+        "gap": null,
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Kai",
+            "strategy": "Textkritische Literatur zur Verfassung von Medina geprüft.",
+            "sourceIds": [
+              "S001",
+              "S002",
+              "S079",
+              "S080"
+            ],
+            "result": "Unterschiedliche Lesarten des Teilnehmerkreises; keine allgemeine Aussage über Historiker ableitbar."
+          },
+          {
+            "date": "2026-12-11",
+            "agent": "Claude",
+            "strategy": "Nach muslimisch-wissenschaftlichen Kommentaren und einem Forschungsüberblick zur Stellung der Juden Medinas gesucht.",
+            "sourceIds": [
+              "S109",
+              "S110"
+            ],
+            "result": "Beide dokumentieren ausdrücklich konkurrierende Deutungen, einschließlich der Zurückweisung der inklusiven Lesart; eine Einigkeit besteht nicht."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -4294,14 +4887,14 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Hamas habe in den ersten Tagen nach dem 7. Oktober angeboten, alle von ihr gehaltenen zivilen Geiseln freizulassen, wenn Israel nicht in den Gazastreifen einmarschiert.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Rubinstein berichtet das rückblickend, ohne seine Informationsquelle oder einen Verhandlungsbeleg offenzulegen. Die englische Fassung ist dieselbe Quelle. Katars Bekanntmachung dokumentiert eine andere Vereinbarung im November. Ob der konkrete frühe Vorschlag so übermittelt wurde, bleibt damit offen.",
-      "assessmentBasis": "[Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.",
+      "status": "Abgeschlossen",
+      "verdict": "Nicht ausreichend belegbar",
+      "reason": "Haim Rubinstein berichtet den frühen Vorschlag rückblickend, ohne seine Informationsquelle oder einen Verhandlungsbeleg offenzulegen; die englische Fassung ist dieselbe Quelle. Zeitgenössisch dokumentiert ist für Ende Oktober 2023 ein öffentlich erklärtes Austauschangebot der Hamas „alle gegen alle“ sowie die im November vermittelte Vereinbarung über eine Feuerpause und Freilassungen, nicht aber das geschilderte frühe Angebot zum Verzicht auf die Bodenoffensive. Nach zwei dokumentierten Durchgängen bleibt der konkrete Vorschlag ohne belastbaren Beleg.",
+      "assessmentBasis": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Erstprüfung ohne Altpunkte.",
-        "assessmentChange": "[Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen."
+        "assessmentChange": "[Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt."
       },
       "sourceRefs": [
         {
@@ -4319,10 +4912,14 @@
         {
           "sourceId": "S089",
           "note": "Davon getrennte, später bestätigte Vereinbarung."
+        },
+        {
+          "sourceId": "S111",
+          "note": "Übersicht der berichteten Angebote; dokumentiert für Ende Oktober ein anderes Austauschangebot."
         }
       ],
       "openQuestions": [
-        "Gibt es eine zeitgenössische Dokumentation des konkreten Vorschlags oder eine Bestätigung aus dem Vermittlerkreis?"
+        "Zeitgenössische Dokumentation oder eine Bestätigung aus dem Vermittlerkreis zu genau diesem Vorschlag suchen."
       ],
       "occurrences": [
         {
@@ -4352,6 +4949,36 @@
         "basis": "Sprecherzuordnung anhand des Frage-Antwort-Verlaufs plausibel; keine akustische Identitätskontrolle.",
         "assessedBy": "Kai",
         "assessedOn": "2026-11-29"
+      },
+      "shortReason": "Nur ein rückblickender Bericht eines früheren Sprechers; zeitgenössisch dokumentiert ist für Ende Oktober ein anderes Angebot.",
+      "research": {
+        "gap": "Recherche ohne ausreichendes Ergebnis",
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Kai",
+            "strategy": "Interview und Vermittlerbekanntmachung geprüft.",
+            "sourceIds": [
+              "S001",
+              "S002",
+              "S088",
+              "S089"
+            ],
+            "result": "Nur rückblickende Darstellung; andere Vereinbarung im November dokumentiert."
+          },
+          {
+            "date": "2026-12-11",
+            "agent": "Claude",
+            "strategy": "Zusammenstellung der berichteten Verhandlungsangebote aus Oktober 2023 auf den geschilderten Vorschlag geprüft.",
+            "sourceIds": [
+              "S111"
+            ],
+            "result": "Dokumentiert ist für Ende Oktober ein Angebot „alle gegen alle“; der geschilderte frühe Vorschlag ist dort nicht belegt."
+          }
+        ],
+        "missingInformation": "Zeitgenössischer Beleg oder Bestätigung aus dem Vermittlerkreis für das behauptete frühe Angebot.",
+        "conflicts": null
       }
     },
     {
@@ -4361,14 +4988,14 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Die israelische Regierung habe den berichteten frühen Vorschlag abgelehnt.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Rubinstein behauptet auch die Ablehnung, legt dafür aber in diesem Interview keine Unterlagen oder unabhängige Bestätigung vor. Weder die Existenz des konkreten Angebots noch eine Entscheidung darüber ist durch die Veröffentlichung dieses Berichts allein nachgewiesen.",
-      "assessmentBasis": "[Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.",
+      "status": "Abgeschlossen",
+      "verdict": "Nicht ausreichend belegbar",
+      "reason": "Rubinstein behauptet auch die Ablehnung, legt dafür aber keine Unterlagen oder unabhängige Bestätigung vor. Da schon das behauptete Angebot in den zeitgenössischen Zusammenstellungen der Verhandlungsangebote nicht auftaucht, ist eine Entscheidung darüber mit den vorliegenden Quellen nicht nachweisbar. Nach zwei dokumentierten Durchgängen bleibt die Aussage ohne belastbaren Beleg.",
+      "assessmentBasis": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Erstprüfung ohne Altpunkte.",
-        "assessmentChange": "[Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen."
+        "assessmentChange": "[Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt."
       },
       "sourceRefs": [
         {
@@ -4382,10 +5009,14 @@
         {
           "sourceId": "S088",
           "note": "Aussage über die angebliche Ablehnung; kein Entscheidungsprotokoll."
+        },
+        {
+          "sourceId": "S111",
+          "note": "Keine Dokumentation des Vorschlags und damit auch keiner Entscheidung darüber."
         }
       ],
       "openQuestions": [
-        "Lässt sich eine Entscheidung zu genau diesem Vorschlag unabhängig belegen?"
+        "Entscheidung zu genau diesem Vorschlag unabhängig belegen, etwa durch Protokolle, Vermittlerangaben oder weitere Beteiligte."
       ],
       "occurrences": [
         {
@@ -4415,6 +5046,35 @@
         "basis": "Sprecherzuordnung anhand des Frage-Antwort-Verlaufs plausibel; keine akustische Identitätskontrolle.",
         "assessedBy": "Kai",
         "assessedOn": "2026-11-29"
+      },
+      "shortReason": "Ohne Beleg für das Angebot selbst ist auch eine Entscheidung darüber nicht belegbar.",
+      "research": {
+        "gap": "Recherche ohne ausreichendes Ergebnis",
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Kai",
+            "strategy": "Interviewveröffentlichung auf Belege für eine Entscheidung geprüft.",
+            "sourceIds": [
+              "S001",
+              "S002",
+              "S088"
+            ],
+            "result": "Keine Unterlagen und keine unabhängige Bestätigung."
+          },
+          {
+            "date": "2026-12-11",
+            "agent": "Claude",
+            "strategy": "Zeitgenössische Zusammenstellung der Verhandlungsangebote auf eine Entscheidung zu diesem Vorschlag geprüft.",
+            "sourceIds": [
+              "S111"
+            ],
+            "result": "Weder Angebot noch Entscheidung dokumentiert."
+          }
+        ],
+        "missingInformation": "Unabhängiger Beleg für eine Entscheidung der israelischen Regierung über genau diesen Vorschlag.",
+        "conflicts": null
       }
     },
     {
@@ -4602,14 +5262,14 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Rund 1,7 Millionen Menschen in Gaza seien auf tägliche Hilfslieferungen angewiesen.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Das WFP nennt etwa 1,6 Millionen im Monat erreichte Menschen. OCHA dokumentiert rund 1,3 Millionen im September erreichte Personen der Partner im Bereich Ernährungssicherheit; die regionale Haushaltsbefragung fragt unter anderem nach der wichtigsten Lebensmittelquelle. Das sind andere Bezugsgrößen. Weder eine monatliche Reichweitenzahl noch die Befragung bestätigt oder widerlegt, dass genau rund 1,7 Millionen Menschen Hilfe täglich benötigen.",
-      "assessmentBasis": "[Kai] Deutsches Textfenster erneut aus der Originalaufnahme des Podcast-Herausgebers erzeugt und im Gesprächszusammenhang abgeglichen. Quellen separat gelesen; Zeitmarken und Sprecherzuordnung nicht an der YouTube-Spur bestätigt.",
+      "status": "Abgeschlossen",
+      "verdict": "Teilweise belegt",
+      "reason": "Der Hilfebedarf ist dokumentiert, aber anders bemessen: Im Flash Appeal für 2026 nennen die UN 2,10 Millionen Menschen in Gaza als hilfebedürftig und als Zielgruppe der Hilfe. Das WFP erreichte etwa 1,6 Millionen Menschen im Monat, OCHA dokumentiert rund 1,3 Millionen im September erreichte Personen im Bereich Ernährungssicherheit. Die genannten 1,7 Millionen liegen damit unter der ausgewiesenen Zahl der Hilfebedürftigen und entsprechen eher den tatsächlich erreichten Menschen; eine Erhebung eines täglichen Bedarfs in dieser Form gibt es nicht. Die Größenordnung einer fast vollständig von Hilfe abhängigen Bevölkerung ist belegt.",
+      "assessmentBasis": "[Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Erstprüfung ohne Altpunkte.",
-        "assessmentChange": "[Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen."
+        "assessmentChange": "[Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenommen. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt."
       },
       "sourceRefs": [
         {
@@ -4631,10 +5291,14 @@
         {
           "sourceId": "S098",
           "note": "Regionale Befragung nach hauptsächlicher Lebensmittelquelle, kein täglicher Bevölkerungswert."
+        },
+        {
+          "sourceId": "S106",
+          "note": "Hilfebedürftige und Zielgruppe der Hilfe in Gaza für 2026."
         }
       ],
       "openQuestions": [
-        "Welche zeitgenössische Quelle benennt einen täglichen Hilfsbedarf dieser Größenordnung und wie wird er erhoben?"
+        "Falls eine Quelle einen ausdrücklich täglichen Hilfebedarf beziffert, deren Erhebungsmethode prüfen."
       ],
       "occurrences": [
         {
@@ -4664,6 +5328,37 @@
         "basis": "Sprecherzuordnung anhand des Frage-Antwort-Verlaufs plausibel; keine akustische Identitätskontrolle.",
         "assessedBy": "Kai",
         "assessedOn": "2026-11-29"
+      },
+      "shortReason": "Die UN beziffern den Hilfebedarf in Gaza auf 2,1 Millionen Menschen; die Angabe ist zu niedrig und „täglich“ wird so nicht erhoben.",
+      "research": {
+        "gap": null,
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Kai",
+            "strategy": "Reichweitenangaben von WFP und OCHA ausgewertet.",
+            "sourceIds": [
+              "S001",
+              "S002",
+              "S096",
+              "S097",
+              "S098"
+            ],
+            "result": "Monatliche Reichweiten und andere Bezugsgrößen, keine Bestätigung der genannten Zahl."
+          },
+          {
+            "date": "2026-12-11",
+            "agent": "Claude",
+            "strategy": "Planungsgrundlage der UN für 2026 nach der Zahl der Hilfebedürftigen durchsucht.",
+            "sourceIds": [
+              "S106"
+            ],
+            "result": "2,10 Millionen Menschen in Gaza gelten als hilfebedürftig; die genannten 1,7 Millionen liegen darunter."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     }
   ]

@@ -2,7 +2,7 @@
 
 Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erweiterter Teilbestand: 59 Prüfgegenstände an ausgewählten Gesprächsstellen. Neu geprüft sind Bundestagsbeschluss und Vergleichsrechnung zum Sondervermögen sowie eine Zahlenangabe zum täglichen Hilfsbedarf in Gaza. Keine lückenlose Erhebung; Zeitfenster stammen aus der Audiofassung.
 
-[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln.
+[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln. [Claude] Nachrecherche am 11. Dezember 2026: die 17 bis dahin offenen Aussagen wurden in einem zweiten dokumentierten Durchgang mit zusätzlichen Quellen geprüft und eingestuft; eine unsichere Textstelle wurde mit einer genaueren lokalen Spracherkennung der Herausgeberfassung kontrolliert. Kein Hör- oder Bildabgleich der YouTube-Fassung.
 
 ## Ro-IDk_Zrns-A0004
 
@@ -10,7 +10,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Die Hälfte der Muslime in Deutschland sei antisemitisch (im Gespräch als Angabe eines früheren Gasts zur Prüfung gestellt).
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -29,13 +29,13 @@ Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastdatei. Gleich
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Offen nach Recherche: Die Zahl ist von einer Definition und Messmethode abhängig. Allensbach/AJC fand 54 Prozent Zustimmung zu einem bestimmten Item unter den muslimischen Befragten, aber keine aus diesem Item ableitbare allgemeine Quote. Die Fachliteratur berichtet je nach Dimension und Messung verschiedene Werte. Ben fragt nach der Plausibilität und übernimmt die Zahl hier nicht.
+Die Zahl hängt von Definition und Messung ab. Im MOTRA-Monitor, einer repräsentativ angelegten Befragung mit drei Items zum klassischen Antisemitismus, hatten 23,6 Prozent (2023) und 22,0 Prozent (2024) der Befragten, die sich dem Islam zuordnen, manifest antisemitische Haltungen, gegenüber 6,2 beziehungsweise 8,3 Prozent in der Gesamtbevölkerung. Die Allensbach/AJC-Erhebung fand 54 Prozent Zustimmung zu einem einzelnen Item; daraus folgt keine allgemeine Quote. Die im Gespräch zur Prüfung gestellte Angabe, die Hälfte der Muslime in Deutschland sei antisemitisch, überzeichnet damit die vorliegenden Messungen deutlich, bei gleichzeitig klar erhöhten Werten gegenüber der Gesamtbevölkerung. Ben fragt nach der Plausibilität und übernimmt die Zahl nicht.
 
-Grundlage der Bewertung: [Kai] Deutsche automatische Textfassung aus der offiziellen Podcastaufnahme im jeweiligen Zusammenhang gelesen. Originalvideo-Metadaten und verfügbare Sachquellen separat geprüft. Keine akustisch bestätigte Sprecherzuordnung.
+Grundlage der Bewertung: [Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche am 11.12.2026: zusätzliche Quellen gelesen und mit dem bisherigen Prüfstand abgeglichen; kein Hör- oder Bildabgleich der YouTube-Fassung.
 
 Uebernahme: Erstprüfung ohne Altpunkte.
 
-Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
+Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft. [Claude] Nachrecherche 11.12.2026: zweiter dokumentierter Durchgang, Einstufung ergänzt.
 
 ### Zugeordnete Quellen
 
@@ -51,9 +51,20 @@ Bewertungsuebergang: [Kai] Erfasst und nach Quellenlage eingestuft.
 - [Cemal Öztürk / Susanne Pickel: Antisemitismus unter Muslimen in Deutschland vor und nach dem 7. Oktober](https://doi.org/10.1007/s41682-025-00233-7) · Zeitschrift für Religion, Gesellschaft und Politik; unterschiedliche Skalen und Erhebungen.
   Quellenzugriff am 2026-11-28. Ergebnis- und Methodenvergleich der Autoren zur Spannweite der Befunde gelesen. Zeigt die Abhängigkeit von Definition und Messinstrument.
 
+- [MOTRA-Monitor 2023/24, Kapitel zu antisemitischen und muslimfeindlichen Haltungen](https://www.motra.info/wp-content/uploads/2025/03/Motra_Monitor_23_24_K3_Antisemitische-und-muslimfeindliche-Haltungen-in-Deutschland.pdf) · Onlinebefragung „Menschen in Deutschland: International“ (Universität Hamburg/GIGA), drei Items zum klassischen Antisemitismus: manifest antisemitische Haltungen bei 23,6 Prozent (2023) und 22,0 Prozent (2024) der Befragten, die sich dem Islam zuordnen, gegenüber 6,2 Prozent (2023) und 8,3 Prozent (2024) in der Gesamtbevölkerung.
+  Quellenzugriff am 2026-12-11. [Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen. Repräsentative Werte für manifeste antisemitische Haltungen nach Religionszuordnung.
+
 ### Offene Fragen und Unsicherheiten
 
-- Die frühere Aussage und ihre konkrete Studie oder Skala identifizieren; späteren Gesprächskontext mitprüfen.
+- Die im früheren Gespräch gemeinte Studie und Skala identifizieren.
+
+### Recherchedokumentation
+
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Mittel.
+
+- Durchgang 1 am 2026-11-29 (Kai): Vorliegende Erhebungen und Fachliteratur zur Messung antisemitischer Einstellungen geprüft. Gepruefte Quellen: S001, S002, S005, S006. Ergebnis: Werte je Item und Dimension sehr unterschiedlich, keine allgemeine Quote von 50 Prozent.
+
+- Durchgang 2 am 2026-12-11 (Claude): Nach einer aktuellen repräsentativen Messung mit ausgewiesener Skala und Vergleichswert für die Gesamtbevölkerung gesucht. Gepruefte Quellen: S102. Ergebnis: MOTRA-Monitor nennt 22 bis 24 Prozent manifest antisemitische Haltungen unter muslimischen Befragten gegenüber 6 bis 8 Prozent in der Gesamtbevölkerung.
 
 ## Ro-IDk_Zrns-A0005
 
