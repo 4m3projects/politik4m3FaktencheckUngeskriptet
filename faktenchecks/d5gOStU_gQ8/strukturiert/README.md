@@ -4,18 +4,18 @@ Automatisch aus aussagen.json erzeugt. Nicht separat bearbeiten.
 
 **Abdeckung: Teilbestand.** Teilbestand: alle beim Durchgang erkannten überprüfbaren Sachaussagen der Folge, ohne Werbeblöcke, persönliche Erlebnisse nur soweit prüfbar. Zeitmarken ungefähr (Abweichung bis etwa eine Minute möglich).
 
-Stand: 2026-12-11 · Video: d5gOStU_gQ8
+Stand: 2026-12-12 · Video: d5gOStU_gQ8
 
-[Claude] Grundlage ist die Herausgeber-MP3 der Folge #361 aus dem offiziellen Podcast-Feed, lokal mit Whisper (Modelle small und base) transkribiert und vollständig gesichtet; das Transkript liegt nicht im Repository. Zwei nur im Podcast eingefügte Werbespots (zusammen ca. 45 s) wurden aus den Zeitmarken herausgerechnet. Die YouTube-Laufzeit und die Zeitmarken wurden nicht am Originalplayer kontrolliert. Sprecherzuordnung aus Gesprächsrolle und Ich-Bezügen, keine Stimmerkennung. Sachquellen am 11.12.2026 abgerufen.
+[Claude] Grundlage ist die Herausgeber-MP3 der Folge #361 aus dem offiziellen Podcast-Feed, lokal mit Whisper (Modelle small und base) transkribiert und vollständig gesichtet; das Transkript liegt nicht im Repository. Zwei nur im Podcast eingefügte Werbespots (zusammen ca. 45 s) wurden aus den Zeitmarken herausgerechnet. Die YouTube-Laufzeit und die Zeitmarken wurden nicht am Originalplayer kontrolliert. Sprecherzuordnung aus Gesprächsrolle und Ich-Bezügen, keine Stimmerkennung. Sachquellen am 11.12.2026 abgerufen. [Kai] 12.12.2026: Bei A0007 Reichweite des Belegs mit Destatis und EU-Kommission separat nachgeprüft; kein bestätigter Originalton.
 
 ## Umfang und Bearbeitungsstand
 
 - Ausgewaehlte bisherige Pruefpunkte: 0 von 0
 - Uebrige bisherige Pruefpunkte bleiben unveraendert: 0
 - Eigenstaendige Aussagen mit mindestens einer eigenen Behauptung: 58
-- Abgeschlossen: 57
+- Abgeschlossen: 56
 - Offen (noch nicht geprueft): 0
-- In Bearbeitung: 0
+- In Bearbeitung: 1
 - Nicht ueberpruefbar (abschliessend ohne Urteil): 1
 - Erfasste Behauptungsvorkommen: 65
 - Zusaetzliche eigene Aussagevorkommen nach dem ersten je Aussage: 7
@@ -30,16 +30,16 @@ Zusaetzliche Vorkommen umfassen auch ausdrueckliche Zustimmung anderer Personen.
 
 ## Bewertungen und Prozentnenner
 
-Nenner der folgenden Tatsachenprozente: 54 abgeschlossene eigenstaendige Tatsachenpruefungen.
+Nenner der folgenden Tatsachenprozente: 53 abgeschlossene eigenstaendige Tatsachenpruefungen.
 
 Einmalig gezaehlte abgeschlossene Tatsachenbehauptungen mit mindestens einem eigenen Behauptungs-, Zustimmungs- oder Selbstkorrekturvorkommen (Bezug bestaetigt oder plausibel). Sprecheridentitaet unabhaengig davon; Unsicherheit separat ausgewiesen. Meinungen, Prognosen, offene/laufende, nicht ueberpruefbare und nur erwaehnte Aussagen ausgeschlossen; abgeschlossen nicht ausreichend belegbar eingeschlossen.
 
 | Bewertung | Abgeschlossene Aussagen | Anteil am Tatsachen-Nenner |
 | --- | ---: | ---: |
-| Belegt | 39 | 72.2 % |
-| Teilweise belegt | 5 | 9.3 % |
-| Irreführend / Kontext fehlt | 7 | 13.0 % |
-| Widerlegt | 3 | 5.6 % |
+| Belegt | 38 | 71.7 % |
+| Teilweise belegt | 5 | 9.4 % |
+| Irreführend / Kontext fehlt | 7 | 13.2 % |
+| Widerlegt | 3 | 5.7 % |
 | Nicht ausreichend belegbar | 0 | 0.0 % |
 | Meinung / Prognose | 3 | nicht anwendbar |
 

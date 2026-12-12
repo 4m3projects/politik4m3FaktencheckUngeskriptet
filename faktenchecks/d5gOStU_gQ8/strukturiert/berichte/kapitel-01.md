@@ -2,7 +2,7 @@
 
 Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Teilbestand: alle beim Durchgang erkannten überprüfbaren Sachaussagen der Folge, ohne Werbeblöcke, persönliche Erlebnisse nur soweit prüfbar. Zeitmarken ungefähr (Abweichung bis etwa eine Minute möglich).
 
-[Claude] Grundlage ist die Herausgeber-MP3 der Folge #361 aus dem offiziellen Podcast-Feed, lokal mit Whisper (Modelle small und base) transkribiert und vollständig gesichtet; das Transkript liegt nicht im Repository. Zwei nur im Podcast eingefügte Werbespots (zusammen ca. 45 s) wurden aus den Zeitmarken herausgerechnet. Die YouTube-Laufzeit und die Zeitmarken wurden nicht am Originalplayer kontrolliert. Sprecherzuordnung aus Gesprächsrolle und Ich-Bezügen, keine Stimmerkennung. Sachquellen am 11.12.2026 abgerufen.
+[Claude] Grundlage ist die Herausgeber-MP3 der Folge #361 aus dem offiziellen Podcast-Feed, lokal mit Whisper (Modelle small und base) transkribiert und vollständig gesichtet; das Transkript liegt nicht im Repository. Zwei nur im Podcast eingefügte Werbespots (zusammen ca. 45 s) wurden aus den Zeitmarken herausgerechnet. Die YouTube-Laufzeit und die Zeitmarken wurden nicht am Originalplayer kontrolliert. Sprecherzuordnung aus Gesprächsrolle und Ich-Bezügen, keine Stimmerkennung. Sachquellen am 11.12.2026 abgerufen. [Kai] 12.12.2026: Bei A0007 Reichweite des Belegs mit Destatis und EU-Kommission separat nachgeprüft; kein bestätigter Originalton.
 
 ## d5gOStU_gQ8-A0001
 
@@ -313,7 +313,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Seit 2018 gehe es laut Wirtschaftsstatistiken bergab; 2018 sei der Kipppunkt gewesen.
 
-Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+Status: **In Bearbeitung** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -332,22 +332,28 @@ Zeitgrundlage: Herausgeber-MP3 aus dem offiziellen Podcast-Feed, lokale Whisper-
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Der Produktionsindex des Produzierenden Gewerbes stieg bis 2018 (Juni 2018: 110,0) und liegt seitdem niedriger (Juni 2024: 93,2); nach der Pandemie setzte sich der Rückgang fort. Für die Industrie trifft der genannte Wendepunkt zu. Die Bewertung als gesamtgesellschaftlicher Kipppunkt ist eine Meinung und hier nicht geprüft.
+Der bisherige Beleg betrifft nur den Produktionsindex des Produzierenden Gewerbes: Juni 2018 lag er höher als Juni 2024. Aus zwei Monatswerten folgen weder der exakte Wendepunkt noch die Entwicklung der Gesamtwirtschaft. Das reale deutsche BIP lag 2025 laut Destatis rund 1,9 % über 2018, aber rund 0,8 % unter 2022. Das reale BIP je Einwohner lag laut EU-Kommission 2025 rund 0,3 % über 2018 und 2,0 % unter 2022 (2025 vorläufig). Das passt zu einer schwachen Entwicklung und einer Abwärtsphase nach 2022, nicht zu einem durchgängigen gesamtwirtschaftlichen Rückgang seit 2018. Die automatisch verschriftlichte Podcastfassung behandelt die Autoindustrie als Beispiel. Welche Kennzahl und Reichweite die Passage in der YouTube-Fassung genau trägt, bleibt bis zum Originalabgleich offen.
 
-Grundlage der Bewertung: [Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung.
+Grundlage der Bewertung: [Claude] Fundstelle in lokaler automatischer Whisper-Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Kein Hör- oder Bildabgleich der YouTube-Fassung. [Kai] 12.12.2026: Wirtschaftsdaten anhand der Primärtabellen gegengeprüft; YouTube-Beschreibung und maschinelle Podcast-Textfassung als Kontext gelesen. Kein belastbarer Wortlaut- oder Hörabgleich der entsprechenden YouTube-Passage.
 
 Uebernahme: Eigene Paraphrase der Originalpassage.
 
-Bewertungsuebergang: [Claude] 11.12.2026: Ersterfassung und Quellenprüfung.
+Bewertungsuebergang: [Claude] 11.12.2026: Ersterfassung und Quellenprüfung. [Kai] 12.12.2026: Belegt → In Bearbeitung. Der Branchenbeleg reicht für die bisherige gesamtwirtschaftliche Lesart nicht; genaue Abgrenzung offen, keine neue Endbewertung.
 
 ### Zugeordnete Quellen
 
 - [Statista: Produktionsindex des Produzierenden Gewerbes](https://de.statista.com/infografik/28510/produktionsindex-des-produzierenden-gewerbes-in-deutschland) · Index stieg bis 2018 (Juni 2018: 110,0) und fiel seitdem (Juni 2024: 93,2).
-  Quellenzugriff am 2026-12-11. [Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen. Beleg und Grenzen siehe Begründung.
+  Quellenzugriff am 2026-12-11. [Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen. Früherer Beleg: Branchenindikator, kein gesamtwirtschaftlicher Maßstab; zwei Werte belegen keinen exakten Wendepunkt.
+
+- [Statistisches Bundesamt: Bruttoinlandsprodukt im 2. Quartal 2026](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_269_811.html) · Tabelle zum Bruttoinlandsprodukt, preisbereinigte Jahreswerte (2020 = 100): 103,08 (2018), 105,90 (2022), 105,07 (2025).
+  Quellenzugriff am 2026-12-12. [Kai] Amtliche Tabelle und die angegebenen Jahreswerte selbst geprüft. Preisbereinigtes BIP insgesamt; berechnet aus unbereinigten Jahresindexwerten (nicht kalenderbereinigt).
+
+- [Europäische Kommission: Statistischer Anhang, Tabelle 5.7 – Deutschland](https://data.consilium.europa.eu/doc/document/ST-16391-2026-ADD-2/en/pdf#page=133) · Reales BIP je Einwohner in Euro von 2020: 43.630 (2018), 44.620 (2022), vorläufig 43.750 (2025).
+  Quellenzugriff am 2026-12-12. [Kai] Amtliche Tabelle und die angegebenen Jahreswerte selbst geprüft. Reales BIP je Einwohner; 2025 vorläufig. Verschiedene Bezugsgrößen nicht gleichsetzen.
 
 ### Offene Fragen und Unsicherheiten
 
-Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+- Wortlaut und Übergang vom allgemeinen Wirtschaftsbezug zur Autoindustrie am YouTube-Original kontrollieren; erst dann Bandbreite der Aussage und Endurteil festlegen.
 
 ## d5gOStU_gQ8-A0008
 
