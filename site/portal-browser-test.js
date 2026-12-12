@@ -82,8 +82,8 @@ async function step(name, fn) {
     assert.match(await finished.innerText(), /Abgearbeitet: 100 % der erfassten Aussagen/);
     assert.equal(await finished.locator('.ampel').getAttribute('data-ampel-key'), 'gelb');
     const millmann = page.locator('#pruefstand tbody tr').filter({ has: page.locator('a[href="#/video/DlN92Xno6oY"]') });
-    assert.match(await millmann.innerText(), /Abgearbeitet: 63 % der erfassten Aussagen/);
-    assert.equal(await millmann.locator('progress').getAttribute('value'), '7');
+    assert.match(await millmann.innerText(), /Abgearbeitet: 96 % der erfassten Aussagen/);
+    assert.equal(await millmann.locator('progress').getAttribute('value'), '63');
   });
 
   for (const hash of ['#/', '#/methodik', '#/rangliste', '#/rangliste/kanaele']) {
@@ -209,22 +209,22 @@ async function step(name, fn) {
         await page.setViewportSize({ width, height: 900 });
         await open(url, '#/video/DlN92Xno6oY' + view);
         const area = page.locator(view ? '.vc-overview' : '#inhalt');
-        assert.match(await page.locator('.video-head .assessment-progress').innerText(), /Abgearbeitet: 63 % der erfassten Aussagen/);
-        assert.match(await area.locator('.dist-interactive').getAttribute('aria-label'), /11 strukturierten Aussagen/);
+        assert.match(await page.locator('.video-head .assessment-progress').innerText(), /Abgearbeitet: 96 % der erfassten Aussagen/);
+        assert.match(await area.locator('.dist-interactive').getAttribute('aria-label'), /65 strukturierten Aussagen/);
         const legend = await area.locator('.legend').filter({ has: page.locator('.legend-filter') }).innerText();
-        assert.match(legend, /Belegt\s+6/);
+        assert.match(legend, /Belegt\s+32/);
         assert.match(legend, /Meinung.*Prognose\s+1/);
-        assert.match(legend, /Noch nicht geprüft\s+4/);
+        assert.match(legend, /Noch nicht geprüft\s+2/);
         const items = page.locator(view ? '#vc-list .vc-item' : '#claims .claim');
-        assert.equal(await items.count(), 11);
-        assert.equal(await area.locator('.dist-filter').count(), 3);
+        assert.equal(await items.count(), 65);
+        assert.equal(await area.locator('.dist-filter').count(), 8);
         assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
         await area.locator('.dist-filter[data-verdict-filter="belegt"]').click();
-        assert.equal(await items.filter({ visible: true }).count(), 6);
+        assert.equal(await items.filter({ visible: true }).count(), 32);
         await area.locator('.legend-filter[data-verdict-filter="offen"]').click();
-        assert.equal(await items.filter({ visible: true }).count(), 4);
+        assert.equal(await items.filter({ visible: true }).count(), 2);
         await page.selectOption(view ? '#vc-v' : '#f-v', '');
-        assert.equal(await items.filter({ visible: true }).count(), 11);
+        assert.equal(await items.filter({ visible: true }).count(), 65);
       });
     }
   }

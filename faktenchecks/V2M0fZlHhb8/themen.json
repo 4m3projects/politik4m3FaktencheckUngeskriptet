@@ -1,0 +1,621 @@
+{
+  "schemaVersion": 1,
+  "videoId": "V2M0fZlHhb8",
+  "basis": "[Claude] Ausschließlich aus den 89 erfassten Originalstellen; keine Ableitung aus Titel oder Thumbnail.",
+  "topics": [
+    {
+      "topic": "corona",
+      "relevance": "Behandelt",
+      "basis": "In den erfassten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    },
+    {
+      "topic": "geschichte",
+      "relevance": "Behandelt",
+      "basis": "In den erfassten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    },
+    {
+      "topic": "gesundheit",
+      "relevance": "Behandelt",
+      "basis": "In den erfassten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    },
+    {
+      "topic": "wirtschaft",
+      "relevance": "Behandelt",
+      "basis": "In den erfassten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    },
+    {
+      "topic": "recht",
+      "relevance": "Behandelt",
+      "basis": "In den erfassten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    },
+    {
+      "topic": "geheimdienste",
+      "relevance": "Behandelt",
+      "basis": "In den erfassten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    },
+    {
+      "topic": "ukraine",
+      "relevance": "Behandelt",
+      "basis": "In den erfassten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    },
+    {
+      "topic": "medizin",
+      "relevance": "Behandelt",
+      "basis": "In den erfassten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    },
+    {
+      "topic": "demokratie",
+      "relevance": "Behandelt",
+      "basis": "In den erfassten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    },
+    {
+      "topic": "wissenschaft",
+      "relevance": "Behandelt",
+      "basis": "In den erfassten Originalstellen dieses Teilbestands behandelt; keine Hochrechnung auf das Gesamtvideo.",
+      "segments": []
+    }
+  ],
+  "claims": [
+    {
+      "claimId": "V2M0fZlHhb8-A0001",
+      "topics": [
+        "gesundheit",
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0002",
+      "topics": [
+        "gesundheit"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0003",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0005",
+      "topics": [
+        "medizin"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0006",
+      "topics": [
+        "corona",
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0008",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0009",
+      "topics": [
+        "gesundheit",
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0010",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0011",
+      "topics": [
+        "geschichte",
+        "recht"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0012",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0013",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0014",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0015",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0016",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0017",
+      "topics": [
+        "geschichte",
+        "geheimdienste",
+        "medizin"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0018",
+      "topics": [
+        "geschichte",
+        "geheimdienste"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0019",
+      "topics": [
+        "geschichte",
+        "geheimdienste"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0020",
+      "topics": [
+        "geschichte",
+        "geheimdienste"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0021",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0022",
+      "topics": [
+        "gesundheit",
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0023",
+      "topics": [
+        "wirtschaft",
+        "recht",
+        "medizin"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0024",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0025",
+      "topics": [
+        "recht"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0026",
+      "topics": [
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0027",
+      "topics": [
+        "geschichte",
+        "recht"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0030",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0031",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0032",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0033",
+      "topics": [
+        "wirtschaft",
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0034",
+      "topics": [
+        "corona",
+        "wissenschaft"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0035",
+      "topics": [
+        "corona",
+        "recht"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0036",
+      "topics": [
+        "gesundheit"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0037",
+      "topics": [
+        "corona",
+        "gesundheit",
+        "recht"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0038",
+      "topics": [
+        "corona",
+        "gesundheit"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0039",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0040",
+      "topics": [
+        "corona",
+        "gesundheit"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0041",
+      "topics": [
+        "gesundheit"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0042",
+      "topics": [
+        "gesundheit",
+        "ukraine"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0043",
+      "topics": [
+        "gesundheit"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0044",
+      "topics": [
+        "recht"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0045",
+      "topics": [
+        "corona",
+        "gesundheit",
+        "geheimdienste"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0046",
+      "topics": [
+        "corona",
+        "gesundheit"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0047",
+      "topics": [
+        "corona",
+        "gesundheit"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0048",
+      "topics": [
+        "corona",
+        "gesundheit",
+        "wissenschaft"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0049",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0050",
+      "topics": [
+        "gesundheit"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0051",
+      "topics": [
+        "corona",
+        "wissenschaft"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0052",
+      "topics": [
+        "corona",
+        "wissenschaft"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0053",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0054",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0055",
+      "topics": [
+        "corona",
+        "geheimdienste",
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0056",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0057",
+      "topics": [
+        "corona",
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0058",
+      "topics": [
+        "corona",
+        "recht",
+        "medizin"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0059",
+      "topics": [
+        "corona",
+        "medizin"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0060",
+      "topics": [
+        "wissenschaft"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0061",
+      "topics": [
+        "wirtschaft",
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0062",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0063",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0064",
+      "topics": [
+        "corona",
+        "wissenschaft"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0065",
+      "topics": [
+        "corona",
+        "geheimdienste"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0066",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0067",
+      "topics": [
+        "corona",
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0070",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0071",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0072",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0073",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0074",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0075",
+      "topics": [
+        "corona",
+        "wirtschaft",
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0076",
+      "topics": [
+        "wirtschaft",
+        "demokratie"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0077",
+      "topics": [
+        "corona"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0078",
+      "topics": [
+        "wirtschaft",
+        "recht"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0079",
+      "topics": [
+        "recht"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0080",
+      "topics": [
+        "corona",
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0081",
+      "topics": [
+        "medizin"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0082",
+      "topics": [
+        "ukraine"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0083",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0084",
+      "topics": [
+        "geschichte"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0085",
+      "topics": [
+        "ukraine"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0086",
+      "topics": [
+        "ukraine"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0087",
+      "topics": [
+        "ukraine"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0088",
+      "topics": [
+        "wirtschaft",
+        "ukraine"
+      ]
+    },
+    {
+      "claimId": "V2M0fZlHhb8-A0089",
+      "topics": [
+        "geschichte",
+        "demokratie",
+        "ukraine"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-11",
+      "agent": "Claude",
+      "change": "Erste inhaltliche Zuordnung der strukturierten Prüfung."
+    }
+  ]
+}

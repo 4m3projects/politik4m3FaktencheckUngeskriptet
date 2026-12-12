@@ -6,10 +6,10 @@
   "channel": "{ungeskriptet} by Ben",
   "title": "Töten hat mir Spaß gemacht (Elite-Soldat)",
   "videoUrl": "https://www.youtube.com/watch?v=DlN92Xno6oY",
-  "workStatus": "In Bearbeitung",
+  "workStatus": "Teilbestand geprüft",
   "identification": {
-    "basis": "YouTube-Originalplayer: Kanal, Titel, Erscheinungsdatum und Laufzeit; Folge 358 in der Herausgeberfassung abgeglichen.",
+    "basis": "YouTube-Originalplayer: Kanal, Titel, Erscheinungsdatum und Laufzeit; Folge 358 in der Herausgeberfassung abgeglichen. [Claude] 12.12.2026: Zuordnung erneut gegen den offiziellen Podcast-Feed geprüft (Folge „Töten hat mir Spaß gemacht (Max Millmann)“, 30. November 2026); YouTube war aus der Prüfumgebung nicht erreichbar.",
     "certainty": "Belegt",
-    "checkedOn": "2026-12-01"
+    "checkedOn": "2026-12-12"
   }
 }

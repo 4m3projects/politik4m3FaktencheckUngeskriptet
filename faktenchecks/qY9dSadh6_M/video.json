@@ -6,10 +6,10 @@
   "channel": "{ungeskriptet} by Ben",
   "title": "Die verrückteste Lebengeschichte, die ich je gehört habe",
   "videoUrl": "https://www.youtube.com/watch?v=qY9dSadh6_M",
-  "workStatus": "In Bearbeitung",
+  "workStatus": "Teilbestand geprüft",
   "identification": {
-    "basis": "YouTube-Titel, Datum und Laufzeit sowie Gast und Folge 359 anhand der Originalbeschreibung und des Herausgeber-Feeds abgeglichen.",
+    "basis": "YouTube-Titel, Datum und Laufzeit sowie Gast und Folge 359 anhand der Originalbeschreibung und des Herausgeber-Feeds abgeglichen. [Claude] 12.12.2026: Zuordnung erneut gegen den Podcast-Feed des Herausgebers geprüft (Folge „#359 – Die Mafia hatte Angst vor mir (Guiseppe Fusaro)“, veröffentlicht am 2. Dezember 2026, Aufnahmedatum 29. September 2026, Laufzeit 3:07:48); die Kapitelmarken stammen aus demselben Feed-Eintrag. YouTube war aus der Prüfumgebung nicht erreichbar.",
     "certainty": "Belegt",
-    "checkedOn": "2026-12-02"
+    "checkedOn": "2026-12-12"
   }
 }

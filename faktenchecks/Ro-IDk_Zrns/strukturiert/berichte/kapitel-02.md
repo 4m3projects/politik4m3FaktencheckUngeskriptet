@@ -1,8 +1,8 @@
 # Kapitel 02: strukturierte Faktenprüfung
 
-Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erweiterter Teilbestand: 59 Prüfgegenstände an ausgewählten Gesprächsstellen. Neu geprüft sind Bundestagsbeschluss und Vergleichsrechnung zum Sondervermögen sowie eine Zahlenangabe zum täglichen Hilfsbedarf in Gaza. Keine lückenlose Erhebung; Zeitfenster stammen aus der Audiofassung.
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erweiterter Teilbestand: 83 Pruefgegenstaende an ausgewaehlten Gespraechsstellen. Neu erfasst sind 24 weitere eigenstaendige Tatsachenbehauptungen aus bis dahin nicht abgedeckten Gespraechsabschnitten (Geschichte des Antisemitismus, Kriminalstatistik, Voelkerrecht, Besatzung und zwei Werbeaussagen). Keine lueckenlose Erhebung; Zeitfenster stammen aus der Audiofassung und sind auf die YouTube-Achse umgerechnet.
 
-[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln. [Claude] Nachrecherche am 11. Dezember 2026: die 17 bis dahin offenen Aussagen wurden in einem zweiten dokumentierten Durchgang mit zusätzlichen Quellen geprüft und eingestuft; eine unsichere Textstelle wurde mit einer genaueren lokalen Spracherkennung der Herausgeberfassung kontrolliert. Kein Hör- oder Bildabgleich der YouTube-Fassung.
+[Kai] Originalplayer-Metadaten und Herausgeber-Feed zugeordnet. Deutsche automatische YouTube-Spur ausgewiesen; direkter Textabruf blieb ohne Inhalt. Aus offizieller MP3 lokal erzeugte deutsche Whisper-base-Textfenster. Satzzeitmarken gerundet und Zuordnungen plausibel, nicht akustisch bestätigt. Die genannte Zeitabdeckung beschreibt Textfundstellen, nicht alle Aussagen in den Kapiteln. [Claude] Nachrecherche am 11. Dezember 2026: die 17 bis dahin offenen Aussagen wurden in einem zweiten dokumentierten Durchgang mit zusätzlichen Quellen geprüft und eingestuft; eine unsichere Textstelle wurde mit einer genaueren lokalen Spracherkennung der Herausgeberfassung kontrolliert. Kein Hör- oder Bildabgleich der YouTube-Fassung. [Claude] Zweite Erfassungsrunde am 11. Dezember 2026: aus bis dahin nicht abgedeckten Gespraechsabschnitten wurden 24 weitere eigenstaendige Tatsachenbehauptungen erfasst und mit Sachquellen geprueft. Die Zeitmarken dieser Runde stammen aus der Podcastfassung und wurden anhand der fuenf dynamisch eingefuegten Werbebloecke auf die YouTube-Zeitachse umgerechnet; Kontrollrechnung an einer bereits geprueften Fundstelle mit zwei Sekunden Abweichung.
 
 ## Ro-IDk_Zrns-A0004
 
@@ -403,6 +403,303 @@ Bewertungsuebergang: [Kai] 29.11.2026: Aussage und Quellenkontext neu aufgenomme
 
 - [Jakob von Königshofen: Straßburger Chronik, Pestpogrom 1349](https://sourcebooks.fordham.edu/jewish/1348-jewsblackdeath.asp) · Englische Übersetzung des spätmittelalterlichen Chronikauszugs; Abschnitt über Straßburg.
   Quellenzugriff am 2026-11-29. Edition und Chronikauszug über die damaligen Beschuldigungen und Verfolgung gelesen; keine Übernahme anekdotischer Opferzahlen. Historischer Bericht über die Anschuldigungen und die Verfolgung; kein Beleg für deren Wahrheitsgehalt.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## Ro-IDk_Zrns-A0060
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Im Zuge der Kreuzzuege kam es in Koeln und Umgebung zu Massakern an Juden.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:12:15–00:12:28](https://www.youtube.com/watch?v=Ro-IDk_Zrns&t=735s) · nicht bestaetigt; Kandidat: Tarek Baé · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.
+
+Grundlage des Aussagebezugs: Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.
+
+Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Im Rheinland verfolgten Kreuzfahrerhaufen 1096 juedische Gemeinden; betroffen waren unter anderem Koeln mit seinen Vororten sowie Mainz, Worms und Speyer. Die Pogrome kosteten Tausende Menschen das Leben.
+
+Grundlage der Bewertung: [Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.
+
+Uebernahme: Eigene Paraphrase der Originalpassage.
+
+Bewertungsuebergang: [Claude] 11.12.2026: Ersterfassung und Quellenprüfung.
+
+### Zugeordnete Quellen
+
+- [Judenverfolgung zur Zeit des Ersten Kreuzzugs (Uebersichtsartikel)](https://de.wikipedia.org/wiki/Judenverfolgung_zur_Zeit_des_Ersten_Kreuzzugs) · Abschnitte zu den Pogromen von 1096 im Rheinland, unter anderem Koeln, Mainz, Worms und Speyer.
+  Quellenzugriff am 2026-12-11. [Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen. Pogrome von 1096 im Rheinland, darunter Koeln und die umliegenden Orte.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## Ro-IDk_Zrns-A0061
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Kreuzfahrer fielen in das Byzantinische Reich ein und verruebten dort Massaker an orthodoxen Christen.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:12:28–00:12:40](https://www.youtube.com/watch?v=Ro-IDk_Zrns&t=748s) · nicht bestaetigt; Kandidat: Tarek Baé · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.
+
+Grundlage des Aussagebezugs: Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.
+
+Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Der Vierte Kreuzzug endete 1204 mit der Eroberung und Pluenderung Konstantinopels; die Kreuzfahrer veruebten dabei schwere Gewalt gegen die orthodoxe Bevoelkerung und zerstoerten Kirchen.
+
+Grundlage der Bewertung: [Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.
+
+Uebernahme: Eigene Paraphrase der Originalpassage.
+
+Bewertungsuebergang: [Claude] 11.12.2026: Ersterfassung und Quellenprüfung.
+
+### Zugeordnete Quellen
+
+- [Vierter Kreuzzug (Uebersichtsartikel)](https://de.wikipedia.org/wiki/Vierter_Kreuzzug) · Abschnitte zur Eroberung und Pluenderung Konstantinopels 1204 und zu den Gewalttaten gegen die orthodoxe Bevoelkerung.
+  Quellenzugriff am 2026-12-11. [Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen. Eroberung und Pluenderung Konstantinopels 1204.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## Ro-IDk_Zrns-A0062
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Preussen verbuendete sich mit den Habsburgern und ging gemeinsam mit ihnen militaerisch gegen Daenemark vor.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:13:24–00:13:35](https://www.youtube.com/watch?v=Ro-IDk_Zrns&t=804s) · nicht bestaetigt; Kandidat: Tarek Baé · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.
+
+Grundlage des Aussagebezugs: Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.
+
+Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Preussen und Oesterreich fuehrten 1864 gemeinsam Krieg gegen Daenemark; Daenemark musste Schleswig, Holstein und Lauenburg abtreten, die zunaechst gemeinsam verwaltet wurden.
+
+Grundlage der Bewertung: [Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.
+
+Uebernahme: Eigene Paraphrase der Originalpassage.
+
+Bewertungsuebergang: [Claude] 11.12.2026: Ersterfassung und Quellenprüfung.
+
+### Zugeordnete Quellen
+
+- [Deutsch-Daenischer Krieg 1864 (Uebersichtsartikel)](https://de.wikipedia.org/wiki/Deutsch-D%C3%A4nischer_Krieg) · Abschnitte zum gemeinsamen Vorgehen Preussens und Oesterreichs gegen Daenemark.
+  Quellenzugriff am 2026-12-11. [Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen. Gemeinsames Vorgehen Preussens und Oesterreichs 1864.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## Ro-IDk_Zrns-A0063
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Zur Zeit der Reichsgruendung sprach ein Teil der Bevoelkerung des Deutschen Reichs kein Deutsch.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:13:46–00:13:54](https://www.youtube.com/watch?v=Ro-IDk_Zrns&t=826s) · nicht bestaetigt; Kandidat: Tarek Baé · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.
+
+Grundlage des Aussagebezugs: Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.
+
+Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Das Kaiserreich umfasste grosse Sprachminderheiten, darunter Polnisch, Daenisch, Franzoesisch, Litauisch, Sorbisch und Masurisch. Deutsch war Amts- und Mehrheitssprache, aber nicht die Sprache aller Einwohner.
+
+Grundlage der Bewertung: [Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.
+
+Uebernahme: Eigene Paraphrase der Originalpassage.
+
+Bewertungsuebergang: [Claude] 11.12.2026: Ersterfassung und Quellenprüfung.
+
+### Zugeordnete Quellen
+
+- [Deutsches Kaiserreich (Uebersichtsartikel)](https://de.wikipedia.org/wiki/Deutsches_Kaiserreich) · Abschnitte zu den nationalen Minderheiten und ihren Sprachen, unter anderem Polnisch, Daenisch, Franzoesisch und Sorbisch.
+  Quellenzugriff am 2026-12-11. [Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen. Nationale Minderheiten und ihre Sprachen im Kaiserreich.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## Ro-IDk_Zrns-A0064
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** In Berlin und Frankfurt lebten Juden in bestimmten, abgegrenzten Stadtvierteln.
+
+Status: **Abgeschlossen** · Bewertung: **Teilweise belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:15:28–00:15:38](https://www.youtube.com/watch?v=Ro-IDk_Zrns&t=928s) · nicht bestaetigt; Kandidat: Tarek Baé · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.
+
+Grundlage des Aussagebezugs: Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.
+
+Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Fuer Frankfurt trifft das zu: Juden mussten ab 1462 in der Judengasse wohnen, der Gettozwang endete erst 1811. In Berlin gab es kein staatlich vorgeschriebenes Judenviertel; die spaetere Konzentration im Scheunenviertel entstand durch Zuwanderung vor allem osteuropaeischer Juden und war keine angeordnete Absonderung.
+
+Grundlage der Bewertung: [Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.
+
+Uebernahme: Eigene Paraphrase der Originalpassage.
+
+Bewertungsuebergang: [Claude] 11.12.2026: Ersterfassung und Quellenprüfung.
+
+### Zugeordnete Quellen
+
+- [Frankfurter Judengasse (Uebersichtsartikel)](https://de.wikipedia.org/wiki/Frankfurter_Judengasse) · Abschnitte zur Zwangsansiedlung ab 1462 und zur Aufhebung des Gettozwangs 1811.
+  Quellenzugriff am 2026-12-11. [Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen. Zwangsansiedlung ab 1462 und Aufhebung 1811.
+
+- [Scheunenviertel in Berlin (Uebersichtsartikel)](https://de.wikipedia.org/wiki/Scheunenviertel) · Abschnitte zur Zuwanderung osteuropaeischer Juden und zum Charakter des Viertels; kein staatlich vorgeschriebenes Judenviertel.
+  Quellenzugriff am 2026-12-11. [Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen. Entstehung des Viertels durch Zuwanderung, keine vorgeschriebene Absonderung.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## Ro-IDk_Zrns-A0065
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Das Christentum wurde im Roemischen Reich zur Staatsreligion.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:15:58–00:16:10](https://www.youtube.com/watch?v=Ro-IDk_Zrns&t=958s) · nicht bestaetigt; Kandidat: Ben Berndt · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.
+
+Grundlage des Aussagebezugs: Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.
+
+Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Mit dem Edikt von Thessaloniki von 380 erhob Kaiser Theodosius I. das nizaenische Christentum zur verbindlichen Reichsreligion; zuvor war es seit 313 bereits erlaubt und gefoerdert worden.
+
+Grundlage der Bewertung: [Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.
+
+Uebernahme: Eigene Paraphrase der Originalpassage.
+
+Bewertungsuebergang: [Claude] 11.12.2026: Ersterfassung und Quellenprüfung.
+
+### Zugeordnete Quellen
+
+- [Edikt von Thessaloniki (Uebersichtsartikel)](https://de.wikipedia.org/wiki/Edikt_von_Thessaloniki) · Abschnitte zum Jahr 380 und zur Stellung des Christentums als Reichsreligion.
+  Quellenzugriff am 2026-12-11. [Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen. Edikt von 380 und Stellung des Christentums im Reich.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## Ro-IDk_Zrns-A0066
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Das Judentum wirbt nicht um Uebertritte; ein Beitritt ist moeglich, aber vergleichsweise schwer.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:17:00–00:17:14](https://www.youtube.com/watch?v=Ro-IDk_Zrns&t=1020s) · nicht bestaetigt; Kandidat: Tarek Baé · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gesprächsrolle und Ich-Bezüge im Kontext der lokalen Transkription; Stimme und Bild nicht abgeglichen.
+
+Grundlage des Aussagebezugs: Als eigene Aussage im Gesprächszusammenhang erkennbar; keine bloße Rückfrage.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Ungefähre Passage, eigene Paraphrase; keine wörtliche oder schnittgenaue Wiedergabe.
+
+Zeitgrundlage: Gerundete Position der lokal transkribierten Podcastfassung, umgerechnet auf die YouTube-Zeitachse (Abzug der dynamisch eingefuegten Werbebloecke). Einzelstelle nicht an der Videospur abgeglichen.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Das Judentum kennt keine Mission. Der Uebertritt (Gijur) ist moeglich, verlangt aber ein langes Lernverfahren, die Pruefung durch ein Rabbinatsgericht und traditionell die mehrfache Zurueckweisung der Bewerbung.
+
+Grundlage der Bewertung: [Claude] Fundstelle in der lokalen automatischen Transkription der Herausgeber-Podcastfassung gesucht, Kontext gelesen und mit den genannten Sachquellen abgeglichen. Zeitmarke auf die YouTube-Achse umgerechnet; kein Hoer- oder Bildabgleich der YouTube-Fassung.
+
+Uebernahme: Eigene Paraphrase der Originalpassage.
+
+Bewertungsuebergang: [Claude] 11.12.2026: Ersterfassung und Quellenprüfung.
+
+### Zugeordnete Quellen
+
+- [Gijur, der Uebertritt zum Judentum (Uebersichtsartikel)](https://de.wikipedia.org/wiki/Gijur) · Abschnitte zum Aufnahmeverfahren, zur zurueckhaltenden Praxis und zum Fehlen einer Missionierung.
+  Quellenzugriff am 2026-12-11. [Claude] Am 11.12.2026 abgerufen und im beschriebenen Umfang gelesen. Aufnahmeverfahren und zurueckhaltende Praxis.
 
 ### Offene Fragen und Unsicherheiten
 
