@@ -1,65 +1,65 @@
 {
   "schemaVersion": 2,
   "scope": "Teilbestand",
-  "coverageNote": "Selektiver Teilbestand, keine vollständige Prüfung der Folge. Die Verteilungsleiste zählt nur die erfassten Aussagen. Persönliche Erinnerungen und Glaubenserfahrungen werden nicht als objektiv bewiesene Tatsachen oder als Falschaussagen gewertet.",
+  "coverageNote": "Selektiver Teilbestand, keine vollständige Prüfung der Folge. Die Verteilungsleiste zählt nur die erfassten Aussagen. Persönliche Erinnerungen und Glaubenserfahrungen werden nicht als objektiv bewiesene Tatsachen oder als Falschaussagen gewertet. Ergaenzt am 12.12.2026: Die Folge ist nun ueber alle Kapitel hinweg erfasst, aber nicht Satz fuer Satz geprueft; ausgewaehlt wurden Aussagen mit einem pruefbaren Tatsachenkern.",
   "videoId": "qY9dSadh6_M",
   "selectedLegacyPoints": 0,
   "totalLegacyPoints": 0,
-  "statementRecords": 12,
-  "uniqueStatements": 12,
+  "statementRecords": 71,
+  "uniqueStatements": 71,
   "referenceOnlyStatements": 0,
   "unresolvedRoleOnlyStatements": 0,
-  "assertionOccurrences": 12,
+  "assertionOccurrences": 71,
   "additionalAssertionOccurrences": 0,
   "sameSpeakerRepeatedAssertionOccurrences": 0,
   "referenceOccurrences": 0,
   "unresolvedRoleOccurrences": 0,
   "statusCounts": {
-    "Offen": 4,
+    "Offen": 0,
     "In Bearbeitung": 0,
-    "Nicht überprüfbar": 0,
-    "Abgeschlossen": 8
+    "Nicht überprüfbar": 14,
+    "Abgeschlossen": 57
   },
   "kindCounts": {
-    "Tatsachenbehauptung": 12,
-    "Meinung": 0,
+    "Tatsachenbehauptung": 69,
+    "Meinung": 2,
     "Prognose": 0
   },
-  "completedFacts": 8,
-  "openFacts": 4,
+  "completedFacts": 55,
+  "openFacts": 0,
   "inProgressFacts": 0,
-  "unverifiableFacts": 0,
-  "percentageDenominator": 8,
+  "unverifiableFacts": 14,
+  "percentageDenominator": 55,
   "percentageDenominatorDefinition": "Einmalig gezaehlte abgeschlossene Tatsachenbehauptungen mit mindestens einem eigenen Behauptungs-, Zustimmungs- oder Selbstkorrekturvorkommen (Bezug bestaetigt oder plausibel). Sprecheridentitaet unabhaengig davon; Unsicherheit separat ausgewiesen. Meinungen, Prognosen, offene/laufende, nicht ueberpruefbare und nur erwaehnte Aussagen ausgeschlossen; abgeschlossen nicht ausreichend belegbar eingeschlossen.",
   "categories": [
     {
       "category": "Belegt",
-      "completedCount": 5,
-      "completedFactPercent": 62.5
+      "completedCount": 23,
+      "completedFactPercent": 41.8
     },
     {
       "category": "Teilweise belegt",
-      "completedCount": 0,
-      "completedFactPercent": 0.0
+      "completedCount": 18,
+      "completedFactPercent": 32.7
     },
     {
       "category": "Irreführend / Kontext fehlt",
-      "completedCount": 0,
-      "completedFactPercent": 0.0
+      "completedCount": 5,
+      "completedFactPercent": 9.1
     },
     {
       "category": "Widerlegt",
-      "completedCount": 3,
-      "completedFactPercent": 37.5
+      "completedCount": 4,
+      "completedFactPercent": 7.3
     },
     {
       "category": "Nicht ausreichend belegbar",
-      "completedCount": 0,
-      "completedFactPercent": 0.0
+      "completedCount": 5,
+      "completedFactPercent": 9.1
     },
     {
       "category": "Meinung / Prognose",
-      "completedCount": 0,
+      "completedCount": 2,
       "completedFactPercent": null
     }
   ],
@@ -151,19 +151,19 @@
         ]
       }
     ],
-    "eligibleFacts": 12,
+    "eligibleFacts": 69,
     "reliablyAssignedFacts": 0,
-    "factsWithoutReliablePerson": 12,
-    "factsWithUncertainAttribution": 12,
-    "factsWithUncertainOwnRole": 12,
+    "factsWithoutReliablePerson": 69,
+    "factsWithUncertainAttribution": 69,
+    "factsWithUncertainOwnRole": 69,
     "occurrenceAttributionCounts": {
       "Bestätigt": 0,
-      "Plausibel": 12,
+      "Plausibel": 71,
       "Ungeklärt": 0
     },
     "occurrenceRoleStatusCounts": {
       "Bestätigt": 0,
-      "Plausibel": 12,
+      "Plausibel": 71,
       "Ungeklärt": 0
     }
   }

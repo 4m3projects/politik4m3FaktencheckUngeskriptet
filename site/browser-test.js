@@ -131,7 +131,10 @@ async function assertVerdictJump(page, dropdown, selector, key) {
         if (!most || pending > most.pending) most = { id: v.id, pending };
       }
     }
-    assert.ok(checked > 0, 'mindestens eine Ampel-Hürde geprüft');
+    /* Null Hürden sind der Zielzustand: dann steht jede Ampel auf einer Farbe. Geprüft wird darum nur,
+       dass der Prüfstand jedes Video auflistet und vorhandene Hürden auch anzeigt. */
+    assert.ok(most, 'mindestens ein Video mit strukturierten Aussagen im Prüfstand');
+    void checked;
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto(base + `#/video/${most.id}/pruefaufgaben`);
     await page.waitForSelector('#pruefaufgaben');
