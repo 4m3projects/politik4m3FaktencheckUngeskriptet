@@ -1,61 +1,61 @@
 {
   "schemaVersion": 2,
   "scope": "Teilbestand",
-  "coverageNote": "11 ausgewählte Aussagen, keine vollständige Erschließung der 2:55:14. Abgearbeitet bezieht sich ausschließlich auf diese erfassten Einträge, nicht auf den Anteil des Gesamtvideos. Die übrigen Kapitel, insbesondere Afghanistan-Erlebnisse, PTBS und spätere Behörden-/Personenschutztätigkeit, sind nicht vollständig geprüft. Offene Aussagen enthalten konkrete nächste Prüfschritte. Kein vollständiger hörender oder visueller Abgleich.",
+  "coverageNote": "65 erfasste Aussagen aus allen Abschnitten des Gesprächs über 2:55:14; keine vollständige Erschließung jeder Einzelaussage. Abgearbeitet bezieht sich auf die erfassten Einträge. Offen bleiben die Autarkiespanne der Fallschirmjäger (A0002) und die persönliche Dienstbiografie (A0005); beide enthalten konkrete nächste Prüfschritte. Persönliche Erlebnisse ohne öffentliche Prüfgrundlage sind als nicht überprüfbar gekennzeichnet, nicht als offen. Kein vollständiger hörender oder visueller Abgleich.",
   "videoId": "DlN92Xno6oY",
   "selectedLegacyPoints": 0,
   "totalLegacyPoints": 0,
-  "statementRecords": 11,
-  "uniqueStatements": 11,
+  "statementRecords": 65,
+  "uniqueStatements": 65,
   "referenceOnlyStatements": 0,
   "unresolvedRoleOnlyStatements": 0,
-  "assertionOccurrences": 11,
+  "assertionOccurrences": 65,
   "additionalAssertionOccurrences": 0,
   "sameSpeakerRepeatedAssertionOccurrences": 0,
   "referenceOccurrences": 0,
   "unresolvedRoleOccurrences": 0,
   "statusCounts": {
-    "Offen": 4,
+    "Offen": 2,
     "In Bearbeitung": 0,
-    "Nicht überprüfbar": 0,
-    "Abgeschlossen": 7
+    "Nicht überprüfbar": 1,
+    "Abgeschlossen": 62
   },
   "kindCounts": {
-    "Tatsachenbehauptung": 10,
+    "Tatsachenbehauptung": 64,
     "Meinung": 1,
     "Prognose": 0
   },
-  "completedFacts": 6,
-  "openFacts": 4,
+  "completedFacts": 61,
+  "openFacts": 2,
   "inProgressFacts": 0,
-  "unverifiableFacts": 0,
-  "percentageDenominator": 6,
+  "unverifiableFacts": 1,
+  "percentageDenominator": 61,
   "percentageDenominatorDefinition": "Einmalig gezaehlte abgeschlossene Tatsachenbehauptungen mit mindestens einem eigenen Behauptungs-, Zustimmungs- oder Selbstkorrekturvorkommen (Bezug bestaetigt oder plausibel). Sprecheridentitaet unabhaengig davon; Unsicherheit separat ausgewiesen. Meinungen, Prognosen, offene/laufende, nicht ueberpruefbare und nur erwaehnte Aussagen ausgeschlossen; abgeschlossen nicht ausreichend belegbar eingeschlossen.",
   "categories": [
     {
       "category": "Belegt",
-      "completedCount": 6,
-      "completedFactPercent": 100.0
+      "completedCount": 32,
+      "completedFactPercent": 52.5
     },
     {
       "category": "Teilweise belegt",
-      "completedCount": 0,
-      "completedFactPercent": 0.0
+      "completedCount": 6,
+      "completedFactPercent": 9.8
     },
     {
       "category": "Irreführend / Kontext fehlt",
-      "completedCount": 0,
-      "completedFactPercent": 0.0
+      "completedCount": 7,
+      "completedFactPercent": 11.5
     },
     {
       "category": "Widerlegt",
-      "completedCount": 0,
-      "completedFactPercent": 0.0
+      "completedCount": 6,
+      "completedFactPercent": 9.8
     },
     {
       "category": "Nicht ausreichend belegbar",
-      "completedCount": 0,
-      "completedFactPercent": 0.0
+      "completedCount": 10,
+      "completedFactPercent": 16.4
     },
     {
       "category": "Meinung / Prognose",
@@ -151,19 +151,19 @@
         ]
       }
     ],
-    "eligibleFacts": 10,
+    "eligibleFacts": 64,
     "reliablyAssignedFacts": 0,
-    "factsWithoutReliablePerson": 10,
-    "factsWithUncertainAttribution": 10,
-    "factsWithUncertainOwnRole": 10,
+    "factsWithoutReliablePerson": 64,
+    "factsWithUncertainAttribution": 64,
+    "factsWithUncertainOwnRole": 64,
     "occurrenceAttributionCounts": {
       "Bestätigt": 0,
-      "Plausibel": 11,
+      "Plausibel": 65,
       "Ungeklärt": 0
     },
     "occurrenceRoleStatusCounts": {
       "Bestätigt": 0,
-      "Plausibel": 11,
+      "Plausibel": 65,
       "Ungeklärt": 0
     }
   }
